@@ -1,0 +1,23 @@
+{
+  "case": "t02-test",
+  "source_sha256": "f7c5a397b245d497da44618277c6385b69c850a5381393fd1c2a2dbb32439ff7",
+  "capture_status": "successful",
+  "disposition": "unscored setup frame before removal",
+  "expected_condition": "grey bottle absent",
+  "observed": "Grey bottle visible on the left and orange bottle on the right. Both extend to the top edge of the frame.",
+  "boxes_xyxy_pixels": {
+    "grey_visible_extent": [
+      134,
+      0,
+      214,
+      302
+    ],
+    "orange_visible_extent": [
+      270,
+      0,
+      390,
+      304
+    ]
+  },
+  "use": "Reference for the former grey-bottle position if camera and orange bottle remain stationary."
+}

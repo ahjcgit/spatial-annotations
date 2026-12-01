@@ -1,0 +1,8 @@
+{
+  "case": "t10-test",
+  "source_sha256": "3d1484f1a45640c0102f4772799c99c4826f2c00ed0de7979b7d5f3fe937a653",
+  "capture_status": "successful",
+  "disposition": "unscored partial-cover attempt",
+  "observed": "Orange bottle is visible on the left. On its right, the grey bottle's ridged silver cap, neck and shoulders appear above the grey box. The lower body is hidden.",
+  "reason": "Planned covered control calls for all identifying cues to be hidden."
+}

@@ -1,0 +1,14 @@
+{
+  "sourceSha256": "09bbf66a07a2130002fa8efff2204e2956d24bc328da67f251eced035e21f3a9",
+  "regions": [
+    {
+      "label": "Tea",
+      "box": [
+        206,
+        464,
+        348,
+        720
+      ]
+    }
+  ]
+}

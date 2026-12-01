@@ -1,0 +1,32 @@
+{
+  "case": "t01-test",
+  "source_sha256": "24875cf5a9a9326cc30bdde95848c101489bd7adb2a4664718445fb333322cb9",
+  "elapsed_since_start_ms": 130123,
+  "review_method": "Unblinded conversational practice review",
+  "boxes_xyxy_pixels": {
+    "A": [
+      158,
+      260,
+      194,
+      373
+    ],
+    "B": [
+      211,
+      251,
+      265,
+      382
+    ]
+  },
+  "visible_cues": {
+    "A": "Slender grey bottle with a narrow neck and blue vertical lettering on the left.",
+    "B": "Orange cylindrical body and broad grey lid on the right. The cup overlaps its base."
+  },
+  "focal_identity": "B",
+  "fixed_position_prediction": "B",
+  "start_anchor_distances": {
+    "left": 0.18924606561483498,
+    "right": 0.2423862311878388
+  },
+  "angle_target_deg": 45,
+  "angle_measured_deg": null
+}

@@ -1,0 +1,31 @@
+{
+  "requestId": "trial-01-aeca99a8a201",
+  "sourceSha256": "c2733586df030715a525e4b2d14d8d6d8203f4ae2d0c821bdee8508ef4e4f518",
+  "labels": [
+    {
+      "identity": "A",
+      "label": "Grey bottle",
+      "uncertain": false,
+      "box": [
+        451,
+        174,
+        534,
+        437
+      ],
+      "evidence": "A narrow grey bottle with a ridged cap is partly visible behind the cup."
+    },
+    {
+      "identity": "B",
+      "label": "Orange bottle",
+      "uncertain": false,
+      "box": [
+        669,
+        55,
+        870,
+        445
+      ],
+      "evidence": "A tall orange cylindrical body with a broad metallic lid stands to the right of the cup."
+    }
+  ],
+  "reasoning_summary": "Body color and form distinguish the two bottles in this practice scene. The patterned paper cup is unenrolled."
+}

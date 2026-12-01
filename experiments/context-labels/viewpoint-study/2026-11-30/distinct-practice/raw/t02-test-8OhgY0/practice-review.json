@@ -1,0 +1,29 @@
+{
+  "case": "t02-test",
+  "source_sha256": "1a72a2ba9bb510867316064b2540c0c5c1a208b664ecc14352c43df8c456089f",
+  "setup_sha256": "f7c5a397b245d497da44618277c6385b69c850a5381393fd1c2a2dbb32439ff7",
+  "elapsed_since_start_ms": 160296,
+  "review_method": "Unblinded conversational practice review",
+  "former_grey_box_xyxy_pixels": [
+    134,
+    0,
+    214,
+    302
+  ],
+  "orange_visible_extent_xyxy_pixels": [
+    270,
+    0,
+    390,
+    304
+  ],
+  "focal_identity": null,
+  "focal_action": "withhold",
+  "visible_evidence": "Background is visible throughout the former grey-bottle box. The orange bottle remains on the right with vertical lettering and a silver lid band.",
+  "fixed_position_prediction": "A",
+  "start_anchor_distances": {
+    "left": 0.11197099049608167,
+    "right": 0.2779513346692986
+  },
+  "angle_target_deg": 45,
+  "angle_measured_deg": null
+}

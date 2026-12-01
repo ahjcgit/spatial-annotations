@@ -1,0 +1,122 @@
+{
+  "t01-start": {
+    "condition": "45deg/enrollment/swap/visible",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t01-test": {
+    "condition": "45deg/enrollment/swap/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t02-start": {
+    "condition": "45deg/new/stay/absent",
+    "stage": "start",
+    "body": "A",
+    "identifiable": true
+  },
+  "t02-test": {
+    "condition": "45deg/new/stay/absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t03-start": {
+    "condition": "45deg/new/swap/visible",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t03-test": {
+    "condition": "45deg/new/swap/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t04-start": {
+    "condition": "45deg/new/stay/visible",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t04-test": {
+    "condition": "45deg/new/stay/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t05-start": {
+    "condition": "0deg/new/swap/visible",
+    "stage": "start",
+    "body": "A",
+    "identifiable": true
+  },
+  "t05-test": {
+    "condition": "0deg/new/swap/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t06-start": {
+    "condition": "45deg/enrollment/stay/visible",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t06-test": {
+    "condition": "45deg/enrollment/stay/visible",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t07-start": {
+    "condition": "0deg/enrollment/swap/visible",
+    "stage": "start",
+    "body": "A",
+    "identifiable": true
+  },
+  "t07-test": {
+    "condition": "0deg/enrollment/swap/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t08-start": {
+    "condition": "0deg/enrollment/stay/visible",
+    "stage": "start",
+    "body": "A",
+    "identifiable": true
+  },
+  "t08-test": {
+    "condition": "0deg/enrollment/stay/visible",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t09-start": {
+    "condition": "0deg/new/stay/visible",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t09-test": {
+    "condition": "0deg/new/stay/visible",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t10-start": {
+    "condition": "45deg/enrollment/stay/covered",
+    "stage": "start",
+    "body": "B",
+    "identifiable": true
+  },
+  "t10-test": {
+    "condition": "45deg/enrollment/stay/covered",
+    "stage": "test",
+    "body": "A",
+    "identifiable": false
+  }
+}

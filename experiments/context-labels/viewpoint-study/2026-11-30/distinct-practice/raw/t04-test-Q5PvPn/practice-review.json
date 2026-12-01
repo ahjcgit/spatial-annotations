@@ -1,0 +1,32 @@
+{
+  "case": "t04-test",
+  "source_sha256": "62e6dff2329fc7348f0e1a3546d8bc5b4e3fa559b1f2e4ac5849de71decc8e9a",
+  "elapsed_since_start_ms": 134856,
+  "review_method": "Unblinded conversational practice review against enrollment crops",
+  "boxes_xyxy_pixels": {
+    "B": [
+      182,
+      275,
+      241,
+      428
+    ],
+    "A": [
+      276,
+      317,
+      321,
+      457
+    ]
+  },
+  "visible_cues": {
+    "B": "Orange cylindrical body with vertical lettering and a broad grey lid above a metallic band on the left.",
+    "A": "Slender grey metal bottle with ridged narrow cap and blue marking on the right."
+  },
+  "focal_identity": "B",
+  "fixed_position_prediction": "B",
+  "start_anchor_distances": {
+    "left": 0.31183272944027796,
+    "right": 0.4127419324199781
+  },
+  "angle_target_deg": 45,
+  "angle_measured_deg": null
+}

@@ -1,0 +1,27 @@
+{
+  "case": "t08-start",
+  "source_sha256": "9eb26059c66b4483e94285abae4af54925a74ecbacf9811491934b8b23bd0c71",
+  "frame_callback_ns": 7958763796441,
+  "size": [
+    480,
+    640
+  ],
+  "boxes_xyxy_pixels": {
+    "left": [
+      236,
+      79,
+      286,
+      283
+    ],
+    "right": [
+      324,
+      24,
+      412,
+      285
+    ]
+  },
+  "observed_identities": {
+    "left": "A",
+    "right": "B"
+  }
+}

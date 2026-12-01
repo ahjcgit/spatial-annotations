@@ -1,0 +1,11 @@
+take,session,angle_deg,area,order,start_left,focal_slot,visibility,left_x,left_y,right_x,right_y,actual_angle_deg,site,deviation
+t01,1,45,enrollment,swap,B,right,visible,0.50416667,0.30546875,0.66354167,0.31953125,,enrollment table,"45-degree target, actual angle unmeasured. Foreground cup overlaps orange bottle base."
+t02,1,45,new,stay,A,left,absent,0.43333333,0.32265625,0.63333333,0.29843750,,"Second area, table facing wall display","45-degree target, actual angle unmeasured. Used retained pre-removal setup frame to locate empty slot; orange lid partially cropped."
+t03,1,45,new,swap,B,right,visible,0.61145833,0.27968750,0.88333333,0.27187500,,Table facing whiteboard and bookshelf,"45-degree target, actual angle unmeasured."
+t04,1,45,new,stay,B,left,visible,0.47291667,0.23906250,0.74270833,0.26796875,,Round table facing wall display,"45-degree target, actual angle unmeasured."
+t05,1,0,new,swap,A,left,visible,0.41979167,0.47421875,0.49479167,0.45625000,,Table facing whiteboard and bookshelf,"Start recaptured from farther back and above after initial orange lid clipping. Test recaptured after clipped lids; background differs from first test attempt. Both ends visible; foreground cable crosses lower bodies. Frontal target, actual angle unmeasured."
+t06,1,45,enrollment,stay,B,right,visible,0.46145833,0.24140625,0.68437500,0.28593750,,Enrollment table,"45-degree target, actual angle unmeasured. Grey bottle partially overlaps orange bottle."
+t07,1,0,enrollment,swap,A,left,visible,0.51979167,0.28046875,0.77708333,0.24140625,,Enrollment table,"Frontal target, actual angle unmeasured."
+t08,1,0,enrollment,stay,A,left,visible,0.54375000,0.28281250,0.76666667,0.24140625,,Enrollment table,"Frontal target, actual angle unmeasured."
+t09,1,0,new,stay,B,left,visible,0.54583333,0.27031250,0.76145833,0.28750000,,Table facing wall display,"Frontal target, angle unmeasured. Closer framing crops both tops. Both bases and identifying bodies visible. Earlier attempts retained."
+t10,2,45,enrollment,stay,B,right,covered,0.47291667,0.23281250,0.68750000,0.27812500,,Enrollment table,"45-degree target, actual angle unmeasured. Initial partial-cover attempt retained."

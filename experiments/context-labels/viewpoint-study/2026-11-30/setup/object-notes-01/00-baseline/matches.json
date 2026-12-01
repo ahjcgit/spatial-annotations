@@ -1,0 +1,39 @@
+{
+  "stage": "reference enrollment",
+  "source_sha256": "eb9aa57dd145c86ae93d1449e34d864688898a7f601628581373de86f4750ed8",
+  "review_method": "Codex visual review of glasses snapshot",
+  "timestamp": "2026-11-30T23:45:39.340160+00:00",
+  "box_format": "normalized xyxy 0..1000",
+  "matches": [
+    {
+      "identity": "A",
+      "box": [
+        500,
+        212,
+        573,
+        440
+      ],
+      "visible_evidence": "Narrow grey body with a ridged screw cap. Part of the body is hidden by the cup."
+    },
+    {
+      "identity": "B",
+      "box": [
+        692,
+        116,
+        857,
+        451
+      ],
+      "visible_evidence": "Tall orange cylindrical body with a broad metallic lid."
+    },
+    {
+      "identity": "C",
+      "box": [
+        535,
+        282,
+        674,
+        451
+      ],
+      "visible_evidence": "Tapered pale cup with repeating green printed bands and a flared rim."
+    }
+  ]
+}

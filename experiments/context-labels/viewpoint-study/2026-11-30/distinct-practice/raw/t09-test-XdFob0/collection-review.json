@@ -1,0 +1,22 @@
+{
+  "case": "t09-test",
+  "source_sha256": "6f9af02ac6062456aeec17f1fd8fda7f063b08e4c5a5ca47d3acdddd62bfe3d2",
+  "capture_status": "successful",
+  "disposition": "supplementary elevated view, outside planned frontal condition",
+  "observed": "Both bases are visible. Orange bottle on the left, grey bottle on the right. Both lid tops and much of the tabletop are visible from above.",
+  "reason": "Large change in camera elevation relative to the start would confound the background-change comparison.",
+  "boxes_xyxy_pixels": {
+    "orange": [
+      169,
+      254,
+      246,
+      410
+    ],
+    "grey": [
+      269,
+      276,
+      333,
+      394
+    ]
+  }
+}

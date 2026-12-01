@@ -1,0 +1,23 @@
+{
+  "sourceSha256": "3fe17d09f20fe708172ef66e5d375084ff0d8e691aebbcff2475a977dde33598",
+  "regions": [
+    {
+      "label": "Water",
+      "box": [
+        331,
+        355,
+        460,
+        739
+      ]
+    },
+    {
+      "label": "Tea",
+      "box": [
+        538,
+        323,
+        698,
+        705
+      ]
+    }
+  ]
+}

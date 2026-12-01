@@ -1,0 +1,39 @@
+{
+  "stage": "second rearrangement",
+  "timestamp": "2026-11-30T23:53:22.577107+00:00",
+  "review_method": "Codex visual review against reference crops A, B and C",
+  "source_sha256": "584f55ed0b73826c92ccbd2996a02679d62609047eaa2b917cf59e173e11f7e6",
+  "box_format": "normalized xyxy 0..1000",
+  "matches": [
+    {
+      "identity": "B",
+      "box": [
+        389,
+        474,
+        484,
+        663
+      ],
+      "visible_evidence": "Bright orange cylindrical body with a wide metallic lid, matching reference B."
+    },
+    {
+      "identity": "A",
+      "box": [
+        462,
+        497,
+        543,
+        674
+      ],
+      "visible_evidence": "Tall narrow grey body, slim neck and vertical lettering match reference A."
+    },
+    {
+      "identity": "C",
+      "box": [
+        520,
+        570,
+        561,
+        658
+      ],
+      "visible_evidence": "A pale flared rim and narrow strip of the green printed pattern match reference C. The grey bottle hides much of the cup; this match has less visible evidence."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "notes_are_test_values": true,
+  "source_sha256": "eb9aa57dd145c86ae93d1449e34d864688898a7f601628581373de86f4750ed8",
+  "objects": {
+    "A": {
+      "object": "Grey bottle",
+      "assigned_note": "Water",
+      "reference": "reference-A.png"
+    },
+    "B": {
+      "object": "Orange bottle",
+      "assigned_note": "Tea",
+      "reference": "reference-B.png"
+    },
+    "C": {
+      "object": "Paper cup",
+      "assigned_note": "Soda",
+      "reference": "reference-C.png"
+    }
+  }
+}

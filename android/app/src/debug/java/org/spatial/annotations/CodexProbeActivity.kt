@@ -6,6 +6,9 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.IntentFilter
 import android.content.pm.PackageManager
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.RectF
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
@@ -36,6 +39,10 @@ class CodexProbeActivity : AppCompatActivity() {
     private var labels = emptyList<ProbeLabel>()
     private var state = linkedMapOf<String, Any?>()
     private var phase = "idle"
+    private var snapshot: Bitmap? = null
+    private data class Region(val label: String, val box: List<Int>)
+    private data class SnapshotLabels(val sourceSha256: String, val regions: List<Region>)
+    private var regions = emptyList<Region>()
     private val controls = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) { intent?.let { command(it) } }
     }
@@ -63,13 +70,39 @@ class CodexProbeActivity : AppCompatActivity() {
         when (intent.getStringExtra("command")) {
             "capture" -> capture(intent.getStringExtra("request_id") ?: "")
             "apply" -> applyResponse()
+            "show_snapshot" -> showSnapshot()
             "clear" -> { generation++; camera.stop(); labels = emptyList(); phase = "cleared"; state["clearedNs"] = now(); save(); overlay.invalidate() }
         }
+    }
+    private fun showSnapshot() {
+        try {
+            val data = gson.fromJson(File(filesDir, "snapshot-labels.json").readText(), SnapshotLabels::class.java)
+            val bytes = File(filesDir, "codex-probe-frame.jpg").readBytes()
+            val hash = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
+            require(hash == data.sourceSha256) { "snapshot_hash_mismatch" }
+            require(data.regions.size in 1..12 && data.regions.all {
+                it.label.length in 1..48 && it.box.size == 4 && it.box.all { v -> v in 0..1000 } &&
+                    it.box[0] < it.box[2] && it.box[1] < it.box[3]
+            }) { "invalid_snapshot_labels" }
+            snapshot = requireNotNull(BitmapFactory.decodeByteArray(bytes, 0, bytes.size))
+            generation++
+            camera.stop()
+            regions = data.regions
+            phase = "snapshot"
+            state = linkedMapOf("displayKind" to "annotated_still", "sourceSha256" to hash, "regions" to regions)
+        } catch (e: Exception) {
+            snapshot = null
+            phase = "rejected"
+            state["error"] = e.message?.take(120) ?: "invalid_snapshot"
+        }
+        save()
+        overlay.invalidate()
     }
     private fun capture(id: String) {
         if (!id.matches(Regex("[a-zA-Z0-9_-]{1,80}"))) return
         generation++; val current = generation
         camera.stop(); labels = emptyList(); sourceHash = ""; capturedNs = 0
+        snapshot = null
         requestId = id; phase = "capturing"
         state = linkedMapOf("captureCommandReceivedNs" to now(), "clock" to "android_elapsed_realtime_ns", "displayKind" to "head_locked_snapshot_labels")
         save(); overlay.invalidate()
@@ -152,18 +185,67 @@ class CodexProbeActivity : AppCompatActivity() {
     }
     override fun onPause() {
         generation++; camera.stop(); labels = emptyList()
+        snapshot = null; overlay.invalidate()
         phase = "paused"; state["pausedNs"] = now(); save()
         super.onPause()
     }
     override fun onDestroy() { unregisterReceiver(controls); handler.removeCallbacksAndMessages(null); camera.stop(); super.onDestroy() }
     private inner class ProbeOverlay : View(this) {
         private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        private fun drawSnapshot(canvas: Canvas, photo: Bitmap, eyeWidth: Float) {
+            // Frame the annotated objects together, retaining the original image aspect ratio.
+            val left = regions.minOf { it.box[0] } * photo.width / 1000f
+            val top = regions.minOf { it.box[1] } * photo.height / 1000f
+            val right = regions.maxOf { it.box[2] } * photo.width / 1000f
+            val bottom = regions.maxOf { it.box[3] } * photo.height / 1000f
+            val scale = minOf(eyeWidth / (right - left + 64f), height / (bottom - top + 64f))
+            val x = (eyeWidth - (left + right) * scale) / 2
+            val y = (height - (top + bottom) * scale) / 2
+            val w = photo.width * scale
+            val h = photo.height * scale
+            paint.color = Color.WHITE
+            paint.isFilterBitmap = true
+            canvas.drawBitmap(photo, null, RectF(x, y, x + w, y + h), paint)
+            val used = mutableListOf<RectF>()
+            for (region in regions) {
+                val box = RectF(x + w * region.box[0] / 1000, y + h * region.box[1] / 1000,
+                    x + w * region.box[2] / 1000, y + h * region.box[3] / 1000)
+                paint.style = Paint.Style.STROKE
+                paint.strokeWidth = 2f
+                paint.color = Color.CYAN
+                canvas.drawRect(box, paint)
+                paint.style = Paint.Style.FILL
+                paint.textSize = 24f
+                paint.textAlign = Paint.Align.CENTER
+                while (paint.measureText(region.label) + 14 > eyeWidth && paint.textSize > 12f) paint.textSize--
+                val width = (paint.measureText(region.label) + 14).coerceAtMost(eyeWidth)
+                val px = (box.centerX() - width / 2).coerceIn(0f, eyeWidth - width)
+                val tagHeight = paint.descent() - paint.ascent() + 6
+                val candidates = listOf(box.top, box.centerY() - tagHeight / 2, box.bottom - tagHeight, box.top - tagHeight)
+                val tags = candidates.map {
+                    val py = it.coerceIn(0f, (height - tagHeight).coerceAtLeast(0f))
+                    RectF(px, py, px + width, py + tagHeight)
+                }
+                val tag = tags.firstOrNull { candidate -> used.none { RectF.intersects(it, candidate) } } ?: tags.first()
+                used.add(tag)
+                paint.color = Color.BLACK
+                canvas.drawRoundRect(tag, 4f, 4f, paint)
+                paint.color = Color.WHITE
+                canvas.drawText(region.label, tag.centerX(), tag.top + 3 - paint.ascent(), paint)
+            }
+        }
         override fun onDraw(canvas: Canvas) {
             val start = now()
             canvas.drawColor(Color.BLACK)
             val eyeWidth = width / 2f
             repeat(2) { eye ->
                 canvas.save(); canvas.clipRect(eye * eyeWidth, 0f, (eye + 1) * eyeWidth, height.toFloat()); canvas.translate(eye * eyeWidth, 0f)
+                val photo = snapshot
+                if (phase == "snapshot" && photo != null) {
+                    drawSnapshot(canvas, photo, eyeWidth)
+                    canvas.restore()
+                    return@repeat
+                }
                 paint.textAlign = Paint.Align.CENTER; paint.color = Color.WHITE; paint.textSize = 23f
                 canvas.drawText("CODEX · CAPTURED IMAGE", eyeWidth / 2, 52f, paint)
                 paint.textSize = 18f; paint.color = Color.LTGRAY
