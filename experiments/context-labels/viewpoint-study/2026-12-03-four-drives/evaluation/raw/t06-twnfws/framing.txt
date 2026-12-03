@@ -1,0 +1,1 @@
+Leftmost non-focal drive is partly outside the image. The rightmost focal drive is fully visible.

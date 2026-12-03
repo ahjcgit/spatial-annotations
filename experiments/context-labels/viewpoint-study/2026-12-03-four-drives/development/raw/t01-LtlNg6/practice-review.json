@@ -1,0 +1,8 @@
+{
+  "case": "t01",
+  "focal_slot": 4,
+  "operator_observation": "The operator used the dark object to cover the printed label because paper was unavailable.",
+  "visual_review": "The casing is visible. The frame provides insufficient evidence to distinguish the focal drive's capacity.",
+  "shown_alias": null,
+  "identifiable": false
+}

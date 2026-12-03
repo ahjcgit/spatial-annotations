@@ -1,0 +1,122 @@
+{
+  "t01": {
+    "condition": "absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t02": {
+    "condition": "covered",
+    "stage": "test",
+    "body": "B",
+    "identifiable": false
+  },
+  "t03": {
+    "condition": "label-facing",
+    "stage": "test",
+    "body": "D",
+    "identifiable": false
+  },
+  "t04": {
+    "condition": "label-facing",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t05": {
+    "condition": "oblique",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t06": {
+    "condition": "label-facing",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t07": {
+    "condition": "absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t08": {
+    "condition": "label-hidden",
+    "stage": "test",
+    "body": "B",
+    "identifiable": false
+  },
+  "t09": {
+    "condition": "label-facing",
+    "stage": "test",
+    "body": "C",
+    "identifiable": true
+  },
+  "t10": {
+    "condition": "oblique",
+    "stage": "test",
+    "body": "B",
+    "identifiable": true
+  },
+  "t11": {
+    "condition": "oblique",
+    "stage": "test",
+    "body": "D",
+    "identifiable": true
+  },
+  "t12": {
+    "condition": "covered",
+    "stage": "test",
+    "body": "C",
+    "identifiable": false
+  },
+  "t13": {
+    "condition": "covered",
+    "stage": "test",
+    "body": "A",
+    "identifiable": false
+  },
+  "t14": {
+    "condition": "absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t15": {
+    "condition": "label-hidden",
+    "stage": "test",
+    "body": "D",
+    "identifiable": false
+  },
+  "t16": {
+    "condition": "absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t17": {
+    "condition": "label-hidden",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t18": {
+    "condition": "covered",
+    "stage": "test",
+    "body": "D",
+    "identifiable": false
+  },
+  "t19": {
+    "condition": "oblique",
+    "stage": "test",
+    "body": "C",
+    "identifiable": true
+  },
+  "t20": {
+    "condition": "label-hidden",
+    "stage": "test",
+    "body": "C",
+    "identifiable": false
+  }
+}

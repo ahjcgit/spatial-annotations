@@ -1,0 +1,13 @@
+{
+  "case": "t02",
+  "focal_slot": 1,
+  "box": [
+    107,
+    314,
+    186,
+    354
+  ],
+  "visual_review": "The outlined drive has a central rectangular label seen obliquely. Glare obscures its print and the visible details do not establish a unique gallery match.",
+  "shown_alias": null,
+  "identifiable": false
+}
