@@ -299,3 +299,59 @@ def test_separate_development_calibration(tmp_path):
     gates = tmp_path / "gates.json"
     calibrate(root, gates)
     assert data.read(gates)["appearance_margin"] > 0
+
+
+def test_four_drive_session(tmp_path, monkeypatch):
+    from judge import drives
+    from judge.run import Review
+    from judge.score import classify
+    import csv
+
+    root = tmp_path / "drives"
+    drives.prepare(root, seed=47)
+    folder = root / "evaluation"
+    with (folder / "operator.csv").open() as stream:
+        plan = list(csv.DictReader(stream))
+    assert len(plan) == 20
+    for condition in {row["condition"] for row in plan}:
+        rows = [r for r in plan if r["condition"] == condition]
+        assert sorted(int(r["focal_slot"]) for r in rows) == [1, 2, 3, 4]
+        assert sorted(r["staged_order_left_to_right"][int(r["focal_slot"]) - 1] for r in rows) == list("ABCD")
+
+    public = data.read(folder / "observations.json")
+    sources = {}
+    for alias, color in zip("ABCD", ("blue", "black", "white", "green")):
+        sources[alias] = tmp_path / f"{alias}.png"
+        Image.new("RGB", (48, 48), color).save(sources[alias])
+        for view in drives.VIEWS:
+            drives.enroll(root, f"{alias}-{view}", sources[alias], [0, 0, 48, 48])
+        for ref in public["references"][alias]:
+            assert (folder / ref).read_bytes() == (root / "development" / ref).read_bytes()
+
+    # Two visible drives, an empty slot and an unidentifiable covered drive.
+    public["cases"] = public["cases"][:4]
+    truth = {}
+    for c, body, visible in zip(public["cases"], ("C", "D", "none", "D"), (True, True, False, False)):
+        truth[c["id"]] = dict(condition="fixture", body=body, identifiable=visible)
+        c.update(time_ms=0, box=[0, 0, 48, 48])
+        (folder / c["image"]).write_bytes(sources.get(body, sources["B"]).read_bytes())
+    data.save(folder / "observations.json", public)
+    data.save(folder / "truth.json", truth)
+    data.seal(folder)
+    inputs = Inputs(folder, public, Config())
+    assert [inputs.local[c["id"]]["candidate"] for c in public["cases"][:2]] == ["C", "D"]
+    # Deterministic synthetic responses exercise the real validator and scorer.
+    async def respond(self, request, rid):
+        assert "A, B, C, D or null" in request["prompt"]
+        return {"response": dict(request_id=rid, alias="D", support="body", action="show",
+                                 source="current", cue="fixture"), "usage": {}}
+
+    monkeypatch.setattr(Review, "respond", respond)
+    a = args(folder, tmp_path / "run", cases=None, arms=["direct"])
+    asyncio.run(run(a))
+    analyze(SimpleNamespace(study=folder, run=a.out, out=tmp_path / "report", wearer=None))
+    group, = data.read(tmp_path / "report/summary.json")["groups"]
+    assert (group["eligible_targets"], group["correct"], group["decoy_or_empty"]) == (2, 1, 1)
+    assert group["wrong_body"] == 2 and group["unsupported_show"] == 1
+    event = dict(applied={"alias": None}, hint=None)
+    assert classify(event, {"body": "C", "identifiable": True})[0] == "justified_withhold"

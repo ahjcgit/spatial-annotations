@@ -1,0 +1,54 @@
+{
+  "detections": [
+    {
+      "alias": "A",
+      "bbox_1000": [
+        123,
+        100,
+        350,
+        400
+      ],
+      "observable_visual_cue": "A blue WD hard drive with a label showing 1.0TB"
+    },
+    {
+      "alias": "B",
+      "bbox_1000": [
+        550,
+        100,
+        780,
+        400
+      ],
+      "observable_visual_cue": "A black Seagate 2 TB hard drive with a label showing 2TB"
+    },
+    {
+      "alias": "C",
+      "bbox_1000": [
+        123,
+        400,
+        350,
+        700
+      ],
+      "observable_visual_cue": "A white Seagate 250 GB hard drive with a label showing 250GB"
+    },
+    {
+      "alias": "D",
+      "bbox_1000": [
+        550,
+        400,
+        780,
+        700
+      ],
+      "observable_visual_cue": "A white Seagate 500 GB hard drive with a label showing 500GB"
+    },
+    {
+      "alias": "unknown",
+      "bbox_1000": [
+        350,
+        400,
+        550,
+        700
+      ],
+      "observable_visual_cue": "A hard drive partially obscured by a wooden table"
+    }
+  ]
+}

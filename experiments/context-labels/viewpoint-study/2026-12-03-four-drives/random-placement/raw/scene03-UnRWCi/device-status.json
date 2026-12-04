@@ -1,0 +1,44 @@
+{
+  "displayKind": "annotated_still",
+  "sourceSha256": "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff",
+  "regions": [
+    {
+      "box": [
+        473,
+        284,
+        690,
+        458
+      ],
+      "label": "White Seagate 250 GB"
+    },
+    {
+      "box": [
+        540,
+        448,
+        740,
+        641
+      ],
+      "label": "White Seagate 500 GB"
+    },
+    {
+      "box": [
+        300,
+        398,
+        583,
+        633
+      ],
+      "label": "Blue WD"
+    },
+    {
+      "box": [
+        275,
+        434,
+        454,
+        628
+      ],
+      "label": "Black Seagate 2 TB"
+    }
+  ],
+  "requestId": "scene03-UnRWCi",
+  "phase": "snapshot"
+}

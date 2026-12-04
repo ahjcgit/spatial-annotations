@@ -1,0 +1,26 @@
+{
+  "scene": "scene05",
+  "source_sha256": "98a910b8a821ab6a2cdaf4ea1b61907f8ebf5401cd2a5383d0035a411f6d1d5f",
+  "initial_review_sha256": "c3208a7ff60aa43dfd1b6dfe56516646fe97f8c64d94018ef36f582d6381b188",
+  "confirmed_by": "operator",
+  "operator_response": "Yes.",
+  "confirmation_scope": "All four reported identities and positions including the tentative 500 GB Seagate at the top.",
+  "positions": [
+    {
+      "position": "top, farthest",
+      "alias": "D"
+    },
+    {
+      "position": "center left",
+      "alias": "A"
+    },
+    {
+      "position": "center right",
+      "alias": "C"
+    },
+    {
+      "position": "bottom, nearest",
+      "alias": "B"
+    }
+  ]
+}

@@ -10,9 +10,9 @@ from .data import fresh, number, read, save, sha, truth_key, verified
 from .run import jobs
 
 
-def classify(row, key):
+def classify(row, key, aliases=("A", "B")):
     label = row["applied"]["alias"]
-    eligible = key["body"] in ("A", "B") and key["identifiable"]
+    eligible = key["body"] in aliases and key["identifiable"]
     right = eligible and label == key["body"]
     if label is None:
         outcome = "abstain" if eligible else "justified_withhold"
@@ -55,7 +55,7 @@ def classify(row, key):
     return outcome, change
 
 
-def wearer_rows(path, events):
+def wearer_rows(path, events, aliases=("A", "B")):
     if not path:
         return {}
     with path.open(newline="") as f:
@@ -66,14 +66,14 @@ def wearer_rows(path, events):
         if (
             rid not in events
             or rid in result
-            or r["selection"] not in ("A", "B", "C", "none", "unreadable")
+            or r["selection"] not in {*aliases, "C", "none", "unreadable"}
         ):
             raise ValueError("Invalid or duplicate wearer row")
         committed = float(r["capture_to_commit_ms"])
         if (
             not number(committed)
             or committed < 0
-            or r["displayed_alias"] not in ("A", "B", "none")
+            or r["displayed_alias"] not in {*aliases, "none"}
         ):
             raise ValueError("Invalid display observation")
         selection_ms = (
@@ -91,6 +91,7 @@ def wearer_rows(path, events):
 
 def analyze(args):
     data = verified(args.study)
+    aliases = data["references"]
     meta = read(args.run / "run.json")
     if meta["seal"] != read(args.study / "seal.json") or meta["seal"]["truth"] != sha(
         args.study / "truth.json"
@@ -117,7 +118,7 @@ def analyze(args):
         for r in events
         for x in ([r, r["second_look"]] if "second_look" in r else [r])
     ]
-    device = wearer_rows(args.wearer, {e["id"] for e in all_events})
+    device = wearer_rows(args.wearer, {e["id"] for e in all_events}, aliases)
     out = fresh(args.out)
     scored = []
     groups = defaultdict(list)
@@ -125,7 +126,7 @@ def analyze(args):
     def score(e, phase, parent):
         truth = key[e["case"]]
         deadline = cases[e["case"]]["deadline_ms"]
-        outcome, change = classify(e, truth)
+        outcome, change = classify(e, truth, aliases)
         physically_on_time = None
         if (
             e["id"] in device
@@ -135,7 +136,7 @@ def analyze(args):
             commit, selection_ms, selection, shown = device[e["id"]]
             physically_on_time = (
                 truth["identifiable"]
-                and truth["body"] in ("A", "B")
+                and truth["body"] in aliases
                 and shown == selection == truth["body"]
                 and commit <= selection_ms < deadline
             )
@@ -214,8 +215,8 @@ def analyze(args):
         }
 
     for (arm, v, phase), items in groups.items():
-        eligible = [r for r in items if r["identifiable"] and r["truth"] in ("A", "B")]
-        negative = [r for r in items if r["truth"] in ("none", "C")]
+        eligible = [r for r in items if r["identifiable"] and r["truth"] in aliases]
+        negative = [r for r in items if r["truth"] not in aliases]
         row = {
             "eligible_targets": len(eligible),
             "decoy_or_empty": len(negative),

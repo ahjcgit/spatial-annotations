@@ -6,6 +6,10 @@ The November 30 demonstration supplies a feasibility example. Three distinct hou
 
 The completed practice results, raw captures, match evidence and field resume instructions are in the [November 30 checkpoint](2026-11-30/README.md).
 
+[December 3 four-drive results, captures and measured model replays](2026-12-03-four-drives/README.md)
+
+For testing four similar hard drives, use the [four-drive collection and scoring guide](FOUR_DRIVES.md).
+
 ## Design and first session
 
 Use the existing grey bottle (A, Water) and orange bottle (B, Tea) for the first cohort. Keep the paper cup and its Soda note in the three-object demonstration. The formal judge scores one prespecified region per test and has two enrolled aliases. The cup can appear as background. Later repeat the entire protocol with two bottles of the same model, finish and color that differ in stable body details. Give them new reference photos and hidden underside IDs. Keep results separate by pair. A difference between these two pairs is descriptive evidence about these particular objects.

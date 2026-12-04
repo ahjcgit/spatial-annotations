@@ -1,0 +1,55 @@
+{
+  "source_sha256": "98a910b8a821ab6a2cdaf4ea1b61907f8ebf5401cd2a5383d0035a411f6d1d5f",
+  "method": "Conversational full-frame visual review with enrollment references",
+  "box_format": "left, top, right, bottom in source pixels",
+  "detections": [
+    {
+      "position": "top, farthest",
+      "alias": "D",
+      "box": [
+        215,
+        293,
+        280,
+        329
+      ],
+      "cue": "Tentative: faint stacked blocks along the side of the white label resemble the 500 GB reference. The capacity digits are unresolved."
+    },
+    {
+      "position": "center left",
+      "alias": "A",
+      "box": [
+        162,
+        344,
+        246,
+        415
+      ],
+      "cue": "Blue-and-white label and circular casing features."
+    },
+    {
+      "position": "center right",
+      "alias": "C",
+      "box": [
+        240,
+        388,
+        304,
+        472
+      ],
+      "cue": "White label with dark certification marks in a row near the bottom, matching the 250 GB reference layout."
+    },
+    {
+      "position": "bottom, nearest",
+      "alias": "B",
+      "box": [
+        158,
+        421,
+        263,
+        538
+      ],
+      "cue": "Black printed label with certification marks on silver casing."
+    }
+  ],
+  "tentative_aliases": [
+    "D"
+  ],
+  "unseen_aliases": []
+}

@@ -34,12 +34,12 @@ def fresh(path):
     return path
 
 
-def blank(out):
+def blank(out, aliases="AB"):
     fresh(out)
     (out / "images").mkdir()
     (out / "refs").mkdir()
     return {
-        "references": {a: [f"refs/{a}-{i}.jpg" for i in range(1, 4)] for a in "AB"},
+        "references": {a: [f"refs/{a}-{i}.jpg" for i in range(1, 4)] for a in aliases},
         "cases": [],
     }
 
@@ -174,8 +174,8 @@ def number(value):
 
 def fingerprint(root):
     data = read(root / "observations.json")
-    if set(data["references"]) != {"A", "B"} or not data["cases"]:
-        raise ValueError("Two reference galleries and observations are required")
+    if set(data["references"]) not in (set("AB"), set("ABCD")) or not data["cases"]:
+        raise ValueError("Provide A–B or A–D galleries and observations")
     files = {"observations.json": sha(root / "observations.json")}
 
     def image(name):
@@ -252,9 +252,10 @@ def truth_key(root, cases):
     truth = read(root / "truth.json")
     if set(truth) != {c["id"] for c in cases}:
         raise ValueError("Truth must cover every focal opportunity")
+    allowed = set(read(root / "observations.json")["references"]) | {"C", "none"}
     for row in truth.values():
         if (
-            row["body"] not in ("A", "B", "C", "none")
+            row["body"] not in allowed
             or type(row["identifiable"]) is not bool
             or not row["condition"]
         ):

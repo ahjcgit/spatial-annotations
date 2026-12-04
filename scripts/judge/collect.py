@@ -14,6 +14,8 @@ def collect(args):
     if (root / "seal.json").exists():
         raise ValueError("Collection is sealed")
     public = read(root / "observations.json")
+    if args.body not in {*public["references"], "C", "none"}:
+        raise ValueError("Unknown body for this gallery")
     truth = read(root / "truth.json")
     case = next((x for x in public["cases"] if x["id"] == args.case), None)
     if case is None:
@@ -70,9 +72,9 @@ def calibrate(root, path):
         key = truth[c["id"]]
         scores = inputs.local[c["id"]]["scores"]
         body = key["body"]
-        if key["identifiable"] and body in ("A", "B"):
+        if key["identifiable"] and body in data["references"]:
             good = scores[body]
-            impostor = scores["A" if body == "B" else "B"]
+            impostor = max(score for alias, score in scores.items() if alias != body)
             positive.append(good)
             negative.append(impostor)
             margins.append(good - impostor)
