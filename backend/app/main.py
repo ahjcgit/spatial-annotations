@@ -10,6 +10,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select, or_, and_, text, delete
 from sqlalchemy.exc import IntegrityError
+from starlette.concurrency import run_in_threadpool
 from .database import Base, configure_database
 from .models import User, Group, Membership, PhysicalObject, Annotation, SessionToken
 from .ratelimit import LoginLimiter
@@ -24,6 +25,7 @@ def create_app(database_url=None):
     @asynccontextmanager
     async def lifespan(app):
         Base.metadata.create_all(engine)
+        await run_in_threadpool(app.state.detector.warm_up)
         yield
         engine.dispose()
 

@@ -244,13 +244,22 @@ class MainActivity : AppCompatActivity(), AnnotationRenderer {
                     }
                 }
                 val requestStarted = now()
-                val result = api!!.detect(bytes)
+                var retried = false
+                val result = try { api!!.detect(bytes) } catch (e: ApiException) {
+                    if (e.code != 429 && e.code != 503) throw e
+                    if (generation != scanGeneration || !inScan) return@launch
+                    scanStatus?.text = "Model busy · retrying…"
+                    delay((e.retryAfterSeconds ?: 1).coerceIn(1, 5) * 1000L)
+                    if (generation != scanGeneration || !inScan) return@launch
+                    retried = true
+                    api!!.detect(bytes)
+                }
                 if (generation != scanGeneration || !inScan) return@launch
                 val detections = result.detections.filter { it.valid() }
                 preview?.showDetections(bitmap, detections)
                 progress?.visibility = View.GONE
                 scanStatus?.text = "Model: ${detections.size} detections · ${result.inferenceMs.toInt()} ms inference\nCategory only · confirm physical identity"
-                Log.i("SpatialVision", com.google.gson.Gson().toJson(mapOf("test_id" to java.util.UUID.randomUUID().toString(), "timestamp" to java.time.Instant.now().toString(), "environment" to trace?.environment, "method" to "model_camera", "http_ms" to now() - requestStarted, "inference_ms" to result.inferenceMs, "detections" to detections.size, "category_detected" to detections.isNotEmpty(), "identity_confirmed" to false)))
+                Log.i("SpatialVision", com.google.gson.Gson().toJson(mapOf("test_id" to java.util.UUID.randomUUID().toString(), "timestamp" to java.time.Instant.now().toString(), "environment" to trace?.environment, "method" to "model_camera", "http_ms" to now() - requestStarted, "queue_ms" to result.queueMs, "retried" to retried, "inference_ms" to result.inferenceMs, "detections" to detections.size, "category_detected" to detections.isNotEmpty(), "identity_confirmed" to false)))
                 if (detections.isEmpty()) { endTrace("no_model_detection"); message.text = "No confident object found. Adjust framing and try again."; return@launch }
                 endTrace()
                 modelDialog = AlertDialog.Builder(this@MainActivity).setTitle("Select detected category")

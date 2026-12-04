@@ -19,7 +19,7 @@ import java.io.IOException
 import java.lang.reflect.Type
 import java.util.concurrent.TimeUnit
 
-class ApiException(val code: Int, message: String) : IOException(message)
+class ApiException(val code: Int, message: String, val retryAfterSeconds: Int? = null) : IOException(message)
 object ServerAddress {
     fun normalize(input: String, allowLanHttp: Boolean): String {
         val url = input.trim().toHttpUrl()
@@ -62,9 +62,11 @@ class ApiClient(val baseUrl: String, private val auth: AuthState,
                                     404 -> "Not found or not visible to this user."
                                     409 -> "Already registered. Look up the marker or use another username."
                                     422 -> "Invalid input. Check text, marker ID and group selection."
+                                    429 -> "Server busy. Try again in a moment."
+                                    503 -> "Service unavailable. Try again in a moment."
                                     else -> "Server request failed (${response.code})."
                                 }
-                                throw ApiException(response.code, message)
+                                throw ApiException(response.code, message, response.header("Retry-After")?.trim()?.toIntOrNull())
                             }
                             if (type == Unit::class.java) @Suppress("UNCHECKED_CAST") (Unit as T)
                             else gson.fromJson<T>(response.body?.string() ?: throw IOException("Empty server response"), type)
