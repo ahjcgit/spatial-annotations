@@ -342,6 +342,8 @@ Camera-image placement metrics do not establish optical/world alignment.
 
 ### Experimental two-object identity recovery
 
+The [four-drive dashboard](experiments/drive-comparison/index.html) compares operator-confirmed glasses labels with four local methods on the same photos. Open the HTML file locally to inspect the overlays or change the simulated latency deadline. [Methods and raw measurements](experiments/drive-comparison/README.md) · [Run your own vision model on the saved photos](experiments/drive-comparison/README.md#run-your-own-vision-model)
+
 Start the [runnable VLM label-judge study](docs/LABEL_JUDGE_RUN.md) to collect the 30 takes, test correct and deliberately wrong tracker suggestions, and compare requested second looks. The [executed pilot](experiments/context-labels/judge-pilot/README.md) includes raw decisions and timings.
 
 The [temporal label replay](experiments/context-labels/temporal-judge/README.md) contains the presentation summary, actual per-scene decision log and measured cost of adding a previous image. The [next label-judge study](docs/VLM_LABEL_JUDGE_STUDY.md) includes a 30-take operator sheet.

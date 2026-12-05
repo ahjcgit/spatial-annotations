@@ -1,0 +1,2046 @@
+{
+  "archive": "734cbae",
+  "manifest_sha256": "242ea19f010cb630442f7a0f1ffc39c114e67d21cd8ca2c2ae158064dc18a094",
+  "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+  "threads": 2,
+  "python": "3.11.16",
+  "opencv": "4.13.0",
+  "combined_process_peak_rss_mib": 782.296875,
+  "models": {
+    "nanodet": {
+      "name": "nanodet",
+      "input_size": 416,
+      "sha256": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+      "confidence_threshold": 0.35,
+      "runtime": "OpenCV CPU",
+      "opencv_version": "4.13.0",
+      "threads": 2,
+      "nms_threshold": 0.6,
+      "input_color": "BGR",
+      "load_ms": 6.710864,
+      "timing": "model_call_ms includes vendor preprocessing, DNN forward and NMS; total_ms includes decode and outer resize too; no network/camera/display"
+    },
+    "yolox_s": {
+      "name": "yolox_s",
+      "input_size": 640,
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "confidence_threshold": 0.35,
+      "runtime": "OpenCV CPU",
+      "opencv_version": "4.13.0",
+      "threads": 2,
+      "nms_threshold": 0.5,
+      "input_color": "RGB",
+      "load_ms": 26.857282,
+      "timing": "model_call_ms includes vendor preprocessing, DNN forward and NMS; total_ms includes decode and outer resize too; no network/camera/display"
+    },
+    "sift": {
+      "name": "SIFT gallery homography",
+      "max_features": 1500,
+      "ratio": 0.75,
+      "ransac_pixels": 3,
+      "min_inliers": 6
+    }
+  },
+  "embedding": {
+    "url": "https://media.githubusercontent.com/media/onnx/models/c5cae0f1942c8d7727372c7b1f6b485aa39e4421/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx",
+    "sha256": "1eeff551a67ae8d565ca33b572fc4b66e3ef357b0eb2863bb9ff47a918cc4088",
+    "layer": "onnx_node!squeezenet0_concat7",
+    "bytes": 4956208
+  },
+  "gates": {
+    "color": 0.02481973171234131,
+    "squeeze": 0.12807542085647583
+  },
+  "scenes": [
+    {
+      "id": "scene01",
+      "path": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene01-Vdz8WE/source.jpg",
+      "width": 480,
+      "height": 640,
+      "refs": [
+        {
+          "position": "upper left",
+          "alias": "B",
+          "box": [
+            164,
+            266,
+            260,
+            346
+          ],
+          "cue": "Dark central printed label",
+          "truth": "B"
+        },
+        {
+          "position": "upper right",
+          "alias": "A",
+          "box": [
+            255,
+            279,
+            338,
+            364
+          ],
+          "cue": "Blue label bands and circular casing marks",
+          "truth": "A"
+        },
+        {
+          "position": "lower left",
+          "alias": "C",
+          "box": [
+            139,
+            344,
+            237,
+            456
+          ],
+          "cue": "White label with regulatory marks along bottom",
+          "truth": "C"
+        },
+        {
+          "position": "lower right",
+          "alias": "D",
+          "box": [
+            246,
+            368,
+            336,
+            476
+          ],
+          "cue": "White label with paired codes at right and regulatory marks midway down",
+          "truth": "D"
+        }
+      ],
+      "qwen": [
+        {
+          "alias": "A",
+          "box": [
+            59,
+            64,
+            168,
+            256
+          ]
+        },
+        {
+          "alias": "B",
+          "box": [
+            264,
+            64,
+            374,
+            256
+          ]
+        },
+        {
+          "alias": "C",
+          "box": [
+            59,
+            256,
+            168,
+            448
+          ]
+        },
+        {
+          "alias": "D",
+          "box": [
+            264,
+            256,
+            374,
+            448
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            168,
+            256,
+            264,
+            448
+          ]
+        }
+      ],
+      "timing": {
+        "start_utc": "2026-12-03T23:51:06.877012+00:00",
+        "clock": "host perf_counter_ns for replay; original capture uses Android elapsed realtime",
+        "source_read_to_request_ms": 10.023,
+        "model_http_roundtrip_ms": 28099.478,
+        "reply_to_display_ack_ms": 713.617,
+        "display_submission_to_ack_ms": 712.987,
+        "source_read_to_display_ack_ms": 28823.118,
+        "source_read_to_screenshot_received_ms": 29511.78,
+        "original_capture_command_to_saved_ms": 1072.9,
+        "original_callback_to_saved_ms": 41.215,
+        "original_model_ms": null,
+        "original_token_usage": null,
+        "original_capture_to_display_ms": null,
+        "display_label_source": "operator-confirmed initial full-frame review",
+        "server_startup_included": false
+      },
+      "folder": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene01-Vdz8WE",
+      "nanodet": [
+        {
+          "box": [
+            0,
+            170,
+            471,
+            640
+          ],
+          "alias": "D",
+          "margin": 0.02142179012298584,
+          "category": "dining table",
+          "confidence": 0.6502568125724792
+        },
+        {
+          "box": [
+            139,
+            343,
+            237,
+            455
+          ],
+          "alias": "D",
+          "margin": 0.0073653459548950195,
+          "category": "cell phone",
+          "confidence": 0.5977449417114258
+        },
+        {
+          "box": [
+            249,
+            362,
+            337,
+            474
+          ],
+          "alias": "D",
+          "margin": 0.026648759841918945,
+          "category": "cell phone",
+          "confidence": 0.5854922533035278
+        },
+        {
+          "box": [
+            252,
+            280,
+            333,
+            360
+          ],
+          "alias": "A",
+          "margin": 0.05114412307739258,
+          "category": "cell phone",
+          "confidence": 0.45735570788383484
+        },
+        {
+          "box": [
+            46,
+            109,
+            86,
+            157
+          ],
+          "alias": "A",
+          "margin": 0.07542082667350769,
+          "category": "book",
+          "confidence": 0.4154552221298218
+        },
+        {
+          "box": [
+            158,
+            265,
+            256,
+            378
+          ],
+          "alias": "B",
+          "margin": 0.01118403673171997,
+          "category": "cell phone",
+          "confidence": 0.41235852241516113
+        },
+        {
+          "box": [
+            69,
+            0,
+            476,
+            276
+          ],
+          "alias": "D",
+          "margin": 0.013088643550872803,
+          "category": "chair",
+          "confidence": 0.3795498311519623
+        },
+        {
+          "box": [
+            15,
+            0,
+            464,
+            504
+          ],
+          "alias": "D",
+          "margin": 0.030507802963256836,
+          "category": "dining table",
+          "confidence": 0.35588154196739197
+        }
+      ],
+      "yolox_s": [
+        {
+          "box": [
+            139,
+            343,
+            237,
+            457
+          ],
+          "alias": "D",
+          "margin": 0.0058367252349853516,
+          "category": "cell phone",
+          "confidence": 0.5414828062057495
+        },
+        {
+          "box": [
+            163,
+            265,
+            262,
+            344
+          ],
+          "alias": "B",
+          "margin": 0.021223902702331543,
+          "category": "cell phone",
+          "confidence": 0.5000404119491577
+        },
+        {
+          "box": [
+            254,
+            280,
+            337,
+            365
+          ],
+          "alias": "A",
+          "margin": 0.06454533338546753,
+          "category": "cell phone",
+          "confidence": 0.40787237882614136
+        },
+        {
+          "box": [
+            106,
+            3,
+            313,
+            201
+          ],
+          "alias": "A",
+          "margin": 0.022519320249557495,
+          "category": "chair",
+          "confidence": 0.3782959282398224
+        },
+        {
+          "box": [
+            44,
+            118,
+            76,
+            162
+          ],
+          "alias": "A",
+          "margin": 0.1392819881439209,
+          "category": "book",
+          "confidence": 0.35924363136291504
+        },
+        {
+          "box": [
+            1,
+            166,
+            478,
+            634
+          ],
+          "alias": "D",
+          "margin": 0.027296245098114014,
+          "category": "bed",
+          "confidence": 0.3550575375556946
+        }
+      ],
+      "sift": [
+        {
+          "alias": "D",
+          "box": [
+            242,
+            365,
+            334,
+            483
+          ],
+          "inliers": 8,
+          "fraction": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "id": "scene02",
+      "path": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene02-dcyszK/source.jpg",
+      "width": 480,
+      "height": 640,
+      "refs": [
+        {
+          "position": "upper center",
+          "alias": "C",
+          "box": [
+            199,
+            294,
+            272,
+            370
+          ],
+          "cue": "Rotated pale label; small marks near its bottom edge resemble the 250 GB reference. Glare obscures the capacity digits.",
+          "truth": "C"
+        },
+        {
+          "position": "lower left",
+          "alias": "B",
+          "box": [
+            138,
+            361,
+            229,
+            465
+          ],
+          "cue": "Dark central Seagate label on a silver casing.",
+          "truth": "B"
+        },
+        {
+          "position": "lower right",
+          "alias": "A",
+          "box": [
+            239,
+            347,
+            345,
+            450
+          ],
+          "cue": "Blue label bands and round dark casing features.",
+          "truth": "A"
+        }
+      ],
+      "qwen": [
+        {
+          "alias": "A",
+          "box": [
+            85,
+            320,
+            186,
+            504
+          ]
+        },
+        {
+          "alias": "B",
+          "box": [
+            282,
+            320,
+            388,
+            504
+          ]
+        },
+        {
+          "alias": "C",
+          "box": [
+            100,
+            416,
+            215,
+            568
+          ]
+        },
+        {
+          "alias": "D",
+          "box": [
+            282,
+            416,
+            397,
+            568
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            186,
+            320,
+            282,
+            504
+          ]
+        }
+      ],
+      "timing": {
+        "capture_start_to_display_ack_wall_ms": 50492.62268,
+        "display_submission_to_ack_monotonic_ms": 107.280556,
+        "android_capture_command_to_saved_ms": 837.63,
+        "display_source": "conversational predictions before operator confirmation; local VLM runs separately"
+      },
+      "folder": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene02-dcyszK",
+      "nanodet": [
+        {
+          "box": [
+            0,
+            207,
+            472,
+            637
+          ],
+          "alias": "D",
+          "margin": 0.018543779850006104,
+          "category": "dining table",
+          "confidence": 0.7193496227264404
+        },
+        {
+          "box": [
+            138,
+            361,
+            226,
+            465
+          ],
+          "alias": "D",
+          "margin": 0.028761684894561768,
+          "category": "cell phone",
+          "confidence": 0.5496102571487427
+        },
+        {
+          "box": [
+            241,
+            346,
+            344,
+            447
+          ],
+          "alias": "A",
+          "margin": 0.06167548894882202,
+          "category": "cell phone",
+          "confidence": 0.530411958694458
+        },
+        {
+          "box": [
+            25,
+            9,
+            461,
+            274
+          ],
+          "alias": "D",
+          "margin": 0.011844515800476074,
+          "category": "chair",
+          "confidence": 0.43821093440055847
+        },
+        {
+          "box": [
+            1,
+            152,
+            41,
+            199
+          ],
+          "alias": "A",
+          "margin": 0.06521573662757874,
+          "category": "book",
+          "confidence": 0.43152719736099243
+        },
+        {
+          "box": [
+            198,
+            295,
+            270,
+            368
+          ],
+          "alias": "D",
+          "margin": 0.0039678215980529785,
+          "category": "cell phone",
+          "confidence": 0.41651588678359985
+        },
+        {
+          "box": [
+            8,
+            43,
+            474,
+            560
+          ],
+          "alias": "D",
+          "margin": 0.026198625564575195,
+          "category": "dining table",
+          "confidence": 0.4107581377029419
+        },
+        {
+          "box": [
+            20,
+            9,
+            273,
+            243
+          ],
+          "alias": "A",
+          "margin": 0.011988520622253418,
+          "category": "chair",
+          "confidence": 0.3943493962287903
+        },
+        {
+          "box": [
+            2,
+            77,
+            45,
+            132
+          ],
+          "alias": "A",
+          "margin": 0.1402311623096466,
+          "category": "book",
+          "confidence": 0.3758443593978882
+        },
+        {
+          "box": [
+            219,
+            33,
+            479,
+            322
+          ],
+          "alias": "C",
+          "margin": 0.0027025341987609863,
+          "category": "cup",
+          "confidence": 0.36955565214157104
+        },
+        {
+          "box": [
+            12,
+            143,
+            53,
+            194
+          ],
+          "alias": "A",
+          "margin": 0.01792377233505249,
+          "category": "book",
+          "confidence": 0.3602401912212372
+        }
+      ],
+      "yolox_s": [
+        {
+          "box": [
+            58,
+            16,
+            248,
+            234
+          ],
+          "alias": "A",
+          "margin": 0.05195772647857666,
+          "category": "chair",
+          "confidence": 0.5301263928413391
+        },
+        {
+          "box": [
+            1,
+            210,
+            477,
+            627
+          ],
+          "alias": "D",
+          "margin": 0.02101922035217285,
+          "category": "bed",
+          "confidence": 0.4976888597011566
+        },
+        {
+          "box": [
+            60,
+            95,
+            154,
+            155
+          ],
+          "alias": "A",
+          "margin": 0.08249074220657349,
+          "category": "suitcase",
+          "confidence": 0.4237724244594574
+        },
+        {
+          "box": [
+            200,
+            296,
+            271,
+            371
+          ],
+          "alias": "D",
+          "margin": 0.0072966814041137695,
+          "category": "book",
+          "confidence": 0.3786165118217468
+        },
+        {
+          "box": [
+            138,
+            362,
+            229,
+            466
+          ],
+          "alias": "D",
+          "margin": 0.03246104717254639,
+          "category": "cell phone",
+          "confidence": 0.36127546429634094
+        }
+      ],
+      "sift": [
+        {
+          "alias": "B",
+          "box": [
+            140,
+            320,
+            272,
+            460
+          ],
+          "inliers": 9,
+          "fraction": 1.0
+        }
+      ]
+    },
+    {
+      "id": "scene03",
+      "path": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene03-UnRWCi/source.jpg",
+      "width": 480,
+      "height": 640,
+      "refs": [
+        {
+          "position": "top",
+          "alias": "C",
+          "box": [
+            227,
+            182,
+            331,
+            293
+          ],
+          "cue": "White label with bottom certification marks, matching the 250 GB reference.",
+          "truth": "C"
+        },
+        {
+          "position": "lower right",
+          "alias": "D",
+          "box": [
+            259,
+            287,
+            355,
+            410
+          ],
+          "cue": "White label with two codes down the right and regulatory symbols near the middle.",
+          "truth": "D"
+        },
+        {
+          "position": "center-left, on top",
+          "alias": "A",
+          "box": [
+            144,
+            255,
+            280,
+            405
+          ],
+          "cue": "Blue bands, WD branding and 1.0 TB marking.",
+          "truth": "A"
+        },
+        {
+          "position": "lower left, partially beneath A",
+          "alias": "B",
+          "box": [
+            132,
+            278,
+            218,
+            402
+          ],
+          "cue": "Separate silver casing and exposed portion of the black label under the WD; bounds approximate because of occlusion.",
+          "truth": "B"
+        }
+      ],
+      "qwen": [
+        {
+          "alias": "A",
+          "box": [
+            85,
+            64,
+            192,
+            320
+          ]
+        },
+        {
+          "alias": "B",
+          "box": [
+            282,
+            64,
+            384,
+            320
+          ]
+        },
+        {
+          "alias": "C",
+          "box": [
+            85,
+            320,
+            192,
+            512
+          ]
+        },
+        {
+          "alias": "D",
+          "box": [
+            282,
+            320,
+            384,
+            512
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            192,
+            192,
+            282,
+            320
+          ]
+        }
+      ],
+      "timing": {
+        "capture_start_to_display_ack_wall_ms": 36238.997804,
+        "display_submission_to_ack_monotonic_ms": 106.302557,
+        "android_capture_command_to_saved_ms": 1606.62375,
+        "display_source": "conversational predictions before operator confirmation; local VLM runs separately"
+      },
+      "folder": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene03-UnRWCi",
+      "nanodet": [
+        {
+          "box": [
+            259,
+            284,
+            352,
+            407
+          ],
+          "alias": "A",
+          "margin": 0.020275354385375977,
+          "category": "cell phone",
+          "confidence": 0.66825270652771
+        },
+        {
+          "box": [
+            138,
+            257,
+            264,
+            403
+          ],
+          "alias": "A",
+          "margin": 0.09576809406280518,
+          "category": "cell phone",
+          "confidence": 0.6294323801994324
+        },
+        {
+          "box": [
+            226,
+            184,
+            332,
+            296
+          ],
+          "alias": "D",
+          "margin": 0.015688538551330566,
+          "category": "cell phone",
+          "confidence": 0.6033512353897095
+        },
+        {
+          "box": [
+            0,
+            14,
+            471,
+            512
+          ],
+          "alias": "D",
+          "margin": 0.021603405475616455,
+          "category": "dining table",
+          "confidence": 0.48385822772979736
+        },
+        {
+          "box": [
+            1,
+            605,
+            45,
+            640
+          ],
+          "alias": "B",
+          "margin": 0.009039998054504395,
+          "category": "person",
+          "confidence": 0.3941962718963623
+        },
+        {
+          "box": [
+            249,
+            226,
+            350,
+            406
+          ],
+          "alias": "D",
+          "margin": 0.01576673984527588,
+          "category": "cell phone",
+          "confidence": 0.3807622194290161
+        }
+      ],
+      "yolox_s": [
+        {
+          "box": [
+            137,
+            254,
+            278,
+            406
+          ],
+          "alias": "A",
+          "margin": 0.07623785734176636,
+          "category": "cell phone",
+          "confidence": 0.8787999749183655
+        },
+        {
+          "box": [
+            229,
+            185,
+            329,
+            291
+          ],
+          "alias": "D",
+          "margin": 0.008432626724243164,
+          "category": "cell phone",
+          "confidence": 0.5806769132614136
+        },
+        {
+          "box": [
+            262,
+            287,
+            353,
+            411
+          ],
+          "alias": "A",
+          "margin": 0.0008865594863891602,
+          "category": "cell phone",
+          "confidence": 0.503781795501709
+        }
+      ],
+      "sift": [
+        {
+          "alias": "A",
+          "box": [
+            144,
+            255,
+            285,
+            414
+          ],
+          "inliers": 22,
+          "fraction": 0.9565217391304348
+        },
+        {
+          "alias": "D",
+          "box": [
+            255,
+            287,
+            361,
+            416
+          ],
+          "inliers": 14,
+          "fraction": 0.7368421052631579
+        }
+      ]
+    },
+    {
+      "id": "scene04",
+      "path": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene04-EtZCIR/source.jpg",
+      "width": 480,
+      "height": 640,
+      "refs": [
+        {
+          "position": "upper left",
+          "alias": "B",
+          "box": [
+            178,
+            272,
+            258,
+            377
+          ],
+          "cue": "Dark central printed label with certification marks matches the black-label Seagate.",
+          "truth": "B"
+        },
+        {
+          "position": "upper right",
+          "alias": "unknown",
+          "box": [
+            264,
+            293,
+            348,
+            401
+          ],
+          "cue": "Silver drive casing is visible around two circular boards. The printed label is obscured and the visible casing does not distinguish the two white-label Seagates.",
+          "truth": "C"
+        },
+        {
+          "position": "bottom",
+          "alias": "A",
+          "box": [
+            148,
+            374,
+            296,
+            502
+          ],
+          "cue": "Blue label bands, WD branding and round dark casing features.",
+          "truth": "A"
+        }
+      ],
+      "qwen": [
+        {
+          "alias": "A",
+          "box": [
+            108,
+            223,
+            216,
+            320
+          ]
+        },
+        {
+          "alias": "B",
+          "box": [
+            282,
+            223,
+            384,
+            320
+          ]
+        },
+        {
+          "alias": "C",
+          "box": [
+            108,
+            376,
+            216,
+            479
+          ]
+        },
+        {
+          "alias": "D",
+          "box": [
+            282,
+            376,
+            384,
+            479
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            180,
+            280,
+            282,
+            415
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            282,
+            280,
+            383,
+            415
+          ]
+        }
+      ],
+      "timing": {
+        "capture_start_to_display_ack_wall_ms": 31598.367089,
+        "display_submission_to_ack_monotonic_ms": 108.173677,
+        "android_capture_command_to_saved_ms": 1900.499322,
+        "display_source": "conversational predictions before operator confirmation; local VLM runs separately"
+      },
+      "folder": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene04-EtZCIR",
+      "nanodet": [
+        {
+          "box": [
+            141,
+            384,
+            285,
+            497
+          ],
+          "alias": "A",
+          "margin": 0.08097201585769653,
+          "category": "cell phone",
+          "confidence": 0.6207308173179626
+        },
+        {
+          "box": [
+            262,
+            293,
+            346,
+            401
+          ],
+          "alias": "B",
+          "margin": 0.07359367609024048,
+          "category": "cell phone",
+          "confidence": 0.5696723461151123
+        },
+        {
+          "box": [
+            178,
+            270,
+            257,
+            378
+          ],
+          "alias": "B",
+          "margin": 0.0705522894859314,
+          "category": "cell phone",
+          "confidence": 0.5575156807899475
+        },
+        {
+          "box": [
+            0,
+            105,
+            470,
+            633
+          ],
+          "alias": "D",
+          "margin": 0.013280391693115234,
+          "category": "dining table",
+          "confidence": 0.49518150091171265
+        }
+      ],
+      "yolox_s": [
+        {
+          "box": [
+            180,
+            272,
+            257,
+            373
+          ],
+          "alias": "B",
+          "margin": 0.07646316289901733,
+          "category": "cell phone",
+          "confidence": 0.8562601208686829
+        },
+        {
+          "box": [
+            261,
+            293,
+            348,
+            401
+          ],
+          "alias": "B",
+          "margin": 0.07554352283477783,
+          "category": "cell phone",
+          "confidence": 0.8428456783294678
+        },
+        {
+          "box": [
+            146,
+            373,
+            291,
+            503
+          ],
+          "alias": "A",
+          "margin": 0.08250701427459717,
+          "category": "cell phone",
+          "confidence": 0.8242617845535278
+        }
+      ],
+      "sift": [
+        {
+          "alias": "A",
+          "box": [
+            140,
+            369,
+            294,
+            512
+          ],
+          "inliers": 23,
+          "fraction": 1.0
+        }
+      ]
+    },
+    {
+      "id": "scene05",
+      "path": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene05-64Y9sZ/source.jpg",
+      "width": 480,
+      "height": 640,
+      "refs": [
+        {
+          "position": "top, farthest",
+          "alias": "D",
+          "box": [
+            215,
+            293,
+            280,
+            329
+          ],
+          "cue": "Tentative: faint stacked blocks along the side of the white label resemble the 500 GB reference. The capacity digits are unresolved.",
+          "truth": "D"
+        },
+        {
+          "position": "center left",
+          "alias": "A",
+          "box": [
+            162,
+            344,
+            246,
+            415
+          ],
+          "cue": "Blue-and-white label and circular casing features.",
+          "truth": "A"
+        },
+        {
+          "position": "center right",
+          "alias": "C",
+          "box": [
+            240,
+            388,
+            304,
+            472
+          ],
+          "cue": "White label with dark certification marks in a row near the bottom, matching the 250 GB reference layout.",
+          "truth": "C"
+        },
+        {
+          "position": "bottom, nearest",
+          "alias": "B",
+          "box": [
+            158,
+            421,
+            263,
+            538
+          ],
+          "cue": "Black printed label with certification marks on silver casing.",
+          "truth": "B"
+        }
+      ],
+      "qwen": [
+        {
+          "alias": "A",
+          "box": [
+            59,
+            310,
+            143,
+            502
+          ]
+        },
+        {
+          "alias": "B",
+          "box": [
+            282,
+            310,
+            367,
+            502
+          ]
+        },
+        {
+          "alias": "C",
+          "box": [
+            109,
+            412,
+            232,
+            566
+          ]
+        },
+        {
+          "alias": "D",
+          "box": [
+            282,
+            412,
+            405,
+            566
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            232,
+            310,
+            309,
+            502
+          ]
+        },
+        {
+          "alias": "unknown",
+          "box": [
+            309,
+            310,
+            405,
+            502
+          ]
+        }
+      ],
+      "timing": {
+        "capture_start_to_display_ack_wall_ms": 62960.441204,
+        "display_submission_to_ack_monotonic_ms": 109.227588,
+        "android_capture_command_to_saved_ms": 657.764166,
+        "display_source": "conversational predictions before operator confirmation; local VLM runs separately"
+      },
+      "folder": "experiments/context-labels/viewpoint-study/2026-12-03-four-drives/random-placement/raw/scene05-64Y9sZ",
+      "nanodet": [
+        {
+          "box": [
+            159,
+            424,
+            262,
+            539
+          ],
+          "alias": "B",
+          "margin": 0.04686969518661499,
+          "category": "cell phone",
+          "confidence": 0.7172957062721252
+        },
+        {
+          "box": [
+            8,
+            226,
+            411,
+            640
+          ],
+          "alias": "D",
+          "margin": 0.020646393299102783,
+          "category": "dining table",
+          "confidence": 0.6148713231086731
+        },
+        {
+          "box": [
+            406,
+            436,
+            478,
+            636
+          ],
+          "alias": "A",
+          "margin": 0.04187634587287903,
+          "category": "chair",
+          "confidence": 0.5432088971138
+        },
+        {
+          "box": [
+            240,
+            386,
+            306,
+            471
+          ],
+          "alias": "D",
+          "margin": 0.01934915781021118,
+          "category": "cell phone",
+          "confidence": 0.5281428098678589
+        },
+        {
+          "box": [
+            108,
+            99,
+            427,
+            296
+          ],
+          "alias": "D",
+          "margin": 0.020395100116729736,
+          "category": "couch",
+          "confidence": 0.49604687094688416
+        },
+        {
+          "box": [
+            160,
+            340,
+            248,
+            453
+          ],
+          "alias": "D",
+          "margin": 0.007625401020050049,
+          "category": "cell phone",
+          "confidence": 0.46834099292755127
+        },
+        {
+          "box": [
+            60,
+            7,
+            149,
+            76
+          ],
+          "alias": "A",
+          "margin": 0.07608556747436523,
+          "category": "tv",
+          "confidence": 0.45452049374580383
+        },
+        {
+          "box": [
+            65,
+            187,
+            96,
+            224
+          ],
+          "alias": "A",
+          "margin": 0.08357390761375427,
+          "category": "book",
+          "confidence": 0.44864046573638916
+        },
+        {
+          "box": [
+            164,
+            343,
+            243,
+            417
+          ],
+          "alias": "A",
+          "margin": 0.037882089614868164,
+          "category": "cell phone",
+          "confidence": 0.41484731435775757
+        },
+        {
+          "box": [
+            214,
+            293,
+            277,
+            331
+          ],
+          "alias": "C",
+          "margin": 0.001140296459197998,
+          "category": "cell phone",
+          "confidence": 0.37023261189460754
+        },
+        {
+          "box": [
+            20,
+            312,
+            78,
+            364
+          ],
+          "alias": "A",
+          "margin": 0.01688992977142334,
+          "category": "cell phone",
+          "confidence": 0.3588707149028778
+        }
+      ],
+      "yolox_s": [
+        {
+          "box": [
+            425,
+            439,
+            479,
+            634
+          ],
+          "alias": "A",
+          "margin": 0.0571480393409729,
+          "category": "chair",
+          "confidence": 0.8250318765640259
+        },
+        {
+          "box": [
+            2,
+            228,
+            420,
+            634
+          ],
+          "alias": "D",
+          "margin": 0.022691726684570312,
+          "category": "bed",
+          "confidence": 0.7135553956031799
+        },
+        {
+          "box": [
+            124,
+            99,
+            440,
+            315
+          ],
+          "alias": "D",
+          "margin": 0.02562892436981201,
+          "category": "couch",
+          "confidence": 0.6972541809082031
+        },
+        {
+          "box": [
+            216,
+            294,
+            277,
+            328
+          ],
+          "alias": "A",
+          "margin": 0.0053383708000183105,
+          "category": "book",
+          "confidence": 0.5950466394424438
+        },
+        {
+          "box": [
+            254,
+            124,
+            426,
+            312
+          ],
+          "alias": "D",
+          "margin": 0.005453944206237793,
+          "category": "chair",
+          "confidence": 0.453471302986145
+        },
+        {
+          "box": [
+            159,
+            423,
+            262,
+            539
+          ],
+          "alias": "B",
+          "margin": 0.05578005313873291,
+          "category": "cell phone",
+          "confidence": 0.4215436279773712
+        }
+      ],
+      "sift": [
+        {
+          "alias": "B",
+          "box": [
+            155,
+            420,
+            263,
+            541
+          ],
+          "inliers": 16,
+          "fraction": 0.9411764705882353
+        }
+      ]
+    }
+  ],
+  "box_metrics": {
+    "nanodet": {
+      "targets": 18,
+      "proposals": 40,
+      "matched": 17,
+      "correct": 9,
+      "wrong_matched": 8,
+      "withheld_matched": 0,
+      "false_boxes": 23,
+      "missed": 1,
+      "precision": 0.425,
+      "recall": 0.9444444444444444,
+      "correct_coverage": 0.5
+    },
+    "yolox_s": {
+      "targets": 18,
+      "proposals": 23,
+      "matched": 13,
+      "correct": 6,
+      "wrong_matched": 7,
+      "withheld_matched": 0,
+      "false_boxes": 10,
+      "missed": 5,
+      "precision": 0.5652173913043478,
+      "recall": 0.7222222222222222,
+      "correct_coverage": 0.3333333333333333
+    },
+    "sift": {
+      "targets": 18,
+      "proposals": 6,
+      "matched": 5,
+      "correct": 5,
+      "wrong_matched": 0,
+      "withheld_matched": 0,
+      "false_boxes": 1,
+      "missed": 13,
+      "precision": 0.8333333333333334,
+      "recall": 0.2777777777777778,
+      "correct_coverage": 0.2777777777777778
+    },
+    "qwen": {
+      "targets": 18,
+      "proposals": 27,
+      "matched": 1,
+      "correct": 0,
+      "wrong_matched": 0,
+      "withheld_matched": 1,
+      "false_boxes": 26,
+      "missed": 17,
+      "precision": 0.037037037037037035,
+      "recall": 0.05555555555555555,
+      "correct_coverage": 0.0
+    }
+  },
+  "crop_metrics": [
+    {
+      "split": "random",
+      "method": "color",
+      "policy": "forced",
+      "n": 18,
+      "present": 18,
+      "wrong": 9,
+      "correct": 9,
+      "matrix": {
+        "B": {
+          "A": 1,
+          "C": 2,
+          "B": 2
+        },
+        "A": {
+          "A": 5
+        },
+        "C": {
+          "A": 3,
+          "C": 1,
+          "B": 1
+        },
+        "D": {
+          "C": 1,
+          "D": 1,
+          "A": 1
+        }
+      },
+      "median_ms": 0.3956635
+    },
+    {
+      "split": "random",
+      "method": "color",
+      "policy": "gated",
+      "n": 18,
+      "present": 18,
+      "withheld": 17,
+      "wrong": 1,
+      "matrix": {
+        "B": {
+          "withheld": 5
+        },
+        "A": {
+          "withheld": 5
+        },
+        "C": {
+          "withheld": 4,
+          "B": 1
+        },
+        "D": {
+          "withheld": 3
+        }
+      },
+      "median_ms": 0.3956635
+    },
+    {
+      "split": "random",
+      "method": "squeeze",
+      "policy": "forced",
+      "n": 18,
+      "present": 18,
+      "correct": 10,
+      "wrong": 8,
+      "matrix": {
+        "B": {
+          "B": 3,
+          "D": 1,
+          "A": 1
+        },
+        "A": {
+          "A": 5
+        },
+        "C": {
+          "D": 4,
+          "B": 1
+        },
+        "D": {
+          "D": 2,
+          "A": 1
+        }
+      },
+      "median_ms": 4.639149
+    },
+    {
+      "split": "random",
+      "method": "squeeze",
+      "policy": "gated",
+      "n": 18,
+      "present": 18,
+      "withheld": 18,
+      "matrix": {
+        "B": {
+          "withheld": 5
+        },
+        "A": {
+          "withheld": 5
+        },
+        "C": {
+          "withheld": 5
+        },
+        "D": {
+          "withheld": 3
+        }
+      },
+      "median_ms": 4.639149
+    },
+    {
+      "split": "rows",
+      "method": "color",
+      "policy": "forced",
+      "n": 20,
+      "empty": 4,
+      "empty_labeled": 4,
+      "present": 16,
+      "wrong": 11,
+      "correct": 5,
+      "matrix": {
+        "none": {
+          "C": 3,
+          "B": 1
+        },
+        "B": {
+          "A": 2,
+          "B": 1,
+          "C": 1
+        },
+        "D": {
+          "C": 1,
+          "D": 1,
+          "B": 1,
+          "A": 1
+        },
+        "A": {
+          "A": 3,
+          "C": 1
+        },
+        "C": {
+          "A": 2,
+          "D": 1,
+          "B": 1
+        }
+      },
+      "median_ms": 0.39488650000000003
+    },
+    {
+      "split": "rows",
+      "method": "color",
+      "policy": "gated",
+      "n": 20,
+      "empty": 4,
+      "empty_clear": 4,
+      "present": 16,
+      "withheld": 15,
+      "correct": 1,
+      "matrix": {
+        "none": {
+          "withheld": 4
+        },
+        "B": {
+          "withheld": 3,
+          "B": 1
+        },
+        "D": {
+          "withheld": 4
+        },
+        "A": {
+          "withheld": 4
+        },
+        "C": {
+          "withheld": 4
+        }
+      },
+      "median_ms": 0.39488650000000003
+    },
+    {
+      "split": "rows",
+      "method": "squeeze",
+      "policy": "forced",
+      "n": 20,
+      "empty": 4,
+      "empty_labeled": 4,
+      "present": 16,
+      "wrong": 7,
+      "correct": 9,
+      "matrix": {
+        "none": {
+          "A": 2,
+          "C": 1,
+          "D": 1
+        },
+        "B": {
+          "A": 1,
+          "B": 3
+        },
+        "D": {
+          "D": 2,
+          "B": 1,
+          "C": 1
+        },
+        "A": {
+          "A": 2,
+          "B": 2
+        },
+        "C": {
+          "D": 1,
+          "C": 2,
+          "B": 1
+        }
+      },
+      "median_ms": 4.667599
+    },
+    {
+      "split": "rows",
+      "method": "squeeze",
+      "policy": "gated",
+      "n": 20,
+      "empty": 4,
+      "empty_clear": 4,
+      "present": 16,
+      "withheld": 16,
+      "matrix": {
+        "none": {
+          "withheld": 4
+        },
+        "B": {
+          "withheld": 4
+        },
+        "D": {
+          "withheld": 4
+        },
+        "A": {
+          "withheld": 4
+        },
+        "C": {
+          "withheld": 4
+        }
+      },
+      "median_ms": 4.667599
+    }
+  ],
+  "sim": [
+    {
+      "scene": "scene02",
+      "method": "nanodet",
+      "capture_ms": 837.63,
+      "compute_ms": 156.48377,
+      "submit_ack_ms": 107.280556,
+      "simulated_ms": 1101.3943259999999
+    },
+    {
+      "scene": "scene02",
+      "method": "yolox_s",
+      "capture_ms": 837.63,
+      "compute_ms": 255.5625625,
+      "submit_ack_ms": 107.280556,
+      "simulated_ms": 1200.4731184999998
+    },
+    {
+      "scene": "scene02",
+      "method": "sift",
+      "capture_ms": 837.63,
+      "compute_ms": 53.474059999999994,
+      "submit_ack_ms": 107.280556,
+      "simulated_ms": 998.384616
+    },
+    {
+      "scene": "scene02",
+      "method": "qwen",
+      "capture_ms": 837.63,
+      "compute_ms": 27016.837,
+      "submit_ack_ms": 107.280556,
+      "simulated_ms": 27961.747556000002
+    },
+    {
+      "scene": "scene03",
+      "method": "nanodet",
+      "capture_ms": 1606.62375,
+      "compute_ms": 133.492455,
+      "submit_ack_ms": 106.302557,
+      "simulated_ms": 1846.418762
+    },
+    {
+      "scene": "scene03",
+      "method": "yolox_s",
+      "capture_ms": 1606.62375,
+      "compute_ms": 245.323612,
+      "submit_ack_ms": 106.302557,
+      "simulated_ms": 1958.2499189999999
+    },
+    {
+      "scene": "scene03",
+      "method": "sift",
+      "capture_ms": 1606.62375,
+      "compute_ms": 52.691396499999996,
+      "submit_ack_ms": 106.302557,
+      "simulated_ms": 1765.6177035
+    },
+    {
+      "scene": "scene03",
+      "method": "qwen",
+      "capture_ms": 1606.62375,
+      "compute_ms": 22245.864,
+      "submit_ack_ms": 106.302557,
+      "simulated_ms": 23958.790307
+    },
+    {
+      "scene": "scene04",
+      "method": "nanodet",
+      "capture_ms": 1900.499322,
+      "compute_ms": 123.8646385,
+      "submit_ack_ms": 108.173677,
+      "simulated_ms": 2132.5376374999996
+    },
+    {
+      "scene": "scene04",
+      "method": "yolox_s",
+      "capture_ms": 1900.499322,
+      "compute_ms": 246.384505,
+      "submit_ack_ms": 108.173677,
+      "simulated_ms": 2255.0575039999994
+    },
+    {
+      "scene": "scene04",
+      "method": "sift",
+      "capture_ms": 1900.499322,
+      "compute_ms": 56.993507,
+      "submit_ack_ms": 108.173677,
+      "simulated_ms": 2065.6665059999996
+    },
+    {
+      "scene": "scene04",
+      "method": "qwen",
+      "capture_ms": 1900.499322,
+      "compute_ms": 24872.973,
+      "submit_ack_ms": 108.173677,
+      "simulated_ms": 26881.645999
+    },
+    {
+      "scene": "scene05",
+      "method": "nanodet",
+      "capture_ms": 657.764166,
+      "compute_ms": 156.4072865,
+      "submit_ack_ms": 109.227588,
+      "simulated_ms": 923.3990405
+    },
+    {
+      "scene": "scene05",
+      "method": "yolox_s",
+      "capture_ms": 657.764166,
+      "compute_ms": 260.1068695,
+      "submit_ack_ms": 109.227588,
+      "simulated_ms": 1027.0986235
+    },
+    {
+      "scene": "scene05",
+      "method": "sift",
+      "capture_ms": 657.764166,
+      "compute_ms": 62.44431,
+      "submit_ack_ms": 109.227588,
+      "simulated_ms": 829.436064
+    },
+    {
+      "scene": "scene05",
+      "method": "qwen",
+      "capture_ms": 657.764166,
+      "compute_ms": 18748.499,
+      "submit_ack_ms": 109.227588,
+      "simulated_ms": 19515.490754000002
+    }
+  ],
+  "timings": {
+    "nanodet": {
+      "ms": {
+        "n": 30,
+        "median": 142.7019605,
+        "min": 123.708619,
+        "max": 170.806783,
+        "p95": 167.62459704999998
+      },
+      "cpu_ms": {
+        "n": 30,
+        "median": 191.775906,
+        "min": 156.406855,
+        "max": 246.215053,
+        "p95": 233.78872009999998
+      },
+      "detector_ms": {
+        "n": 30,
+        "median": 103.88812,
+        "min": 103.463061,
+        "max": 117.361754,
+        "p95": 107.68354425
+      }
+    },
+    "yolox_s": {
+      "ms": {
+        "n": 30,
+        "median": 257.2578315,
+        "min": 243.505084,
+        "max": 271.032224,
+        "p95": 266.70655454999996
+      },
+      "cpu_ms": {
+        "n": 30,
+        "median": 468.8895515,
+        "min": 446.091195,
+        "max": 498.537247,
+        "p95": 482.15011065
+      },
+      "detector_ms": {
+        "n": 30,
+        "median": 230.87190049999998,
+        "min": 228.177738,
+        "max": 246.297429,
+        "p95": 241.98905139999997
+      }
+    },
+    "sift": {
+      "ms": {
+        "n": 30,
+        "median": 55.061775,
+        "min": 52.542686,
+        "max": 63.418892,
+        "p95": 62.555636549999996
+      },
+      "cpu_ms": {
+        "n": 30,
+        "median": 88.64306450000001,
+        "min": 84.500638,
+        "max": 104.984901,
+        "p95": 103.58691055
+      },
+      "detector_ms": {
+        "n": 30,
+        "median": 55.058616,
+        "min": 52.539387,
+        "max": 63.415698,
+        "p95": 62.55259355
+      }
+    }
+  },
+  "field": [
+    {
+      "scene": "scene01",
+      "observed_drives": "4",
+      "review_correct": "4",
+      "review_unknown": "0",
+      "review_wrong": "0",
+      "qwen_boxes": "5",
+      "qwen_matched_boxes_iou50": "0",
+      "qwen_matched_correct_id": "0",
+      "input_tokens": "686",
+      "output_tokens": "374",
+      "cached_tokens": "0",
+      "model_processing_ms": "28081.051",
+      "model_http_ms": "28099.478",
+      "capture_start_to_display_ack_ms": "",
+      "replay_start_to_display_ack_ms": "28823.118"
+    },
+    {
+      "scene": "scene02",
+      "observed_drives": "3",
+      "review_correct": "3",
+      "review_unknown": "0",
+      "review_wrong": "0",
+      "qwen_boxes": "5",
+      "qwen_matched_boxes_iou50": "0",
+      "qwen_matched_correct_id": "0",
+      "input_tokens": "686",
+      "output_tokens": "355",
+      "cached_tokens": "0",
+      "model_processing_ms": "26997.694",
+      "model_http_ms": "27016.837",
+      "capture_start_to_display_ack_ms": "50492.62268",
+      "replay_start_to_display_ack_ms": ""
+    },
+    {
+      "scene": "scene03",
+      "observed_drives": "4",
+      "review_correct": "4",
+      "review_unknown": "0",
+      "review_wrong": "0",
+      "qwen_boxes": "5",
+      "qwen_matched_boxes_iou50": "0",
+      "qwen_matched_correct_id": "0",
+      "input_tokens": "686",
+      "output_tokens": "390",
+      "cached_tokens": "380",
+      "model_processing_ms": "22194.441",
+      "model_http_ms": "22245.864",
+      "capture_start_to_display_ack_ms": "36238.997804",
+      "replay_start_to_display_ack_ms": ""
+    },
+    {
+      "scene": "scene04",
+      "observed_drives": "3",
+      "review_correct": "2",
+      "review_unknown": "1",
+      "review_wrong": "0",
+      "qwen_boxes": "6",
+      "qwen_matched_boxes_iou50": "1",
+      "qwen_matched_correct_id": "0",
+      "input_tokens": "686",
+      "output_tokens": "441",
+      "cached_tokens": "380",
+      "model_processing_ms": "24818.024",
+      "model_http_ms": "24872.973",
+      "capture_start_to_display_ack_ms": "31598.367089",
+      "replay_start_to_display_ack_ms": ""
+    },
+    {
+      "scene": "scene05",
+      "observed_drives": "4",
+      "review_correct": "4",
+      "review_unknown": "0",
+      "review_wrong": "0",
+      "qwen_boxes": "6",
+      "qwen_matched_boxes_iou50": "0",
+      "qwen_matched_correct_id": "0",
+      "input_tokens": "686",
+      "output_tokens": "462",
+      "cached_tokens": "685",
+      "model_processing_ms": "18729.319",
+      "model_http_ms": "18748.499",
+      "capture_start_to_display_ack_ms": "62960.441204",
+      "replay_start_to_display_ack_ms": ""
+    }
+  ]
+}

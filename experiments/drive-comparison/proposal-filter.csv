@@ -1,0 +1,5 @@
+method,rule,targets,proposals,matched,correct,wrong_matched,withheld_matched,false_boxes,missed,precision,recall,correct_coverage
+nanodet,all,18,40,17,9,8,0,23,1,0.425,0.9444444444444444,0.5
+nanodet,phone,18,20,17,9,8,0,3,1,0.85,0.9444444444444444,0.5
+yolox_s,all,18,23,13,6,7,0,10,5,0.5652173913043478,0.7222222222222222,0.3333333333333333
+yolox_s,phone,18,11,11,6,5,0,0,7,1.0,0.6111111111111112,0.3333333333333333
