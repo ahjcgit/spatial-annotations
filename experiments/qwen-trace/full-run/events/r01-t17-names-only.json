@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:47:41.566110+00:00",
+  "request_file": "requests/r01-t17-names-only.json",
+  "request_sha256": "8de162d97aebd0a320732cc67f83aa35cdcdb176ec6ef66a6026835a623eb5e4",
+  "input_image_count": 1,
+  "request_ms": 16910.653652,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 862,
+    "completion_tokens": 278,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        339,
+        120,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label visible",
+      "decision_reason": "The drive has a white casing and a visible 250 GB label, matching the description of C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        125,
+        336,
+        197,
+        438
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, 2 TB label visible",
+      "decision_reason": "The drive has a black casing and a visible 2 TB label, matching the description of B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        333,
+        274,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label visible",
+      "decision_reason": "The drive has a white casing and a visible 500 GB label, matching the description of D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        278,
+        330,
+        350,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing, WD logo visible",
+      "decision_reason": "The drive has a blue casing and a visible WD logo, matching the description of A."
+    }
+  ],
+  "client_process_cpu_ms": 1.744032,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-9e00c7c5a42d519b\",\"object\":\"chat.completion\",\"created\":1796521661,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,530,250,690],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, 250 GB label visible\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and a visible 250 GB label, matching the description of C.\\\"},{\\\"bbox_1000\\\":[260,525,410,685],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, 2 TB label visible\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a visible 2 TB label, matching the description of B.\\\"},{\\\"bbox_1000\\\":[420,520,570,680],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, 500 GB label visible\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and a visible 500 GB label, matching the description of D.\\\"},{\\\"bbox_1000\\\":[580,515,730,675],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue casing, WD logo visible\\\",\\\"decision_reason\\\":\\\"The drive has a blue casing and a visible WD logo, matching the description of A.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":862,\"completion_tokens\":278,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-9e00c7c5a42d519b",
+  "finished_utc": "2026-12-06T01:47:58.477698+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

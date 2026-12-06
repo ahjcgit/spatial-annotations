@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:41:20.282373+00:00",
+  "request_file": "requests/r01-scene02-front-only.json",
+  "request_sha256": "21034a35880d7b10cf38b7b76327713f3ef05b35bcb2a15752a7a9e819a7859e",
+  "input_image_count": 2,
+  "request_ms": 14013.855912,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1233,
+    "completion_tokens": 229,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        168,
+        352,
+        264,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive has a black label and Seagate branding, matching the catalog description for B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        264,
+        352,
+        360,
+        480
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo and 1.0TB text",
+      "decision_reason": "The drive has a distinctive blue label with the WD logo and '1.0TB' capacity, matching catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        256,
+        312,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate, 250 GB capacity",
+      "decision_reason": "The drive has a white label with 'Seagate' and '250 GB' visible, matching catalog C."
+    }
+  ],
+  "client_process_cpu_ms": 2.304258,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-b63937fdf2265fea\",\"object\":\"chat.completion\",\"created\":1796521280,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[350, 550, 550, 750],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive has a black label and Seagate branding, matching the catalog description for B.\\\"},{\\\"bbox_1000\\\":[550, 550, 750, 750],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD logo and 1.0TB text\\\",\\\"decision_reason\\\":\\\"The drive has a distinctive blue label with the WD logo and '1.0TB' capacity, matching catalog A.\\\"},{\\\"bbox_1000\\\":[450, 400, 650, 600],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate, 250 GB capacity\\\",\\\"decision_reason\\\":\\\"The drive has a white label with 'Seagate' and '250 GB' visible, matching catalog C.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1233,\"completion_tokens\":229,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-b63937fdf2265fea",
+  "finished_utc": "2026-12-06T01:41:34.297237+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5199109248100603,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

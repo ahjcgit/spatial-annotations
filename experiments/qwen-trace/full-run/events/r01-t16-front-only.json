@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:37:54.428869+00:00",
+  "request_file": "requests/r01-t16-front-only.json",
+  "request_sha256": "ddfd8256dd5fb7f7bed07a66bb4dbe996c507b302e204ce3d5c69350458347d8",
+  "input_image_count": 2,
+  "request_ms": 12986.012334,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1216,
+    "completion_tokens": 212,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        333,
+        120,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo, 2 TB label",
+      "decision_reason": "Matches the black Seagate 2 TB drive in the catalog image B / front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        333,
+        216,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate logo, 250 GB text",
+      "decision_reason": "Matches the white Seagate 250 GB drive in the catalog image C / front"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        333,
+        312,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, Seagate logo, 500 GB text",
+      "decision_reason": "Matches the white Seagate 500 GB drive in the catalog image D / front"
+    }
+  ],
+  "client_process_cpu_ms": 2.207683,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-b64fe72f25a9a1f8\",\"object\":\"chat.completion\",\"created\":1796521074,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,520,250,680],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo, 2 TB label\\\",\\\"decision_reason\\\":\\\"Matches the black Seagate 2 TB drive in the catalog image B / front\\\"},{\\\"bbox_1000\\\":[300,520,450,680],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate logo, 250 GB text\\\",\\\"decision_reason\\\":\\\"Matches the white Seagate 250 GB drive in the catalog image C / front\\\"},{\\\"bbox_1000\\\":[500,520,650,680],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label, Seagate logo, 500 GB text\\\",\\\"decision_reason\\\":\\\"Matches the white Seagate 500 GB drive in the catalog image D / front\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1216,\"completion_tokens\":212,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-b64fe72f25a9a1f8",
+  "finished_utc": "2026-12-06T01:38:07.415949+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

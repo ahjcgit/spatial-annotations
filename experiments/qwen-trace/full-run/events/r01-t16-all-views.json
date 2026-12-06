@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:31:13.031429+00:00",
+  "request_file": "requests/r01-t16-all-views.json",
+  "request_sha256": "0e78b4964352caee59be7f3408b6089e1e5b7a9d6f3740661ae8844fc68fc600",
+  "input_image_count": 4,
+  "request_ms": 14748.650656,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2083,
+    "completion_tokens": 239,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        66,
+        368,
+        120,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive on the left has a black label and Seagate branding, matching the registered B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        368,
+        198,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate logo, 250 GB text",
+      "decision_reason": "The middle drive has a white label with Seagate branding and '250 GB' printed, matching the registered C drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        222,
+        368,
+        276,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, Seagate logo, 500 GB text",
+      "decision_reason": "The drive on the right has a white label with Seagate branding and '500 GB' printed, matching the registered D drive."
+    }
+  ],
+  "client_process_cpu_ms": 5.498317,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-9da5930289b7d7b7\",\"object\":\"chat.completion\",\"created\":1796520673,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[137, 575, 250, 690],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive on the left has a black label and Seagate branding, matching the registered B drive.\\\"},{\\\"bbox_1000\\\":[300, 575, 413, 690],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate logo, 250 GB text\\\",\\\"decision_reason\\\":\\\"The middle drive has a white label with Seagate branding and '250 GB' printed, matching the registered C drive.\\\"},{\\\"bbox_1000\\\":[463, 575, 575, 690],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label, Seagate logo, 500 GB text\\\",\\\"decision_reason\\\":\\\"The drive on the right has a white label with Seagate branding and '500 GB' printed, matching the registered D drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2083,\"completion_tokens\":239,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-9da5930289b7d7b7",
+  "finished_utc": "2026-12-06T01:31:27.781747+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

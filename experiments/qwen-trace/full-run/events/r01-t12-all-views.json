@@ -1,0 +1,89 @@
+{
+  "id": "r01-t12-all-views",
+  "case": "t12",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:37:39.385190+00:00",
+  "request_file": "requests/r01-t12-all-views.json",
+  "request_sha256": "52e94295fa7281d4379c7cc255bda102125efa0b6e4b30faca296605bba0e41e",
+  "input_image_count": 4,
+  "request_ms": 15039.492842,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2087,
+    "completion_tokens": 243,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        66,
+        320,
+        132,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive on the left has a black casing and the Seagate logo, matching the registered B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        132,
+        320,
+        198,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250 GB' clearly visible, matching the registered C drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        198,
+        320,
+        264,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "The drive on the right has a blue label with 'WD' and '1.0TB', matching the registered A drive."
+    }
+  ],
+  "client_process_cpu_ms": 3.087833,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-9724282db79fb8ca\",\"object\":\"chat.completion\",\"created\":1796521059,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[137, 500, 275, 650],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive on the left has a black casing and the Seagate logo, matching the registered B drive.\\\"},{\\\"bbox_1000\\\":[275, 500, 412, 650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB' text\\\",\\\"decision_reason\\\":\\\"The middle drive has a white label with 'Seagate' and '250 GB' clearly visible, matching the registered C drive.\\\"},{\\\"bbox_1000\\\":[412, 500, 550, 650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB' text\\\",\\\"decision_reason\\\":\\\"The drive on the right has a blue label with 'WD' and '1.0TB', matching the registered A drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2087,\"completion_tokens\":243,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-9724282db79fb8ca",
+  "finished_utc": "2026-12-06T01:37:54.426254+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

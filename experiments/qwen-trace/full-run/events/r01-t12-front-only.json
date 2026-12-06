@@ -1,0 +1,89 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:43:45.664966+00:00",
+  "request_file": "requests/r01-t12-front-only.json",
+  "request_sha256": "5f6a2e2a31f491156520b74c326569c1d20b84f2f460250215911a99d503b37e",
+  "input_image_count": 2,
+  "request_ms": 12134.417795,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1202,
+    "completion_tokens": 198,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        288,
+        120,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo",
+      "decision_reason": "black casing and Seagate logo match B's front view"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        288,
+        192,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate, 250 GB",
+      "decision_reason": "white label with 'Seagate' and '250 GB' matches C's front view"
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        288,
+        264,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, WD, 1.0TB",
+      "decision_reason": "blue label with 'WD' and '1.0TB' matches A's front view"
+    }
+  ],
+  "client_process_cpu_ms": 2.316978,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-bd12a9d330c979ed\",\"object\":\"chat.completion\",\"created\":1796521425,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,450,250,650],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo\\\",\\\"decision_reason\\\":\\\"black casing and Seagate logo match B's front view\\\"},{\\\"bbox_1000\\\":[250,450,400,650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate, 250 GB\\\",\\\"decision_reason\\\":\\\"white label with 'Seagate' and '250 GB' matches C's front view\\\"},{\\\"bbox_1000\\\":[400,450,550,650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label, WD, 1.0TB\\\",\\\"decision_reason\\\":\\\"blue label with 'WD' and '1.0TB' matches A's front view\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1202,\"completion_tokens\":198,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-bd12a9d330c979ed",
+  "finished_utc": "2026-12-06T01:43:57.800552+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

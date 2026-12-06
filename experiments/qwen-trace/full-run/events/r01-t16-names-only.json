@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:43:57.802509+00:00",
+  "request_file": "requests/r01-t16-names-only.json",
+  "request_sha256": "b5ae5a001595519e68f6b7fa27b31ca274b4fc4b2ce96aadf1f33907bc249724",
+  "input_image_count": 1,
+  "request_ms": 11716.903917,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 776,
+    "completion_tokens": 192,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        144,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "black casing and Seagate branding match catalog B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        314,
+        240,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with Seagate logo and 250 GB label",
+      "decision_reason": "white casing and visible 250 GB capacity label match catalog C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        307,
+        336,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo and 500 GB label",
+      "decision_reason": "white casing and visible 500 GB capacity label match catalog D"
+    }
+  ],
+  "client_process_cpu_ms": 1.80749,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ba7fbf97e9e1929d\",\"object\":\"chat.completion\",\"created\":1796521437,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,500,300,680],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with Seagate logo\\\",\\\"decision_reason\\\":\\\"black casing and Seagate branding match catalog B\\\"},{\\\"bbox_1000\\\":[300,490,500,670],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing with Seagate logo and 250 GB label\\\",\\\"decision_reason\\\":\\\"white casing and visible 250 GB capacity label match catalog C\\\"},{\\\"bbox_1000\\\":[500,480,700,660],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing with Seagate logo and 500 GB label\\\",\\\"decision_reason\\\":\\\"white casing and visible 500 GB capacity label match catalog D\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":776,\"completion_tokens\":192,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-ba7fbf97e9e1929d",
+  "finished_utc": "2026-12-06T01:44:09.520234+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}
