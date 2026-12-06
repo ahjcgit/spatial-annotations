@@ -1,0 +1,107 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:46:20.912134+00:00",
+  "request_file": "requests/r01-t09-names-only.json",
+  "request_sha256": "699e8626321f1e91aece8aec2f29d838d6f7f377d423f0e9a64702f6ccc8228e",
+  "input_image_count": 1,
+  "request_ms": 17636.556961,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 874,
+    "completion_tokens": 290,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        71,
+        304,
+        167,
+        432
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo and 250 GB text",
+      "decision_reason": "The label clearly shows 'Seagate' and '250 GB', matching catalog C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        176,
+        300,
+        276,
+        432
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with Seagate logo and 2 TB text",
+      "decision_reason": "The label clearly shows 'Seagate' and '2 TB', matching catalog B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        320,
+        296,
+        448,
+        446
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate logo and 500 GB text",
+      "decision_reason": "The label clearly shows 'Seagate' and '500 GB', matching catalog D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        448,
+        293,
+        480,
+        432
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "partially visible white Seagate drive with 500 GB text",
+      "decision_reason": "The visible portion shows the Seagate logo and '500 GB' text, matching catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 1.8575,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-9dd14047a8b95abc\",\"object\":\"chat.completion\",\"created\":1796521580,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[148,475,348,675],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with Seagate logo and 250 GB text\\\",\\\"decision_reason\\\":\\\"The label clearly shows 'Seagate' and '250 GB', matching catalog C.\\\"},{\\\"bbox_1000\\\":[366,468,575,675],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with Seagate logo and 2 TB text\\\",\\\"decision_reason\\\":\\\"The label clearly shows 'Seagate' and '2 TB', matching catalog B.\\\"},{\\\"bbox_1000\\\":[666,462,933,697],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with Seagate logo and 500 GB text\\\",\\\"decision_reason\\\":\\\"The label clearly shows 'Seagate' and '500 GB', matching catalog D.\\\"},{\\\"bbox_1000\\\":[933,458,1000,675],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"partially visible white Seagate drive with 500 GB text\\\",\\\"decision_reason\\\":\\\"The visible portion shows the Seagate logo and '500 GB' text, matching catalog D.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":874,\"completion_tokens\":290,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-9dd14047a8b95abc",
+  "finished_utc": "2026-12-06T01:46:38.549551+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.7593975975617044
+    }
+  ]
+}

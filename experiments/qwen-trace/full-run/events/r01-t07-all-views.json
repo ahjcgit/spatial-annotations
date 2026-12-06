@@ -1,0 +1,94 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:41:34.806953+00:00",
+  "request_file": "requests/r01-t07-all-views.json",
+  "request_sha256": "2eec90ca66888d0b07094fa161fd99cfe67b06359e79c6f4e350567304472d05",
+  "input_image_count": 4,
+  "request_ms": 13897.582908,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2069,
+    "completion_tokens": 225,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        120,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive on the left has a black label with the Seagate logo, matching the registered B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        320,
+        240,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate, 250 GB",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250 GB' visible, matching the registered C drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        320,
+        360,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, WD, 1.0 TB",
+      "decision_reason": "The drive on the right has a blue label with 'WD' and '1.0 TB', matching the registered A drive."
+    }
+  ],
+  "client_process_cpu_ms": 3.291333,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-a90905ce6d473fce\",\"object\":\"chat.completion\",\"created\":1796521294,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,500,250,700],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive on the left has a black label with the Seagate logo, matching the registered B drive.\\\"},{\\\"bbox_1000\\\":[350,500,500,700],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate, 250 GB\\\",\\\"decision_reason\\\":\\\"The middle drive has a white label with 'Seagate' and '250 GB' visible, matching the registered C drive.\\\"},{\\\"bbox_1000\\\":[600,500,750,700],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label, WD, 1.0 TB\\\",\\\"decision_reason\\\":\\\"The drive on the right has a blue label with 'WD' and '1.0 TB', matching the registered A drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2069,\"completion_tokens\":225,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-a90905ce6d473fce",
+  "finished_utc": "2026-12-06T01:41:48.706168+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 1,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 1,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.6416528348038787
+    }
+  ]
+}

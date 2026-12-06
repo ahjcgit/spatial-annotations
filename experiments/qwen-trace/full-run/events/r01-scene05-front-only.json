@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:39:32.958451+00:00",
+  "request_file": "requests/r01-scene05-front-only.json",
+  "request_sha256": "9a27238ca389c118ea23848e72d4c0fa56bc2d1306263d9a5da935235632f4e7",
+  "input_image_count": 2,
+  "request_ms": 20748.400308,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1344,
+    "completion_tokens": 340,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        180,
+        288,
+        252,
+        368
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The drive has a blue label with 'WD' and '1.0TB' visible, matching catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        264,
+        288,
+        331,
+        368
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with Seagate logo",
+      "decision_reason": "The drive has a black label with the Seagate logo and '2TB' visible, matching catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        180,
+        368,
+        252,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate and 250 GB",
+      "decision_reason": "The drive has a white label with 'Seagate' and '250 GB' visible, matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        368,
+        331,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate and 500 GB",
+      "decision_reason": "The drive has a white label with 'Seagate' and '500 GB' visible, matching catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 2.460722,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-8bd42e73146e7fae\",\"object\":\"chat.completion\",\"created\":1796521172,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [375, 450, 525, 575], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1.0TB' visible, matching catalog A.\\\"}, {\\\"bbox_1000\\\": [550, 450, 690, 575], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black label with Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a black label with the Seagate logo and '2TB' visible, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [375, 575, 525, 690], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with Seagate and 250 GB\\\", \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and '250 GB' visible, matching catalog C.\\\"}, {\\\"bbox_1000\\\": [550, 575, 690, 690], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white label with Seagate and 500 GB\\\", \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and '500 GB' visible, matching catalog D.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1344,\"completion_tokens\":340,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-8bd42e73146e7fae",
+  "finished_utc": "2026-12-06T01:39:53.707983+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

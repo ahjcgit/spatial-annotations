@@ -1,0 +1,122 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:46:00.887098+00:00",
+  "request_file": "requests/r01-scene03-front-only.json",
+  "request_sha256": "ec890da5971ef7c74fcd780afc4c2ffd4c23cb23ebfc8e6152da80316478cf07",
+  "input_image_count": 2,
+  "request_ms": 20021.897172,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1332,
+    "completion_tokens": 328,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        115,
+        243,
+        211,
+        371
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB'",
+      "decision_reason": "The blue label and 'WD' branding match the catalog image for A, and the capacity is 1.0TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        211,
+        160,
+        307,
+        288
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2TB'",
+      "decision_reason": "The black label and 'Seagate' branding match the catalog image for B, and the capacity is 2TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        259,
+        288,
+        355,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB'",
+      "decision_reason": "The white label and 'Seagate' branding match the catalog image for C, and the capacity is 250GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        307,
+        160,
+        403,
+        288
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB'",
+      "decision_reason": "The white label and 'Seagate' branding match the catalog image for D, and the capacity is 500GB."
+    }
+  ],
+  "client_process_cpu_ms": 2.176743,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-b133fd2dec7d5336\",\"object\":\"chat.completion\",\"created\":1796521560,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[240, 380, 440, 580],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB'\\\",\\\"decision_reason\\\":\\\"The blue label and 'WD' branding match the catalog image for A, and the capacity is 1.0TB.\\\"},{\\\"bbox_1000\\\":[440, 250, 640, 450],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with 'Seagate' and '2TB'\\\",\\\"decision_reason\\\":\\\"The black label and 'Seagate' branding match the catalog image for B, and the capacity is 2TB.\\\"},{\\\"bbox_1000\\\":[540, 450, 740, 650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB'\\\",\\\"decision_reason\\\":\\\"The white label and 'Seagate' branding match the catalog image for C, and the capacity is 250GB.\\\"},{\\\"bbox_1000\\\":[640, 250, 840, 450],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"The white label and 'Seagate' branding match the catalog image for D, and the capacity is 500GB.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1332,\"completion_tokens\":328,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-b133fd2dec7d5336",
+  "finished_utc": "2026-12-06T01:46:20.909983+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 2,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9457364341085271,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.5523710265763419,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

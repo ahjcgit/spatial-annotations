@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:32:40.551171+00:00",
+  "request_file": "requests/r01-t20-names-only.json",
+  "request_sha256": "5be652b111a8b53c8aae2e4bbb3ab662aaa0a2297191e55e9fe0fe6d84347446",
+  "input_image_count": 1,
+  "request_ms": 15620.524542,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 840,
+    "completion_tokens": 256,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        336,
+        150,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive has a distinct blue label, matching the WD brand in catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        150,
+        336,
+        228,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and 2TB label",
+      "decision_reason": "The drive has a black casing and a visible '2TB' label, matching catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        228,
+        336,
+        306,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive has a distinct blue label, matching the WD brand in catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        306,
+        336,
+        384,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing and 250GB label",
+      "decision_reason": "The drive has a white casing and a visible '250GB' label, matching catalog C."
+    }
+  ],
+  "client_process_cpu_ms": 2.190749,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-b809c63712036e8f\",\"object\":\"chat.completion\",\"created\":1796520760,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[150,525,312,680],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label visible\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue label, matching the WD brand in catalog A.\\\"},{\\\"bbox_1000\\\":[312,525,475,680],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing and 2TB label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a visible '2TB' label, matching catalog B.\\\"},{\\\"bbox_1000\\\":[475,525,637,680],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label visible\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue label, matching the WD brand in catalog A.\\\"},{\\\"bbox_1000\\\":[637,525,800,680],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing and 250GB label\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and a visible '250GB' label, matching catalog C.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":840,\"completion_tokens\":256,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-b809c63712036e8f",
+  "finished_utc": "2026-12-06T01:32:56.172608+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.6754189944134078
+    }
+  ]
+}

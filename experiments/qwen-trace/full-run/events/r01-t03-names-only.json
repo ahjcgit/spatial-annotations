@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:38:56.383365+00:00",
+  "request_file": "requests/r01-t03-names-only.json",
+  "request_sha256": "2f8bfd89ce0f15c8a84930e0f68128aacffd249bb460e5b8c1f6918ee0e4abed",
+  "input_image_count": 1,
+  "request_ms": 17032.895894,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 864,
+    "completion_tokens": 280,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        339,
+        160,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing",
+      "decision_reason": "The drive has a distinct blue casing, which matches the WD Blue drive in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        160,
+        339,
+        208,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The drive has a black casing and the visible Seagate logo matches the Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        208,
+        339,
+        256,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, smaller size",
+      "decision_reason": "The drive has a white casing and is smaller than the 500GB model, matching the White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        256,
+        339,
+        304,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, larger size",
+      "decision_reason": "The drive has a white casing and is larger than the 250GB model, matching the White Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 1.912148,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-90055a9082fd6c00\",\"object\":\"chat.completion\",\"created\":1796521136,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[225,530,333,630],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue casing\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue casing, which matches the WD Blue drive in the catalog.\\\"},{\\\"bbox_1000\\\":[333,530,433,630],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and the visible Seagate logo matches the Black Seagate 2 TB drive.\\\"},{\\\"bbox_1000\\\":[433,530,533,630],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, smaller size\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and is smaller than the 500GB model, matching the White Seagate 250 GB drive.\\\"},{\\\"bbox_1000\\\":[533,530,633,630],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, larger size\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and is larger than the 250GB model, matching the White Seagate 500 GB drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":864,\"completion_tokens\":280,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-90055a9082fd6c00",
+  "finished_utc": "2026-12-06T01:39:13.417080+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5842532805665487
+    }
+  ]
+}

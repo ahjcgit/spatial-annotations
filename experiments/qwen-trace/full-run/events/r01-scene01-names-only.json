@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:31:41.606578+00:00",
+  "request_file": "requests/r01-scene01-names-only.json",
+  "request_sha256": "24aac76d740fb02f493acb9036933d535941514f907174a8c763d42df19b4e11",
+  "input_image_count": 1,
+  "request_ms": 19587.464684,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 906,
+    "completion_tokens": 322,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        180,
+        262,
+        264,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The drive has a distinct blue label and WD branding, matching catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        270,
+        275,
+        342,
+        352
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The drive has a black casing and visible Seagate branding, matching catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        150,
+        346,
+        234,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with Seagate logo and 250 GB text",
+      "decision_reason": "The drive has a white casing and visible '250 GB' text, matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        258,
+        358,
+        336,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo and 500 GB text",
+      "decision_reason": "The drive has a white casing and visible '500 GB' text, matching catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 1.869173,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-a8bd41ad08e430d6\",\"object\":\"chat.completion\",\"created\":1796520701,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [375, 410, 550, 530], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"The drive has a distinct blue label and WD branding, matching catalog A.\\\"}, {\\\"bbox_1000\\\": [562, 430, 712, 550], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and visible Seagate branding, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [312, 540, 487, 680], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with Seagate logo and 250 GB text\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and visible '250 GB' text, matching catalog C.\\\"}, {\\\"bbox_1000\\\": [537, 560, 700, 700], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with Seagate logo and 500 GB text\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and visible '500 GB' text, matching catalog D.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":906,\"completion_tokens\":322,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-a8bd41ad08e430d6",
+  "finished_utc": "2026-12-06T01:32:01.194819+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 4,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.7029369282619162,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.6811224489795918,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.6501637197118533,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.5942857142857143,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    }
+  ]
+}
