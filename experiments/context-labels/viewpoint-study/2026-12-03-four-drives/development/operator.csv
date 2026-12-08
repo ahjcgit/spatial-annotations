@@ -1,0 +1,6 @@
+case,condition,staged_order_left_to_right,focal_slot
+t01,label-hidden,DABC,4
+t02,oblique,BDCA,1
+t03,label-facing,BADC,2
+t04,absent,ABDC,3
+t05,covered,ADBC,1

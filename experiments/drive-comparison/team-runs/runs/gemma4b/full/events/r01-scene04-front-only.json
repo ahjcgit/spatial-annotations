@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T10:14:45.284828+00:00",
+  "request_file": "requests/r01-scene04-front-only.json",
+  "request_sha256": "9cca6a37d22ae0dcaf66a4a1a27547588a05574fb41f4feb59ee1a3f313571d7",
+  "input_image_count": 2,
+  "request_ms": 41172.68324,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 58,
+    "total_tokens": 888
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        128,
+        264,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is blue and has a WD logo."
+    }
+  ],
+  "client_process_cpu_ms": 1.880835,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LVNTQMPKTW5OLVYJLZTFD5CRAY\",\"object\":\"chat.completion\",\"created\":1796552126,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,200,550,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a WD logo.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":58,\"total_tokens\":888}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LVNTQMPKTW5OLVYJLZTFD5CRAY",
+  "finished_utc": "2026-12-06T10:15:26.458234+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

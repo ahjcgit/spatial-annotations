@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:23:31.174939+00:00",
+  "request_file": "requests/r01-t19-front-only.json",
+  "request_sha256": "a4d2c4934d6f95644b892f3bbb8957f1641d53b83d642272a7b94c12ea125877",
+  "input_image_count": 2,
+  "request_ms": 40916.779573,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 433,
+    "total_tokens": 2845
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        64,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with '1.0TB' and 'WD' logo",
+      "decision_reason": "The drive in the top-left corner is a Western Digital 1.0TB drive, matching the catalog key A. It is visible and clearly identifiable."
+    },
+    {
+      "alias": "B",
+      "box": [
+        284,
+        64,
+        428,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with 'Seagate' logo and '2TB' text",
+      "decision_reason": "The drive in the top-right corner is a Seagate 2TB drive, matching the catalog key B. It is visible and clearly identifiable."
+    },
+    {
+      "alias": "C",
+      "box": [
+        48,
+        320,
+        192,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with 'Seagate' logo and '250 GB' text",
+      "decision_reason": "The drive in the bottom-left corner is a Seagate 250GB drive, matching the catalog key C. It is visible and clearly identifiable."
+    },
+    {
+      "alias": "D",
+      "box": [
+        284,
+        320,
+        428,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with 'Seagate' logo and '500 GB' text",
+      "decision_reason": "The drive in the bottom-right corner is a Seagate 500GB drive, matching the catalog key D. It is visible and clearly identifiable."
+    }
+  ],
+  "client_process_cpu_ms": 1.968024,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NQ47ITUNLTKHI6QVH6UHOBY63P\",\"object\":\"chat.completion\",\"created\":1796549052,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 100, 400, 400],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-left corner is a Western Digital 1.0TB drive, matching the catalog key A. It is visible and clearly identifiable.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [592, 100, 892, 400],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '2TB' text\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-right corner is a Seagate 2TB drive, matching the catalog key B. It is visible and clearly identifiable.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [100, 500, 400, 800],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '250 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner is a Seagate 250GB drive, matching the catalog key C. It is visible and clearly identifiable.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [592, 500, 892, 800],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '500 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner is a Seagate 500GB drive, matching the catalog key D. It is visible and clearly identifiable.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":433,\"total_tokens\":2845}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NQ47ITUNLTKHI6QVH6UHOBY63P",
+  "finished_utc": "2026-12-06T09:24:12.092556+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

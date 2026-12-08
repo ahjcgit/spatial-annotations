@@ -1,0 +1,43 @@
+{
+  "source_sha256": "f5d19fe31e39a177fa9b5fadd503595a4b1e8abc1dee5b5ec2dfb3e67488be30",
+  "method": "Conversational full-frame visual review with enrollment references",
+  "box_format": "left, top, right, bottom in source pixels",
+  "detections": [
+    {
+      "position": "upper center",
+      "alias": "C",
+      "box": [
+        199,
+        294,
+        272,
+        370
+      ],
+      "cue": "Rotated pale label; small marks near its bottom edge resemble the 250 GB reference. Glare obscures the capacity digits."
+    },
+    {
+      "position": "lower left",
+      "alias": "B",
+      "box": [
+        138,
+        361,
+        229,
+        465
+      ],
+      "cue": "Dark central Seagate label on a silver casing."
+    },
+    {
+      "position": "lower right",
+      "alias": "A",
+      "box": [
+        239,
+        347,
+        345,
+        450
+      ],
+      "cue": "Blue label bands and round dark casing features."
+    }
+  ],
+  "unseen_aliases": [
+    "D"
+  ]
+}

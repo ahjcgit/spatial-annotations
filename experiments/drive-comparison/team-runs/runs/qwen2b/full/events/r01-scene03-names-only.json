@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T09:24:12.093534+00:00",
+  "request_file": "requests/r01-scene03-names-only.json",
+  "request_sha256": "d30435dfd18ca1f9e4ea72cd059e5f18c56d9a74b1191cd55e0ffd0aa192ac00",
+  "input_image_count": 1,
+  "request_ms": 34397.819254,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 392,
+    "total_tokens": 1717
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        146,
+        256,
+        279,
+        406
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with '1.0TB' and blue logo",
+      "decision_reason": "The drive is a blue WD hard drive, matching the catalog key A. It is clearly visible and identifiable on the table."
+    },
+    {
+      "alias": "B",
+      "box": [
+        229,
+        182,
+        330,
+        288
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "silver drive with white label",
+      "decision_reason": "This drive is a Seagate 2TB model, matching the catalog key B. It is partially visible and identifiable by its shape and label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        261,
+        287,
+        354,
+        413
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "silver drive with white label",
+      "decision_reason": "This drive is a Seagate 2TB model, matching the catalog key C. It is partially visible and identifiable by its shape and label."
+    },
+    {
+      "alias": "D",
+      "box": [
+        133,
+        287,
+        229,
+        406
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver drive with white label",
+      "decision_reason": "This drive is a Seagate 500GB model, matching the catalog key D. It is partially visible and identifiable by its shape and label."
+    }
+  ],
+  "client_process_cpu_ms": 1.207996,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EUDWPKQCBWD7HTDA5BQB7GE3W5\",\"object\":\"chat.completion\",\"created\":1796549086,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [305, 400, 582, 635],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and blue logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD hard drive, matching the catalog key A. It is clearly visible and identifiable on the table.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [478, 285, 688, 450],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"silver drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a Seagate 2TB model, matching the catalog key B. It is partially visible and identifiable by its shape and label.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [544, 448, 738, 645],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"silver drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a Seagate 2TB model, matching the catalog key C. It is partially visible and identifiable by its shape and label.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [278, 448, 478, 635],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"silver drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a Seagate 500GB model, matching the catalog key D. It is partially visible and identifiable by its shape and label.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":392,\"total_tokens\":1717}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EUDWPKQCBWD7HTDA5BQB7GE3W5",
+  "finished_utc": "2026-12-06T09:24:46.491823+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 4,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.9651293040471436,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9463886820551005,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9274081774081774,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.7938763908064647,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

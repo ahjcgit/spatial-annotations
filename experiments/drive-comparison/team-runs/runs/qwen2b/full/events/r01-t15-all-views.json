@@ -1,0 +1,107 @@
+{
+  "id": "r01-t15-all-views",
+  "case": "t15",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:33:41.512780+00:00",
+  "request_file": "requests/r01-t15-all-views.json",
+  "request_sha256": "b1ba9053985733ba6f3bda7bdf46222e795cfd9d0c9c32126b802c697c82b2a6",
+  "input_image_count": 4,
+  "request_ms": 56887.723794,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 464,
+    "total_tokens": 5050
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        47,
+        333,
+        146,
+        451
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with '1.0TB' and 'WD' logo",
+      "decision_reason": "This drive is visible in the front view of the first image, and its label clearly shows the '1.0TB' capacity and 'WD' brand, which matches the catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        146,
+        333,
+        240,
+        445
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with 'Seagate' and '2TB' capacity",
+      "decision_reason": "This drive is visible in the front view of the second image, and its label clearly shows the 'Seagate' brand and '2TB' capacity, which matches the catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        333,
+        338,
+        445
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with 'Seagate' and '250 GB' capacity",
+      "decision_reason": "This drive is visible in the front view of the third image, and its label clearly shows the 'Seagate' brand and '250 GB' capacity, which matches the catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        338,
+        333,
+        437,
+        445
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with 'Seagate' and '500 GB' capacity",
+      "decision_reason": "This drive is visible in the front view of the fourth image, and its label clearly shows the 'Seagate' brand and '500 GB' capacity, which matches the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 2.121874,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VYD5I5RSHNNOPCZYII3JYBRIKB\",\"object\":\"chat.completion\",\"created\":1796549678,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [98, 521, 305, 705],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive is visible in the front view of the first image, and its label clearly shows the '1.0TB' capacity and 'WD' brand, which matches the catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [305, 521, 500, 695],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' and '2TB' capacity\\\",\\n      \\\"decision_reason\\\": \\\"This drive is visible in the front view of the second image, and its label clearly shows the 'Seagate' brand and '2TB' capacity, which matches the catalog key B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [500, 521, 705, 695],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' and '250 GB' capacity\\\",\\n      \\\"decision_reason\\\": \\\"This drive is visible in the front view of the third image, and its label clearly shows the 'Seagate' brand and '250 GB' capacity, which matches the catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [705, 521, 910, 695],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' and '500 GB' capacity\\\",\\n      \\\"decision_reason\\\": \\\"This drive is visible in the front view of the fourth image, and its label clearly shows the 'Seagate' brand and '500 GB' capacity, which matches the catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":464,\"total_tokens\":5050}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VYD5I5RSHNNOPCZYII3JYBRIKB",
+  "finished_utc": "2026-12-06T09:34:38.402190+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.8086124401913876
+    }
+  ]
+}

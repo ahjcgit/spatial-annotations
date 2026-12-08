@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:34:22.725238+00:00",
+  "request_file": "requests/r01-t16-all-views.json",
+  "request_sha256": "d72f414d30dddb2b11046ff85c254e139af67ee4342472b7e8ea3787f344a417",
+  "input_image_count": 4,
+  "request_ms": 67729.434221,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 1105
+    },
+    "completion_tokens": 183,
+    "total_tokens": 1557
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        128,
+        144,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and Seagate logo",
+      "decision_reason": "Matches the appearance of the Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        128,
+        264,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and Seagate logo",
+      "decision_reason": "Matches the appearance of the White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        128,
+        384,
+        256
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color and Seagate logo",
+      "decision_reason": "Matches the appearance of the White Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 3.616788,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KKYVMD6A2IGCUDAWJSYZPZ72V2\",\"object\":\"chat.completion\",\"created\":1796556930,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,200,300,400],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color and Seagate logo\\\",\\\"decision_reason\\\":\\\"Matches the appearance of the Black Seagate 2 TB drive.\\\"}, {\\\"bbox_1000\\\":[350,200,550,400],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White color and Seagate logo\\\",\\\"decision_reason\\\":\\\"Matches the appearance of the White Seagate 250 GB drive.\\\"}, {\\\"bbox_1000\\\":[600,200,800,400],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White color and Seagate logo\\\",\\\"decision_reason\\\":\\\"Matches the appearance of the White Seagate 500 GB drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":1105},\"completion_tokens\":183,\"total_tokens\":1557}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KKYVMD6A2IGCUDAWJSYZPZ72V2",
+  "finished_utc": "2026-12-06T11:35:30.455716+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,347 @@
+{
+  "references": {
+    "A": [
+      "refs/A-1.jpg",
+      "refs/A-2.jpg",
+      "refs/A-3.jpg"
+    ],
+    "B": [
+      "refs/B-1.jpg",
+      "refs/B-2.jpg",
+      "refs/B-3.jpg"
+    ],
+    "C": [
+      "refs/C-1.jpg",
+      "refs/C-2.jpg",
+      "refs/C-3.jpg"
+    ],
+    "D": [
+      "refs/D-1.jpg",
+      "refs/D-2.jpg",
+      "refs/D-3.jpg"
+    ]
+  },
+  "cases": [
+    {
+      "id": "t01",
+      "take": "t01",
+      "image": "images/t01.jpg",
+      "box": [
+        102,
+        346,
+        155,
+        410
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t02",
+      "take": "t02",
+      "image": "images/t02.jpg",
+      "box": [
+        228,
+        321,
+        297,
+        447
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t03",
+      "take": "t03",
+      "image": "images/t03.jpg",
+      "box": [
+        109,
+        348,
+        171,
+        417
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t04",
+      "take": "t04",
+      "image": "images/t04.jpg",
+      "box": [
+        223,
+        281,
+        336,
+        416
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t05",
+      "take": "t05",
+      "image": "images/t05.jpg",
+      "box": [
+        228,
+        261,
+        285,
+        376
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t06",
+      "take": "t06",
+      "image": "images/t06.jpg",
+      "box": [
+        271,
+        305,
+        361,
+        421
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t07",
+      "take": "t07",
+      "image": "images/t07.jpg",
+      "box": [
+        149,
+        319,
+        233,
+        433
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t08",
+      "take": "t08",
+      "image": "images/t08.jpg",
+      "box": [
+        94,
+        299,
+        199,
+        444
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t09",
+      "take": "t09",
+      "image": "images/t09.jpg",
+      "box": [
+        179,
+        301,
+        291,
+        446
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t10",
+      "take": "t10",
+      "image": "images/t10.jpg",
+      "box": [
+        86,
+        310,
+        164,
+        423
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t11",
+      "take": "t11",
+      "image": "images/t11.jpg",
+      "box": [
+        283,
+        269,
+        362,
+        381
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t12",
+      "take": "t12",
+      "image": "images/t12.jpg",
+      "box": [
+        296,
+        244,
+        438,
+        426
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t13",
+      "take": "t13",
+      "image": "images/t13.jpg",
+      "box": [
+        132,
+        259,
+        246,
+        452
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t14",
+      "take": "t14",
+      "image": "images/t14.jpg",
+      "box": [
+        225,
+        312,
+        310,
+        421
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t15",
+      "take": "t15",
+      "image": "images/t15.jpg",
+      "box": [
+        245,
+        325,
+        336,
+        437
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t16",
+      "take": "t16",
+      "image": "images/t16.jpg",
+      "box": [
+        366,
+        309,
+        451,
+        423
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t17",
+      "take": "t17",
+      "image": "images/t17.jpg",
+      "box": [
+        322,
+        334,
+        416,
+        445
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t18",
+      "take": "t18",
+      "image": "images/t18.jpg",
+      "box": [
+        34,
+        279,
+        156,
+        448
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t19",
+      "take": "t19",
+      "image": "images/t19.jpg",
+      "box": [
+        148,
+        272,
+        214,
+        375
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t20",
+      "take": "t20",
+      "image": "images/t20.jpg",
+      "box": [
+        71,
+        342,
+        167,
+        449
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    }
+  ],
+  "split": "evaluation"
+}

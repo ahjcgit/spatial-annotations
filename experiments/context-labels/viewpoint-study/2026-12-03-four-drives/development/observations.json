@@ -1,0 +1,107 @@
+{
+  "references": {
+    "A": [
+      "refs/A-1.jpg",
+      "refs/A-2.jpg",
+      "refs/A-3.jpg"
+    ],
+    "B": [
+      "refs/B-1.jpg",
+      "refs/B-2.jpg",
+      "refs/B-3.jpg"
+    ],
+    "C": [
+      "refs/C-1.jpg",
+      "refs/C-2.jpg",
+      "refs/C-3.jpg"
+    ],
+    "D": [
+      "refs/D-1.jpg",
+      "refs/D-2.jpg",
+      "refs/D-3.jpg"
+    ]
+  },
+  "cases": [
+    {
+      "id": "t01",
+      "take": "t01",
+      "image": "images/t01.jpg",
+      "box": [
+        299,
+        307,
+        378,
+        343
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t02",
+      "take": "t02",
+      "image": "images/t02.jpg",
+      "box": [
+        107,
+        314,
+        186,
+        354
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t03",
+      "take": "t03",
+      "image": "images/t03.jpg",
+      "box": [
+        194,
+        336,
+        254,
+        392
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t04",
+      "take": "t04",
+      "image": "images/t04.jpg",
+      "box": [
+        239,
+        365,
+        269,
+        409
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t05",
+      "take": "t05",
+      "image": "images/t05.jpg",
+      "box": [
+        41,
+        320,
+        180,
+        458
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    }
+  ],
+  "split": "development"
+}

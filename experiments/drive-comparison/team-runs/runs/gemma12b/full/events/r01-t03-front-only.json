@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:40:42.116837+00:00",
+  "request_file": "requests/r01-t03-front-only.json",
+  "request_sha256": "c9b443a079a1d588867351fe364ec7cb6eb0bdcaf319a6ccfeeb54f5750535ad",
+  "input_image_count": 2,
+  "request_ms": 107237.192372,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 214,
+    "total_tokens": 1044
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        130,
+        224,
+        158,
+        262
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label",
+      "decision_reason": "Matches the white Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        158,
+        224,
+        187,
+        262
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label",
+      "decision_reason": "Matches the white Seagate 500 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        187,
+        224,
+        216,
+        262
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black casing",
+      "decision_reason": "Matches the black Seagate 2 TB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        224,
+        245,
+        262
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue casing",
+      "decision_reason": "Matches the blue WD drive."
+    }
+  ],
+  "client_process_cpu_ms": 1.93431,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6HZLZGZ6KVKFL46JDYYPPXFIW6\",\"object\":\"chat.completion\",\"created\":1796557349,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[270,350,330,410],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White label\\\",\\\"decision_reason\\\":\\\"Matches the white Seagate 250 GB drive.\\\"}, {\\\"bbox_1000\\\":[330,350,390,410],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White label\\\",\\\"decision_reason\\\":\\\"Matches the white Seagate 500 GB drive.\\\"}, {\\\"bbox_1000\\\":[390,350,450,410],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black casing\\\",\\\"decision_reason\\\":\\\"Matches the black Seagate 2 TB drive.\\\"}, {\\\"bbox_1000\\\":[450,350,510,410],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Blue casing\\\",\\\"decision_reason\\\":\\\"Matches the blue WD drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":214,\"total_tokens\":1044}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6HZLZGZ6KVKFL46JDYYPPXFIW6",
+  "finished_utc": "2026-12-06T11:42:29.354945+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

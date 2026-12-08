@@ -1,0 +1,25 @@
+{
+  "scene": "scene02",
+  "source_sha256": "f5d19fe31e39a177fa9b5fadd503595a4b1e8abc1dee5b5ec2dfb3e67488be30",
+  "initial_review_sha256": "aed6e7c81898b0a48a8292ae1453f44ff3c0b5c57a7fe958a55d91ddf3c1c5fd",
+  "confirmed_by": "operator",
+  "operator_response": "It was correct",
+  "positions": [
+    {
+      "position": "upper center",
+      "alias": "C"
+    },
+    {
+      "position": "lower left",
+      "alias": "B"
+    },
+    {
+      "position": "lower right",
+      "alias": "A"
+    }
+  ],
+  "unseen_aliases": [
+    "D"
+  ],
+  "unseen_drive_physical_state": "unspecified"
+}

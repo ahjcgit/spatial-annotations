@@ -1,0 +1,1 @@
+{"revision": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3", "runtime": "Ollama 0.40.21", "hardware": "Intel Core i7-10700, CPU only", "quantization": "Q4_K_M", "context_window": 8192}

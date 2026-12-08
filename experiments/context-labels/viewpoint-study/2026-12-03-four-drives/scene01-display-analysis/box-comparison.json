@@ -1,0 +1,57 @@
+[
+  {
+    "prediction": "A",
+    "box_source_pixels": [
+      59,
+      64,
+      168,
+      256
+    ],
+    "nearest_reference": "B",
+    "max_IoU": 0.0
+  },
+  {
+    "prediction": "B",
+    "box_source_pixels": [
+      264,
+      64,
+      374,
+      256
+    ],
+    "nearest_reference": "B",
+    "max_IoU": 0.0
+  },
+  {
+    "prediction": "C",
+    "box_source_pixels": [
+      59,
+      256,
+      168,
+      448
+    ],
+    "nearest_reference": "C",
+    "max_IoU": 0.1044
+  },
+  {
+    "prediction": "D",
+    "box_source_pixels": [
+      264,
+      256,
+      374,
+      448
+    ],
+    "nearest_reference": "A",
+    "max_IoU": 0.2874
+  },
+  {
+    "prediction": "unknown",
+    "box_source_pixels": [
+      168,
+      256,
+      264,
+      448
+    ],
+    "nearest_reference": "B",
+    "max_IoU": 0.3925
+  }
+]

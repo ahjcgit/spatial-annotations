@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:27:17.057423+00:00",
+  "request_file": "requests/r01-t17-all-views.json",
+  "request_sha256": "86bf918cf67487f4c20acf0cdad0348eac6f56256aa7ecc451abda2ec36acd79",
+  "input_image_count": 4,
+  "request_ms": 89800.350221,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 233,
+    "total_tokens": 1607
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive A is a blue WD drive with a 1.0TB label."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        128,
+        240,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive B is a black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive C is a white Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        128,
+        432,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive D is a white Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 2.148834,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-S5IZZUAV5IFRAM62KC3RAUQUXN\",\"object\":\"chat.completion\",\"created\":1796552926,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,200,400,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive A is a blue WD drive with a 1.0TB label.\\\"},\\n{\\\"bbox_1000\\\":[300,200,500,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive B is a black Seagate 2 TB drive.\\\"},\\n{\\\"bbox_1000\\\":[500,200,700,500],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive C is a white Seagate 250 GB drive.\\\"},\\n{\\\"bbox_1000\\\":[700,200,900,500],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive D is a white Seagate 500 GB drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":233,\"total_tokens\":1607}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-S5IZZUAV5IFRAM62KC3RAUQUXN",
+  "finished_utc": "2026-12-06T10:28:46.858907+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

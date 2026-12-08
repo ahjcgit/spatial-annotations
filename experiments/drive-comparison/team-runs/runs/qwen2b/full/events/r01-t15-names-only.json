@@ -1,0 +1,107 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:10:22.256445+00:00",
+  "request_file": "requests/r01-t15-names-only.json",
+  "request_sha256": "e06dcc7ddfde3ac233cb18efdd25f4048a068fa39c8c2af543f3cf66941fd30e",
+  "input_image_count": 1,
+  "request_ms": 34372.050394,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 391,
+    "total_tokens": 1716
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        334,
+        144,
+        451
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with WD logo",
+      "decision_reason": "The drive on the far left has a visible label with the WD logo, matching the catalog key A: Blue WD"
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        329,
+        236,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with Seagate logo",
+      "decision_reason": "The second drive from the left has a visible label with the Seagate logo, matching the catalog key B: Black Seagate 2 TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        247,
+        327,
+        336,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible circuit board with two circular components",
+      "decision_reason": "The third drive has a visible circuit board with two circular components, which is consistent with the catalog key C: White Seagate 250 GB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        327,
+        441,
+        440
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with blue and white design",
+      "decision_reason": "The drive on the far right has a visible label with a blue and white design, matching the catalog key D: White Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 1.382736,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OO3YS22BZJVL3Y3OBVLQSJ7MHR\",\"object\":\"chat.completion\",\"created\":1796551856,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [99, 522, 300, 705],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a visible label with the WD logo, matching the catalog key A: Blue WD\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 514, 492, 690],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a visible label with the Seagate logo, matching the catalog key B: Black Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [514, 511, 699, 688],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible circuit board with two circular components\\\",\\n      \\\"decision_reason\\\": \\\"The third drive has a visible circuit board with two circular components, which is consistent with the catalog key C: White Seagate 250 GB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [700, 511, 918, 688],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with blue and white design\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a visible label with a blue and white design, matching the catalog key D: White Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":391,\"total_tokens\":1716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OO3YS22BZJVL3Y3OBVLQSJ7MHR",
+  "finished_utc": "2026-12-06T10:10:56.629077+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.936035949899608
+    }
+  ]
+}

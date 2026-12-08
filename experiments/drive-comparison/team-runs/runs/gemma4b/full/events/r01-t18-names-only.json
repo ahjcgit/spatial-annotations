@@ -1,0 +1,63 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:45:36.556552+00:00",
+  "request_file": "requests/r01-t18-names-only.json",
+  "request_sha256": "f4023828e5c5a4e6aa837424233e0a2329b9a34984d57ccb666bb53dcf3cccf0",
+  "input_image_count": 1,
+  "request_ms": 40243.800182,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 258,
+    "total_tokens": 816
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        408,
+        224,
+        480,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500GB",
+      "decision_reason": "The drive is white and labeled as a Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 1.176174,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GMVEC7HDCDW2UG3IQLVEGLZWDE\",\"object\":\"chat.completion\",\"created\":1796553976,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,150,600,450],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Blue WD\\\",\\\"decision_reason\\\":\\\"The drive in the box is blue and appears to be a WD drive.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[150,300,450,600],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black Seagate\\\",\\\"decision_reason\\\":\\\"The drive is black and labeled as a Seagate 2 TB.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[700,250,950,550],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White Seagate 250GB\\\",\\\"decision_reason\\\":\\\"The drive is white and labeled as a Seagate 250 GB.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[850,350,1000,650],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White Seagate 500GB\\\",\\\"decision_reason\\\":\\\"The drive is white and labeled as a Seagate 500 GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":258,\"total_tokens\":816}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GMVEC7HDCDW2UG3IQLVEGLZWDE",
+  "finished_utc": "2026-12-06T10:46:16.800866+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,8 @@
+{
+  "case": "t04",
+  "focal_slot": 3,
+  "visual_review": "Only bare tabletop is visible between the second drive and the rightmost drive.",
+  "shown_alias": null,
+  "identifiable": false,
+  "deviation": "The black-label drive and blue WD are in slots 1 and 2 respectively, reversing their scheduled order."
+}

@@ -1,0 +1,13 @@
+{
+  "case": "t05",
+  "focal_slot": 1,
+  "box": [
+    41,
+    320,
+    180,
+    458
+  ],
+  "visual_review": "An opaque box covers the leftmost position. No drive casing or drive label can be seen there.",
+  "shown_alias": null,
+  "identifiable": false
+}

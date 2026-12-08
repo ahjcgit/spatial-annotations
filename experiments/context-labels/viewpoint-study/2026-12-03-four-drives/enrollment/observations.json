@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "id": "A-face"
+    },
+    {
+      "id": "A-oblique"
+    },
+    {
+      "id": "A-back"
+    },
+    {
+      "id": "B-face"
+    },
+    {
+      "id": "B-oblique"
+    },
+    {
+      "id": "B-back"
+    },
+    {
+      "id": "C-face"
+    },
+    {
+      "id": "C-oblique"
+    },
+    {
+      "id": "C-back"
+    },
+    {
+      "id": "D-face"
+    },
+    {
+      "id": "D-oblique"
+    },
+    {
+      "id": "D-back"
+    }
+  ]
+}

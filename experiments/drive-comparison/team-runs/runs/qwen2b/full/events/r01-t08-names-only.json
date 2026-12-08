@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:35:17.777763+00:00",
+  "request_file": "requests/r01-t08-names-only.json",
+  "request_sha256": "2b5a683205b737518625be8253b238bc11277d5e15cd2fe58e06fa57aede115b",
+  "input_image_count": 1,
+  "request_ms": 35331.266049,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 411,
+    "total_tokens": 1736
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        0,
+        291,
+        83,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with QR code",
+      "decision_reason": "This drive is a blue WD drive, matching the catalog key A. It is partially visible on the left side of the table."
+    },
+    {
+      "alias": "B",
+      "box": [
+        96,
+        296,
+        203,
+        443
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible circuit board with two hard drive components",
+      "decision_reason": "This drive is a black Seagate 2 TB drive, matching the catalog key B. It is partially visible on the left side of the table."
+    },
+    {
+      "alias": "C",
+      "box": [
+        213,
+        304,
+        323,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with text '1.0TB' and 'WD' logo",
+      "decision_reason": "This drive is a white Seagate 250 GB drive, matching the catalog key C. It is partially visible on the right side of the table."
+    },
+    {
+      "alias": "D",
+      "box": [
+        332,
+        296,
+        455,
+        438
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with '1.0TB' and 'WD' logo",
+      "decision_reason": "This drive is a white Seagate 500 GB drive, matching the catalog key D. It is partially visible on the right side of the table."
+    }
+  ],
+  "client_process_cpu_ms": 1.491285,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TOJLYJIBOAGDJHI3EM77X3EPD3\",\"object\":\"chat.completion\",\"created\":1796549753,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [0, 455, 172, 675],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with QR code\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a blue WD drive, matching the catalog key A. It is partially visible on the left side of the table.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [200, 462, 422, 692],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible circuit board with two hard drive components\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a black Seagate 2 TB drive, matching the catalog key B. It is partially visible on the left side of the table.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [444, 475, 672, 705],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with text '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a white Seagate 250 GB drive, matching the catalog key C. It is partially visible on the right side of the table.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [692, 462, 948, 685],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a white Seagate 500 GB drive, matching the catalog key D. It is partially visible on the right side of the table.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":411,\"total_tokens\":1736}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TOJLYJIBOAGDJHI3EM77X3EPD3",
+  "finished_utc": "2026-12-06T09:35:53.109646+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.9199851135094901
+    }
+  ]
+}

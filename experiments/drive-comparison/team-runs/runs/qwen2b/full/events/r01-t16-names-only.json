@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:54:55.944229+00:00",
+  "request_file": "requests/r01-t16-names-only.json",
+  "request_sha256": "5ce3cea3bce19a271ee53f1cbd3287b8fc846a29b24844a93cc9a35b606d226a",
+  "input_image_count": 1,
+  "request_ms": 30007.55941,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 294,
+    "total_tokens": 1619
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        54,
+        320,
+        154,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table and is visible in the image."
+    },
+    {
+      "alias": "B",
+      "box": [
+        164,
+        310,
+        251,
+        430
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is partially covered by the table and is visible in the image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        266,
+        310,
+        353,
+        430
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is partially covered by the table and is visible in the image."
+    }
+  ],
+  "client_process_cpu_ms": 1.355928,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WKC2DNSCSXSZJKMXGEQ4CBKTCB\",\"object\":\"chat.completion\",\"created\":1796550925,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [112, 500, 320, 690],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table and is visible in the image.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [342, 484, 522, 672],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is partially covered by the table and is visible in the image.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [555, 484, 735, 672],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is partially covered by the table and is visible in the image.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":294,\"total_tokens\":1619}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WKC2DNSCSXSZJKMXGEQ4CBKTCB",
+  "finished_utc": "2026-12-06T09:55:25.952331+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-all-views",
+  "case": "t09",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:50:27.311442+00:00",
+  "request_file": "requests/r01-t09-all-views.json",
+  "request_sha256": "096bc0b3053a658ada5a7257a527cc10c306397350ccceea70c50f3f597010e2",
+  "input_image_count": 4,
+  "request_ms": 144842.066977,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 164,
+    "total_tokens": 1538
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        58,
+        128,
+        120,
+        224
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label",
+      "decision_reason": "Seagate label and white color match catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        130,
+        128,
+        192,
+        224
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate label",
+      "decision_reason": "Seagate label and overall appearance match catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        202,
+        128,
+        264,
+        224
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color",
+      "decision_reason": "Black color and Seagate label match catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 2.13134,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7DTYVUVVX76XOM2EITZQOPGGFL\",\"object\":\"chat.completion\",\"created\":1796557972,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[120,200,250,350],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White label\\\",\\\"decision_reason\\\":\\\"Seagate label and white color match catalog C.\\\"}, {\\\"bbox_1000\\\":[270,200,400,350],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Seagate label\\\",\\\"decision_reason\\\":\\\"Seagate label and overall appearance match catalog D.\\\"}, {\\\"bbox_1000\\\":[420,200,550,350],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color\\\",\\\"decision_reason\\\":\\\"Black color and Seagate label match catalog B.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":164,\"total_tokens\":1538}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7DTYVUVVX76XOM2EITZQOPGGFL",
+  "finished_utc": "2026-12-06T11:52:52.154602+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

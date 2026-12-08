@@ -1,0 +1,52 @@
+{
+  "source_sha256": "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff",
+  "method": "Conversational full-frame visual review with enrollment references",
+  "box_format": "left, top, right, bottom in source pixels",
+  "detections": [
+    {
+      "position": "top",
+      "alias": "C",
+      "box": [
+        227,
+        182,
+        331,
+        293
+      ],
+      "cue": "White label with bottom certification marks, matching the 250 GB reference."
+    },
+    {
+      "position": "lower right",
+      "alias": "D",
+      "box": [
+        259,
+        287,
+        355,
+        410
+      ],
+      "cue": "White label with two codes down the right and regulatory symbols near the middle."
+    },
+    {
+      "position": "center-left, on top",
+      "alias": "A",
+      "box": [
+        144,
+        255,
+        280,
+        405
+      ],
+      "cue": "Blue bands, WD branding and 1.0 TB marking."
+    },
+    {
+      "position": "lower left, partially beneath A",
+      "alias": "B",
+      "box": [
+        132,
+        278,
+        218,
+        402
+      ],
+      "cue": "Separate silver casing and exposed portion of the black label under the WD; bounds approximate because of occlusion."
+    }
+  ],
+  "unseen_aliases": []
+}

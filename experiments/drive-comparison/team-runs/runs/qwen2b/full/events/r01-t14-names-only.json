@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:33:11.778809+00:00",
+  "request_file": "requests/r01-t14-names-only.json",
+  "request_sha256": "c14bcc0b7a19112933f3a039f8bf0615d88c755ebad58cf5bb10eb942a45d465",
+  "input_image_count": 1,
+  "request_ms": 29730.267967,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 288,
+    "total_tokens": 1613
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        26,
+        315,
+        121,
+        433
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive on the left is a blue WD drive, matching the catalog key A. It is partially covered by the table, but its label is visible."
+    },
+    {
+      "alias": "B",
+      "box": [
+        124,
+        312,
+        213,
+        433
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The middle drive is a blue WD drive, matching the catalog key B. It is partially covered by the table, but its label is visible."
+    },
+    {
+      "alias": "C",
+      "box": [
+        319,
+        304,
+        414,
+        417
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive on the right is a white Seagate drive, matching the catalog key C. It is partially covered by the table, but its label is visible."
+    }
+  ],
+  "client_process_cpu_ms": 1.433497,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SAN3MMPQRETNCKV46TI5E4DZ4O\",\"object\":\"chat.completion\",\"created\":1796549621,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [54, 492, 252, 677],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left is a blue WD drive, matching the catalog key A. It is partially covered by the table, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [258, 488, 444, 677],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive is a blue WD drive, matching the catalog key B. It is partially covered by the table, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [664, 475, 862, 652],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right is a white Seagate drive, matching the catalog key C. It is partially covered by the table, but its label is visible.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":288,\"total_tokens\":1613}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SAN3MMPQRETNCKV46TI5E4DZ4O",
+  "finished_utc": "2026-12-06T09:33:41.509655+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

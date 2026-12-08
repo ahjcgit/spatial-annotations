@@ -1,0 +1,63 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:40:10.625002+00:00",
+  "request_file": "requests/r01-t03-names-only.json",
+  "request_sha256": "b28d574c0e1dc45a594b043ef5eaef7e021b8ccf18513dc7cbf45d7aa60a2ac6",
+  "input_image_count": 1,
+  "request_ms": 38177.557528,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 233,
+    "total_tokens": 791
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        192,
+        224,
+        264,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color",
+      "decision_reason": "The drive is white, matching the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 1.427817,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I7D7FPWOBOUN5RQ62X3IIVFS6R\",\"object\":\"chat.completion\",\"created\":1796553648,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[250,200,450,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue color\\\",\\\"decision_reason\\\":\\\"The drive is blue, matching the catalog key A.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[600,200,750,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"The drive is black, matching the catalog key B.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[150,350,300,600],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the catalog key C.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[400,350,550,600],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the catalog key D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":233,\"total_tokens\":791}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I7D7FPWOBOUN5RQ62X3IIVFS6R",
+  "finished_utc": "2026-12-06T10:40:48.803125+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

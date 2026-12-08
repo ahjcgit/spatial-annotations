@@ -1,0 +1,32 @@
+{
+  "sourceSha256": "f5d19fe31e39a177fa9b5fadd503595a4b1e8abc1dee5b5ec2dfb3e67488be30",
+  "regions": [
+    {
+      "label": "White Seagate 250 GB",
+      "box": [
+        415,
+        459,
+        567,
+        578
+      ]
+    },
+    {
+      "label": "Black Seagate 2 TB",
+      "box": [
+        288,
+        564,
+        477,
+        727
+      ]
+    },
+    {
+      "label": "Blue WD",
+      "box": [
+        498,
+        542,
+        719,
+        703
+      ]
+    }
+  ]
+}

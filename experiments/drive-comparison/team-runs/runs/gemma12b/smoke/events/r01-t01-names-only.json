@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:29:31.424176+00:00",
+  "request_file": "requests/r01-t01-names-only.json",
+  "request_sha256": "1dbc6220da5a0cdb51c148e0915f93c5ea8c39282ad0ab351c93057ee2124642",
+  "input_image_count": 1,
+  "request_ms": 73785.879799,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 177,
+    "total_tokens": 735
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        183,
+        341,
+        223,
+        376
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color",
+      "decision_reason": "Matches the color of catalog key A (Blue WD)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        224,
+        341,
+        264,
+        376
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color",
+      "decision_reason": "Matches the color of catalog key B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        265,
+        341,
+        304,
+        376
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "Matches the color of catalog key C (White Seagate 250 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 1.435753,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZFYEOQKQSLY7UNAS5YRZWEA3JP\",\"object\":\"chat.completion\",\"created\":1796556645,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[382,533,464,587],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue color\\\",\\\"decision_reason\\\":\\\"Matches the color of catalog key A (Blue WD).\\\"}, {\\\"bbox_1000\\\":[467,533,549,587],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"Matches the color of catalog key B (Black Seagate 2 TB).\\\"}, {\\\"bbox_1000\\\":[552,533,634,587],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"Matches the color of catalog key C (White Seagate 250 GB).\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":177,\"total_tokens\":735}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZFYEOQKQSLY7UNAS5YRZWEA3JP",
+  "finished_utc": "2026-12-06T11:30:45.210592+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,32 @@
+{
+  "sourceSha256": "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5",
+  "regions": [
+    {
+      "label": "Black Seagate 2 TB",
+      "box": [
+        371,
+        425,
+        538,
+        589
+      ]
+    },
+    {
+      "label": "Drive - ID unclear",
+      "box": [
+        550,
+        458,
+        725,
+        627
+      ]
+    },
+    {
+      "label": "Blue WD",
+      "box": [
+        308,
+        584,
+        617,
+        784
+      ]
+    }
+  ]
+}

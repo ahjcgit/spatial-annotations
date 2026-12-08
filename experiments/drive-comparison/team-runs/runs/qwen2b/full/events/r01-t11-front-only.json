@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:30:09.761877+00:00",
+  "request_file": "requests/r01-t11-front-only.json",
+  "request_sha256": "f5111959c31860794a9e50facbf3a96a1d87d38c0be26240fa957240352b4c31",
+  "input_image_count": 2,
+  "request_ms": 42433.133071,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 464,
+    "total_tokens": 2876
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        64,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with '1.0TB' and 'WD' logo",
+      "decision_reason": "The drive in the top-left corner of the image is a Western Digital 1.0TB drive, which matches the catalog key A. The label is clearly visible and the drive is fully in view."
+    },
+    {
+      "alias": "B",
+      "box": [
+        282,
+        64,
+        426,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "back of a Seagate drive with a black label and logo",
+      "decision_reason": "The drive in the top-right corner is a Seagate drive, identifiable by its black label and logo. This matches the catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        48,
+        352,
+        192,
+        639
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate 250 GB drive with a label showing 'P' and 'Barcelona'",
+      "decision_reason": "The drive in the bottom-left corner is a Seagate drive, visible from the front, with a label that includes the text 'P' and 'Barcelona'. This matches the catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        282,
+        352,
+        426,
+        639
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate 500 GB drive with a label showing 'P' and 'Desktop HDD'",
+      "decision_reason": "The drive in the bottom-right corner is a Seagate drive, visible from the front, with a label that includes the text 'P' and 'Desktop HDD'. This matches the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 1.877113,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BXK2DJQYBJT2ZHDCVSEOCPF4B7\",\"object\":\"chat.completion\",\"created\":1796549452,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 100, 400, 400],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-left corner of the image is a Western Digital 1.0TB drive, which matches the catalog key A. The label is clearly visible and the drive is fully in view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [588, 100, 888, 400],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"back of a Seagate drive with a black label and logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-right corner is a Seagate drive, identifiable by its black label and logo. This matches the catalog key B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [100, 550, 400, 999],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate 250 GB drive with a label showing 'P' and 'Barcelona'\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner is a Seagate drive, visible from the front, with a label that includes the text 'P' and 'Barcelona'. This matches the catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [588, 550, 888, 999],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate 500 GB drive with a label showing 'P' and 'Desktop HDD'\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner is a Seagate drive, visible from the front, with a label that includes the text 'P' and 'Desktop HDD'. This matches the catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":464,\"total_tokens\":2876}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BXK2DJQYBJT2ZHDCVSEOCPF4B7",
+  "finished_utc": "2026-12-06T09:30:52.195821+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

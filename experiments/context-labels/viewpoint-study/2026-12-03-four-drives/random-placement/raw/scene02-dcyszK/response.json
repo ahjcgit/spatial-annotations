@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"detections\": [\n    {\n      \"alias\": \"A\",\n      \"bbox_1000\": [\n        178,\n        500,\n        388,\n        788\n      ],\n      \"observable_visual_cue\": \"A blue WD hard drive on a wooden table\"\n    },\n    {\n      \"alias\": \"B\",\n      \"bbox_1000\": [\n        588,\n        500,\n        808,\n        788\n      ],\n      \"observable_visual_cue\": \"A black Seagate 2 TB hard drive on a wooden table\"\n    },\n    {\n      \"alias\": \"C\",\n      \"bbox_1000\": [\n        208,\n        650,\n        448,\n        888\n      ],\n      \"observable_visual_cue\": \"A white Seagate 250 GB hard drive on a wooden table\"\n    },\n    {\n      \"alias\": \"D\",\n      \"bbox_1000\": [\n        588,\n        650,\n        828,\n        888\n      ],\n      \"observable_visual_cue\": \"A white Seagate 500 GB hard drive on a wooden table\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        388,\n        500,\n        588,\n        788\n      ],\n      \"observable_visual_cue\": \"A hard drive partially obscured by a chair\"\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1796342341,
+  "model": "qwen3-vl-2b-instruct-q4_k_m",
+  "system_fingerprint": "b12554-7fce5439f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 686,
+    "total_tokens": 1041,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-RNBpZRJx3mxMOvCRiRJIFNN7NckkKXxJ",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 686,
+    "prompt_ms": 11685.048,
+    "prompt_per_token_ms": 17.033597667638485,
+    "prompt_per_second": 58.707503811708776,
+    "predicted_n": 355,
+    "predicted_ms": 15312.646,
+    "predicted_per_token_ms": 43.25606214689266,
+    "predicted_per_second": 23.118146922484854
+  }
+}

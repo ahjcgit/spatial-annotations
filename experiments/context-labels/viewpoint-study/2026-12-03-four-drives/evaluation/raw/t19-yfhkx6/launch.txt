@@ -1,0 +1,8 @@
+Starting: Intent { cmp=org.spatial.annotations.branchdemo/org.spatial.annotations.CodexProbeActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: org.spatial.annotations.branchdemo/org.spatial.annotations.CodexProbeActivity
+TotalTime: 0
+WaitTime: 6
+Complete

@@ -1,0 +1,7 @@
+job,case,arm,split,repeat,status,condition,request_ms,input_tokens,output_tokens,targets,present_failures,present_abstentions,proposals,matched,missed,unmatched,identified,correct_id_and_note,labels_shown,labels_on_correct_body,wrong_or_unmatched_labels,wrong_matched_labels,unmatched_labels,matched_withheld,present,empty,located_present,identified_present,present_correct_note,present_correct_id_and_note,present_no_note,empty_with_detection,empty_no_note,empty_correct,empty_with_note,correct_focal_action
+r01-scene04-all-views,scene04,all-views,scenes,1,ok,,166805.010877,1374,164,3,3,0,3,0,3,3,0,0,3,0,3,0,3,0,,,,,,,,,,,,
+r01-t01-front-only,t01,front-only,rows,1,ok,absent,104020.273283,830,201,,0,0,,,,,,,,,,,,,0,1,0,0,0,0,0,0,1,1,0,1
+r01-scene04-front-only,scene04,front-only,scenes,1,ok,,101724.792766,830,192,3,3,0,3,0,3,3,0,0,3,0,3,0,3,0,,,,,,,,,,,,
+r01-t01-names-only,t01,names-only,rows,1,ok,absent,73785.879799,558,177,,0,0,,,,,,,,,,,,,0,1,0,0,0,0,0,0,1,1,0,1
+r01-scene04-names-only,scene04,names-only,scenes,1,ok,,70487.208356,558,163,3,3,0,3,0,3,3,0,0,3,0,3,0,3,0,,,,,,,,,,,,
+r01-t01-all-views,t01,all-views,rows,1,ok,absent,146807.680397,1374,173,,0,0,,,,,,,,,,,,,0,1,0,0,0,0,0,0,1,1,0,1

@@ -1,0 +1,21 @@
+{
+  "analysis_utc": "2026-12-03T23:55:05.940768+00:00",
+  "checkpoint": "962ffb6",
+  "server_flags": [
+    "-c",
+    "8192",
+    "-ngl",
+    "0",
+    "--threads",
+    "6",
+    "--parallel",
+    "1"
+  ],
+  "device": "RayNeo X3 Pro ARGF20",
+  "os": "Android 12",
+  "viewer": "org.spatial.annotations.scene01report",
+  "image_reference_gallery": "Four enrolled face crops, A\u2013D",
+  "operator_confirmed_positions": 4,
+  "independent_box_ground_truth": false,
+  "notes": "The report APK is a separate offline viewer. The measured replay latency ends at native snapshot acknowledgement and excludes report construction and installation."
+}

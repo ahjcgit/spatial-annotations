@@ -1,0 +1,25 @@
+{
+  "scene": "scene04",
+  "source_sha256": "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5",
+  "initial_review_sha256": "2b3327e9242b8bd38bfe48145cf7c2cff13afb3b95dd86a29db50b81b488127f",
+  "confirmed_by": "operator",
+  "operator_response": "The ones you seen were correct, the third drive un-ided was the 250gb drive, the 500gb was not in the frame.",
+  "positions": [
+    {
+      "position": "upper left",
+      "alias": "B"
+    },
+    {
+      "position": "upper right",
+      "alias": "C",
+      "label_visibility": "obscured by circuit boards"
+    },
+    {
+      "position": "bottom",
+      "alias": "A"
+    }
+  ],
+  "out_of_frame_aliases": [
+    "D"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:46:52.045629+00:00",
+  "request_file": "requests/r01-t07-all-views.json",
+  "request_sha256": "9e7fff68ab4c1776a76634a1e43ebc67b444fd9e9679208d944852927cde41ea",
+  "input_image_count": 4,
+  "request_ms": 46097.644166,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 330,
+    "total_tokens": 4916
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        319,
+        149,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-left corner of the image is a Western Digital drive with a blue label, which matches the description of the 'A' catalog key. The label is visible and the drive is clearly identifiable as A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        312,
+        336,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the center of the image is a Seagate drive with a silver label, which matches the description of the 'B' catalog key. The label is visible and the drive is clearly identifiable as B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        341,
+        307,
+        456,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-right corner of the image is a Western Digital drive with a blue label, which matches the description of the 'C' catalog key. The label is visible and the drive is clearly identifiable as C."
+    }
+  ],
+  "client_process_cpu_ms": 2.772594,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KTJXD2SYOVNHI2TJCJOTZYYO4X\",\"object\":\"chat.completion\",\"created\":1796550458,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 498, 310, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner of the image is a Western Digital drive with a blue label, which matches the description of the 'A' catalog key. The label is visible and the drive is clearly identifiable as A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [500, 488, 700, 680],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center of the image is a Seagate drive with a silver label, which matches the description of the 'B' catalog key. The label is visible and the drive is clearly identifiable as B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [710, 480, 950, 680],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner of the image is a Western Digital drive with a blue label, which matches the description of the 'C' catalog key. The label is visible and the drive is clearly identifiable as C.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":330,\"total_tokens\":4916}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KTJXD2SYOVNHI2TJCJOTZYYO4X",
+  "finished_utc": "2026-12-06T09:47:38.144516+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"detections\": [\n    {\n      \"alias\": \"A\",\n      \"bbox_1000\": [\n        123,\n        484,\n        298,\n        784\n      ],\n      \"observable_visual_cue\": \"A hard drive with a blue label on the top, showing a 1.0TB capacity and a Western Digital logo.\"\n    },\n    {\n      \"alias\": \"B\",\n      \"bbox_1000\": [\n        588,\n        484,\n        765,\n        784\n      ],\n      \"observable_visual_cue\": \"A hard drive with a black label, showing a Seagate logo and a 2TB capacity.\"\n    },\n    {\n      \"alias\": \"C\",\n      \"bbox_1000\": [\n        228,\n        644,\n        484,\n        884\n      ],\n      \"observable_visual_cue\": \"A white hard drive with a Seagate label and a 250GB capacity.\"\n    },\n    {\n      \"alias\": \"D\",\n      \"bbox_1000\": [\n        588,\n        644,\n        844,\n        884\n      ],\n      \"observable_visual_cue\": \"A white hard drive with a Seagate label and a 500GB capacity.\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        484,\n        484,\n        644,\n        784\n      ],\n      \"observable_visual_cue\": \"A hard drive on the table with a silver casing and a label that is partially obscured.\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        644,\n        484,\n        844,\n        784\n      ],\n      \"observable_visual_cue\": \"A hard drive on the table with a silver casing and a label that is partially obscured.\"\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1796342760,
+  "model": "qwen3-vl-2b-instruct-q4_k_m",
+  "system_fingerprint": "b12554-7fce5439f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 462,
+    "prompt_tokens": 686,
+    "total_tokens": 1148,
+    "prompt_tokens_details": {
+      "cached_tokens": 685
+    }
+  },
+  "id": "chatcmpl-km0ZcNLDlw61xCbql4JucxxSh6byDmEu",
+  "timings": {
+    "cache_n": 685,
+    "prompt_n": 1,
+    "prompt_ms": 36.12,
+    "prompt_per_token_ms": 36.12,
+    "prompt_per_second": 27.685492801771872,
+    "predicted_n": 462,
+    "predicted_ms": 18693.199,
+    "predicted_per_token_ms": 40.54923861171367,
+    "predicted_per_second": 24.66137550881473
+  }
+}

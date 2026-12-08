@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-all-views",
+  "case": "t20",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:40:06.978156+00:00",
+  "request_file": "requests/r01-t20-all-views.json",
+  "request_sha256": "1518a328aed1149495ba4429430b101b2585f772864cab8eaa0ae4bc044f7368",
+  "input_image_count": 4,
+  "request_ms": 59522.404804,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 493,
+    "total_tokens": 5079
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        340,
+        166,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the top-left corner of the image is a Western Digital drive with a 1.0TB label, which matches the description of the drive in the A catalog key. The visible label and the overall shape of the drive are consistent with the A catalog key."
+    },
+    {
+      "alias": "B",
+      "box": [
+        166,
+        340,
+        250,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the top-right corner of the image is a Seagate drive with a black label, which matches the description of the drive in the B catalog key. The visible label and the overall shape of the drive are consistent with the B catalog key."
+    },
+    {
+      "alias": "C",
+      "box": [
+        250,
+        340,
+        338,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-left corner of the image is a Seagate drive with a label that includes the text 'Seagate' and '250 GB', which matches the description of the drive in the C catalog key. The visible label and the overall shape of the drive are consistent with the C catalog key."
+    },
+    {
+      "alias": "D",
+      "box": [
+        338,
+        340,
+        422,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-right corner of the image is a Seagate drive with a label that includes the text 'Seagate' and '500 GB', which matches the description of the drive in the D catalog key. The visible label and the overall shape of the drive are consistent with the D catalog key."
+    }
+  ],
+  "client_process_cpu_ms": 2.76538,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-U2DBKXVWKC5XWOTUNCZOTPI2GO\",\"object\":\"chat.completion\",\"created\":1796550066,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [150, 531, 345, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-left corner of the image is a Western Digital drive with a 1.0TB label, which matches the description of the drive in the A catalog key. The visible label and the overall shape of the drive are consistent with the A catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [345, 531, 520, 700],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-right corner of the image is a Seagate drive with a black label, which matches the description of the drive in the B catalog key. The visible label and the overall shape of the drive are consistent with the B catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [520, 531, 705, 700],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner of the image is a Seagate drive with a label that includes the text 'Seagate' and '250 GB', which matches the description of the drive in the C catalog key. The visible label and the overall shape of the drive are consistent with the C catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [705, 531, 880, 700],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner of the image is a Seagate drive with a label that includes the text 'Seagate' and '500 GB', which matches the description of the drive in the D catalog key. The visible label and the overall shape of the drive are consistent with the D catalog key.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":493,\"total_tokens\":5079}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-U2DBKXVWKC5XWOTUNCZOTPI2GO",
+  "finished_utc": "2026-12-06T09:41:06.501807+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9525812619502868
+    }
+  ]
+}
