@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:29:14.198643+00:00",
+  "request_file": "requests/r01-t17-all-views.json",
+  "request_sha256": "601e86bfcafd112ccfef2feb1e3e0fc976f1f23f65991a171a0bf4d884cd95b3",
+  "input_image_count": 4,
+  "request_ms": 55560.467966,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 449,
+    "total_tokens": 5035
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        336,
+        144,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with '1.0TB' and 'WD' logo",
+      "decision_reason": "This is the drive shown in the top-left image, which is clearly visible and has the WD logo and 1.0TB label. It matches the catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        336,
+        240,
+        447
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with 'Seagate' logo and '2TB' text",
+      "decision_reason": "This is the drive in the top-right image, which is clearly visible and has the Seagate logo and 2TB label. It matches the catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        336,
+        336,
+        447
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with 'Seagate' logo and '250 GB' text",
+      "decision_reason": "This is the drive in the bottom-left image, which is clearly visible and has the Seagate logo and 250 GB label. It matches the catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        336,
+        432,
+        447
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with 'Seagate' logo and '500 GB' text",
+      "decision_reason": "This is the drive in the bottom-right image, which is clearly visible and has the Seagate logo and 500 GB label. It matches the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 2.648958,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OIR7F4AA6VGFVNQ7XMFJQQRXQ5\",\"object\":\"chat.completion\",\"created\":1796549409,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 525, 300, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"This is the drive shown in the top-left image, which is clearly visible and has the WD logo and 1.0TB label. It matches the catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 525, 499, 699],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '2TB' text\\\",\\n      \\\"decision_reason\\\": \\\"This is the drive in the top-right image, which is clearly visible and has the Seagate logo and 2TB label. It matches the catalog key B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [499, 525, 699, 699],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '250 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"This is the drive in the bottom-left image, which is clearly visible and has the Seagate logo and 250 GB label. It matches the catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [699, 525, 899, 699],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with 'Seagate' logo and '500 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"This is the drive in the bottom-right image, which is clearly visible and has the Seagate logo and 500 GB label. It matches the catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":449,\"total_tokens\":5035}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OIR7F4AA6VGFVNQ7XMFJQQRXQ5",
+  "finished_utc": "2026-12-06T09:30:09.760261+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.7049312853678253
+    }
+  ]
+}

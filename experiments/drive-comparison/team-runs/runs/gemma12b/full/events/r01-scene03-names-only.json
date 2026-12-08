@@ -1,0 +1,139 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T11:48:24.497779+00:00",
+  "request_file": "requests/r01-scene03-names-only.json",
+  "request_sha256": "feb3bd35068a47f5f700db4b602462b8adea8fe64637cd2a1c3f4d0e831f627b",
+  "input_image_count": 1,
+  "request_ms": 122809.357671,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 389,
+    "total_tokens": 947
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        114,
+        239,
+        210,
+        328
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color",
+      "decision_reason": "The drive is blue, matching the description of catalog key A (Blue WD)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        59,
+        111,
+        121,
+        200
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive is white, matching the description of catalog key C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        186,
+        79,
+        248,
+        168
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive is white, matching the description of catalog key C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        263,
+        175,
+        325,
+        264
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive is white, matching the description of catalog key C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        344,
+        136,
+        407,
+        226
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive is white, matching the description of catalog key C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        131,
+        277,
+        227,
+        367
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color",
+      "decision_reason": "The drive is black, matching the description of catalog key B (Black Seagate 2 TB)."
+    }
+  ],
+  "client_process_cpu_ms": 1.191472,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-M6KS7TE2GTYAFAHASUNIVTASFU\",\"object\":\"chat.completion\",\"created\":1796557827,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[237,373,437,513],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue color\\\",\\\"decision_reason\\\":\\\"The drive is blue, matching the description of catalog key A (Blue WD).\\\"}, {\\\"bbox_1000\\\":[123,173,253,313],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key C (White Seagate 250 GB).\\\"}, {\\\"bbox_1000\\\":[387,123,517,263],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key C (White Seagate 250 GB).\\\"}, {\\\"bbox_1000\\\":[547,273,677,413],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key C (White Seagate 250 GB).\\\"}, {\\\"bbox_1000\\\":[717,213,847,353],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key C (White Seagate 250 GB).\\\"}, {\\\"bbox_1000\\\":[273,433,473,573],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"The drive is black, matching the description of catalog key B (Black Seagate 2 TB).\\\"} ]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":389,\"total_tokens\":947}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-M6KS7TE2GTYAFAHASUNIVTASFU",
+  "finished_utc": "2026-12-06T11:50:27.307614+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 6,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 5,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 6,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 5,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 5,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 5,
+      "ref": 3,
+      "iou": 0.6569957081545065,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ]
+}

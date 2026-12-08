@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "name": "qwen3-vl:2b-instruct",
+      "slug": "qwen2b",
+      "stage": "Complete",
+      "platform": "Local \u00b7 Intel i7-10700 CPU \u00b7 Ollama \u00b7 4-bit weights",
+      "info": "Full 73/75 valid \u00b7 scores reproduced",
+      "verified": true
+    },
+    {
+      "name": "gemma3:4b",
+      "slug": "gemma4b",
+      "stage": "Complete",
+      "platform": "Local \u00b7 Intel i7-10700 CPU \u00b7 Ollama \u00b7 4-bit weights",
+      "info": "Full 73/75 valid \u00b7 scores reproduced",
+      "verified": true
+    },
+    {
+      "name": "gemma3:12b",
+      "slug": "gemma12b",
+      "stage": "Complete",
+      "platform": "Local \u00b7 Intel i7-10700 CPU \u00b7 Ollama \u00b7 4-bit weights",
+      "info": "Full 12/75 valid \u00b7 scores reproduced",
+      "verified": true
+    }
+  ],
+  "finished": true,
+  "status": "All scheduled runs complete"
+}

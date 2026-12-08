@@ -1,0 +1,63 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:21:50.516720+00:00",
+  "request_file": "requests/r01-t08-front-only.json",
+  "request_sha256": "9e4afc5f2fb9b03be518b5cc2062291f96b3324ca56d2f3b66a7fb95ed72305c",
+  "input_image_count": 2,
+  "request_ms": 41306.467218,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 58,
+    "total_tokens": 888
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        154,
+        115,
+        307,
+        307
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is blue and has a WD logo."
+    }
+  ],
+  "client_process_cpu_ms": 1.533913,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Q3XWXVTEOWDXR5CBC4AGJJ3NXH\",\"object\":\"chat.completion\",\"created\":1796556151,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[320,180,640,480],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a WD logo.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":58,\"total_tokens\":888}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Q3XWXVTEOWDXR5CBC4AGJJ3NXH",
+  "finished_utc": "2026-12-06T11:22:31.823915+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

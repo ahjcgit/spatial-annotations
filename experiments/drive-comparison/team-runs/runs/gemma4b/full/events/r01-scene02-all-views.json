@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T10:24:45.662018+00:00",
+  "request_file": "requests/r01-scene02-all-views.json",
+  "request_sha256": "45c1d1b8d43fc57aa1cbf391bec7e72aab33d61e337bdb22025b51f904e026b1",
+  "input_image_count": 4,
+  "request_ms": 75398.092568,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 62,
+    "total_tokens": 1436
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is blue and has a 1.0TB label."
+    }
+  ],
+  "client_process_cpu_ms": 2.47636,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-L7FF67JLWL6LMVDIEIMZX7ELIR\",\"object\":\"chat.completion\",\"created\":1796552761,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,200,400,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a 1.0TB label.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":62,\"total_tokens\":1436}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-L7FF67JLWL6LMVDIEIMZX7ELIR",
+  "finished_utc": "2026-12-06T10:26:01.061208+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

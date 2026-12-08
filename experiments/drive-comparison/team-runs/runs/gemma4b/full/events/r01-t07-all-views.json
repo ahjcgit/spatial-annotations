@@ -1,0 +1,102 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:49:01.429996+00:00",
+  "request_file": "requests/r01-t07-all-views.json",
+  "request_sha256": "e1c3f0bbf6b8b396a92bd4dd5672124ebf1f81e02322933082b0da731a76d531",
+  "input_image_count": 4,
+  "request_ms": 89137.77016,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 226,
+    "total_tokens": 1600
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is blue and has a 1.0TB label."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        128,
+        312,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive",
+      "decision_reason": "The drive is black and has a Seagate label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        48,
+        448,
+        192,
+        576
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate label",
+      "decision_reason": "The drive has a Seagate label and is white."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        448,
+        312,
+        576
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate label",
+      "decision_reason": "The drive has a Seagate label and is white."
+    }
+  ],
+  "client_process_cpu_ms": 2.628986,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3MZLLOFKFG4NJAJ2G2PSKC4H6W\",\"object\":\"chat.completion\",\"created\":1796554230,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,200,400,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a 1.0TB label.\\\"},\\n{\\\"bbox_1000\\\":[350,200,650,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive\\\",\\\"decision_reason\\\":\\\"The drive is black and has a Seagate label.\\\"},\\n{\\\"bbox_1000\\\":[100,700,400,900],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Seagate label\\\",\\\"decision_reason\\\":\\\"The drive has a Seagate label and is white.\\\"},\\n{\\\"bbox_1000\\\":[350,700,650,900],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Seagate label\\\",\\\"decision_reason\\\":\\\"The drive has a Seagate label and is white.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":226,\"total_tokens\":1600}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3MZLLOFKFG4NJAJ2G2PSKC4H6W",
+  "finished_utc": "2026-12-06T10:50:30.568930+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

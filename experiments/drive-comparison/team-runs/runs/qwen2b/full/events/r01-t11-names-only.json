@@ -1,0 +1,50 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-06T09:48:16.467275+00:00",
+  "request_file": "requests/r01-t11-names-only.json",
+  "request_sha256": "c17f8cf27a2c868aa8a4d186f82f32d8022d92eb1a1f3609ab053c422c2e3505",
+  "input_image_count": 1,
+  "request_ms": 39037.949,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 492,
+    "total_tokens": 1817
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 1.465568,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-C36CBUN4J2KT3EO4H4MUMPK6JM\",\"object\":\"chat.completion\",\"created\":1796550535,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [75, 438, 275, 592],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the other drives, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [252, 438, 438, 592],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is partially covered by the other drives, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [428, 438, 598, 592],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is partially covered by the other drives, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [598, 438, 768, 592],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is partially covered by the other drives, but its label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [648, 438, 838, 592],\\n      \\\"alias\\\": \\\"E\\\",\\n      \\\"label_key\\\": \\\"E\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is partially covered by the other drives, but its label is visible.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":492,\"total_tokens\":1817}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-C36CBUN4J2KT3EO4H4MUMPK6JM",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-06T09:48:55.505826+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T11:44:06.217173+00:00",
+  "request_file": "requests/r01-scene05-all-views.json",
+  "request_sha256": "77c5acd4802643c496267b1792e47630ceb61c9e7f947439770527309c83d050",
+  "input_image_count": 4,
+  "request_ms": 159643.98568,
+  "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 226,
+    "total_tokens": 1600
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        130,
+        224,
+        206,
+        307
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color",
+      "decision_reason": "The drive has a blue color, characteristic of Western Digital drives."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        211,
+        293,
+        294
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color",
+      "decision_reason": "The drive has a black color, characteristic of Seagate drives."
+    },
+    {
+      "alias": "C",
+      "box": [
+        312,
+        205,
+        389,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive has a white color, characteristic of Seagate drives."
+    },
+    {
+      "alias": "D",
+      "box": [
+        418,
+        218,
+        475,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color",
+      "decision_reason": "The drive has a white color, characteristic of Seagate drives."
+    }
+  ],
+  "client_process_cpu_ms": 2.633735,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LPODXQQT7LJUW6LWMEYUNNE65W\",\"object\":\"chat.completion\",\"created\":1796557605,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[270,350,430,480],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue color\\\",\\\"decision_reason\\\":\\\"The drive has a blue color, characteristic of Western Digital drives.\\\"}, {\\\"bbox_1000\\\":[450,330,610,460],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"The drive has a black color, characteristic of Seagate drives.\\\"}, {\\\"bbox_1000\\\":[650,320,810,450],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive has a white color, characteristic of Seagate drives.\\\"}, {\\\"bbox_1000\\\":[870,340,990,470],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive has a white color, characteristic of Seagate drives.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1374,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":226,\"total_tokens\":1600}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LPODXQQT7LJUW6LWMEYUNNE65W",
+  "finished_utc": "2026-12-06T11:46:45.862259+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

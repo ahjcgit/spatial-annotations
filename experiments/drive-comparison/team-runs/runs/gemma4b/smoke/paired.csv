@@ -1,0 +1,7 @@
+case,split,repeat,arm,baseline,both_valid,metric,count_difference,request_ms_difference
+scene04,scenes,1,front-only,names-only,True,correct_id_and_note,0,7010.556952999999
+scene04,scenes,1,all-views,front-only,True,correct_id_and_note,0,38804.019695
+scene04,scenes,1,all-views,names-only,True,correct_id_and_note,0,45814.576648
+t01,rows,1,front-only,names-only,True,correct_focal_action,0,7075.618161999999
+t01,rows,1,all-views,front-only,True,correct_focal_action,0,36595.290765000005
+t01,rows,1,all-views,names-only,True,correct_focal_action,0,43670.908927000004

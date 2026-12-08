@@ -1,0 +1,63 @@
+{
+  "id": "r01-t07-names-only",
+  "case": "t07",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:26:42.528895+00:00",
+  "request_file": "requests/r01-t07-names-only.json",
+  "request_sha256": "8c45553222879cfbbee7e6c77a9b526156e7ae7b44cc40c73d51c3ed6dc84b77",
+  "input_image_count": 1,
+  "request_ms": 34525.113759,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 188,
+    "total_tokens": 746
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        128,
+        144,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive is white and appears to be a Seagate 250GB."
+    }
+  ],
+  "client_process_cpu_ms": 1.244143,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UDGTN6WWFLYEMKIOJULWDGHJMV\",\"object\":\"chat.completion\",\"created\":1796552837,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,200,600,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"The drive is black and appears to be a Seagate 2TB.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[700,200,900,500],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be a Seagate 500GB.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[100,200,300,500],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be a Seagate 250GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":188,\"total_tokens\":746}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UDGTN6WWFLYEMKIOJULWDGHJMV",
+  "finished_utc": "2026-12-06T10:27:17.054543+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

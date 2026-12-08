@@ -1,0 +1,107 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:43:19.633683+00:00",
+  "request_file": "requests/r01-t09-front-only.json",
+  "request_sha256": "dae624197677b4664f3a6073b9765edcb94077afd70f718e16b69373dd704db4",
+  "input_image_count": 2,
+  "request_ms": 43017.572416,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 474,
+    "total_tokens": 2886
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        342,
+        192,
+        630
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with Seagate logo and model info",
+      "decision_reason": "The drive in the bottom-left corner is a Seagate 250 GB drive, matching the description of the catalog entry C: White Seagate 250 GB. The label is clearly visible and the drive is in the front view."
+    },
+    {
+      "alias": "B",
+      "box": [
+        182,
+        304,
+        288,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with Seagate logo and model info",
+      "decision_reason": "The drive in the center is a Seagate 250 GB drive, matching the description of the catalog entry B: Black Seagate 2 TB. The label is clearly visible and the drive is in the front view."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        298,
+        461,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with Seagate logo and model info",
+      "decision_reason": "The drive on the right is a Seagate 500 GB drive, matching the description of the catalog entry D: White Seagate 500 GB. The label is clearly visible and the drive is in the front view."
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        349,
+        432,
+        630
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label with Western Digital logo and model info",
+      "decision_reason": "The drive on the far left is a Western Digital 1.0 TB drive, matching the description of the catalog entry A: Blue WD. The label is clearly visible and the drive is in the front view."
+    }
+  ],
+  "client_process_cpu_ms": 1.893749,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-P7LIQ7UFJKOUAXRHPMSKUA4M57\",\"object\":\"chat.completion\",\"created\":1796550242,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 535, 400, 984],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model info\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner is a Seagate 250 GB drive, matching the description of the catalog entry C: White Seagate 250 GB. The label is clearly visible and the drive is in the front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [380, 475, 600, 700],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model info\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center is a Seagate 250 GB drive, matching the description of the catalog entry B: Black Seagate 2 TB. The label is clearly visible and the drive is in the front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [650, 465, 960, 720],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model info\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right is a Seagate 500 GB drive, matching the description of the catalog entry D: White Seagate 500 GB. The label is clearly visible and the drive is in the front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [600, 545, 900, 984],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label with Western Digital logo and model info\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left is a Western Digital 1.0 TB drive, matching the description of the catalog entry A: Blue WD. The label is clearly visible and the drive is in the front view.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":474,\"total_tokens\":2886}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-P7LIQ7UFJKOUAXRHPMSKUA4M57",
+  "finished_utc": "2026-12-06T09:44:02.652079+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.9149039630440068
+    }
+  ]
+}
