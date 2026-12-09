@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "catalog": "original",
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T09:38:00.324611+00:00",
+      "seconds": 37.001853695954196
+    }
+  ],
+  "reply": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-09T09:38:37.326041768Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [444, 336, 744, 576],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD hard drive\"\n    },\n    {\n      \"box\": [336, 336, 616, 576],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate 2 TB hard drive\"\n    },\n    {\n      \"box\": [336, 768, 616, 928],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250 GB hard drive\"\n    },\n    {\n      \"box\": [336, 768, 616, 928],\n      \"key\": \"D\",\n      \"cue\": \"White Seagate 500 GB hard drive\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 36995449939,
+    "load_duration": 1772671,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 19191511000,
+    "eval_count": 227,
+    "eval_duration": 17756263000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

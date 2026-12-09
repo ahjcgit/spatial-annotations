@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "catalog": "original",
+  "case": "t04",
+  "source_sha256": "c8011685211658a2c81697dae458eb0fc59c347627b7b78306014824faa36432",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T09:40:24.299428+00:00",
+      "seconds": 37.59844996599713
+    }
+  ],
+  "reply": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-09T09:41:01.897514595Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [364, 334, 848, 588],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD 1.0TB external hard drive\"\n    },\n    {\n      \"box\": [36, 348, 303, 618],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate 2TB internal hard drive\"\n    },\n    {\n      \"box\": [36, 300, 303, 530],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250GB internal hard drive\"\n    },\n    {\n      \"box\": [36, 242, 303, 460],\n      \"key\": \"D\",\n      \"cue\": \"White Seagate 500GB internal hard drive\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 37597664875,
+    "load_duration": 1620779,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 19286393000,
+    "eval_count": 233,
+    "eval_duration": 18264552000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "catalog": "original",
+  "case": "t14",
+  "source_sha256": "b500502920f68dc6823b3704731226f95ab0ba83fb4df7566fcdf36168f5c9d8",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T09:36:58.831741+00:00",
+      "seconds": 28.771898596954998
+    }
+  ],
+  "reply": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-09T09:37:27.603280822Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [344, 336, 637, 548],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250 GB drive\"\n    },\n    {\n      \"box\": [344, 683, 637, 864],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD 250 GB drive\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 28771083050,
+    "load_duration": 1296694,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 19249738000,
+    "eval_count": 122,
+    "eval_duration": 9463237000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

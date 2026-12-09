@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "original",
+  "case": "t19",
+  "source_sha256": "455b9c67724618ebc46606d4034fbd5f64b3312ddbe1d50fa5ed412ad8183c21",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:30:49.639605+00:00",
+      "seconds": 51.305512157967314
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:31:40.938611183Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [{\"box\": [576, 384, 656, 464], \"key\": \"unknown\", \"cue\": \"Dark gray box with multiple ports and connectors.\"}, {\"box\": [456, 256, 536, 336], \"key\": \"unknown\", \"cue\": \"Dark gray box with multiple ports and connectors.\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 51298016677,
+    "load_duration": 1609400,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 31105059000,
+    "eval_count": 90,
+    "eval_duration": 20071859000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

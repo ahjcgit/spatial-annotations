@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "catalog": "capacity",
+  "case": "t02",
+  "source_sha256": "fd7d5e19896d4ec25812e7f9f4dcee204edd422fb806bcf09c4b12f34358533f",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "request_ms": 5405.905934,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a259f8-8ca7-78a0-ac83-58c9be3a4711",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 15872,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 15872,
+    "completion_tokens": 105,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [72, 77, 242, 319],\n      \"key\": \"unknown\",\n      \"cue\": \"The white label reads HGST, a brand not in the catalog.\"\n    },\n    {\n      \"box\": [263, 78, 437, 322],\n      \"key\": \"B\",\n      \"cue\": \"The black label reads Seagate Desktop HDD and 2 TB.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        72,
+        77,
+        242,
+        319
+      ],
+      "key": "unknown",
+      "cue": "The white label reads HGST, a brand not in the catalog."
+    },
+    {
+      "box": [
+        263,
+        78,
+        437,
+        322
+      ],
+      "key": "B",
+      "cue": "The black label reads Seagate Desktop HDD and 2 TB."
+    }
+  ]
+}
