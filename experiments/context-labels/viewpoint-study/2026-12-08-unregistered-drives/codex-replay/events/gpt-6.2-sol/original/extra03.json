@@ -1,0 +1,94 @@
+{
+  "model": "gpt-6.2-sol",
+  "catalog": "original",
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "cli": "codex-cli 0.174.0",
+  "reasoning_effort": "low",
+  "request_ms": 9567.657985,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a25834-b74e-7650-93f9-88e05251200b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 14931,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 344,
+    "reasoning_output_tokens": 52
+  },
+  "usage": {
+    "prompt_tokens": 14931,
+    "completion_tokens": 344,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [106, 277, 171, 355],\n      \"key\": \"A\",\n      \"cue\": \"White label with a WD mark and prominent blue bands.\"\n    },\n    {\n      \"box\": [178, 281, 244, 360],\n      \"key\": \"unknown\",\n      \"cue\": \"Exposed metal drive with a pale label and small blue markings, but no clear catalog match.\"\n    },\n    {\n      \"box\": [241, 265, 317, 345],\n      \"key\": \"unknown\",\n      \"cue\": \"Silver drive with a pale label whose model and capacity are washed out.\"\n    },\n    {\n      \"box\": [103, 373, 184, 476],\n      \"key\": \"unknown\",\n      \"cue\": \"Silver drive with a white label. The capacity is not legible.\"\n    },\n    {\n      \"box\": [191, 362, 271, 470],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate label with a large 2 TB marking.\"\n    },\n    {\n      \"box\": [267, 346, 358, 453],\n      \"key\": \"unknown\",\n      \"cue\": \"Silver drive with a white label. Glare obscures the capacity.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        106,
+        277,
+        171,
+        355
+      ],
+      "key": "A",
+      "cue": "White label with a WD mark and prominent blue bands."
+    },
+    {
+      "box": [
+        178,
+        281,
+        244,
+        360
+      ],
+      "key": "unknown",
+      "cue": "Exposed metal drive with a pale label and small blue markings, but no clear catalog match."
+    },
+    {
+      "box": [
+        241,
+        265,
+        317,
+        345
+      ],
+      "key": "unknown",
+      "cue": "Silver drive with a pale label whose model and capacity are washed out."
+    },
+    {
+      "box": [
+        103,
+        373,
+        184,
+        476
+      ],
+      "key": "unknown",
+      "cue": "Silver drive with a white label. The capacity is not legible."
+    },
+    {
+      "box": [
+        191,
+        362,
+        271,
+        470
+      ],
+      "key": "B",
+      "cue": "Black Seagate label with a large 2 TB marking."
+    },
+    {
+      "box": [
+        267,
+        346,
+        358,
+        453
+      ],
+      "key": "unknown",
+      "cue": "Silver drive with a white label. Glare obscures the capacity."
+    }
+  ]
+}

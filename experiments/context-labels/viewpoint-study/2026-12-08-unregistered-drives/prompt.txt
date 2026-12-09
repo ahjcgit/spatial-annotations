@@ -1,0 +1,10 @@
+Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.
+
+A: Blue WD
+B: Black Seagate 2 TB
+C: White Seagate 250 GB
+D: White Seagate 500 GB
+
+Some drives may be outside the catalog. Use "unknown" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.
+
+Return JSON with a "detections" array. For each drive give "box" as [left, top, right, bottom] in upright image pixels, "key" as A, B, C, D, or unknown, and "cue" as a brief description of the evidence visible in this photo. Give one box per drive.

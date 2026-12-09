@@ -1,0 +1,1 @@
+Capture stopped at the ADB wake command. The previously connected RayNeo serial was absent from adb devices. USB enumeration showed MTP (18d1:4ee1). No shutter request or source image.

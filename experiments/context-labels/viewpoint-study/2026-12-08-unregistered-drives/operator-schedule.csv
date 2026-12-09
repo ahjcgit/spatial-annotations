@@ -1,0 +1,25 @@
+case,block,intended_view,planned_left_to_right
+t01,1,readable,B
+t02,1,readable,H B
+t03,1,oblique,W B
+t04,1,readable,H B A
+t05,1,oblique,B W A
+t06,1,oblique,B A
+t07,2,oblique,H B A
+t08,2,readable,B H
+t09,2,readable,B
+t10,2,readable,B W
+t11,2,readable,B W A
+t12,2,readable,B A
+t13,3,readable,A B
+t14,3,readable,W B
+t15,3,readable,A W B
+t16,3,oblique,B H
+t17,3,readable,A B H
+t18,3,oblique,B
+t19,4,oblique,B
+t20,4,oblique,B W
+t21,4,oblique,A B
+t22,4,oblique,A B H
+t23,4,oblique,A W B
+t24,4,oblique,H B

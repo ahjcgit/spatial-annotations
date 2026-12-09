@@ -1,0 +1,67 @@
+{
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "identity_status": "Operator confirmed the six marked drives in row order.",
+  "regions": [
+    {
+      "position": "top left",
+      "box": [
+        106,
+        278,
+        170,
+        358
+      ],
+      "physical_drive": "W"
+    },
+    {
+      "position": "top center",
+      "box": [
+        179,
+        280,
+        242,
+        363
+      ],
+      "physical_drive": "A"
+    },
+    {
+      "position": "top right",
+      "box": [
+        241,
+        264,
+        317,
+        347
+      ],
+      "physical_drive": "H"
+    },
+    {
+      "position": "bottom left",
+      "box": [
+        103,
+        372,
+        184,
+        476
+      ],
+      "physical_drive": "C"
+    },
+    {
+      "position": "bottom center",
+      "box": [
+        192,
+        362,
+        272,
+        471
+      ],
+      "physical_drive": "B"
+    },
+    {
+      "position": "bottom right",
+      "box": [
+        268,
+        348,
+        358,
+        454
+      ],
+      "physical_drive": "D"
+    }
+  ]
+}
