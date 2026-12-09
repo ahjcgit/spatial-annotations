@@ -1,0 +1,1 @@
+Framing retake. The left HGST and right WD extend beyond the frame edges. The right WD visibly reads 1.0TB in the saved source. Operator replied framed without separate physical capacity confirmation. Retain as raw evidence only.

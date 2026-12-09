@@ -1,0 +1,38 @@
+{
+  "case": "extra01",
+  "source_sha256": "fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce",
+  "identity_status": "Operator confirmed the identities of the three marked drives.",
+  "regions": [
+    {
+      "position": "top center",
+      "box": [
+        179,
+        270,
+        276,
+        336
+      ],
+      "physical_drive": "W"
+    },
+    {
+      "position": "lower left",
+      "box": [
+        128,
+        344,
+        220,
+        455
+      ],
+      "physical_drive": "C"
+    },
+    {
+      "position": "lower right",
+      "box": [
+        247,
+        329,
+        358,
+        448
+      ],
+      "physical_drive": "B"
+    }
+  ],
+  "periphery": "Far-left objects were not identified in the operator reply."
+}

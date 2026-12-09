@@ -1,0 +1,37 @@
+{
+  "case": "extra02",
+  "source_sha256": "d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3",
+  "identity_status": "Operator confirmed the identities of the three marked drives.",
+  "regions": [
+    {
+      "position": "top center",
+      "box": [
+        194,
+        267,
+        272,
+        365
+      ],
+      "physical_drive": "A"
+    },
+    {
+      "position": "lower left",
+      "box": [
+        140,
+        368,
+        234,
+        490
+      ],
+      "physical_drive": "C"
+    },
+    {
+      "position": "lower right",
+      "box": [
+        248,
+        351,
+        350,
+        477
+      ],
+      "physical_drive": "W"
+    }
+  ]
+}
