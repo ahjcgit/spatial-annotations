@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "capacity",
+  "case": "t05",
+  "arm": "capacity",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "6063353b41adc119c7d9c925103d2fcd6cfd606200502779b2b97643e7978ded"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 4096
+  },
+  "think": false,
+  "endpoint": "http://whitebinder:11434",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:18:59.654200+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:19:01.4362139Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box_2d\": [\n        98,\n        237,\n        350,\n        531\n      ],\n      \"key\": \"unknown\",\n      \"cue\": \"Black Seagate hard drive, but capacity is not clearly visible (likely 2TB based on model, but cannot confirm from image).\"\n    },\n    {\n      \"box_2d\": [\n        378,\n        240,\n        650,\n        531\n      ],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate hard drive with '250GB' clearly labeled on label.\"\n    },\n    {\n      \"box_2d\": [\n        674,\n        248,\n        913,\n        531\n      ],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD hard drive with '1.0TB' clearly labeled on label.\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1735095600,
+    "load_duration": 6034700,
+    "prompt_eval_count": 507,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 138481000,
+    "eval_count": 250,
+    "eval_duration": 1570310000
+  },
+  "status": "invalid",
+  "error": "'box'",
+  "elapsed_s": 1.74
+}

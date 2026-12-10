@@ -1,5 +1,7 @@
 # Four-drive VLM team results
 
+[Analysis of note placement, reference sheets, and unfamiliar drives](../ANALYSIS.md) · [Whitebinder paired repeats](whitebinder-2026-12-10/README.md)
+
 The four full runs used the same 75-request plan, scoring rules, written catalog and target photos. Only the reference condition changed within a model. Each condition contains five complete scenes with 18 drive appearances, plus 20 separate photos with one scored position each. Three local smoke runs add 18 requests, all valid. The full-run aggregate contains 300 attempts and 233 valid replies. [Comparison CSV](comparison.csv) · [Downloadable experiment kit](../artifacts/drive-vlm-portable.zip)
 
 | Full run | Hardware and runtime | Valid replies | Correct scene overlays out of 18, target only / front / three sheets | Correct focal actions out of 20, same order |

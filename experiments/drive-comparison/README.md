@@ -1,5 +1,7 @@
 # Four hard drives on RayNeo
 
+[Analysis of note placement, reference sheets, and unfamiliar drives](ANALYSIS.md)
+
 Open [the dashboard](index.html) for the scene overlays, the identity comparison and the latency simulator. The single HTML file embeds all five photos and results and works offline. The adjacent CSV and JSON files are the underlying measurements. [Original experiment](https://github.com/ahjcgit/spatial-annotations/tree/734cbae/experiments/context-labels/viewpoint-study/2026-12-03-four-drives/README.md)
 
 ## Run your own vision model

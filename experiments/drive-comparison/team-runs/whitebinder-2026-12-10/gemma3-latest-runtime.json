@@ -1,0 +1,50 @@
+{
+  "model": "gemma3:latest",
+  "version": "0.40.21",
+  "tag": {
+    "name": "gemma3:latest",
+    "model": "gemma3:latest",
+    "modified_at": "2026-12-06T00:36:45.8816295-08:00",
+    "size": 3350272403,
+    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "details": {
+      "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+      "format": "gguf",
+      "family": "gemma3",
+      "families": [
+        "gemma3",
+        "clip"
+      ],
+      "parameter_size": "3.9B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision"
+    ]
+  },
+  "loaded": {
+    "name": "gemma3:latest",
+    "model": "gemma3:latest",
+    "size": 3042422291,
+    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma3",
+      "families": [
+        "gemma3",
+        "clip"
+      ],
+      "parameter_size": "3.9B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2319-03-21T18:02:48.755751107-08:00",
+    "size_vram": 3042422291,
+    "context_length": 8192,
+    "runner": "llamacpp"
+  }
+}

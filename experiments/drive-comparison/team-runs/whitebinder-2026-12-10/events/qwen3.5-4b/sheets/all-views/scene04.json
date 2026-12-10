@@ -1,0 +1,103 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "all-views",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 8192
+  },
+  "think": false,
+  "endpoint": "http://whitebinder:11434",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:19:22.019751+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:19:30.58511Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\":[{\"bbox_1000\":[347,689,612,856],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"Blue WD label visible on front face\",\"decision_reason\":\"Matches catalog A: Blue WD\"}, {\"bbox_1000\":[447,489,652,632],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"Black Seagate label with 2 TB capacity\",\"decision_reason\":\"Matches catalog B: Black Seagate 2 TB\"}, {\"bbox_1000\":[457,499,652,632],\"alias\":\"D\",\"label_key\":\"D\",\"cue\":\"White Seagate label with 500 GB capacity\",\"decision_reason\":\"Matches catalog D: White Seagate 500 GB\"}]\n\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8519581800,
+    "load_duration": 6560539300,
+    "prompt_eval_count": 1853,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 625620000,
+    "eval_count": 182,
+    "eval_duration": 1294058000
+  },
+  "detections": [
+    {
+      "alias": "A",
+      "box": [
+        167,
+        441,
+        294,
+        548
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label visible on front face",
+      "decision_reason": "Matches catalog A: Blue WD"
+    },
+    {
+      "alias": "B",
+      "box": [
+        215,
+        313,
+        313,
+        404
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with 2 TB capacity",
+      "decision_reason": "Matches catalog B: Black Seagate 2 TB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        219,
+        319,
+        313,
+        404
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 500 GB capacity",
+      "decision_reason": "Matches catalog D: White Seagate 500 GB"
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [],
+  "status": "ok",
+  "elapsed_s": 8.524
+}

@@ -1,0 +1,128 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 8192
+  },
+  "think": false,
+  "endpoint": "http://whitebinder:11434",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:18:41.677945+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:18:49.9873554Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\":[{\"bbox_1000\":[308,594,617,775],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"Blue label on the drive casing\",\"decision_reason\":\"Matches catalog key A (Blue WD) based on visible blue sticker\"}, {\"bbox_1000\":[352,428,560,584],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"White label with Seagate logo and 250 GB text\",\"decision_reason\":\"Matches catalog key C (White Seagate 250 GB) based on visible white label\"}, {\"bbox_1000\":[556,458,739,625],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"Black drive with exposed circuit board and no label\",\"decision_reason\":\"Matches catalog key B (Black Seagate 2 TB) based on black casing and lack of visible label\"}]\n\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8262162700,
+    "load_duration": 6552901400,
+    "prompt_eval_count": 593,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 338359000,
+    "eval_count": 208,
+    "eval_duration": 1361904000
+  },
+  "detections": [
+    {
+      "alias": "A",
+      "box": [
+        148,
+        380,
+        296,
+        496
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label on the drive casing",
+      "decision_reason": "Matches catalog key A (Blue WD) based on visible blue sticker"
+    },
+    {
+      "alias": "C",
+      "box": [
+        169,
+        274,
+        269,
+        374
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with Seagate logo and 250 GB text",
+      "decision_reason": "Matches catalog key C (White Seagate 250 GB) based on visible white label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        267,
+        293,
+        355,
+        400
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black drive with exposed circuit board and no label",
+      "decision_reason": "Matches catalog key B (Black Seagate 2 TB) based on black casing and lack of visible label"
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.90625,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.882496690764688,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.7692307692307693,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ],
+  "status": "ok",
+  "elapsed_s": 8.268
+}

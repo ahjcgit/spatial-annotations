@@ -4,6 +4,8 @@ Does an unfamiliar drive receive an enrolled drive’s note, and does its presen
 
 ## Completed runs and exports
 
+[Analysis note and supporting traces](../../../drive-comparison/ANALYSIS.md) · [Whitebinder open-model repeats](../../../drive-comparison/team-runs/whitebinder-2026-12-10/README.md)
+
 [All runs and parameters (CSV)](results/vlm-all-runs.csv) · [Per-drive observations (CSV)](results/vlm-observations.csv) · [CSV field guide](results/vlm-csv-guide.txt) · [Comparison dashboard](results/drive-comparison.html)
 
 The exports cover both the December 3 and December 8 capture sets. Filter `phase=full` for the 666 main model calls. The other records are 18 smoke-test calls and 10 historical reviews or replays. After cloning, open `results/drive-comparison.html` in a browser to inspect the paired calls and annotated photos offline.
