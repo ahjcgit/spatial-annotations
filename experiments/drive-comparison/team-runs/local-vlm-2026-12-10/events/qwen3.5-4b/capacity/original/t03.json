@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "capacity",
+  "case": "t03",
+  "arm": "original",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "6ed59d35234834be5f30ace55df80d2a09cb1b0d24b43a446daa3f9fcd0a44ca"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 4096
+  },
+  "think": false,
+  "execution": "local_vlm",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:17:58.121019+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:18:06.1560188Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box_2d\": [\n        164,\n        93,\n        508,\n        508\n      ],\n      \"key\": \"A\",\n      \"cue\": \"White WD Blue label with 250GB visible\"\n    },\n    {\n      \"box_2d\": [\n        541,\n        106,\n        903,\n        517\n      ],\n      \"key\": \"unknown\",\n      \"cue\": \"Seagate label but no capacity visible; does not match B (2TB) or C/D (250/500GB)\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7989355300,
+    "load_duration": 6553923400,
+    "prompt_eval_count": 504,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 337863000,
+    "eval_count": 172,
+    "eval_duration": 1089513000
+  },
+  "status": "invalid",
+  "error": "'box'",
+  "elapsed_s": 7.993
+}

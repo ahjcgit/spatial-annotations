@@ -4,7 +4,7 @@ Does an unfamiliar drive receive an enrolled drive’s note, and does its presen
 
 ## Completed runs and exports
 
-[Analysis note and supporting traces](../../../drive-comparison/ANALYSIS.md) · [Whitebinder open-model repeats](../../../drive-comparison/team-runs/whitebinder-2026-12-10/README.md)
+[Analysis note and supporting traces](../../../drive-comparison/ANALYSIS.md) · [Local VLM runs](../../../drive-comparison/team-runs/local-vlm-2026-12-10/README.md)
 
 [All runs and parameters (CSV)](results/vlm-all-runs.csv) · [Per-drive observations (CSV)](results/vlm-observations.csv) · [CSV field guide](results/vlm-csv-guide.txt) · [Comparison dashboard](results/drive-comparison.html)
 

@@ -1,0 +1,144 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "sheets",
+  "case": "scene03",
+  "arm": "all-views",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 8192
+  },
+  "think": false,
+  "execution": "local_vlm",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:18:06.116423+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:18:15.2041782Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\":[{\"bbox_1000\":[347,368,597,608],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"black label with Seagate logo and '2TB' text visible\",\"decision_reason\":\"matches catalog B description of black Seagate 2 TB drive\"},{\"bbox_1000\":[284,438,539,678],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"blue WD label with '1.0TB' clearly printed on front face\",\"decision_reason\":\"matches catalog A description of blue WD 1 TB drive\"},{\"bbox_1000\":[529,408,784,648],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"white Seagate label with '250GB' text and green P-mark on top right corner\",\"decision_reason\":\"matches catalog C description of white Seagate 250 GB drive\"},{\"bbox_1000\":[379,468,634,708],\"alias\":\"D\",\"label_key\":\"D\",\"cue\":\"white Seagate label with '500GB' text and green P-mark on top right corner\",\"decision_reason\":\"matches catalog D description of white Seagate 500 GB drive\"}]\n\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9042332500,
+    "load_duration": 6559282800,
+    "prompt_eval_count": 1853,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 579401000,
+    "eval_count": 283,
+    "eval_duration": 1864850000
+  },
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        167,
+        236,
+        287,
+        389
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with Seagate logo and '2TB' text visible",
+      "decision_reason": "matches catalog B description of black Seagate 2 TB drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        136,
+        280,
+        259,
+        434
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with '1.0TB' clearly printed on front face",
+      "decision_reason": "matches catalog A description of blue WD 1 TB drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        254,
+        261,
+        376,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250GB' text and green P-mark on top right corner",
+      "decision_reason": "matches catalog C description of white Seagate 250 GB drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        300,
+        304,
+        453
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500GB' text and green P-mark on top right corner",
+      "decision_reason": "matches catalog D description of white Seagate 500 GB drive"
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 3,
+    "missed": 1,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.6411211787619612,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.6284862678305301,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 3,
+      "iou": 0.5103560861136619,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ],
+  "status": "ok",
+  "elapsed_s": 9.047
+}
