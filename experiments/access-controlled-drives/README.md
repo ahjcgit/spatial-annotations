@@ -13,6 +13,8 @@
 
 “Dead” is the existing catalog’s term for a broken drive. Alice administers this study’s four records by owning them and authoring their private notes. Both accounts use the application’s existing authentication, public object-name lookup and server-side annotation permissions. The experiment runs on a trusted lab host. An operator assigns the signed-in session to the designated wearer. The shared headset is a display, with no biometric authentication.
 
+[52-photo access-control stress experiment, latency, token counts and analysis data](stress-20/README.md)
+
 ## Run the experiment
 
 From the application repository root, with Python 3.11 and the backend development requirements installed:
