@@ -1,4 +1,5 @@
 """Regrade raw replies, then summarize paired photos within each complete repeat."""
+import argparse
 import csv
 import json
 import statistics
@@ -12,8 +13,8 @@ METRICS = {"sheets": ("correct_id_and_note", "located"),
 LABELS = {"gpt-6.2-astra": "Astra 6.2", "gpt-6.2-sol": "Sol 6.2"}
 
 
-def write_csv(filename, rows):
-    with (HERE / filename).open("w", newline="") as stream:
+def write_csv(filename, rows, output=HERE):
+    with (output / filename).open("w", newline="") as stream:
         writer = csv.DictWriter(stream, rows[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
@@ -105,7 +106,7 @@ def summarize(rates):
     return out
 
 
-def plot(rates, summary):
+def plot(rates, summary, output=HERE):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -149,18 +150,26 @@ def plot(rates, summary):
         ax.set_axisbelow(True)
         fig.suptitle(title,fontsize=15,weight="bold")
         ax.set_xlabel("Dots show individual repeats     ◆ Mean (%) ± 1 sample SD (pp)",labelpad=12)
-        fig.savefig(HERE/(metric+".png"),dpi=180)
+        fig.savefig(output/(metric+".png"),dpi=180)
         plt.close(fig)
 
 
 def main():
-    rows=read_scores(REPEATS)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--through", type=int, choices=(15,20), default=15)
+    through = parser.parse_args().through
+    output = HERE if through==15 else HERE/"n20"
+    output.mkdir(exist_ok=True)
+    rows=read_scores(range(1,through+1))
+    if through != 15:
+        for row in rows:
+            row["source"] = "../"+row["source"]
     rates=roll_up(rows)
     summary=summarize(rates)
-    write_csv("scores.csv",rows)
-    write_csv("per-repeat.csv",rates)
-    write_csv("summary.csv",summary)
-    plot(rates,summary)
+    write_csv("scores.csv",rows,output)
+    write_csv("per-repeat.csv",rates,output)
+    write_csv("summary.csv",summary,output)
+    plot(rates,summary,output)
 
 if __name__ == "__main__":
     main()

@@ -70,11 +70,28 @@ class CodexProbeActivity : AppCompatActivity() {
         when (intent.getStringExtra("command")) {
             "capture" -> capture(intent.getStringExtra("request_id") ?: "")
             "apply" -> applyResponse()
-            "show_snapshot" -> showSnapshot()
-            "clear" -> { generation++; camera.stop(); labels = emptyList(); phase = "cleared"; state["clearedNs"] = now(); save(); overlay.invalidate() }
+            "show_snapshot" -> showSnapshot(intent.getStringExtra("request_id"))
+            "clear" -> {
+                generation++; camera.stop(); labels = emptyList(); regions = emptyList(); snapshot = null
+                File(filesDir, "snapshot-labels.json").delete()
+                phase = "cleared"
+                state = linkedMapOf("clearedNs" to now())
+                snapshotFrame(intent.getStringExtra("request_id"))
+            }
         }
     }
-    private fun showSnapshot() {
+    private fun snapshotFrame(trialId: String?) {
+        requestId = trialId.orEmpty()
+        val current = generation
+        if (trialId != null && Build.VERSION.SDK_INT >= 29 && overlay.isHardwareAccelerated) {
+            overlay.viewTreeObserver.registerFrameCommitCallback {
+                if (current == generation) { state["frameCommittedNs"] = now(); save() }
+            }
+        }
+        save()
+        overlay.invalidate()
+    }
+    private fun showSnapshot(trialId: String?) {
         try {
             val data = gson.fromJson(File(filesDir, "snapshot-labels.json").readText(), SnapshotLabels::class.java)
             val bytes = File(filesDir, "codex-probe-frame.jpg").readBytes()
@@ -95,8 +112,7 @@ class CodexProbeActivity : AppCompatActivity() {
             phase = "rejected"
             state["error"] = e.message?.take(120) ?: "invalid_snapshot"
         }
-        save()
-        overlay.invalidate()
+        snapshotFrame(trialId)
     }
     private fun capture(id: String) {
         if (!id.matches(Regex("[a-zA-Z0-9_-]{1,80}"))) return

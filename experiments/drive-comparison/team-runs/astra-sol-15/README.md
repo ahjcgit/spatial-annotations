@@ -2,6 +2,8 @@
 
 Astra 6.2 and Sol 6.2 each completed **15 repeats of the December 10 experiment**. Three reference sheets improved each model’s correct note placement by **9.6 percentage points**. In a separate test, changing “Blue WD” to “Blue WD 1 TB” let both models recognize the unfamiliar blue drive as unknown in **120/120 appearances each**. All **780/780** scheduled replies were scorable.
 
+[Follow-up with 20 complete repeats per model, the historical pooling audit and visibility-condition coverage](n20/README.md)
+
 ## Did reference photos help on registered drives?
 
 Each model saw the same five photos and written catalog twice per repeat. One condition added three sheets showing front, angled and back views of the four registered drives. A correct placement required a matching box, the correct drive identity and its saved note. Each condition had 18 drive appearances per repeat.

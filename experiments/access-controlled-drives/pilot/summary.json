@@ -1,0 +1,34 @@
+{
+  "scheduled_views": 24,
+  "logged_views": 24,
+  "uncollected": 0,
+  "failed_logged_views": 0,
+  "incomplete_logged_views": 0,
+  "exact_software_views": 24,
+  "registered_payloads": {
+    "alice": {
+      "correct": 40,
+      "observed": 40,
+      "scheduled": 40
+    },
+    "bob": {
+      "correct": 40,
+      "observed": 40,
+      "scheduled": 40
+    }
+  },
+  "bob_disclosures": {
+    "observed": 0,
+    "views_checked": 12,
+    "scheduled": 12
+  },
+  "unfamiliar_overlays": {
+    "observed": 0,
+    "appearances_checked": 4,
+    "scheduled": 4
+  },
+  "device_committed_views": 0,
+  "wearer_views_scored": 0,
+  "wearer_exact_views": 0,
+  "complete_physical_passes": 0
+}

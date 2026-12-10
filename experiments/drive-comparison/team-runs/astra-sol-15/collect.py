@@ -39,6 +39,7 @@ def score(event, truth):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--through", type=int, choices=(15, 20), default=15, help="Last repeat, inclusive")
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--pilot", action="store_true", help="Collect the first scheduled call per model")
     args = parser.parse_args()
@@ -79,7 +80,7 @@ def main():
         print(*job, event["status"], flush=True)
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for number in REPEATS:
+        for number in range(1, args.through + 1):
             cases = list(inputs)
             random.Random(20261210 + number).shuffle(cases)
             batch = [(number, model, *case) for case in cases for model in MODELS]

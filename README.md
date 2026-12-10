@@ -1,4 +1,10 @@
-# Test the Spatial Notes demo, step by step
+# Spatial Notes on smart glasses
+
+**Primary experiment:** can two people look at the same drive and see exactly the fields they are authorized to read? Alice manages the four study drives and sees each name and private status. Bob sees only names. The six-photo loop checks the backend response, drive position, glasses frame and wearer readback separately. [Run the Alice/Bob experiment and inspect the pilot](experiments/access-controlled-drives/README.md)
+
+**Recognition extension:** compare VLM identification when a drive is unfamiliar, resembles another registered drive, or has obscured identifying text. [Results and condition coverage](experiments/drive-comparison/team-runs/astra-sol-15/n20/README.md)
+
+## Test the Spatial Notes demo, step by step
 
 This demo attaches persistent notes to registered physical objects and shows each user
 only the notes they are allowed to read. **Mug A and Mug B are separate records even if

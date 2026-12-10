@@ -375,9 +375,9 @@ def main():
     with zipfile.ZipFile(DRIVE/'artifacts/drive-vlm-portable.zip') as archive:
         kitplan = zipfile.Path(archive)/'plan'
         paired_replays(kitplan, TEAM.parent/'local-vlm-2026-12-10', ['gemma3:latest','qwen3.5:4b'], 1)
-        paired_replays(kitplan, TEAM.parent/'astra-sol-15', ['gpt-6.2-astra','gpt-6.2-sol'], 15)
+        paired_replays(kitplan, TEAM.parent/'astra-sol-15', ['gpt-6.2-astra','gpt-6.2-sol'], 20)
     ids = {r['request_id'] for r in REQUESTS}
-    assert len(ids) == len(REQUESTS) == 1526 and {r['request_id'] for r in OBS} == ids
+    assert len(ids) == len(REQUESTS) == 1786 and {r['request_id'] for r in OBS} == ids
     write('vlm-all-runs.csv',REQUESTS)
     write('vlm-observations.csv',OBS)
     print('Requests:',len(ids),'observations:',len(OBS),Counter(r['phase'] for r in REQUESTS))
