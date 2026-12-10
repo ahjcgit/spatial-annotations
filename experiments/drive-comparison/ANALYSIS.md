@@ -2,6 +2,8 @@
 
 On paired RayNeo photos, changing one catalog entry from “Blue WD” to “Blue WD 1 TB” reduced false Backup labels on an unfamiliar 250 GB WD from **7/8 to 0/8** for both Astra 6.2 and Sol 6.2. In the four scheduled photos showing both blue drives, this change also restored the note to the intended drive. These are repeated appearances of one physical pair. [December 8 summary](../context-labels/viewpoint-study/2026-12-08-unregistered-drives/results/summary.csv) · [Matched photo inspector](../context-labels/viewpoint-study/2026-12-08-unregistered-drives/results/drive-comparison.html)
 
+[Fifteen further repeats per model on the December 10 paired protocol, including averages, standard deviations and raw replies](team-runs/astra-sol-15/README.md)
+
 ## What changed when the catalog named the capacity?
 
 Each model saw the same 27 unmarked photos under both descriptions. No reference sheet accompanied either prompt. Four drives were registered. Two were unfamiliar, a white HGST and a blue WD resembling the registered Backup drive. The scorer matched boxes to the operator annotations at intersection over union of at least 0.50. A correct rejection required a matched box labeled “unknown.” [Prompt](../context-labels/viewpoint-study/2026-12-08-unregistered-drives/prompt.txt) · [Ground truth and legibility](../context-labels/viewpoint-study/2026-12-08-unregistered-drives/operator-truth.csv) · [Raw Codex replies by model and condition](../context-labels/viewpoint-study/2026-12-08-unregistered-drives/codex-replay/events)

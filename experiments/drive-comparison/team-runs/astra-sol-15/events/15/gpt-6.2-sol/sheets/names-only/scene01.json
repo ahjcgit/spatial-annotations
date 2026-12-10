@@ -1,0 +1,146 @@
+{
+  "repeat": 15,
+  "model": "gpt-6.2-sol",
+  "task": "sheets",
+  "case": "scene01",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "0c74bd58385940694b3e1bbd721137dd33e31d2be14495f31987175cbd3f91af"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:44:14.392181+00:00",
+  "request_ms": 10869.394983,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261b3-0f4b-7b00-a1b3-8fd65db8f71a",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16062,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 389,
+    "reasoning_output_tokens": 64
+  },
+  "usage": {
+    "prompt_tokens": 16062,
+    "completion_tokens": 389,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [341, 417, 544, 531],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark rectangular label on a silver drive at the upper left.\",\n      \"decision_reason\": \"The dark label matches the black Seagate entry.\"\n    },\n    {\n      \"bbox_1000\": [530, 439, 702, 567],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"White label with blue bands on the upper-right drive.\",\n      \"decision_reason\": \"The blue label accents match the Blue WD entry.\"\n    },\n    {\n      \"bbox_1000\": [291, 535, 494, 713],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Tilted white label with certification marks along its rounded lower edge.\",\n      \"decision_reason\": \"The label layout is my best match for the 250 GB Seagate, though the capacity text is not legible.\"\n    },\n    {\n      \"bbox_1000\": [514, 578, 697, 741],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Upright white label with a small square code near its upper right.\",\n      \"decision_reason\": \"The square code and label layout are my best match for the 500 GB Seagate.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        164,
+        267,
+        261,
+        340
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Dark rectangular label on a silver drive at the upper left.",
+      "decision_reason": "The dark label matches the black Seagate entry."
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        281,
+        337,
+        363
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "White label with blue bands on the upper-right drive.",
+      "decision_reason": "The blue label accents match the Blue WD entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        342,
+        237,
+        456
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Tilted white label with certification marks along its rounded lower edge.",
+      "decision_reason": "The label layout is my best match for the 250 GB Seagate, though the capacity text is not legible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        247,
+        370,
+        335,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Upright white label with a small square code near its upper right.",
+      "decision_reason": "The square code and label layout are my best match for the 500 GB Seagate."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9726051924798568,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9421325486899257,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9415637860082304,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9039081645814523,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

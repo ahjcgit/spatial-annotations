@@ -266,6 +266,92 @@ def historical(kitplan):
             REQUESTS.append(r)
 
 
+def paired_replays(kitplan, folder, models, repeats):
+    """Append the two paired task subsets, preserving each repeat and raw trace."""
+    truth = load(kitplan / 'truth.json')
+    plan = load(kitplan / 'plan.json')
+    sheet_cases = [c['id'] for c in plan['cases'] if c['split'] == 'scenes']
+    capacity_cases = [c['case'] for c in PLAN if c['split'] == 'planned'
+                      and any(d['truth'] == 'W' for d in REFERENCE[c['case']])]
+    tasks = [('sheets', sheet_cases, ['names-only', 'all-views']),
+             ('capacity', capacity_cases, ['original', 'capacity'])]
+    jobs = [(task, cid, arm) for task, cases, arms in tasks for cid in cases for arm in arms]
+    count = 0
+    for model in models:
+        local = model in ('gemma3:latest', 'qwen3.5:4b')
+        for number in range(1, repeats + 1):
+            root = folder / 'events' if local else folder / 'events' / f'{number:02}'
+            for task, cid, arm in jobs:
+                path = root / model.replace(':', '-') / task / arm / (cid + '.json')
+                e = load(path)
+                assert (e['model'], e['task'], e['case'], e['arm'], e.get('repeat', 1)) == (
+                    model, task, cid, arm, number)
+                sheets = task == 'sheets'
+                refs = truth[cid]['refs'] if sheets else REFERENCE[cid]
+                images = e['image_sha256']
+                assert images[-1] == (plan['files'][f'targets/{cid}.jpg'] if sheets else refs[0]['digest'])
+                run = f'{folder.name}/{model}/{task}'
+                opt = e.get('options', {})
+                reply = e.get('reply', {})
+                usage = e.get('usage', {})
+                preds = e.get('detections', [])
+                valid = e['status'] == 'ok'
+                if sheets:
+                    matches = e.get('matches', [])
+                    scores = e.get('scores', {})
+                else:
+                    matches = pair([dict(alias=p['key'], box=p['box']) for p in preds], refs)
+                    counts = Counter(d[4] for d in e.get('decisions', []))
+                    scores = {name: counts[name] for name in ('correct_note', 'wrong_note', 'withheld',
+                        'correct_unknown', 'false_note', 'missed', 'unmatched_prediction')} if valid else {}
+                r = dict(request_id=f'{run}/{number:02}/{arm}/{cid}', run=run, model=model,
+                    study='Dec03_four_enrolled' if sheets else 'Dec08_unregistered', phase='paired',
+                    split='scenes' if sheets else 'planned', photo=cid, condition=arm, repeat=number,
+                    request_status=e['status'], error=e.get('error'), reference_sheet_count=len(images)-1,
+                    reference_views='front, angled, back' if len(images)>1 else 'none',
+                    known_WD_catalog='Blue WD 1 TB' if arm=='capacity' else 'Blue WD',
+                    unregistered_drive_introduced=not sheets, photo_truth=refs, width_px=480, height_px=640,
+                    protocol=plan['protocol'] if sheets else 'unregistered-drive',
+                    scorer='closed-set-id-and-note-v2' if sheets else 'unregistered-drive codex-replay/score.py',
+                    iou_threshold=0.5, photo_sha256=images[-1], prompt=e['prompt'], input_images=len(images),
+                    input_image_sha256_in_order=images, plan_order_seed=20261210 if local else 20261210+number,
+                    request_options=({'options':opt, 'think':e.get('think'), 'format':'json'} if local
+                                     else {'reasoning_effort':e['reasoning_effort']}),
+                    temperature=opt.get('temperature'), seed=opt.get('seed'), context_window=opt.get('num_ctx'),
+                    max_output_tokens=opt.get('num_predict'), reasoning_effort=e.get('reasoning_effort'),
+                    revision=e.get('digest'), quantization=e.get('quantization'),
+                    runtime=('Ollama '+e['ollama_version']) if local else e['cli'],
+                    started_utc=e['started_utc'], request_ms=e['elapsed_s']*1000 if local else e['request_ms'],
+                    timeout_s=300 if local else 240, input_tokens=reply.get('prompt_eval_count',usage.get('prompt_tokens')),
+                    output_tokens=reply.get('eval_count',usage.get('completion_tokens')),
+                    event_source=str(path.relative_to(BASE)), event_sha256=sha(path.read_bytes()),
+                    raw_answer=reply.get('message',{}).get('content', e.get('response_body')),
+                    event_metadata={k:e[k] for k in ('provider_request_id','cli_exit_code','cli_usage','execution') if k in e},
+                    predictions=preds, matches=matches, scores=scores)
+                r.update({'score_'+k:v for k,v in scores.items()})
+                if not valid:
+                    r['score_unscorable_annotated_drives'] = len(refs)
+                REQUESTS.append(r)
+                if sheets:
+                    scoring(r, refs, preds, matches, 'matrix')
+                else:
+                    by_ref = {m['ref']:m for m in matches}
+                    for i, ref in enumerate(refs):
+                        m = by_ref.get(i, {})
+                        pred = preds[m['pred']] if m else {}
+                        note = NOTES.get(pred.get('key'), '')
+                        outcome = e['decisions'][i][4] if valid else 'unscorable'
+                        obs(r, 'annotated_drive', outcome, ref,
+                            dict(**pred, label_key=pred['key'], display_label=note) if pred else {},
+                            m.get('iou'), prediction_index=m.get('pred'), capacity_legible=ref['capacity'])
+                    used = {m['pred'] for m in matches}
+                    for j, pred in enumerate(preds):
+                        if j not in used:
+                            obs(r, 'extra_prediction', 'unmatched_prediction', pred=pred, prediction_index=j)
+                count += 1
+    assert count == len(models) * repeats * 26
+
+
 def main():
     with zipfile.ZipFile(DRIVE/'artifacts/drive-vlm-portable.zip') as kit_archive:
         kit = zipfile.Path(kit_archive)
@@ -286,6 +372,12 @@ def main():
         historical(zipfile.Path(archive)/'plan')
     ids={r['request_id'] for r in REQUESTS}
     assert len(ids)==len(REQUESTS)==694 and {r['request_id'] for r in OBS}==ids
+    with zipfile.ZipFile(DRIVE/'artifacts/drive-vlm-portable.zip') as archive:
+        kitplan = zipfile.Path(archive)/'plan'
+        paired_replays(kitplan, TEAM.parent/'local-vlm-2026-12-10', ['gemma3:latest','qwen3.5:4b'], 1)
+        paired_replays(kitplan, TEAM.parent/'astra-sol-15', ['gpt-6.2-astra','gpt-6.2-sol'], 15)
+    ids = {r['request_id'] for r in REQUESTS}
+    assert len(ids) == len(REQUESTS) == 1526 and {r['request_id'] for r in OBS} == ids
     write('vlm-all-runs.csv',REQUESTS)
     write('vlm-observations.csv',OBS)
     print('Requests:',len(ids),'observations:',len(OBS),Counter(r['phase'] for r in REQUESTS))

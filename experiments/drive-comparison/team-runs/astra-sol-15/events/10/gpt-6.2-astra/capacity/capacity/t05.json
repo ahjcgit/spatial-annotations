@@ -1,0 +1,95 @@
+{
+  "repeat": 10,
+  "model": "gpt-6.2-astra",
+  "task": "capacity",
+  "case": "t05",
+  "arm": "capacity",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "6063353b41adc119c7d9c925103d2fcd6cfd606200502779b2b97643e7978ded"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:34:51.067500+00:00",
+  "request_ms": 24685.603482,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261aa-7704-7d13-94fe-de24d6a18436",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16993,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16993,
+    "completion_tokens": 158,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [43, 150, 177, 338],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate label with a visible 2 TB marking.\"\n    },\n    {\n      \"box\": [181, 154, 312, 340],\n      \"key\": \"unknown\",\n      \"cue\": \"Blue-and-white WD Blue label reads 250 GB. The catalog's 250 GB drive is a Seagate.\"\n    },\n    {\n      \"box\": [312, 157, 443, 340],\n      \"key\": \"A\",\n      \"cue\": \"Western Digital Caviar Blue label reads 1.0 TB.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "box": [
+        43,
+        150,
+        177,
+        338
+      ],
+      "key": "B",
+      "cue": "Black Seagate label with a visible 2 TB marking."
+    },
+    {
+      "box": [
+        181,
+        154,
+        312,
+        340
+      ],
+      "key": "unknown",
+      "cue": "Blue-and-white WD Blue label reads 250 GB. The catalog's 250 GB drive is a Seagate."
+    },
+    {
+      "box": [
+        312,
+        157,
+        443,
+        340
+      ],
+      "key": "A",
+      "cue": "Western Digital Caviar Blue label reads 1.0 TB."
+    }
+  ],
+  "decisions": [
+    [
+      "B",
+      "yes",
+      "B",
+      "Archive",
+      "correct_note",
+      0.974922600619195
+    ],
+    [
+      "W",
+      "yes",
+      "unknown",
+      "",
+      "correct_unknown",
+      0.9795934992464665
+    ],
+    [
+      "A",
+      "yes",
+      "A",
+      "Backup",
+      "correct_note",
+      0.9629629629629629
+    ]
+  ],
+  "status": "ok"
+}

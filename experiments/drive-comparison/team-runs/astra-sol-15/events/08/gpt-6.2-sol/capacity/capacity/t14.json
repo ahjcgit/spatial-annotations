@@ -1,0 +1,77 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-sol",
+  "task": "capacity",
+  "case": "t14",
+  "arm": "capacity",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "b500502920f68dc6823b3704731226f95ab0ba83fb4df7566fcdf36168f5c9d8"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:33:00.433094+00:00",
+  "request_ms": 5446.721449,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a8-c6a4-7112-ac8e-e029680fa0f8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 15990,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 15990,
+    "completion_tokens": 110,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [73, 150, 204, 338],\n      \"key\": \"unknown\",\n      \"cue\": \"Blue WD label clearly reads 250 GB, which does not match the catalog's 1 TB WD.\"\n    },\n    {\n      \"box\": [305, 157, 435, 339],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate Desktop HDD label shows 2 TB.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "box": [
+        73,
+        150,
+        204,
+        338
+      ],
+      "key": "unknown",
+      "cue": "Blue WD label clearly reads 250 GB, which does not match the catalog's 1 TB WD."
+    },
+    {
+      "box": [
+        305,
+        157,
+        435,
+        339
+      ],
+      "key": "B",
+      "cue": "Black Seagate Desktop HDD label shows 2 TB."
+    }
+  ],
+  "decisions": [
+    [
+      "W",
+      "yes",
+      "unknown",
+      "",
+      "correct_unknown",
+      0.9672157237208562
+    ],
+    [
+      "B",
+      "yes",
+      "B",
+      "Archive",
+      "correct_note",
+      0.9454923273657289
+    ]
+  ],
+  "status": "ok"
+}

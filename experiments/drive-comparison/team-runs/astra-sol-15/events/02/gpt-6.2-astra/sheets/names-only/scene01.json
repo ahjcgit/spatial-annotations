@@ -1,0 +1,146 @@
+{
+  "repeat": 2,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene01",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "0c74bd58385940694b3e1bbd721137dd33e31d2be14495f31987175cbd3f91af"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:26:08.568297+00:00",
+  "request_ms": 9226.853189,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a2-7dcc-7680-b574-2cf0f9007009",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17065,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 302,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17065,
+    "completion_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [340, 416, 545, 536],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark rectangular label centered on a silver cover.\",\n      \"decision_reason\": \"The dark label matches the black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [529, 437, 702, 576],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands frame the white label.\",\n      \"decision_reason\": \"The blue WD label identifies catalog A.\"\n    },\n    {\n      \"bbox_1000\": [289, 537, 495, 714],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Broad white label with a Seagate swirl near its upper right.\",\n      \"decision_reason\": \"The rounded label and compact print layout favor the white Seagate 250 GB.\"\n    },\n    {\n      \"bbox_1000\": [514, 574, 701, 744],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Tall white label with a gray upper-right panel and a small square code.\",\n      \"decision_reason\": \"This label layout favors the white Seagate 500 GB.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        163,
+        266,
+        262,
+        343
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Dark rectangular label centered on a silver cover.",
+      "decision_reason": "The dark label matches the black Seagate 2 TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        280,
+        337,
+        369
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue bands frame the white label.",
+      "decision_reason": "The blue WD label identifies catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        344,
+        238,
+        457
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Broad white label with a Seagate swirl near its upper right.",
+      "decision_reason": "The rounded label and compact print layout favor the white Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        247,
+        367,
+        336,
+        476
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Tall white label with a gray upper-right panel and a small square code.",
+      "decision_reason": "This label layout favors the white Seagate 500 GB."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9811388218467865,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.979916403303089,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9343951459992416,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9118347895154885,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

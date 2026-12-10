@@ -1,0 +1,127 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-sol",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "all-views",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:28:10.418995+00:00",
+  "request_ms": 9747.212408,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a4-59ca-7400-a55d-d712e04d62fe",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17730,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 347,
+    "reasoning_output_tokens": 79
+  },
+  "usage": {
+    "prompt_tokens": 17730,
+    "completion_tokens": 347,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [373, 425, 539, 583],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark rectangular label and a curved recess at the upper right of the silver cover.\",\n      \"decision_reason\": \"The dark label and cover shape match the black Seagate 2 TB reference.\"\n    },\n    {\n      \"bbox_1000\": [552, 459, 658, 627],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Silver drive housing whose face is mostly covered by two dark circular objects.\",\n      \"decision_reason\": \"The exposed housing is consistent with the white Seagate 500 GB reference, but the covered label makes D a low-confidence choice over C.\"\n    },\n    {\n      \"bbox_1000\": [310, 589, 613, 781],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label marked 1.0 TB, with black circular pads on the cover.\",\n      \"decision_reason\": \"The label and circular pads match the Blue WD reference.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        179,
+        272,
+        259,
+        373
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Dark rectangular label and a curved recess at the upper right of the silver cover.",
+      "decision_reason": "The dark label and cover shape match the black Seagate 2 TB reference."
+    },
+    {
+      "alias": "D",
+      "box": [
+        265,
+        294,
+        316,
+        401
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Silver drive housing whose face is mostly covered by two dark circular objects.",
+      "decision_reason": "The exposed housing is consistent with the white Seagate 500 GB reference, but the covered label makes D a low-confidence choice over C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        149,
+        377,
+        294,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue-and-white WD label marked 1.0 TB, with black circular pads on the cover.",
+      "decision_reason": "The label and circular pads match the Blue WD reference."
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 3,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9414590371621622,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9385954593577226,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.6015211640211641,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,149 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene01",
+  "arm": "all-views",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "0c74bd58385940694b3e1bbd721137dd33e31d2be14495f31987175cbd3f91af"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:42:08.678654+00:00",
+  "request_ms": 11926.356773,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261b1-2437-7be2-b7ca-1de9ee51f352",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18721,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 331,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 18721,
+    "completion_tokens": 331,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [341, 417, 544, 538],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The upper-left drive has a large black label on a silver cover.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [529, 438, 700, 576],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The upper-right drive has a blue-and-white label and black circular pads.\",\n      \"decision_reason\": \"Both the label colors and the pad layout match the blue WD drive A.\"\n    },\n    {\n      \"bbox_1000\": [287, 539, 494, 712],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The lower-left drive has a white label with certification marks along its rounded bottom edge.\",\n      \"decision_reason\": \"That bottom row of marks matches the label layout on C.\"\n    },\n    {\n      \"bbox_1000\": [513, 575, 698, 747],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The lower-right drive has a white label with a square code near the upper right and certification marks across the middle.\",\n      \"decision_reason\": \"The code position and middle row of marks match the label on D.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        164,
+        267,
+        261,
+        344
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "The upper-left drive has a large black label on a silver cover.",
+      "decision_reason": "B is the only catalog drive with a black label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        280,
+        336,
+        369
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The upper-right drive has a blue-and-white label and black circular pads.",
+      "decision_reason": "Both the label colors and the pad layout match the blue WD drive A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        138,
+        345,
+        237,
+        456
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "The lower-left drive has a white label with certification marks along its rounded bottom edge.",
+      "decision_reason": "That bottom row of marks matches the label layout on C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        246,
+        368,
+        335,
+        478
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "The lower-right drive has a white label with a square code near the upper right and certification marks across the middle.",
+      "decision_reason": "The code position and middle row of marks match the label on D."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9811490935329665,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9711052737926854,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9529457264406342,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9013114319777454,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

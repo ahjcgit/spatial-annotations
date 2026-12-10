@@ -1,0 +1,146 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-sol",
+  "task": "sheets",
+  "case": "scene03",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:27:47.881321+00:00",
+  "request_ms": 12251.350988,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a4-01b9-7781-a046-e89eea40c552",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 14148,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 441,
+    "reasoning_output_tokens": 111
+  },
+  "usage": {
+    "prompt_tokens": 14148,
+    "completion_tokens": 441,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [308, 399, 577, 630],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label on the tilted foreground drive.\",\n      \"decision_reason\": \"The WD branding and blue label match the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [274, 438, 458, 630],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label and silver casing exposed beneath the Blue WD on the lower left.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [474, 287, 685, 455],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The upper drive has a washed-out white label with small marks down its right side.\",\n      \"decision_reason\": \"The label layout is the better match for the 250 GB entry, though glare obscures the capacity.\"\n    },\n    {\n      \"bbox_1000\": [539, 450, 737, 641],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The lower-right drive has a white label with a square code near its upper right.\",\n      \"decision_reason\": \"The square code and denser label layout favor the 500 GB entry.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "A",
+      "box": [
+        148,
+        255,
+        277,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue-and-white WD label on the tilted foreground drive.",
+      "decision_reason": "The WD branding and blue label match the Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        132,
+        280,
+        220,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black label and silver casing exposed beneath the Blue WD on the lower left.",
+      "decision_reason": "B is the only black-label drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        228,
+        184,
+        329,
+        291
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "The upper drive has a washed-out white label with small marks down its right side.",
+      "decision_reason": "The label layout is the better match for the 250 GB entry, though glare obscures the capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        259,
+        288,
+        354,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "The lower-right drive has a white label with a square code near its upper right.",
+      "decision_reason": "The square code and denser label layout favor the 500 GB entry."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "ref": 1,
+      "iou": 0.9815379403794038,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 3,
+      "iou": 0.9541651509639869,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9361573111573112,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.9358823529411765,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}
