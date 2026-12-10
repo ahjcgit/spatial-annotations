@@ -1,0 +1,39 @@
+{
+  "stage": "rearranged scene",
+  "source_sha256": "22d4d5e7249065ee30b0f78ca29e68db02c6e50f0bb7157f36a0293bf718ead4",
+  "timestamp": "2026-11-30T23:47:07.598332+00:00",
+  "review_method": "Codex visual review against reference crops A, B and C",
+  "box_format": "normalized xyxy 0..1000",
+  "matches": [
+    {
+      "identity": "B",
+      "box": [
+        422,
+        190,
+        512,
+        434
+      ],
+      "visible_evidence": "The red-orange cylindrical body and wide metallic lid match reference B. The slim grey bottle overlaps its right edge."
+    },
+    {
+      "identity": "A",
+      "box": [
+        492,
+        205,
+        565,
+        436
+      ],
+      "visible_evidence": "The slender grey metallic body, narrow ridged cap and vertical lettering match reference A."
+    },
+    {
+      "identity": "C",
+      "box": [
+        563,
+        303,
+        684,
+        440
+      ],
+      "visible_evidence": "The flared rim, tapered pale body and horizontal rows of green print match reference C. The box covers the cup body."
+    }
+  ]
+}

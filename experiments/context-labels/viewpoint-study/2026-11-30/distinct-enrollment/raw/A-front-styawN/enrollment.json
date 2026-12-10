@@ -1,0 +1,18 @@
+{
+  "identity": "A",
+  "assigned_note": "Water",
+  "view": "front",
+  "source_sha256": "442f28a7d22f4ed8e32944a2cd70381131a42ae81f9b20645d9d5a88d10dd901",
+  "crop_xyxy_pixels": [
+    246,
+    119,
+    289,
+    285
+  ],
+  "reference_sha256": "87c2a18f75119d5b4993980ddef28b0e5a8fed80dd82bdfac06ff94bf8faccd3",
+  "visible_cue": "Grey cylindrical body, ridged cap and blue-and-white lettering; orange bottle at the frame edge is outside the crop.",
+  "reference_files": [
+    "distinct-practice/refs/A-1.jpg",
+    "distinct-field/refs/A-1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "case": "t08-test",
+  "source_sha256": "5f4d8858657518c54826835f9fadc9ffb7db1abc06e8b3bb47392c91757e32b3",
+  "elapsed_since_start_ms": 87267,
+  "review_method": "Unblinded conversational practice review against enrollment crops",
+  "boxes_xyxy_pixels": {
+    "A": [
+      215,
+      92,
+      261,
+      281
+    ],
+    "B": [
+      317,
+      20,
+      409,
+      285
+    ]
+  },
+  "visible_cues": {
+    "A": "Slim grey metal body with narrow ridged cap, vertical lettering and barcode on left.",
+    "B": "Orange body with broad grey lid, rectangular fitting and silver band on right."
+  },
+  "focal_identity": "A",
+  "fixed_position_prediction": "A",
+  "start_anchor_distances": {
+    "left": 0.048681202568413795,
+    "right": 0.275410047827679
+  },
+  "angle_target_deg": 0,
+  "angle_measured_deg": null
+}

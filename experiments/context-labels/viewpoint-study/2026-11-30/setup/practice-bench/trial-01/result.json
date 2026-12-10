@@ -1,0 +1,147 @@
+{
+  "trial": "trial-01",
+  "status": "completed",
+  "requestId": "trial-01-aeca99a8a201",
+  "host": {
+    "captureStartNs": 10420822146653,
+    "captureCommandReturnedNs": 10421497848868,
+    "frameReadyObservedNs": 10422817859779,
+    "imagePullStartNs": 10422817863161,
+    "imageReceivedNs": 10422876678874,
+    "handoffReadyNs": 10422877190818,
+    "submitReceivedNs": 10433514388897,
+    "responseFileWriteStartNs": 10433514673563,
+    "responseFileWrittenNs": 10433575101135,
+    "applyCommandReturnedNs": 10433651311957,
+    "commitObservedNs": 10433697884188,
+    "screenshotReceivedNs": 10434111469083,
+    "expiryObservedNs": 10463769933379
+  },
+  "device": {
+    "captureCommandReceivedNs": 1056642824282,
+    "clock": "android_elapsed_realtime_ns",
+    "displayKind": "head_locked_snapshot_labels",
+    "requestId": "trial-01-aeca99a8a201",
+    "phase": "expired",
+    "cameraWarmupMs": 600,
+    "cameraStatus": "Scanning QR \u00b7 camera 0 \u00b7 640\u00d7480",
+    "frameCallbackReceivedNs": 1057815183605,
+    "sourceSensorTimestampNs": 1057732706019,
+    "frameSavedNs": 1057870838709,
+    "sourceSha256": "c2733586df030715a525e4b2d14d8d6d8203f4ae2d0c821bdee8508ef4e4f518",
+    "imageWidth": 480,
+    "imageHeight": 640,
+    "jpegBytes": 60307,
+    "applyReceivedNs": 1068742055788,
+    "labels": [
+      {
+        "identity": "A",
+        "label": "Grey bottle",
+        "side": "center",
+        "uncertain": false
+      },
+      {
+        "identity": "B",
+        "label": "Orange bottle",
+        "side": "right",
+        "uncertain": false
+      }
+    ],
+    "sourceAgeAtApplyMs": 10926.872183,
+    "frameCommitCallbackSupported": true,
+    "applyValidatedNs": 1068765044486,
+    "firstDrawStartNs": 1068776773340,
+    "firstDrawEndNs": 1068779820944,
+    "hardwareAccelerated": true,
+    "frameCommittedNs": 1068791228861,
+    "commitMeaning": "Android frame commit callback; not photon/optical visibility",
+    "labelsClearedNs": 1098799787964
+  },
+  "display_hold": {
+    "auto_expiry_observed": true,
+    "last_device_status": {
+      "captureCommandReceivedNs": 1056642824282,
+      "clock": "android_elapsed_realtime_ns",
+      "displayKind": "head_locked_snapshot_labels",
+      "requestId": "trial-01-aeca99a8a201",
+      "phase": "expired",
+      "cameraWarmupMs": 600,
+      "cameraStatus": "Scanning QR \u00b7 camera 0 \u00b7 640\u00d7480",
+      "frameCallbackReceivedNs": 1057815183605,
+      "sourceSensorTimestampNs": 1057732706019,
+      "frameSavedNs": 1057870838709,
+      "sourceSha256": "c2733586df030715a525e4b2d14d8d6d8203f4ae2d0c821bdee8508ef4e4f518",
+      "imageWidth": 480,
+      "imageHeight": 640,
+      "jpegBytes": 60307,
+      "applyReceivedNs": 1068742055788,
+      "labels": [
+        {
+          "identity": "A",
+          "label": "Grey bottle",
+          "side": "center",
+          "uncertain": false
+        },
+        {
+          "identity": "B",
+          "label": "Orange bottle",
+          "side": "right",
+          "uncertain": false
+        }
+      ],
+      "sourceAgeAtApplyMs": 10926.872183,
+      "frameCommitCallbackSupported": true,
+      "applyValidatedNs": 1068765044486,
+      "firstDrawStartNs": 1068776773340,
+      "firstDrawEndNs": 1068779820944,
+      "hardwareAccelerated": true,
+      "frameCommittedNs": 1068791228861,
+      "commitMeaning": "Android frame commit callback; not photon/optical visibility",
+      "labelsClearedNs": 1098799787964
+    }
+  },
+  "metrics": {
+    "device_capture_command_to_frame_callback_ms": 1172.359323,
+    "device_frame_to_jpeg_ms": 55.655104,
+    "host_capture_to_image_ready_ms": 2055.044165,
+    "host_jpeg_transfer_ms": 58.815713,
+    "codex_assisted_review_turnaround_ms": 10637.198079,
+    "host_submit_to_commit_observed_ms": 183.495291,
+    "host_response_file_transfer_ms": 60.427572,
+    "device_apply_to_draw_start_ms": 34.717552,
+    "device_draw_recording_ms": 3.047604,
+    "device_apply_to_frame_commit_ms": 49.173073,
+    "device_frame_to_frame_commit_ms": 10976.045256,
+    "host_capture_to_commit_observed_ms": 12875.737535,
+    "isolated_model_inference_ms": null,
+    "optical_display_latency_ms": null
+  },
+  "transfer_bytes": {
+    "camera_jpeg": 60307,
+    "device_label_json": 297
+  },
+  "provider_kind": "codex_conversation_vision",
+  "isolated_inference_measured": false,
+  "optical_visibility_verified": false,
+  "resource_summary": {
+    "device": {
+      "sample_count": 74,
+      "span_s": 40.85738955,
+      "cpu_seconds_delta": 0.09999999999999987,
+      "mean_cpu_percent_one_core": 0.24475376694740367,
+      "peak_rss_mib": 154.48828125
+    },
+    "host": {
+      "sample_count": 78,
+      "span_s": 42.858723377,
+      "cpu_seconds_delta": 0.19,
+      "mean_cpu_percent_one_core": 0.4433169843364091,
+      "peak_rss_mib": 50.97265625,
+      "child_cpu_seconds_delta": 0.43417199999999995
+    }
+  },
+  "operator_confirmed_identities": {
+    "A": "grey metal bottle",
+    "B": "orange water bottle"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "references": {
+    "A": [
+      "refs/A-1.jpg",
+      "refs/A-2.jpg",
+      "refs/A-3.jpg"
+    ],
+    "B": [
+      "refs/B-1.jpg",
+      "refs/B-2.jpg",
+      "refs/B-3.jpg"
+    ]
+  },
+  "cases": [
+    {
+      "id": "t01-start",
+      "take": "t01",
+      "image": "images/t01-start.jpg",
+      "box": [
+        215,
+        109,
+        269,
+        282
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t01-test",
+      "take": "t01",
+      "image": "images/t01-test.jpg",
+      "box": [
+        211,
+        251,
+        265,
+        382
+      ],
+      "time_ms": 130123,
+      "prior": "t01-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t02-start",
+      "take": "t02",
+      "image": "images/t02-start.jpg",
+      "box": [
+        189,
+        131,
+        227,
+        282
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t02-test",
+      "take": "t02",
+      "image": "images/t02-test.jpg",
+      "box": [
+        134,
+        0,
+        214,
+        302
+      ],
+      "time_ms": 160296,
+      "prior": "t02-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t03-start",
+      "take": "t03",
+      "image": "images/t03-start.jpg",
+      "box": [
+        258,
+        74,
+        329,
+        284
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t03-test",
+      "take": "t03",
+      "image": "images/t03-test.jpg",
+      "box": [
+        258,
+        207,
+        335,
+        451
+      ],
+      "time_ms": 103975,
+      "prior": "t03-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t04-start",
+      "take": "t04",
+      "image": "images/t04-start.jpg",
+      "box": [
+        194,
+        25,
+        260,
+        281
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t04-test",
+      "take": "t04",
+      "image": "images/t04-test.jpg",
+      "box": [
+        182,
+        275,
+        241,
+        428
+      ],
+      "time_ms": 134856,
+      "prior": "t04-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t05-start",
+      "take": "t05",
+      "image": "images/t05-start.jpg",
+      "box": [
+        187,
+        260,
+        216,
+        347
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t05-test",
+      "take": "t05",
+      "image": "images/t05-test.jpg",
+      "box": [
+        139,
+        138,
+        235,
+        398
+      ],
+      "time_ms": 168326,
+      "prior": "t05-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t06-start",
+      "take": "t06",
+      "image": "images/t06-start.jpg",
+      "box": [
+        186,
+        18,
+        257,
+        291
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t06-test",
+      "take": "t06",
+      "image": "images/t06-test.jpg",
+      "box": [
+        157,
+        260,
+        208,
+        410
+      ],
+      "time_ms": 86539,
+      "prior": "t06-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t07-start",
+      "take": "t07",
+      "image": "images/t07-start.jpg",
+      "box": [
+        225,
+        78,
+        274,
+        281
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t07-test",
+      "take": "t07",
+      "image": "images/t07-test.jpg",
+      "box": [
+        219,
+        40,
+        294,
+        281
+      ],
+      "time_ms": 61555,
+      "prior": "t07-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t08-start",
+      "take": "t08",
+      "image": "images/t08-start.jpg",
+      "box": [
+        236,
+        79,
+        286,
+        283
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t08-test",
+      "take": "t08",
+      "image": "images/t08-test.jpg",
+      "box": [
+        215,
+        92,
+        261,
+        281
+      ],
+      "time_ms": 87267,
+      "prior": "t08-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t09-start",
+      "take": "t09",
+      "image": "images/t09-start.jpg",
+      "box": [
+        233,
+        67,
+        291,
+        279
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t09-test",
+      "take": "t09",
+      "image": "images/t09-test.jpg",
+      "box": [
+        166,
+        0,
+        255,
+        302
+      ],
+      "time_ms": 256101,
+      "prior": "t09-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t10-start",
+      "take": "t10",
+      "image": "images/t10-start.jpg",
+      "box": [
+        182,
+        4,
+        272,
+        294
+      ],
+      "time_ms": 0,
+      "prior": null,
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    },
+    {
+      "id": "t10-test",
+      "take": "t10",
+      "image": "images/t10-test.jpg",
+      "box": [
+        165,
+        313,
+        300,
+        436
+      ],
+      "time_ms": 164681,
+      "prior": "t10-start",
+      "gap": true,
+      "deadline_ms": null,
+      "second": null
+    }
+  ],
+  "split": "development"
+}

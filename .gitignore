@@ -1,4 +1,5 @@
 .venv/
+.venv-analysis/
 __pycache__/
 .pytest_cache/
 *.db
@@ -27,3 +28,6 @@ htmlcov/
 .idea/
 .vscode/
 .DS_Store
+
+# Local identity references, recordings, credentials, and experiment outputs
+identity-data/
