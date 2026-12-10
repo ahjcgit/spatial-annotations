@@ -4,7 +4,7 @@ The experiment asks whether an advanced vision model can correct a tracker's sug
 
 ### 1. Reproduce the archived pilot on your laptop
 
-From the application checkout on branch `analysis/codex-glasses-results`, use Linux and the project's Python 3.11 environment. On a fresh checkout:
+From the application checkout on branch `main`, use Linux and the project's Python 3.11 environment. On a fresh checkout:
 
 ```bash
 python3.11 -m venv .venv

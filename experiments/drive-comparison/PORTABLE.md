@@ -1,6 +1,6 @@
 # Portable drive identification experiment
 
-Download [drive-vlm-portable.zip from GitHub](https://raw.githubusercontent.com/ahjcgit/spatial-annotations/refs/heads/analysis/codex-glasses-results/experiments/drive-comparison/artifacts/drive-vlm-portable.zip). Extract it into a new folder and open a terminal in the folder containing `drive_vlm_matrix.py`. Use Python 3.11 or newer. Install the one runtime dependency in your preferred Python environment.
+Download [drive-vlm-portable.zip from GitHub](https://raw.githubusercontent.com/ahjcgit/spatial-annotations/refs/heads/main/experiments/drive-comparison/artifacts/drive-vlm-portable.zip). Extract it into a new folder and open a terminal in the folder containing `drive_vlm_matrix.py`. Use Python 3.11 or newer. Install the one runtime dependency in your preferred Python environment.
 
 ```sh
 python -m pip install -r requirements.txt

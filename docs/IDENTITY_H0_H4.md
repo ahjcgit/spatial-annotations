@@ -10,7 +10,7 @@ No genuine two-laptop benchmark or real VLM measurement has been completed.
 
 ## Run the software demonstration
 
-From the application repository, on branch `experiment/h0-h4-identity`:
+From the application repository, on branch `main`:
 
 ```bash
 python3 -m venv .venv
