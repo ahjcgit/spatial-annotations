@@ -1,0 +1,72 @@
+{
+  "environment": "Android emulator image-file Camera2",
+  "api_level": "30",
+  "apk_sha256": "cce380728b67792b4e908970421317c8ff97bb8535cf7d09cfeb6df2712d6175",
+  "captures": [
+    {
+      "wearer": "alice",
+      "mode": "Scan QR",
+      "case": "enrolled A marker",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. Blue WD 1 TB \u00b7 Backup",
+        "Captured image 640\u00d7480. Blue WD 1 TB \u00b7 Backup"
+      ]
+    },
+    {
+      "wearer": "alice",
+      "mode": "Appearance",
+      "case": "unmarked A enrollment crop",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. Blue WD 1 TB \u00b7 Backup",
+        "Captured image 640\u00d7480. Blue WD 1 TB \u00b7 Backup"
+      ]
+    },
+    {
+      "wearer": "bob",
+      "mode": "Scan QR",
+      "case": "enrolled A marker",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. Blue WD 1 TB",
+        "Captured image 640\u00d7480. Blue WD 1 TB"
+      ]
+    },
+    {
+      "wearer": "bob",
+      "mode": "Appearance",
+      "case": "unmarked A enrollment crop",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. Blue WD 1 TB",
+        "Captured image 640\u00d7480. Blue WD 1 TB"
+      ]
+    },
+    {
+      "wearer": "bob",
+      "mode": "Scan QR",
+      "case": "unfamiliar marker",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. ",
+        "Captured image 640\u00d7480. "
+      ]
+    },
+    {
+      "wearer": "bob",
+      "mode": "Scan QR",
+      "case": "blank",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. ",
+        "Captured image 640\u00d7480. "
+      ]
+    },
+    {
+      "wearer": "bob",
+      "mode": "Appearance",
+      "case": "blank",
+      "eye_descriptions": [
+        "Captured image 640\u00d7480. ",
+        "Captured image 640\u00d7480. "
+      ]
+    }
+  ],
+  "alice_to_bob_clear": true,
+  "physical_wearer_trials": 0
+}

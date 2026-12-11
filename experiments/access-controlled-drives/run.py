@@ -46,10 +46,10 @@ def load_scenes():
     return scenes
 
 
-def enroll(api):
+def enroll(api, passwords=None):
     sessions = {}
     for user in ("alice", "bob"):
-        credentials = dict(username=user, password=secrets.token_urlsafe(24))
+        credentials = dict(username=user, password=passwords[user] if passwords is not None else secrets.token_urlsafe(24))
         api.post("/auth/register", json=credentials).raise_for_status()
         login = api.post("/auth/login", json=credentials)
         login.raise_for_status()

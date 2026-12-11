@@ -78,6 +78,10 @@ class ApiClient(val baseUrl: String, private val auth: AuthState,
         }
     }
 
+    suspend fun driveRegions(image: ByteArray, mode: String): DriveRegions {
+        require(mode == "marker" || mode == "appearance")
+        return request("/experiment/drives/$mode", DriveRegions::class.java, "POST", image = image)
+    }
     suspend fun detect(image: ByteArray): VisionResult = request("/vision/detect", VisionResult::class.java, "POST", image = image)
     suspend fun candidates(label: String): List<PhysicalObject> = request("/vision/candidates?label=" + java.net.URLEncoder.encode(label, "UTF-8"), object : TypeToken<List<PhysicalObject>>() {}.type)
     suspend fun login(username: String, password: String): LoginResponse = request("/auth/login", LoginResponse::class.java, "POST", mapOf("username" to username, "password" to password))

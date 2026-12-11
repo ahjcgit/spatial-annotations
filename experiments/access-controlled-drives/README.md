@@ -15,6 +15,8 @@
 
 [52-photo access-control stress experiment, latency, token counts and analysis data](stress-20/README.md) · [Results dashboard with YOLOX-S comparison](stress-20/index.html)
 
+[Install the Android app and capture a new labeled photo on the glasses](GLASSES.md)
+
 ## Run the experiment
 
 From the application repository root, with Python 3.11 and the backend development requirements installed:
