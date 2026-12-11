@@ -1,0 +1,4 @@
+model,replies,valid,mean_seconds,mean_input_tokens,mean_output_tokens
+qwen3-vl:2b-instruct,2193,1241,3.16,2123.97,318.7
+qwen3-vl:8b-instruct,2193,1275,7.135,2123.97,250.34
+qwen3.5:4b,2193,1224,5.375,881.95,223.02

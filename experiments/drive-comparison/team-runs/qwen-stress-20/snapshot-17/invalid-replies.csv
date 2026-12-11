@@ -1,0 +1,10 @@
+model,reason,count
+qwen3-vl:2b-instruct,ValueError: Box outside source image or degenerate,918
+qwen3-vl:2b-instruct,ValueError: Empty source-pixel bounding box,17
+qwen3-vl:2b-instruct,output token limit,17
+qwen3-vl:8b-instruct,ValueError: Box outside source image or degenerate,918
+qwen3.5:4b,KeyError: 'box',527
+qwen3.5:4b,ValueError: Box outside source image or degenerate,357
+qwen3.5:4b,ValueError: Invalid normalized bounding box,17
+qwen3.5:4b,ValueError: Missing cue,34
+qwen3.5:4b,ValueError: Missing decision_reason,34

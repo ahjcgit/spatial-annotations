@@ -1,5 +1,7 @@
 # Four-drive VLM team results
 
+[Local Qwen stress comparison · 17 matched passes across 52 photos](qwen-stress-20/README.md)
+
 [Analysis of note placement, reference sheets, and unfamiliar drives](../ANALYSIS.md) · [Local VLM runs](local-vlm-2026-12-10/README.md) · [15 paired repeats per model on Astra 6.2 and Sol 6.2](astra-sol-15/README.md)
 
 The four full runs used the same 75-request plan, scoring rules, written catalog and target photos. Only the reference condition changed within a model. Each condition contains five complete scenes with 18 drive appearances, plus 20 separate photos with one scored position each. Three local smoke runs add 18 requests, all valid. The full-run aggregate contains 300 attempts and 233 valid replies. [Comparison CSV](comparison.csv) · [Downloadable experiment kit](../artifacts/drive-vlm-portable.zip)

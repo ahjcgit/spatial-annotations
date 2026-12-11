@@ -1,6 +1,8 @@
 """Rebuild the request-level and per-observation CSVs for the two hard-drive studies."""
 import base64
 import csv
+import gzip
+import sys
 import hashlib
 import json
 import zipfile
@@ -352,6 +354,98 @@ def paired_replays(kitplan, folder, models, repeats):
     assert count == len(models) * repeats * 26
 
 
+def qwen_snapshot():
+    directory = DRIVE / 'team-runs/qwen-stress-20'
+    archive = directory / 'snapshot-17/traces.jsonl.gz'
+    settings = load(directory / 'settings.json')
+    stress = EXP / 'access-controlled-drives/stress-20'
+    sys.path.insert(0, str(stress))
+    from study import prior, proposals
+    from analyze import native_scores
+
+    manifest = load(stress / 'manifest.json')
+    assert sha((stress / 'manifest.json').read_bytes()) == settings['manifest_sha256']
+    with gzip.open(archive, 'rb') as source:
+        for line, raw in enumerate(source, 1):
+            e = json.loads(raw)
+            model, rep, key, arm = e['model'], e['repeat'], e['photo'], e['arm']
+            case = manifest['cases'][key]
+            spec = manifest['inputs'][key + '/' + arm]
+            images = spec['images_sha256']
+            reply = e['reply']
+            valid = e['valid']
+            truth = case['truth']
+            focal = case['split'] == 'rows'
+            registered = case['task'] == 'registered'
+            refs = [truth] if focal else truth['refs']
+            assert reply['model'] == model and reply['done'] and case['split'] == e['split']
+            assert images[-1] == case['photo_sha256']
+            try:
+                if reply.get('done_reason') == 'length':
+                    raise ValueError('output token limit')
+                preds = proposals(case, reply['message']['content'])
+            except (ValueError, TypeError, KeyError, IndexError, OverflowError, AttributeError):
+                assert not valid
+                preds = []
+            else:
+                assert valid
+            scores = native_scores(case, preds) if valid else None
+            assert scores == e['scores']
+            if registered:
+                _, matches = prior.matrix.score(case, truth, preds, valid)
+                for pred in preds:
+                    pred['display_label'] = NOTES.get(pred['label_key'])
+            else:
+                matches = pair(preds, refs)
+            revision = settings['models'][model]
+            opts = dict(settings['options'], num_ctx=settings['context'][case['task']])
+            run = settings['protocol'] + '/' + model
+            rid = f'{run}/{rep:02}/{key}/{arm}'
+            r = dict(request_id=rid, study='Dec03_four_enrolled' if registered else 'Dec08_unregistered',
+                     run=run, model=model, phase='qwen-stress', split=case['split'], repeat=rep,
+                     photo=key.split('-', 1)[1], condition=arm, reference_sheet_count=len(images)-1,
+                     reference_views={1:'none', 2:'front', 4:'front, angled, back'}[len(images)],
+                     known_WD_catalog='Blue WD 1 TB' if arm=='capacity' else 'Blue WD',
+                     unregistered_drive_introduced=any(ref.get('truth') in ('H','W') for ref in refs),
+                     request_status='ok' if valid else 'invalid', error=e['invalid_reason'],
+                     staging_condition=case['condition'], photo_truth=truth, photo_sha256=images[-1],
+                     protocol=settings['protocol'], scorer='closed-set-id-and-note-v2' if registered else 'unregistered-drive codex-replay/score.py',
+                     iou_threshold=.5, width_px=480, height_px=640, plan_order_seed=20261210+rep,
+                     temperature=opts['temperature'], seed=opts['seed'], context_window=opts['num_ctx'],
+                     max_output_tokens=opts['num_predict'], timeout_s=600, runtime='Ollama '+settings['ollama'],
+                     revision=revision['digest'], quantization=revision['details']['quantization_level'],
+                     started_utc=e['started_utc'], finished_utc=reply.get('created_at'), request_ms=e['latency_ms'],
+                     input_tokens=reply.get('prompt_eval_count'), output_tokens=reply.get('eval_count'),
+                     raw_answer=reply['message']['content'], finish_reason=reply.get('done_reason'),
+                     prompt=manifest['prompts'][spec['prompt_sha256']], input_image_sha256_in_order=images, input_images=len(images),
+                     request_options=dict(options=opts, format='json', **({'think': False} if 'thinking' in revision['capabilities'] else {})),
+                     event_source=f'{archive.relative_to(BASE)}#L{line}', event_sha256=sha(raw.rstrip(b'\n')),
+                     ollama_timings_and_usage={k:v for k,v in reply.items() if k!='message'},
+                     scores=scores, matches=matches, predictions=preds)
+            if valid:
+                r.update({'score_'+k:v for k,v in scores.items()})
+            else:
+                r['score_unscorable_annotated_drives'] = len(refs)
+            REQUESTS.append(r)
+            if registered:
+                scoring(r, truth if focal else refs, preds, matches, 'focal' if focal else 'matrix')
+                continue
+            ds = [dict(key=p['alias'], box=p['box']) for p in preds]
+            decisions = list(score.decisions(dict(sha256=images[-1]), refs, dict(status='ok', detections=ds))) if valid else []
+            by_ref = {m['ref']:m for m in matches}
+            for i, ref in enumerate(refs):
+                match = by_ref.get(i, {})
+                pred = preds[match['pred']] if match else {}
+                if pred:
+                    pred = dict(pred, label_key=pred['alias'], display_label=NOTES.get(pred['alias']))
+                obs(r, 'annotated_drive', decisions[i][4] if valid else 'unscorable', ref, pred,
+                    match.get('iou'), prediction_index=match.get('pred'), capacity_legible=ref['capacity'])
+            used = {m['pred'] for m in matches}
+            for i,pred in enumerate(preds):
+                if i not in used:
+                    obs(r, 'extra_prediction','unmatched_prediction',pred=pred,prediction_index=i)
+
+
 def main():
     with zipfile.ZipFile(DRIVE/'artifacts/drive-vlm-portable.zip') as kit_archive:
         kit = zipfile.Path(kit_archive)
@@ -378,6 +472,9 @@ def main():
         paired_replays(kitplan, TEAM.parent/'astra-sol-15', ['gpt-6.2-astra','gpt-6.2-sol'], 20)
     ids = {r['request_id'] for r in REQUESTS}
     assert len(ids) == len(REQUESTS) == 1786 and {r['request_id'] for r in OBS} == ids
+    qwen_snapshot()
+    ids = {r['request_id'] for r in REQUESTS}
+    assert len(ids) == len(REQUESTS) and {r['request_id'] for r in OBS} == ids
     write('vlm-all-runs.csv',REQUESTS)
     write('vlm-observations.csv',OBS)
     print('Requests:',len(ids),'observations:',len(OBS),Counter(r['phase'] for r in REQUESTS))
