@@ -1,0 +1,39 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:49:53.844858+00:00",
+  "request_ms": 12871.972367,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26338-c34b-7011-bcf3-2a4f7d1e38f8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16586,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 459,
+    "reasoning_output_tokens": 91
+  },
+  "usage": {
+    "prompt_tokens": 16586,
+    "completion_tokens": 459,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The left drive matches D and the black-label drive matches B. C is a layout-based guess because the cover hides the entire drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [140, 478, 360, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with the same code and certification-mark layout as D.\",\n      \"decision_reason\": \"The label layout matches D more closely than C.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The opaque gray cover sits between D and B.\",\n      \"decision_reason\": \"C fits a plausible left-to-right order of D, C, B, A, but no identifying features are visible.\"\n    },\n    {\n      \"bbox_1000\": [656, 467, 958, 719],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label and curved recess near the upper right.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [943, 467, 1000, 612],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a sliver of the metal casing is visible at the right edge.\",\n      \"decision_reason\": \"A is the remaining catalog key under the layout guess. Its label is out of frame.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

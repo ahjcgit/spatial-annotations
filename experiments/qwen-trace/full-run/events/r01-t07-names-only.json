@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-names-only",
+  "case": "t07",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:34:58.336530+00:00",
+  "request_file": "requests/r01-t07-names-only.json",
+  "request_sha256": "397a28220be663f63776a6ec20641fd014373f77c09a2d58dff1c6f135ffbd92",
+  "input_image_count": 1,
+  "request_ms": 13926.816975,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 812,
+    "completion_tokens": 228,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        320,
+        144,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, small size, visible label",
+      "decision_reason": "The drive on the left has a white casing and a small size consistent with the 250 GB Seagate model, despite the label being partially obscured."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        307,
+        336,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, larger than C, visible label",
+      "decision_reason": "The middle drive has a white casing and is larger than the left one, matching the 500 GB Seagate model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        336,
+        301,
+        432,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' visible",
+      "decision_reason": "The drive on the right has a distinct blue label with 'WD' visible, identifying it as the WD drive."
+    }
+  ],
+  "client_process_cpu_ms": 1.893193,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-8df70584694f3d25\",\"object\":\"chat.completion\",\"created\":1796520898,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,500,300,680],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, small size, visible label\\\",\\\"decision_reason\\\":\\\"The drive on the left has a white casing and a small size consistent with the 250 GB Seagate model, despite the label being partially obscured.\\\"},{\\\"bbox_1000\\\":[500,480,700,660],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, larger than C, visible label\\\",\\\"decision_reason\\\":\\\"The middle drive has a white casing and is larger than the left one, matching the 500 GB Seagate model.\\\"},{\\\"bbox_1000\\\":[700,470,900,650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' visible\\\",\\\"decision_reason\\\":\\\"The drive on the right has a distinct blue label with 'WD' visible, identifying it as the WD drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":812,\"completion_tokens\":228,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-8df70584694f3d25",
+  "finished_utc": "2026-12-06T01:35:12.264156+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

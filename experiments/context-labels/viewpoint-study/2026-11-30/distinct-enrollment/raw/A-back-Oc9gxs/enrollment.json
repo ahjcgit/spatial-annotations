@@ -1,0 +1,18 @@
+{
+  "identity": "A",
+  "assigned_note": "Water",
+  "view": "back",
+  "source_sha256": "cb54627a0bb2c3ffbab1b4cfb717d4acc27b0914899bc6dbea6b7836498f32e6",
+  "crop_xyxy_pixels": [
+    242,
+    127,
+    282,
+    285
+  ],
+  "reference_sha256": "8e9655ccfa3c1694b515cff81863a4468aebc545a45626bbe43cbede18ef9a0f",
+  "visible_cue": "Grey bottle with ridged cap, dense rear printing and a barcode near the base.",
+  "reference_files": [
+    "distinct-practice/refs/A-3.jpg",
+    "distinct-field/refs/A-3.jpg"
+  ]
+}

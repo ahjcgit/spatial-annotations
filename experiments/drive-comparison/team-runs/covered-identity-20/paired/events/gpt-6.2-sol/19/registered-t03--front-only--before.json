@@ -1,0 +1,40 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:36:35.553397+00:00",
+  "request_ms": 14960.515648,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632c-9474-7850-9a25-352bd12eb975",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16995,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 382,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16995,
+    "completion_tokens": 382,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover aligns with the leftmost drive in the unobscured photo. Its white label appears squarer at the lower corners than C\u2019s, which favors D.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The unobscured photo shows a white label with relatively square lower corners at this position.\",\n      \"decision_reason\": \"The label outline looks closer to D than C, though the capacity text is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [359, 536, 473, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The second drive from the left has a dark label on a silver casing.\",\n      \"decision_reason\": \"B is the only black-label drive in the reference sheet.\"\n    },\n    {\n      \"bbox_1000\": [489, 536, 605, 641],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The third drive has a white label with a more rounded lower edge, partly washed out by glare.\",\n      \"decision_reason\": \"The rounded outline favors C, with D assigned to the leftmost drive.\"\n    },\n    {\n      \"bbox_1000\": [608, 528, 741, 638],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue label accents and dark circular pads on the casing.\",\n      \"decision_reason\": \"Both features match the blue WD drive in the reference sheet.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

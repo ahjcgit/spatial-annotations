@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "original",
+  "case": "t02",
+  "source_sha256": "fd7d5e19896d4ec25812e7f9f4dcee204edd422fb806bcf09c4b12f34358533f",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:44:06.710244+00:00",
+      "seconds": 58.70339869899908
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:45:05.413291643Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [\n  {\n    \"box\": [100, 100, 300, 300],\n    \"key\": \"unknown\",\n    \"cue\": \"Drive with a 'HOST' label and a white casing.\"\n  },\n  {\n    \"box\": [350, 100, 550, 300],\n    \"key\": \"B\",\n    \"cue\": \"Drive with a Seagate logo and 'Desktop HDD' label.\"\n  }\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 58702524228,
+    "load_duration": 1408770,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 30933289000,
+    "eval_count": 122,
+    "eval_duration": 27344118000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

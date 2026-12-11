@@ -1,0 +1,8 @@
+{
+  "case": "t09-test",
+  "source_sha256": "996dc9acc10761a0c654d26ac9dce4b0806a40e5c43d17bce91d4276bf83a1cf",
+  "capture_status": "successful",
+  "disposition": "unscored framing attempt",
+  "observed": "Orange bottle at left and grey bottle at right. A pale foreground edge hides both bases.",
+  "reason": "Retake from a clear line of sight to preserve the planned visible-body condition while the area changes."
+}

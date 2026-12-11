@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T11:35:30.457127+00:00",
+  "request_file": "requests/r01-scene04-front-only.json",
+  "request_sha256": "8a344c2320b3b7648a313bc0f2da532496b67374be2c33241f105ba9bb73e804",
+  "input_image_count": 2,
+  "request_ms": 46870.772502,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 825
+    },
+    "completion_tokens": 199,
+    "total_tokens": 1029
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        85,
+        149,
+        155,
+        271
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color",
+      "decision_reason": "The drive has a distinct blue color, matching the description of catalog key A (Blue WD)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        169,
+        149,
+        241,
+        271
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color",
+      "decision_reason": "The drive has a black color, matching the description of catalog key B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        280,
+        149,
+        352,
+        271
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color",
+      "decision_reason": "The drive has a white color, matching the description of catalog key C (White Seagate 250 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 1.79667,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HY4QYZFHR5YOE2AHESRPER7T2P\",\"object\":\"chat.completion\",\"created\":1796556977,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[177,233,323,423],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue color\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue color, matching the description of catalog key A (Blue WD).\\\"}, {\\\"bbox_1000\\\":[353,233,503,423],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color\\\",\\\"decision_reason\\\":\\\"The drive has a black color, matching the description of catalog key B (Black Seagate 2 TB).\\\"}, {\\\"bbox_1000\\\":[583,233,733,423],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color\\\",\\\"decision_reason\\\":\\\"The drive has a white color, matching the description of catalog key C (White Seagate 250 GB).\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":825},\"completion_tokens\":199,\"total_tokens\":1029}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HY4QYZFHR5YOE2AHESRPER7T2P",
+  "finished_utc": "2026-12-06T11:36:17.328617+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

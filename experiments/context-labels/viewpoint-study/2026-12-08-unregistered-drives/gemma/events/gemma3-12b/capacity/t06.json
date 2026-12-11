@@ -1,0 +1,53 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "capacity",
+  "case": "t06",
+  "source_sha256": "5acd7ca118c6b28e3ca28ceec0b26c725746c721ae138d72ee24dd9f91847dab",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:05:44.322274+00:00",
+      "seconds": 50.08201326598646
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:06:34.403905057Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [{\"box\": [100, 200, 300, 400], \"key\": \"A\", \"cue\": \"Blue WD 1 TB label visible\"}, {\"box\": [350, 200, 450, 400], \"key\": \"B\", \"cue\": \"WD label visible\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 50081131200,
+    "load_duration": 1311050,
+    "prompt_eval_count": 470,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 31237789000,
+    "eval_count": 84,
+    "eval_duration": 18738918000
+  },
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        100,
+        200,
+        300,
+        400
+      ],
+      "key": "A",
+      "cue": "Blue WD 1 TB label visible"
+    },
+    {
+      "box": [
+        350,
+        200,
+        450,
+        400
+      ],
+      "key": "B",
+      "cue": "WD label visible"
+    }
+  ]
+}

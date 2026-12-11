@@ -1,0 +1,39 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:43:55.974793+00:00",
+  "request_ms": 44540.571646,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26333-4cda-7bc3-800e-b6a985b68ab6",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17596,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 374,
+    "reasoning_output_tokens": 38
+  },
+  "usage": {
+    "prompt_tokens": 17596,
+    "completion_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The exposed drives appear to be B, A, and C from left to right, leaving D as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 437, 325, 695],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque rectangular cover at the far left.\",\n      \"decision_reason\": \"The drive label is concealed. D is inferred by elimination.\"\n    },\n    {\n      \"bbox_1000\": [329, 515, 483, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on a silver Seagate housing.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [498, 516, 650, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and round black pads.\",\n      \"decision_reason\": \"The label and pad placement match A.\"\n    },\n    {\n      \"bbox_1000\": [656, 523, 810, 678],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a dark emblem near its lower-left edge.\",\n      \"decision_reason\": \"The bottom row of markings resembles C more closely than D.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9763313609467456,
+  "localized_correct_id": 1
+}

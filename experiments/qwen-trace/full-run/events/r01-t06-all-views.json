@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-all-views",
+  "case": "t06",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:42:23.162864+00:00",
+  "request_file": "requests/r01-t06-all-views.json",
+  "request_sha256": "07c26f8b4ee2976e4cf179bbfe55d60174b4d319e3f8513e607128fa4ef1e4a2",
+  "input_image_count": 4,
+  "request_ms": 18857.870093,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2150,
+    "completion_tokens": 306,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        0,
+        307,
+        60,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '250 GB', matching catalog C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        60,
+        307,
+        120,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The blue label with 'WD' and '1.0TB' is unmistakable, matching catalog A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        120,
+        307,
+        180,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '500 GB', matching catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        180,
+        307,
+        240,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2 TB' visible",
+      "decision_reason": "The black label with 'Seagate' and '2 TB' matches catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 3.165902,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-829d026355be5c9b\",\"object\":\"chat.completion\",\"created\":1796521343,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[0, 480, 125, 650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB' visible\\\",\\\"decision_reason\\\":\\\"The label clearly shows 'Seagate' and '250 GB', matching catalog C.\\\"},{\\\"bbox_1000\\\":[125, 480, 250, 650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB' visible\\\",\\\"decision_reason\\\":\\\"The blue label with 'WD' and '1.0TB' is unmistakable, matching catalog A.\\\"},{\\\"bbox_1000\\\":[250, 480, 375, 650],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB' visible\\\",\\\"decision_reason\\\":\\\"The label clearly shows 'Seagate' and '500 GB', matching catalog D.\\\"},{\\\"bbox_1000\\\":[375, 480, 500, 650],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with 'Seagate' and '2 TB' visible\\\",\\\"decision_reason\\\":\\\"The black label with 'Seagate' and '2 TB' matches catalog B.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2150,\"completion_tokens\":306,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-829d026355be5c9b",
+  "finished_utc": "2026-12-06T01:42:42.022342+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

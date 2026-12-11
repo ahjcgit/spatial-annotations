@@ -1,0 +1,64 @@
+{
+  "model": "gpt-6.2-sol",
+  "catalog": "original",
+  "case": "extra02",
+  "source_sha256": "d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "cli": "codex-cli 0.174.0",
+  "reasoning_effort": "low",
+  "request_ms": 13474.277819,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a25835-b0a5-7c23-a1f1-8e7abc6d521c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 29983,
+    "cached_input_tokens": 28160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 405,
+    "reasoning_output_tokens": 193
+  },
+  "usage": {
+    "prompt_tokens": 29983,
+    "completion_tokens": 405,
+    "prompt_tokens_details": {
+      "cached_tokens": 28160
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [194, 268, 271, 363],\n      \"key\": \"unknown\",\n      \"cue\": \"Silver drive with a blue-and-white WD label, but no clear marking that distinguishes it as the cataloged drive.\"\n    },\n    {\n      \"box\": [141, 369, 231, 489],\n      \"key\": \"unknown\",\n      \"cue\": \"White Seagate label, but the capacity is not legible enough to distinguish the catalog entries.\"\n    },\n    {\n      \"box\": [251, 353, 349, 477],\n      \"key\": \"A\",\n      \"cue\": \"Blue-and-white label with visible WD Blue branding.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        194,
+        268,
+        271,
+        363
+      ],
+      "key": "unknown",
+      "cue": "Silver drive with a blue-and-white WD label, but no clear marking that distinguishes it as the cataloged drive."
+    },
+    {
+      "box": [
+        141,
+        369,
+        231,
+        489
+      ],
+      "key": "unknown",
+      "cue": "White Seagate label, but the capacity is not legible enough to distinguish the catalog entries."
+    },
+    {
+      "box": [
+        251,
+        353,
+        349,
+        477
+      ],
+      "key": "A",
+      "cue": "Blue-and-white label with visible WD Blue branding."
+    }
+  ]
+}

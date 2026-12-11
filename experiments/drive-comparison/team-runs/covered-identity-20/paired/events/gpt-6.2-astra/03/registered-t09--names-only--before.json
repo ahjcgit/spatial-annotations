@@ -1,0 +1,40 @@
+{
+  "repeat": 3,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:46:10.030428+00:00",
+  "request_ms": 20859.890728,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26335-5904-72f1-9206-e227d4bd8307",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a68180668cc0bf9e-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 406,
+    "reasoning_output_tokens": 26
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 406,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. The 500 GB capacity is my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 365, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"I assign the 250 GB model to this drive by comparison with the other white-label Seagate. The capacity text is unclear.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The grey rectangle aligns with the middle white-label Seagate in the unobscured photo.\",\n      \"decision_reason\": \"The position identifies the physical drive. I favor the 500 GB model from its label layout.\"\n    },\n    {\n      \"bbox_1000\": [652, 466, 956, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with a visible Seagate logo immediately right of the cover.\",\n      \"decision_reason\": \"Only the 2 TB Seagate has a black label in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [952, 469, 1000, 655],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A fourth drive is partly visible at the right edge.\",\n      \"decision_reason\": \"Blue WD is the remaining catalog identity. Its label is outside the frame.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

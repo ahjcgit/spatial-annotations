@@ -1,0 +1,50 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:45:40.846876+00:00",
+  "request_file": "requests/r01-scene05-names-only.json",
+  "request_sha256": "816ec30fe5a43a6b32a83934dd1720665ab9114f52741335ac94b5e0ebf5eabd",
+  "input_image_count": 1,
+  "request_ms": 501.364786,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 590,
+    "completion_tokens": 6,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [],
+  "client_process_cpu_ms": 1.595705,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-8d01a552efb2f3c6\",\"object\":\"chat.completion\",\"created\":1796521540,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":590,\"completion_tokens\":6,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-8d01a552efb2f3c6",
+  "finished_utc": "2026-12-06T01:45:41.348913+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

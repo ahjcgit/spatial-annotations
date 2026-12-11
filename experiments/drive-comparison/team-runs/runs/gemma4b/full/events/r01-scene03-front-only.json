@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T11:07:32.532734+00:00",
+  "request_file": "requests/r01-scene03-front-only.json",
+  "request_sha256": "c2223818d48d379b6e63ea7047d6ca07aa95b10643d81bfe23c2c387565995d1",
+  "input_image_count": 2,
+  "request_ms": 57966.830421,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 263,
+    "total_tokens": 1093
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        288,
+        224,
+        374,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive is white and has a 500GB label. It matches drive D."
+    }
+  ],
+  "client_process_cpu_ms": 1.754339,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PIOVEJNVJ6SGVGD5SDPBU3WVSX\",\"object\":\"chat.completion\",\"created\":1796555310,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[320,180,600,480],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a 1.0TB label. It matches drive A.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[760,190,920,490],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is black and has a 2TB label. It matches drive B.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[180,350,480,650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is white and has a 250GB label. It matches drive C.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[600,350,780,650],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is white and has a 500GB label. It matches drive D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":263,\"total_tokens\":1093}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PIOVEJNVJ6SGVGD5SDPBU3WVSX",
+  "finished_utc": "2026-12-06T11:08:30.500229+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

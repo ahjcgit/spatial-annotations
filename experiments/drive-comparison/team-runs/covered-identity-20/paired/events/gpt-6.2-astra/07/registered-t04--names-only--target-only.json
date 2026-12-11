@@ -1,0 +1,38 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:47:40.005861+00:00",
+  "request_ms": 11439.331733,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-b7f8-7f51-bf04-ee94c6cd7e3d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 377,
+    "reasoning_output_tokens": 20
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The visible row contains one black-label Seagate and two white-label drives. By elimination, the covered drive is most likely the Blue WD.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 260, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the catalog's only black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [246, 450, 452, 650],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label immediately left of the cover.\",\n      \"decision_reason\": \"The capacity text is unclear. C is my guess for this member of the white-label pair.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque rectangle covers the third position in the row.\",\n      \"decision_reason\": \"The other three drives appear to account for B, C and D, leaving A.\"\n    },\n    {\n      \"bbox_1000\": [713, 442, 925, 639],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the rightmost drive.\",\n      \"decision_reason\": \"D is my guess for the second white-label drive. Its capacity is unclear.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

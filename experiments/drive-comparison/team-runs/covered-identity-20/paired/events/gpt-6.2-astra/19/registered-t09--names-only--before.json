@@ -1,0 +1,39 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:57:37.482860+00:00",
+  "request_ms": 13048.492856,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633f-d5f7-78e2-a878-5a27d729d852",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 414,
+    "reasoning_output_tokens": 36
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 414,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. The capacity is hard to read, so 250 GB is my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [144, 478, 369, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"I assign it the 500 GB identity by comparison with the other white-label drive.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The cover aligns with the middle white-label Seagate in the unobscured photo.\",\n      \"decision_reason\": \"The position identifies the physical drive. Its label layout favors the 250 GB catalog entry, though the capacity is uncertain.\"\n    },\n    {\n      \"bbox_1000\": [654, 466, 956, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with a visible Seagate wordmark immediately right of the cover.\",\n      \"decision_reason\": \"B is the catalog's black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [950, 467, 1000, 621],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Part of a fourth drive is visible at the far right edge.\",\n      \"decision_reason\": \"A is my guess by elimination. The crop hides the identifying label.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

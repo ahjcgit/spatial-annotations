@@ -1,0 +1,28 @@
+{
+  "host": {
+    "captureStartNs": 10420822146653,
+    "captureCommandReturnedNs": 10421497848868,
+    "frameReadyObservedNs": 10422817859779,
+    "imagePullStartNs": 10422817863161,
+    "imageReceivedNs": 10422876678874,
+    "handoffReadyNs": 10422877190818
+  },
+  "device": {
+    "captureCommandReceivedNs": 1056642824282,
+    "clock": "android_elapsed_realtime_ns",
+    "displayKind": "head_locked_snapshot_labels",
+    "requestId": "trial-01-aeca99a8a201",
+    "phase": "captured",
+    "cameraWarmupMs": 600,
+    "cameraStatus": "Scanning QR \u00b7 camera 0 \u00b7 640\u00d7480",
+    "frameCallbackReceivedNs": 1057815183605,
+    "sourceSensorTimestampNs": 1057732706019,
+    "frameSavedNs": 1057870838709,
+    "sourceSha256": "c2733586df030715a525e4b2d14d8d6d8203f4ae2d0c821bdee8508ef4e4f518",
+    "imageWidth": 480,
+    "imageHeight": 640,
+    "jpegBytes": 60307
+  },
+  "captured_at": "2026-11-30T23:30:06.617405+00:00",
+  "jpeg_bytes": 60307
+}

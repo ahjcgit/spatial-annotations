@@ -1,0 +1,40 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "6f6a86d4b11ff8b10106c2bb54ef52ba2aaf902bbdd607e99d9b27a8b033bd22",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:40:54.652329+00:00",
+  "request_ms": 38100.108128,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-8965-7a53-8613-a9ee48baee76",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a68179215bf5edb1-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 423,
+    "reasoning_output_tokens": 57
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 423,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The unobscured photo shows the blue WD label on the third drive from the left, exactly where the cover appears.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 260, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [246, 448, 456, 650],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the second drive, with a long column of fine print.\",\n      \"decision_reason\": \"My best guess is the 500 GB model. The capacity text is too small to verify.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The reference shows a blue WD label between the two white-label drives.\",\n      \"decision_reason\": \"The drives stayed in place, so the cover encloses A.\"\n    },\n    {\n      \"bbox_1000\": [675, 441, 925, 638],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the rightmost drive.\",\n      \"decision_reason\": \"Given D as the second drive, C is the remaining white Seagate. This capacity assignment is a guess.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

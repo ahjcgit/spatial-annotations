@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "catalog": "capacity",
+  "case": "t09",
+  "source_sha256": "8adaeea299a8b2256b09c37d40e34ff468c954b539804511e648bd9ca3727398",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T09:26:39.900506+00:00",
+      "seconds": 33.85595168004511
+    }
+  ],
+  "reply": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-09T09:27:13.756087634Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [364, 246, 838, 788],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate 2 TB drive visible on the floor.\"\n    },\n    {\n      \"box\": [488, 246, 788, 788],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250 GB drive visible on the floor.\"\n    },\n    {\n      \"box\": [688, 246, 888, 788],\n      \"key\": \"D\",\n      \"cue\": \"White Seagate 500 GB drive visible on the floor.\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 33855119950,
+    "load_duration": 1600648,
+    "prompt_eval_count": 470,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 19262557000,
+    "eval_count": 186,
+    "eval_duration": 14541779000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

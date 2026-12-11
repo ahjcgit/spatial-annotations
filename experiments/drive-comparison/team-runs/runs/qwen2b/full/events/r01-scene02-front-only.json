@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T09:45:37.914959+00:00",
+  "request_file": "requests/r01-scene02-front-only.json",
+  "request_sha256": "66fbf1e85374fd98500d6bb726aa20326a336d8717d28f9050cf712d4e87ca48",
+  "input_image_count": 2,
+  "request_ms": 36921.804478,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 360,
+    "total_tokens": 2772
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        342,
+        202,
+        632
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-left corner of the image is a Seagate 250 GB drive, which matches the description of the drive in the C / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        287,
+        349,
+        431,
+        632
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-right corner of the image is a Seagate 500 GB drive, which matches the description of the drive in the D / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        202,
+        291,
+        277,
+        374
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the top-right corner of the image is a Seagate 2 TB drive, which matches the description of the drive in the B / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive."
+    }
+  ],
+  "client_process_cpu_ms": 1.660477,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SXTYUVYAZTKJIK2IVCQD7COBC2\",\"object\":\"chat.completion\",\"created\":1796550374,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 535, 420, 988],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner of the image is a Seagate 250 GB drive, which matches the description of the drive in the C / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [598, 545, 898, 988],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner of the image is a Seagate 500 GB drive, which matches the description of the drive in the D / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [420, 455, 578, 585],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-right corner of the image is a Seagate 2 TB drive, which matches the description of the drive in the B / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":360,\"total_tokens\":2772}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SXTYUVYAZTKJIK2IVCQD7COBC2",
+  "finished_utc": "2026-12-06T09:46:14.837444+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.8244227491089415,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

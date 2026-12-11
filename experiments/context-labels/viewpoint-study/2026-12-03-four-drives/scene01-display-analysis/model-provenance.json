@@ -1,0 +1,25 @@
+{
+  "runtime_release": "b12554",
+  "model_repository": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+  "model_revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+  "files": [
+    {
+      "name": "llama-b12554-bin-ubuntu-x64.tar.gz",
+      "sha256": "b10b5a7530543a943ae83887c44f81226bef8f7cc1cd343fcdb5f981fa34fcaf",
+      "bytes": 23055174,
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12554/llama-b12554-bin-ubuntu-x64.tar.gz"
+    },
+    {
+      "name": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+      "bytes": 1107409952,
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/Qwen3VL-2B-Instruct-Q4_K_M.gguf"
+    },
+    {
+      "name": "mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+      "sha256": "c3d5afbef5287953acd57b4043d2269456e5761a4eaccb3b71b062996970aea5",
+      "bytes": 819394848,
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/mmproj-Qwen3VL-2B-Instruct-F16.gguf"
+    }
+  ]
+}

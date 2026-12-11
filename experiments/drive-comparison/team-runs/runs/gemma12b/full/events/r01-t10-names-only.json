@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:54:49.483500+00:00",
+  "request_file": "requests/r01-t10-names-only.json",
+  "request_sha256": "fde64b7e60293efdd6e6197676e05e7a7e16c22e7fe1809b29fc92fa328a6b3b",
+  "input_image_count": 1,
+  "request_ms": 85828.965465,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 229,
+    "total_tokens": 787
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        114,
+        277,
+        157,
+        336
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue color",
+      "decision_reason": "The drive is blue, matching the description of catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        160,
+        274,
+        204,
+        333
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color",
+      "decision_reason": "The drive is black, matching the description of catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        206,
+        273,
+        250,
+        332
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color",
+      "decision_reason": "The drive is white, matching the description of catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        252,
+        275,
+        296,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color",
+      "decision_reason": "The drive is white, matching the description of catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 1.318733,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OVCBQC2LVDZ5OBDKLB7ECJNA43\",\"object\":\"chat.completion\",\"created\":1796558175,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[237,433,328,525],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Blue color\\\",\\\"decision_reason\\\":\\\"The drive is blue, matching the description of catalog key A.\\\"}, {\\\"bbox_1000\\\":[333,428,424,520],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color\\\",\\\"decision_reason\\\":\\\"The drive is black, matching the description of catalog key B.\\\"}, {\\\"bbox_1000\\\":[429,427,520,519],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key C.\\\"}, {\\\"bbox_1000\\\":[525,429,616,521],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White color\\\",\\\"decision_reason\\\":\\\"The drive is white, matching the description of catalog key D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":229,\"total_tokens\":787}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OVCBQC2LVDZ5OBDKLB7ECJNA43",
+  "finished_utc": "2026-12-06T11:56:15.313649+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

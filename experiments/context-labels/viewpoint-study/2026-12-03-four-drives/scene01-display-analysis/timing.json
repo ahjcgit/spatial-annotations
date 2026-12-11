@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-12-03T23:51:06.877012+00:00",
+  "clock": "host perf_counter_ns for replay; original capture uses Android elapsed realtime",
+  "source_read_to_request_ms": 10.023,
+  "model_http_roundtrip_ms": 28099.478,
+  "reply_to_display_ack_ms": 713.617,
+  "display_submission_to_ack_ms": 712.987,
+  "source_read_to_display_ack_ms": 28823.118,
+  "source_read_to_screenshot_received_ms": 29511.78,
+  "original_capture_command_to_saved_ms": 1072.9,
+  "original_callback_to_saved_ms": 41.215,
+  "original_model_ms": null,
+  "original_token_usage": null,
+  "original_capture_to_display_ms": null,
+  "display_label_source": "operator-confirmed initial full-frame review",
+  "server_startup_included": false
+}

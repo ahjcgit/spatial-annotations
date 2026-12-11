@@ -1,0 +1,18 @@
+{
+  "identity": "B",
+  "assigned_note": "Tea",
+  "view": "back",
+  "source_sha256": "ca51f038ad22ad484316a0fb372b8847b45c6ffbcb36d02fa1d6dfca23bef6a2",
+  "crop_xyxy_pixels": [
+    230,
+    114,
+    280,
+    284
+  ],
+  "reference_sha256": "cf17ca1961eeef4440c6240716029821ad36fbf373dcc21426aafeaf397464e7",
+  "visible_cue": "Rectangular dark fitting centered on the grey lid above the silver band and plain orange body.",
+  "reference_files": [
+    "distinct-practice/refs/B-3.jpg",
+    "distinct-field/refs/B-3.jpg"
+  ]
+}

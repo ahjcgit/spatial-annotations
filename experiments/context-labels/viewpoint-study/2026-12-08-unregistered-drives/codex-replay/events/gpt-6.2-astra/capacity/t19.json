@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-astra",
+  "catalog": "capacity",
+  "case": "t19",
+  "source_sha256": "455b9c67724618ebc46606d4034fbd5f64b3312ddbe1d50fa5ed412ad8183c21",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "request_ms": 4876.716646,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a259f8-acd3-7f71-9375-87bce45ba334",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16872,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 69,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16872,
+    "completion_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [226, 128, 321, 346],\n      \"key\": \"B\",\n      \"cue\": \"Upright hard drive with a black Seagate label and white lettering, matching the catalog\u2019s black Seagate.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        226,
+        128,
+        321,
+        346
+      ],
+      "key": "B",
+      "cue": "Upright hard drive with a black Seagate label and white lettering, matching the catalog\u2019s black Seagate."
+    }
+  ]
+}

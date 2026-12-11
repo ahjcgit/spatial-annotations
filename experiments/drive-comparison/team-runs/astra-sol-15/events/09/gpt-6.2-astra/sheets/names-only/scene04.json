@@ -1,0 +1,124 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:34:05.486507+00:00",
+  "request_ms": 10445.446277,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a9-c4c7-7bc0-92bb-79c17538ecc7",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17065,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 230,
+    "reasoning_output_tokens": 37
+  },
+  "usage": {
+    "prompt_tokens": 17065,
+    "completion_tokens": 230,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\"detections\":[{\"bbox_1000\":[372,426,540,585],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"Dark rectangular label centered in a silver cover with a curved stamped ridge.\",\"decision_reason\":\"The dark label matches the black Seagate 2 TB.\"},{\"bbox_1000\":[548,459,725,629],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"Two round black components cover most of the silver drive on the right.\",\"decision_reason\":\"The exposed cover is consistent with a white Seagate. The capacity marking is hidden, so 250 GB is a low-confidence choice.\"},{\"bbox_1000\":[305,582,615,782],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"The angled foreground drive has a blue-and-white WD label marked 1.0 TB.\",\"decision_reason\":\"The WD logo and blue label band identify the Blue WD.\"}]}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        179,
+        273,
+        259,
+        374
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Dark rectangular label centered in a silver cover with a curved stamped ridge.",
+      "decision_reason": "The dark label matches the black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        263,
+        294,
+        348,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Two round black components cover most of the silver drive on the right.",
+      "decision_reason": "The exposed cover is consistent with a white Seagate. The capacity marking is hidden, so 250 GB is a low-confidence choice."
+    },
+    {
+      "alias": "A",
+      "box": [
+        146,
+        372,
+        295,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The angled foreground drive has a blue-and-white WD label marked 1.0 TB.",
+      "decision_reason": "The WD logo and blue label band identify the Blue WD."
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 3,
+    "correct_id_and_note": 3,
+    "labels_shown": 3,
+    "labels_on_correct_body": 3,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9613862445181303,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9501385041551247,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9385954593577226,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,40 @@
+{
+  "repeat": 3,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:40:56.762599+00:00",
+  "request_ms": 19128.775441,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-917a-72e1-b87d-8a76fb69a7b1",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a68178c1bdc52eeb-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 16589,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 23
+  },
+  "usage": {
+    "prompt_tokens": 16589,
+    "completion_tokens": 376,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The exposed drives appear to match A, C, and D, leaving B as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 573, 342, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a curved lower edge and a logo near the bottom.\",\n      \"decision_reason\": \"The visible label layout more closely resembles C than D.\"\n    },\n    {\n      \"bbox_1000\": [351, 568, 467, 677],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label and a curved recess in the upper-right part of the casing.\",\n      \"decision_reason\": \"Glare obscures the text, but D is the best remaining white-label match after assigning C to the leftmost drive.\"\n    },\n    {\n      \"bbox_1000\": [475, 503, 615, 697],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque cover hides the drive face.\",\n      \"decision_reason\": \"B is the only catalog entry without an apparent exposed match.\"\n    },\n    {\n      \"bbox_1000\": [604, 566, 738, 675],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular features on the casing.\",\n      \"decision_reason\": \"Both features match reference A.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9556015642972164,
+  "localized_correct_id": 1
+}

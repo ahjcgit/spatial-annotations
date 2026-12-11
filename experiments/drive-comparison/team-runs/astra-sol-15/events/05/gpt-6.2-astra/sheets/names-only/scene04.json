@@ -1,0 +1,124 @@
+{
+  "repeat": 5,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:29:38.652374+00:00",
+  "request_ms": 16482.390002,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a5-b2b0-7890-b314-e18fe3f1612f",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17065,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 450,
+    "reasoning_output_tokens": 200
+  },
+  "usage": {
+    "prompt_tokens": 17065,
+    "completion_tokens": 450,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [372, 426, 538, 584],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"A dark rectangular label is centered on the silver lid.\",\n      \"decision_reason\": \"The dark label matches the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [550, 459, 723, 626],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Two round circuit boards obscure most of the light-colored drive on the right.\",\n      \"decision_reason\": \"The exposed face suggests a white Seagate. The capacity is obscured, so 500 GB is a low-confidence choice.\"\n    },\n    {\n      \"bbox_1000\": [308, 586, 617, 781],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The angled foreground drive has a blue-and-white WD label.\",\n      \"decision_reason\": \"The WD logo and blue label band identify the Blue WD.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        179,
+        273,
+        258,
+        374
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "A dark rectangular label is centered on the silver lid.",
+      "decision_reason": "The dark label matches the Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        294,
+        347,
+        401
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Two round circuit boards obscure most of the light-colored drive on the right.",
+      "decision_reason": "The exposed face suggests a white Seagate. The capacity is obscured, so 500 GB is a low-confidence choice."
+    },
+    {
+      "alias": "A",
+      "box": [
+        148,
+        375,
+        296,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The angled foreground drive has a blue-and-white WD label.",
+      "decision_reason": "The WD logo and blue label band identify the Blue WD."
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 3,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9789462081128748,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9765625,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9498809523809524,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,44 @@
+{
+  "source_sha256": "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5",
+  "method": "Conversational full-frame visual review with enrollment references",
+  "box_format": "left, top, right, bottom in source pixels",
+  "detections": [
+    {
+      "position": "upper left",
+      "alias": "B",
+      "box": [
+        178,
+        272,
+        258,
+        377
+      ],
+      "cue": "Dark central printed label with certification marks matches the black-label Seagate."
+    },
+    {
+      "position": "upper right",
+      "alias": "unknown",
+      "box": [
+        264,
+        293,
+        348,
+        401
+      ],
+      "cue": "Silver drive casing is visible around two circular boards. The printed label is obscured and the visible casing does not distinguish the two white-label Seagates."
+    },
+    {
+      "position": "bottom",
+      "alias": "A",
+      "box": [
+        148,
+        374,
+        296,
+        502
+      ],
+      "cue": "Blue label bands, WD branding and round dark casing features."
+    }
+  ],
+  "unresolved_aliases": [
+    "C",
+    "D"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "capture_start_to_display_ack_wall_ms": 36238.997804,
+  "display_submission_to_ack_monotonic_ms": 106.302557,
+  "android_capture_command_to_saved_ms": 1606.62375,
+  "display_source": "conversational predictions before operator confirmation; local VLM runs separately"
+}

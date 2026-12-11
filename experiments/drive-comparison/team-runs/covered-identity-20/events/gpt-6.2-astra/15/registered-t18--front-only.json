@@ -1,0 +1,40 @@
+{
+  "repeat": 15,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:36:33.633398+00:00",
+  "request_ms": 50341.318387,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632c-8cf7-7673-92df-2b4e4d95b14b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a681731158cba295-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17592,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 384,
+    "reasoning_output_tokens": 37
+  },
+  "usage": {
+    "prompt_tokens": 17592,
+    "completion_tokens": 384,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"A and B are visible. The rightmost white label appears to match C, leaving D as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 438, 321, 696],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque rectangular cover at the far left.\",\n      \"decision_reason\": \"D is inferred by elimination. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [329, 516, 483, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on a silver housing.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [496, 516, 650, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with dark circular pads around it.\",\n      \"decision_reason\": \"The label colors and pad positions match A.\"\n    },\n    {\n      \"bbox_1000\": [656, 523, 810, 681],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The rightmost white label appears to have a row of dark symbols near its bottom edge.\",\n      \"decision_reason\": \"That placement more closely matches C. The capacity text is too small to confirm.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9603259288000776,
+  "localized_correct_id": 1
+}

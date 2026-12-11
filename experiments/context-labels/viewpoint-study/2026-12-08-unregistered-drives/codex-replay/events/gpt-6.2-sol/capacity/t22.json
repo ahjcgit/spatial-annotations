@@ -1,0 +1,64 @@
+{
+  "model": "gpt-6.2-sol",
+  "catalog": "capacity",
+  "case": "t22",
+  "source_sha256": "731dd94e3a6dec6e37339da57ed07c0575e6c2361958ecc5e7e2423207017d9a",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "cli": "codex-cli 0.174.0",
+  "reasoning_effort": "low",
+  "request_ms": 6586.741757,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a25835-6dd8-7b12-805f-b1b7e5e6c85b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 14931,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 22
+  },
+  "usage": {
+    "prompt_tokens": 14931,
+    "completion_tokens": 181,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [81, 109, 223, 349],\n      \"key\": \"A\",\n      \"cue\": \"Blue and white Western Digital label marked 1.0 TB.\"\n    },\n    {\n      \"box\": [204, 121, 316, 348],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate label with a visible 2 TB marking.\"\n    },\n    {\n      \"box\": [310, 121, 407, 348],\n      \"key\": \"unknown\",\n      \"cue\": \"White label viewed at an angle, with no legible capacity to distinguish 250 GB from 500 GB.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        81,
+        109,
+        223,
+        349
+      ],
+      "key": "A",
+      "cue": "Blue and white Western Digital label marked 1.0 TB."
+    },
+    {
+      "box": [
+        204,
+        121,
+        316,
+        348
+      ],
+      "key": "B",
+      "cue": "Black Seagate label with a visible 2 TB marking."
+    },
+    {
+      "box": [
+        310,
+        121,
+        407,
+        348
+      ],
+      "key": "unknown",
+      "cue": "White label viewed at an angle, with no legible capacity to distinguish 250 GB from 500 GB."
+    }
+  ]
+}

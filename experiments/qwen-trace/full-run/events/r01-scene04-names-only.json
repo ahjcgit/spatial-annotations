@@ -1,0 +1,109 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T01:38:07.417739+00:00",
+  "request_file": "requests/r01-scene04-names-only.json",
+  "request_sha256": "cf6b3ec9c5cfedcd406eae18fa4152341c6a2347d7f6d3e2ee9434690082e23b",
+  "input_image_count": 1,
+  "request_ms": 11960.546387,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 780,
+    "completion_tokens": 196,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        168,
+        272,
+        264,
+        371
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        264,
+        291,
+        360,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate branding",
+      "decision_reason": "The drive has a black casing and visible Seagate branding, matching catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        368,
+        264,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The drive has a white casing and the Seagate logo is visible, matching catalog key C."
+    }
+  ],
+  "client_process_cpu_ms": 1.678556,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-8f26013e9de3a592\",\"object\":\"chat.completion\",\"created\":1796521087,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[350,425,550,580],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue label with the WD logo, matching catalog key A.\\\"},{\\\"bbox_1000\\\":[550,455,750,610],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with visible Seagate branding\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and visible Seagate branding, matching catalog key B.\\\"},{\\\"bbox_1000\\\":[350,575,550,730],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing with Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and the Seagate logo is visible, matching catalog key C.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":780,\"completion_tokens\":196,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-8f26013e9de3a592",
+  "finished_utc": "2026-12-06T01:38:19.379204+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 2,
+    "missed": 1,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.7932692307692307,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.7813578826237054,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

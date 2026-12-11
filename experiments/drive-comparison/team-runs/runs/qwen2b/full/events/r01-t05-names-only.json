@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:52:40.380423+00:00",
+  "request_file": "requests/r01-t05-names-only.json",
+  "request_sha256": "598d5911a64c4b6ef275a603acbb4c8a51bea325526418b8c9017a942c172bfd",
+  "input_image_count": 1,
+  "request_ms": 35180.939673,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 409,
+    "total_tokens": 1734
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        55,
+        272,
+        151,
+        371
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a blue WD drive, which matches the catalog key A. It is visible on the table and has a distinct blue color on the label."
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        276,
+        227,
+        371
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is visible on the table and has a black label with a 2 TB indication."
+    },
+    {
+      "alias": "C",
+      "box": [
+        229,
+        261,
+        286,
+        374
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is visible on the table and has a white label with a 250 GB indication."
+    },
+    {
+      "alias": "D",
+      "box": [
+        299,
+        272,
+        385,
+        371
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is visible on the table and has a white label with a 500 GB indication."
+    }
+  ],
+  "client_process_cpu_ms": 1.436044,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2SYD7QSXZ4WCZM4FA7VYKR3SFM\",\"object\":\"chat.completion\",\"created\":1796550795,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [115, 425, 315, 580],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD drive, which matches the catalog key A. It is visible on the table and has a distinct blue color on the label.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [298, 432, 472, 580],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is visible on the table and has a black label with a 2 TB indication.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [478, 408, 595, 585],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is visible on the table and has a white label with a 250 GB indication.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [622, 425, 802, 580],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is visible on the table and has a white label with a 500 GB indication.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":409,\"total_tokens\":1734}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2SYD7QSXZ4WCZM4FA7VYKR3SFM",
+  "finished_utc": "2026-12-06T09:53:15.561964+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9490101979604079
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-06T10:12:33.280223+00:00",
+  "request_file": "requests/r01-t12-names-only.json",
+  "request_sha256": "a161577d06ca11b0ceb7a7fbb406d5c2c3f48fc35bb525c4f40a6510c967018d",
+  "input_image_count": 1,
+  "request_ms": 36825.252623,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 444,
+    "total_tokens": 1769
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        44,
+        320,
+        136,
+        428
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive on the far left is a blue WD drive, which matches the catalog key A. It is partially covered by the table and has a visible label with the WD logo and a capacity of 1TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        140,
+        316,
+        223,
+        426
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The middle drive is a silver Seagate drive with a 2TB label, which matches the catalog key B. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 2TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        227,
+        310,
+        309,
+        419
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive on the right is a silver Seagate drive with a 1TB label, which matches the catalog key C. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 1TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        300,
+        242,
+        439,
+        426
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The black box on the right is a 1TB drive, which matches the catalog key D. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 1TB."
+    }
+  ],
+  "client_process_cpu_ms": 1.398798,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RMHHWIRCCAMH6746YWGT3TKLP2\",\"object\":\"chat.completion\",\"created\":1796551990,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [92, 500, 284, 668],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left is a blue WD drive, which matches the catalog key A. It is partially covered by the table and has a visible label with the WD logo and a capacity of 1TB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [292, 494, 464, 666],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive is a silver Seagate drive with a 2TB label, which matches the catalog key B. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 2TB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [472, 484, 644, 655],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right is a silver Seagate drive with a 1TB label, which matches the catalog key C. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 1TB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [624, 378, 914, 666],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The black box on the right is a 1TB drive, which matches the catalog key D. It is partially covered by the table and has a visible label with the Seagate logo and a capacity of 1TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":444,\"total_tokens\":1769}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RMHHWIRCCAMH6746YWGT3TKLP2",
+  "finished_utc": "2026-12-06T10:13:10.106067+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.9548357664233577
+    }
+  ]
+}

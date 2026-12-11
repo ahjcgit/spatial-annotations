@@ -1,0 +1,39 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:51:04.499310+00:00",
+  "request_ms": 11128.931712,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26339-d6c9-7bb1-a910-8f958feb4078",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16434,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 375,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16434,
+    "completion_tokens": 375,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. The capacity text is too small to verify, so D is my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 369, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White-label drive to the left of the cover.\",\n      \"decision_reason\": \"It appears to be the other white-label Seagate. The 250 GB assignment is a guess.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The grey cover aligns with the center white-label Seagate in the unobscured photo.\",\n      \"decision_reason\": \"The reference fixes the location and label color. The 500 GB assignment is a guess.\"\n    },\n    {\n      \"bbox_1000\": [654, 467, 958, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label immediately to the right of the cover.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [949, 467, 1000, 631],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A narrow slice of a fourth drive is visible at the far right edge.\",\n      \"decision_reason\": \"A is the remaining catalog entry. Its label is outside the frame.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

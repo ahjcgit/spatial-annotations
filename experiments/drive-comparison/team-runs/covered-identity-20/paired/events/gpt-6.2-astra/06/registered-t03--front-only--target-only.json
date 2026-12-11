@@ -1,0 +1,39 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:42:42.244719+00:00",
+  "request_ms": 15067.957491,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26332-2db4-70c2-8a80-09d4b2487692",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17593,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 41
+  },
+  "usage": {
+    "prompt_tokens": 17593,
+    "completion_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Guess by elimination. The visible white-label drive is a tentative C match, leaving D under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque grey rectangle at the left end of the row.\",\n      \"decision_reason\": \"D is the remaining catalog identity if the visible white-label drive is C.\"\n    },\n    {\n      \"bbox_1000\": [369, 534, 475, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label with a rounded bottom and a curved metal recess at the upper right.\",\n      \"decision_reason\": \"The label shape and housing match the black Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [487, 535, 609, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on a silver Seagate-style housing between B and A.\",\n      \"decision_reason\": \"Tentative C match. Glare obscures the label details that distinguish the two white Seagates.\"\n    },\n    {\n      \"bbox_1000\": [607, 528, 740, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular features on the silver lid.\",\n      \"decision_reason\": \"The label colors and circular features match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

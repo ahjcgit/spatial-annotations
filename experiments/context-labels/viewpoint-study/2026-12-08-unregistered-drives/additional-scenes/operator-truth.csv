@@ -1,0 +1,13 @@
+case,accepted_attempt,source_sha256,physical_drive,left_px,top_px,right_px,bottom_px,brand_legible,capacity_legible,deviation
+extra01,extra01-JQyBOf,fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce,W,179,270,276,336,uncertain,uncertain,
+extra01,extra01-JQyBOf,fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce,C,128,344,220,455,uncertain,uncertain,
+extra01,extra01-JQyBOf,fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce,B,247,329,358,448,uncertain,uncertain,
+extra02,extra02-7oT8NE,d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3,A,194,267,272,365,uncertain,uncertain,
+extra02,extra02-7oT8NE,d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3,C,140,368,234,490,uncertain,uncertain,
+extra02,extra02-7oT8NE,d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3,W,248,351,350,477,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,W,106,278,170,358,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,A,179,280,242,363,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,H,241,264,317,347,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,C,103,372,184,476,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,B,192,362,272,471,uncertain,uncertain,
+extra03,extra03-eAVQpb,e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb,D,268,348,358,454,uncertain,uncertain,

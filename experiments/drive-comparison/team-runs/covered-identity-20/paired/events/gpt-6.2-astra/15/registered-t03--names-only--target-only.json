@@ -1,0 +1,38 @@
+{
+  "repeat": 15,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:38:40.675075+00:00",
+  "request_ms": 35963.702839,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632e-7d37-7ea2-ba53-a48010e2bb5e",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"D is an elimination guess. The visible drives look like B, a white Seagate, and A. I tentatively assign C to the visible white Seagate because its capacity is unreadable.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque gray cover hides the leftmost drive.\",\n      \"decision_reason\": \"Using the cover outline for its bounds, I assign D as the remaining catalog key.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 471, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The drive beside the cover has a large dark central label.\",\n      \"decision_reason\": \"Its label is the closest visible match to the Black Seagate.\"\n    },\n    {\n      \"bbox_1000\": [485, 536, 606, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The middle visible drive has a pale label with strong glare.\",\n      \"decision_reason\": \"It resembles a white Seagate. The 250 GB assignment is a guess because the capacity cannot be read.\"\n    },\n    {\n      \"bbox_1000\": [608, 528, 738, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue bands around a white label.\",\n      \"decision_reason\": \"The blue label matches the Blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

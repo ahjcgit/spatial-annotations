@@ -1,0 +1,39 @@
+{
+  "repeat": 3,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:47:40.695777+00:00",
+  "request_ms": 10602.102879,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-baab-7d70-a31d-c55ae3b4c779",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17589,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 350,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17589,
+    "completion_tokens": 350,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The visible labels match B, D and C from left to right, leaving A as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 258, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"Its label color and layout match B.\"\n    },\n    {\n      \"bbox_1000\": [246, 450, 452, 652],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with the compliance symbols across the middle and a square code near the bottom left.\",\n      \"decision_reason\": \"Those features match D's Desktop HDD label.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The grey rectangle hides the entire label.\",\n      \"decision_reason\": \"A is the only catalog identity left after matching the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 925, 638],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a Seagate wordmark at the top left and compliance symbols along the bottom.\",\n      \"decision_reason\": \"The bottom row of symbols and the upper-right markings match C's Barracuda label.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

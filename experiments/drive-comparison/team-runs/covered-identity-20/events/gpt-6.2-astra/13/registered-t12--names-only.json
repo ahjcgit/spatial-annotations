@@ -1,0 +1,38 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:41:36.717980+00:00",
+  "request_ms": 11464.981994,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-2d7d-7f41-aa8c-bd991f97f1cc",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 351,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible white Seagate appears to read 250 GB, leaving the 500 GB model as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [94, 497, 282, 668],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The leftmost drive has a black Seagate label.\",\n      \"decision_reason\": \"Only B has a black Seagate label in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [296, 492, 461, 666],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The second drive has a white Seagate label with a faint capacity marking.\",\n      \"decision_reason\": \"The marking appears to read 250 GB, though the digits are blurry.\"\n    },\n    {\n      \"bbox_1000\": [467, 484, 644, 653],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The third drive has a blue-and-white WD label.\",\n      \"decision_reason\": \"The WD branding and blue band match A.\"\n    },\n    {\n      \"bbox_1000\": [617, 382, 913, 665],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque black cover is at the right end of the row.\",\n      \"decision_reason\": \"Assigning the visible drives B, C, and A leaves D by elimination.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 1.0,
+  "localized_correct_id": 0
+}

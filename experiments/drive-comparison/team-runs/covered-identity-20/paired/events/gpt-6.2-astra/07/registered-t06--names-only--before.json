@@ -1,0 +1,40 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "9e8ee1a15a5905d36d4acc5178c9c80b048542108766467e38ab4af7cba831a7",
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:35:42.966588+00:00",
+  "request_ms": 41089.882241,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-c70d-7991-81ae-f0cbc7ccbcee",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a681718f7b2a8904-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17437,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17437,
+    "completion_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The unobscured photo shows a black-label Seagate at the cover\u2019s location, immediately right of a white-label drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 472, 129, 686],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Partially visible white label at the left edge.\",\n      \"decision_reason\": \"I tentatively assign the 500 GB model by elimination. Its capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [136, 472, 356, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with a visible 1.0 TB marking.\",\n      \"decision_reason\": \"The branding and label color identify the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [374, 475, 557, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label immediately left of the cover.\",\n      \"decision_reason\": \"The Seagate branding is visible. The 250 GB assignment is a guess between the two white-label models.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The uncovered reference shows a black Seagate label in the same position.\",\n      \"decision_reason\": \"B is the catalog\u2019s only black-label Seagate. The box follows the grey cover in the target.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

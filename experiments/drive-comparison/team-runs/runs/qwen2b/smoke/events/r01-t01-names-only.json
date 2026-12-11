@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:07:59.512129+00:00",
+  "request_file": "requests/r01-t01-names-only.json",
+  "request_sha256": "c03847bf317f8694db70e6f8e2eae9a624bc46000f7efaa74a813816ea917abe",
+  "input_image_count": 1,
+  "request_ms": 30514.635259,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 303,
+    "total_tokens": 1628
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        161,
+        342,
+        218,
+        415
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a blue WD hard drive, which matches the catalog key A. It is partially covered by the table, but its visible portion is sufficient to identify it."
+    },
+    {
+      "alias": "B",
+      "box": [
+        220,
+        347,
+        277,
+        415
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a black Seagate 2 TB, which matches the catalog key B. It is partially visible on the table, and its appearance is consistent with the description."
+    },
+    {
+      "alias": "C",
+      "box": [
+        282,
+        347,
+        340,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 250 GB, which matches the catalog key C. It is partially visible on the table, and its appearance is consistent with the description."
+    }
+  ],
+  "client_process_cpu_ms": 1.461108,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-56ZTDLBFY7QA7G64TSP6CQWBPF\",\"object\":\"chat.completion\",\"created\":1796548110,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [335, 535, 455, 648],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD hard drive, which matches the catalog key A. It is partially covered by the table, but its visible portion is sufficient to identify it.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [458, 542, 578, 648],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB, which matches the catalog key B. It is partially visible on the table, and its appearance is consistent with the description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [588, 542, 708, 648],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB, which matches the catalog key C. It is partially visible on the table, and its appearance is consistent with the description.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":303,\"total_tokens\":1628}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-56ZTDLBFY7QA7G64TSP6CQWBPF",
+  "finished_utc": "2026-12-06T09:08:30.027331+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

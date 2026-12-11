@@ -1,0 +1,39 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:34:33.232004+00:00",
+  "request_ms": 47707.098401,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-b6b3-73c0-8ad8-32c9dd8b24ce",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a681701948ce2b74-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 345,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Guess by elimination. The rightmost white-label drive looks like C, leaving D under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 438, 318, 697],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black box with a shipping label at the far left.\",\n      \"decision_reason\": \"The three visible drives appear to be B, A and C, leaving D as the best guess.\"\n    },\n    {\n      \"bbox_1000\": [329, 513, 481, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black central label on a silver housing.\",\n      \"decision_reason\": \"The label color matches the black Seagate.\"\n    },\n    {\n      \"bbox_1000\": [498, 516, 650, 669],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands across the top and bottom of the label.\",\n      \"decision_reason\": \"The blue label matches the WD.\"\n    },\n    {\n      \"bbox_1000\": [656, 522, 810, 681],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a small square code on the rightmost drive.\",\n      \"decision_reason\": \"The label fits a white Seagate. The capacity is unreadable, so 250 GB is a guess.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9580948685614512,
+  "localized_correct_id": 1
+}

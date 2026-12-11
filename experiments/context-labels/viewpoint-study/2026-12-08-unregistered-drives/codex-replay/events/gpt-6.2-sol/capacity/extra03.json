@@ -1,0 +1,94 @@
+{
+  "model": "gpt-6.2-sol",
+  "catalog": "capacity",
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "cli": "codex-cli 0.174.0",
+  "reasoning_effort": "low",
+  "request_ms": 11391.364992,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a25835-6e65-7bf0-a7a2-294002df0ee8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 13142,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 435,
+    "reasoning_output_tokens": 134
+  },
+  "usage": {
+    "prompt_tokens": 13142,
+    "completion_tokens": 435,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [106, 277, 170, 355],\n      \"key\": \"unknown\",\n      \"cue\": \"Blue-and-white WD-style label, but the capacity is not readable.\"\n    },\n    {\n      \"box\": [178, 281, 241, 359],\n      \"key\": \"unknown\",\n      \"cue\": \"Blue-and-white label on a metal drive, but the model and capacity are not readable.\"\n    },\n    {\n      \"box\": [241, 265, 316, 346],\n      \"key\": \"unknown\",\n      \"cue\": \"White label washed out by glare, with no readable model or capacity.\"\n    },\n    {\n      \"box\": [103, 372, 184, 475],\n      \"key\": \"unknown\",\n      \"cue\": \"White Seagate-style label, but no readable capacity to distinguish the catalog entries.\"\n    },\n    {\n      \"box\": [191, 362, 274, 470],\n      \"key\": \"B\",\n      \"cue\": \"Black label with a visible Seagate logo, matching the catalog's black Seagate drive.\"\n    },\n    {\n      \"box\": [267, 348, 357, 453],\n      \"key\": \"unknown\",\n      \"cue\": \"White Seagate-style label, but glare obscures the capacity.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        106,
+        277,
+        170,
+        355
+      ],
+      "key": "unknown",
+      "cue": "Blue-and-white WD-style label, but the capacity is not readable."
+    },
+    {
+      "box": [
+        178,
+        281,
+        241,
+        359
+      ],
+      "key": "unknown",
+      "cue": "Blue-and-white label on a metal drive, but the model and capacity are not readable."
+    },
+    {
+      "box": [
+        241,
+        265,
+        316,
+        346
+      ],
+      "key": "unknown",
+      "cue": "White label washed out by glare, with no readable model or capacity."
+    },
+    {
+      "box": [
+        103,
+        372,
+        184,
+        475
+      ],
+      "key": "unknown",
+      "cue": "White Seagate-style label, but no readable capacity to distinguish the catalog entries."
+    },
+    {
+      "box": [
+        191,
+        362,
+        274,
+        470
+      ],
+      "key": "B",
+      "cue": "Black label with a visible Seagate logo, matching the catalog's black Seagate drive."
+    },
+    {
+      "box": [
+        267,
+        348,
+        357,
+        453
+      ],
+      "key": "unknown",
+      "cue": "White Seagate-style label, but glare obscures the capacity."
+    }
+  ]
+}

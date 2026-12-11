@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "original",
+  "case": "extra02",
+  "source_sha256": "d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:17:46.168666+00:00",
+      "seconds": 59.766729563998524
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:18:45.935033474Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [{\"box\": [773, 533, 933, 663], \"key\": \"A\", \"cue\": \"Blue WD label visible\"}, {\"box\": [533, 443, 673, 573], \"key\": \"unknown\", \"cue\": \"Silver drive with a label, but not matching catalog\"}, {\"box\": [933, 443, 1073, 573], \"key\": \"A\", \"cue\": \"Blue WD label visible\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 59765834775,
+    "load_duration": 1957893,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 31111408000,
+    "eval_count": 127,
+    "eval_duration": 28506961000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

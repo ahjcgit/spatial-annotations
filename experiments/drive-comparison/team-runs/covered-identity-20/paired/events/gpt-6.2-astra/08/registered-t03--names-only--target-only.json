@@ -1,0 +1,38 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:38:27.991224+00:00",
+  "request_ms": 15216.623397,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632e-4c23-7123-bd0f-e22e5742fff9",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 420,
+    "reasoning_output_tokens": 66
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 420,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Guess by elimination. The three visible drives look most like B, C, and A from left to right. The capacity markings are unreadable.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray rectangle at the left end of the row.\",\n      \"decision_reason\": \"D is the remaining catalog identity under my visible-drive assignments.\"\n    },\n    {\n      \"bbox_1000\": [369, 534, 475, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Drive immediately right of the cover has a dark central panel.\",\n      \"decision_reason\": \"The darker panel makes B my best visual match.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 606, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Bright white-faced drive between the dark-panel drive and the blue-label drive.\",\n      \"decision_reason\": \"The face fits a white Seagate. Choosing C over D is a guess.\"\n    },\n    {\n      \"bbox_1000\": [606, 528, 742, 638],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands above and below the white label on the rightmost drive.\",\n      \"decision_reason\": \"The blue label matches the catalog\u2019s Blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

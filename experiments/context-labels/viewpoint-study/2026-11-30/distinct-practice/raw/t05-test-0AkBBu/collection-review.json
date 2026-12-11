@@ -1,0 +1,8 @@
+{
+  "case": "t05-test",
+  "source_sha256": "1c2c9b106a82fcbd73b1ddd55e15fc0578bb7e1a7f3d83afa19791dab93c7080",
+  "capture_status": "successful",
+  "disposition": "unscored framing attempt; retain for audit",
+  "observed": "Orange bottle with vertical light lettering at left, grey bottle with blue and white lettering at right. The top edge clips the orange lid and the top of the grey cap. Both bases are visible.",
+  "reason": "The prescribed visible-body capture calls for both bottles fully in frame. Request a wider frontal view of the same arrangement before collecting the scheduled test observation."
+}

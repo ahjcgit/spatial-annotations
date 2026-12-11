@@ -1,0 +1,18 @@
+{
+  "identity": "A",
+  "assigned_note": "Water",
+  "view": "side",
+  "source_sha256": "f8b4f8dfb00ee5b160e1cf19781fedd4f1d637965c1036aba34d74383c7db67e",
+  "crop_xyxy_pixels": [
+    245,
+    124,
+    287,
+    285
+  ],
+  "reference_sha256": "37d5d6793e11b059623b6ab9ccdcb210e884fa6de1bae6e7daf5b5f40cffbdbf",
+  "visible_cue": "Plain metallic side and ridged cap, with lettering along the right edge.",
+  "reference_files": [
+    "distinct-practice/refs/A-2.jpg",
+    "distinct-field/refs/A-2.jpg"
+  ]
+}

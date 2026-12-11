@@ -1,0 +1,40 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:33:28.404464+00:00",
+  "request_ms": 53427.625853,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-ba3a-76c0-b3b7-1ffedffa6a73",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6816e9d8cef8901-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 394,
+    "reasoning_output_tokens": 21
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover aligns with the leftmost white-label drive in the unobscured photo. The 500 GB capacity is a guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The reference shows a white label inside a broad silver rim at this position.\",\n      \"decision_reason\": \"The unchanged layout identifies the concealed drive as the leftmost one. I tentatively assign it D because the capacity text is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [358, 536, 475, 645],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The second drive has a dark central label panel.\",\n      \"decision_reason\": \"It is the closest visual match to the Black Seagate.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 606, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The third drive has a bright white face.\",\n      \"decision_reason\": \"It matches a white Seagate. With D assigned to the leftmost drive, C is the remaining white model.\"\n    },\n    {\n      \"bbox_1000\": [606, 528, 740, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has a blue band on its label.\",\n      \"decision_reason\": \"The blue band distinguishes the Blue WD from the three Seagates.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

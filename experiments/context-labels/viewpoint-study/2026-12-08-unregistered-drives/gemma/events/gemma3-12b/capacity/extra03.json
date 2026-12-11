@@ -1,0 +1,38 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "capacity",
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:21:12.750167+00:00",
+      "seconds": 0.34308669896563515,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "start": "2026-12-09T10:21:18.108940+00:00",
+      "seconds": 112.71379920199979
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:23:10.818790644Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [\n  {\"box\": [573, 433, 673, 533], \"key\": \"A\", \"cue\": \"Blue label and WD branding.\"},\n  {\"box\": [693, 427, 793, 527], \"key\": \"B\", \"cue\": \"Black label and Seagate branding.\"},\n  {\"box\": [573, 553, 673, 653], \"key\": \"C\", \"cue\": \"White label and Seagate branding.\"},\n  {\"box\": [693, 547, 793, 647], \"key\": \"D\", \"cue\": \"White label and Seagate branding.\"},\n  {\"box\": [573, 673, 673, 773], \"key\": \"unknown\", \"cue\": \"Label is partially obscured, unable to identify.\"},\n  {\"box\": [693, 673, 793, 773], \"key\": \"unknown\", \"cue\": \"Label is partially obscured, unable to identify.\"}\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 112699407511,
+    "load_duration": 22755349452,
+    "prompt_eval_count": 470,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 30716775000,
+    "eval_count": 261,
+    "eval_duration": 59195685000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

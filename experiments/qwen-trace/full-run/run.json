@@ -1,0 +1,32 @@
+{
+  "scoring": "closed-set-id-and-note-v2",
+  "plan_sha256": "9cd3473fa041f58d86486ca16297fcfaa92deeb0d6511482f4907d8c255a05ab",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "endpoint": "http://localhost:8000/v1",
+  "inference_server_operator_reported": {
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "runtime": "vLLM 0.34.0 (torch 2.14.0+cu130), max-model-len 8192, VLLM_USE_FLASHINFER_SAMPLER=0",
+    "hardware": "1x NVIDIA L4 24GB (GCP), 31 GiB RAM",
+    "quantization": "none (bf16)",
+    "threads": null,
+    "context_window": null,
+    "cache_policy": null
+  },
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 1536,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "timeout_s": 120,
+  "client": {
+    "platform": "Linux-6.8.0-1074-gcp-x86_64-with-glibc2.35",
+    "python": "3.11.18",
+    "httpx": "0.28.1"
+  },
+  "runner_sha256": "2886b7a13295ea131db1dc191404d3e72cc02e8f7013530f3fccf1971650d6b3",
+  "common_sha256": "7e90b263ce43af1bc926ba9f9a540d1db4c767c76ef6a94e8fa14b733b5fe229"
+}

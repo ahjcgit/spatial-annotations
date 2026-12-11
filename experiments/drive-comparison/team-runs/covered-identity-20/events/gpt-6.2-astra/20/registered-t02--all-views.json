@@ -1,0 +1,41 @@
+{
+  "repeat": 20,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t02",
+  "arm": "all-views",
+  "prompt_sha256": "4732a2f47b296ce03914e94908be867a1bad1b583a3b3d265ce37ac764b2afc6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:42:04.386461+00:00",
+  "request_ms": 35718.362128,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-9996-7ba0-83e2-2c45f5630466",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18703,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 450,
+    "reasoning_output_tokens": 100
+  },
+  "usage": {
+    "prompt_tokens": 18703,
+    "completion_tokens": 450,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"Two white-label Seagates and the blue WD are visible, leaving B as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [211, 573, 345, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a small dark block on the right and certification marks near the bottom.\",\n      \"decision_reason\": \"The label layout looks closer to C than D.\"\n    },\n    {\n      \"bbox_1000\": [350, 568, 465, 678],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate-style label immediately left of the cover. Glare obscures the capacity.\",\n      \"decision_reason\": \"D is the remaining white-label model if the leftmost drive is C.\"\n    },\n    {\n      \"bbox_1000\": [475, 499, 617, 700],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"An opaque rectangular cover conceals the third drive.\",\n      \"decision_reason\": \"B is the only catalog entry without a visible match.\"\n    },\n    {\n      \"bbox_1000\": [606, 566, 737, 676],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and round black pads on the silver casing.\",\n      \"decision_reason\": \"Both features match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9629130141604855,
+  "localized_correct_id": 1
+}

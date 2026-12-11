@@ -1,0 +1,26 @@
+{
+  "scene": "scene03",
+  "source_sha256": "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff",
+  "initial_review_sha256": "265db234748eb7043cf65d6f98e5a6c983abc18c224428d906ffb125bde35c4b",
+  "confirmed_by": "operator",
+  "operator_response": "Everything was correct.",
+  "confirmation_scope": "Four reported identities and positions including B partially beneath A",
+  "positions": [
+    {
+      "position": "top",
+      "alias": "C"
+    },
+    {
+      "position": "lower right",
+      "alias": "D"
+    },
+    {
+      "position": "center-left, on top",
+      "alias": "A"
+    },
+    {
+      "position": "lower left, partially beneath A",
+      "alias": "B"
+    }
+  ]
+}

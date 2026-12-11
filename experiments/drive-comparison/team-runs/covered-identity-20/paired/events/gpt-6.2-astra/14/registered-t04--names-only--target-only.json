@@ -1,0 +1,38 @@
+{
+  "repeat": 14,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:51:35.464259+00:00",
+  "request_ms": 11082.565256,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633a-4fc2-7962-8125-e282f31e9f49",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17031,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 350,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17031,
+    "completion_tokens": 350,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives appear to be Seagates, leaving the Blue WD as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 258, 663],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with the Seagate logo.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [246, 450, 452, 652],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with relatively sparse printing.\",\n      \"decision_reason\": \"Best guess for the 500 GB model. The capacity text is indistinct.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray rectangle over the third position in the row.\",\n      \"decision_reason\": \"The exposed labels account for the three Seagate entries, leaving A for the covered position.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 925, 639],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with denser printing than the other exposed white label.\",\n      \"decision_reason\": \"Best guess for the 250 GB model. The capacity text is indistinct.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,39 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:34:30.690101+00:00",
+  "request_ms": 45543.67344,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-adb5-7cb2-8c9a-6761c6876ee9",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17437,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 430,
+    "reasoning_output_tokens": 37
+  },
+  "usage": {
+    "prompt_tokens": 17437,
+    "completion_tokens": 430,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. My best guess is the 250 GB model, though the capacity text is unclear.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [143, 479, 369, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The left drive has a narrow white Seagate label on a darker metal lid.\",\n      \"decision_reason\": \"I favor the 500 GB model for this drive and the 250 GB model for the other white-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The grey cover aligns with the white-label Seagate in the center of the unobscured photo.\",\n      \"decision_reason\": \"The broad white label favors C. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [651, 467, 958, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The drive immediately right of the cover has a black Seagate label.\",\n      \"decision_reason\": \"The visible brand and label color match the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [950, 467, 1000, 653],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A sliver of a fourth drive is visible at the far right edge.\",\n      \"decision_reason\": \"A is my guess by elimination. The visible sliver shows no readable branding.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

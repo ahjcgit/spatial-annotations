@@ -1,0 +1,107 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:39:53.710049+00:00",
+  "request_file": "requests/r01-t19-names-only.json",
+  "request_sha256": "6212ec3184c6edaf5bd707ee91c21768194317ca0918f038ee88400eae961618",
+  "input_image_count": 1,
+  "request_ms": 16667.069518,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 858,
+    "completion_tokens": 274,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        60,
+        275,
+        144,
+        365
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and 'WD' branding are visible, matching the catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        272,
+        216,
+        362
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, consistent with the Black Seagate 2 TB catalog key B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        272,
+        300,
+        362
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and 'WD' branding are visible, matching the catalog key A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        300,
+        272,
+        372,
+        362
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with 'Seagate' logo",
+      "decision_reason": "The drive has a white casing and 'Seagate' branding, matching the White Seagate 250 GB catalog key C."
+    }
+  ],
+  "client_process_cpu_ms": 1.880125,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-a8c14e64cf364d03\",\"object\":\"chat.completion\",\"created\":1796521193,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[125,430,300,570],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and 'WD' branding are visible, matching the catalog key A.\\\"},{\\\"bbox_1000\\\":[300,425,450,565],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a white label, consistent with the Black Seagate 2 TB catalog key B.\\\"},{\\\"bbox_1000\\\":[450,425,625,565],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and 'WD' branding are visible, matching the catalog key A.\\\"},{\\\"bbox_1000\\\":[625,425,775,565],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing with 'Seagate' logo\\\",\\\"decision_reason\\\":\\\"The drive has a white casing and 'Seagate' branding, matching the White Seagate 250 GB catalog key C.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":858,\"completion_tokens\":274,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-a8c14e64cf364d03",
+  "finished_utc": "2026-12-06T01:40:10.377947+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.8094848732624693
+    }
+  ]
+}

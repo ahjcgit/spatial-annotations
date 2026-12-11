@@ -1,0 +1,218 @@
+[
+  {
+    "case": "t01",
+    "split": "planned",
+    "image": "raw/t01-D6vkd0/source.jpg",
+    "sha256": "904680bf7fb38ab5f01f14d520eeee2f7cd737e94b1be0c462dc526f55523a14",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t02",
+    "split": "planned",
+    "image": "raw/t02-1d41Rd/source.jpg",
+    "sha256": "fd7d5e19896d4ec25812e7f9f4dcee204edd422fb806bcf09c4b12f34358533f",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t03",
+    "split": "planned",
+    "image": "raw/t03-PGWQsT/source.jpg",
+    "sha256": "6ed59d35234834be5f30ace55df80d2a09cb1b0d24b43a446daa3f9fcd0a44ca",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t04",
+    "split": "planned",
+    "image": "raw/t04-mwlVg8/source.jpg",
+    "sha256": "c8011685211658a2c81697dae458eb0fc59c347627b7b78306014824faa36432",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t05",
+    "split": "planned",
+    "image": "raw/t05-K55IZc/source.jpg",
+    "sha256": "6063353b41adc119c7d9c925103d2fcd6cfd606200502779b2b97643e7978ded",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t06",
+    "split": "planned",
+    "image": "raw/t06-ywkFKQ/source.jpg",
+    "sha256": "5acd7ca118c6b28e3ca28ceec0b26c725746c721ae138d72ee24dd9f91847dab",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t07",
+    "split": "planned",
+    "image": "raw/t07-CJFWPc/source.jpg",
+    "sha256": "9ab897b97e1dd5fcaaec502740d7d3e31b5592526a22dbbcd9076bd41c9fb6b0",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t08",
+    "split": "planned",
+    "image": "raw/t08-D9XZRr/source.jpg",
+    "sha256": "522211d35579a68beeeac586cf38f83a6d913f6955bc312b177c03ae29996ca5",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t09",
+    "split": "planned",
+    "image": "raw/t09-sTufpg/source.jpg",
+    "sha256": "8adaeea299a8b2256b09c37d40e34ff468c954b539804511e648bd9ca3727398",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t10",
+    "split": "planned",
+    "image": "raw/t10-V7ahL7/source.jpg",
+    "sha256": "a9a57251d7a3af2449c3e4941ed3af64beda1f205deceb8f433968c32e4852be",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t11",
+    "split": "planned",
+    "image": "raw/t11-5rpJXT/source.jpg",
+    "sha256": "1b43af89b8d16967fc9ad84e3ba8ff1297671712ef819dbfaba12c16e57de268",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t12",
+    "split": "planned",
+    "image": "raw/t12-5scnFb/source.jpg",
+    "sha256": "61f2e9ec5c5c0649b378f0866ea6b042e6ed544095cdee4a081b21d5c8eef463",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t13",
+    "split": "planned",
+    "image": "raw/t13-39H1IZ/source.jpg",
+    "sha256": "8590fb65526484320a7da421fcbd0f404592d19ae22a185d488e18cef8005571",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t14",
+    "split": "planned",
+    "image": "raw/t14-JF3G3p/source.jpg",
+    "sha256": "b500502920f68dc6823b3704731226f95ab0ba83fb4df7566fcdf36168f5c9d8",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t15",
+    "split": "planned",
+    "image": "raw/t15-zfcDUc/source.jpg",
+    "sha256": "84f8914f209931fd5908f44a0b58e540291b57796566bee73eb64773b58709c9",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t16",
+    "split": "planned",
+    "image": "raw/t16-QXelCk/source.jpg",
+    "sha256": "6921c3f21f3c03635655d6edea5e0fba1ecd0a5581e5adb2a63b7f9631879c53",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t17",
+    "split": "planned",
+    "image": "raw/t17-SAi16b/source.jpg",
+    "sha256": "9655964a47cd298dc7ea1a2acabda6f75e0448cddb8f92c0252772e7a1b2145d",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t18",
+    "split": "planned",
+    "image": "raw/t18-la0MVq/source.jpg",
+    "sha256": "213a67dac2d82a625c8b6abab50bdf66ab6199b1fa6858bc92868001a3dc2b80",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t19",
+    "split": "planned",
+    "image": "raw/t19-OxmKiT/source.jpg",
+    "sha256": "455b9c67724618ebc46606d4034fbd5f64b3312ddbe1d50fa5ed412ad8183c21",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t20",
+    "split": "planned",
+    "image": "raw/t20-JSGXs5/source.jpg",
+    "sha256": "59a8641255dca34e0a44efb62ce8acef08ba85da78ad31804c1742b3e0bfb580",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t21",
+    "split": "planned",
+    "image": "raw/t21-xpFE6P/source.jpg",
+    "sha256": "2d1da991f014139f307177087a72636a62e8e150dbe29205c592195f52e1097e",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t22",
+    "split": "planned",
+    "image": "raw/t22-kDPVap/source.jpg",
+    "sha256": "731dd94e3a6dec6e37339da57ed07c0575e6c2361958ecc5e7e2423207017d9a",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t23",
+    "split": "planned",
+    "image": "raw/t23-pfauiw/source.jpg",
+    "sha256": "fc4a79eefc3964aa6c6c76a893c4b2445439cc9e194007420742b319fbbc77fc",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "t24",
+    "split": "planned",
+    "image": "raw/t24-ZKoGOD/source.jpg",
+    "sha256": "098dbe374717f3915c725d9d546475e9f72e719d5bd6863e841c75c7babe8d54",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "extra01",
+    "split": "extra",
+    "image": "additional-scenes/raw/extra01-JQyBOf/source.jpg",
+    "sha256": "fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "extra02",
+    "split": "extra",
+    "image": "additional-scenes/raw/extra02-7oT8NE/source.jpg",
+    "sha256": "d830a9b0c0bb87bf1cac6c2399d92e539c2a25454e173bdc4e4bfd3b7c7d8ee3",
+    "width": 480,
+    "height": 640
+  },
+  {
+    "case": "extra03",
+    "split": "extra",
+    "image": "additional-scenes/raw/extra03-eAVQpb/source.jpg",
+    "sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+    "width": 480,
+    "height": 640
+  }
+]

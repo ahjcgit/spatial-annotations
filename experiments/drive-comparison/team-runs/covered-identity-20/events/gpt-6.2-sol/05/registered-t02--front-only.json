@@ -1,0 +1,39 @@
+{
+  "repeat": 5,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:38:35.901655+00:00",
+  "request_ms": 10503.767197,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632e-6a8f-7cd3-b164-4ce468972571",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16593,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16593,
+    "completion_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The rightmost drive matches the blue WD, and the two drives to the left appear to match the white-label Seagates. That leaves the black-label Seagate as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [211, 573, 344, 681],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a rounded lower end and a dark logo near the bottom.\",\n      \"decision_reason\": \"The label shape and lower logo best match the 250 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [351, 568, 468, 678],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label washed out by glare.\",\n      \"decision_reason\": \"The far-left drive is a better match for C, making D the best guess for this second white-label drive.\"\n    },\n    {\n      \"bbox_1000\": [470, 502, 615, 696],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"An opaque rectangular cover hides the drive.\",\n      \"decision_reason\": \"B is the strongest guess by elimination from the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [603, 567, 738, 675],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular features on the metal face.\",\n      \"decision_reason\": \"Both features match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9290986356519795,
+  "localized_correct_id": 1
+}

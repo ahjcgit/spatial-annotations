@@ -1,0 +1,107 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:47:58.481931+00:00",
+  "request_file": "requests/r01-t11-all-views.json",
+  "request_sha256": "a9d0ee731e9c3b6f89b15c05a53cd894b355ccff5549f17dc874db83719dab04",
+  "input_image_count": 4,
+  "request_ms": 19530.480511,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2161,
+    "completion_tokens": 317,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        269,
+        120,
+        371
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive on the far left has a black casing and the Seagate logo, matching the registered B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        269,
+        192,
+        371
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB'",
+      "decision_reason": "The second drive from the left has a white label with 'Seagate' and '250 GB' printed, matching the registered C drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        269,
+        264,
+        371
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB'",
+      "decision_reason": "The third drive from the left has a blue label with 'WD' and '1.0TB', matching the registered A drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        269,
+        336,
+        371
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB'",
+      "decision_reason": "The drive on the far right has a white label with 'Seagate' and '500 GB', matching the registered D drive."
+    }
+  ],
+  "client_process_cpu_ms": 3.196743,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-bb815aafdcdca61e\",\"object\":\"chat.completion\",\"created\":1796521678,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,420,250,580],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive on the far left has a black casing and the Seagate logo, matching the registered B drive.\\\"},{\\\"bbox_1000\\\":[250,420,400,580],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB'\\\",\\\"decision_reason\\\":\\\"The second drive from the left has a white label with 'Seagate' and '250 GB' printed, matching the registered C drive.\\\"},{\\\"bbox_1000\\\":[400,420,550,580],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB'\\\",\\\"decision_reason\\\":\\\"The third drive from the left has a blue label with 'WD' and '1.0TB', matching the registered A drive.\\\"},{\\\"bbox_1000\\\":[550,420,700,580],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"The drive on the far right has a white label with 'Seagate' and '500 GB', matching the registered D drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2161,\"completion_tokens\":317,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-bb815aafdcdca61e",
+  "finished_utc": "2026-12-06T01:48:18.014066+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.5012052660856666
+    }
+  ]
+}

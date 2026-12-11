@@ -1,0 +1,9 @@
+model,source,pairs,without_correct,with_correct
+gpt-6.2-astra,registered-t03,60,37,53
+gpt-6.2-astra,registered-t04,60,60,60
+gpt-6.2-astra,registered-t06,60,59,60
+gpt-6.2-astra,registered-t09,60,43,52
+gpt-6.2-sol,registered-t03,60,22,34
+gpt-6.2-sol,registered-t04,60,60,60
+gpt-6.2-sol,registered-t06,60,60,60
+gpt-6.2-sol,registered-t09,60,38,48

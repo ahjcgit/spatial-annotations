@@ -1,0 +1,127 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene02",
+  "arm": "all-views",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "f5d19fe31e39a177fa9b5fadd503595a4b1e8abc1dee5b5ec2dfb3e67488be30"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:30:36.753155+00:00",
+  "request_ms": 13023.419346,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261a6-9566-7803-924c-7efe1ac8c93e",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18727,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 328,
+    "reasoning_output_tokens": 83
+  },
+  "usage": {
+    "prompt_tokens": 18727,
+    "completion_tokens": 328,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [419, 462, 563, 575],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a short row of dark marks near the end facing away from the camera.\",\n      \"decision_reason\": \"With the label rotated, those marks resemble C\u2019s certification row more closely than D\u2019s capacity marking.\"\n    },\n    {\n      \"bbox_1000\": [287, 568, 478, 725],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Tall black label beside a curved recess in the silver cover.\",\n      \"decision_reason\": \"The label and cover shape match the black Seagate B.\"\n    },\n    {\n      \"bbox_1000\": [499, 544, 713, 701],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label surrounded by black circular pads.\",\n      \"decision_reason\": \"The blue WD label and pad pattern identify A.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "C",
+      "box": [
+        201,
+        296,
+        270,
+        368
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with a short row of dark marks near the end facing away from the camera.",
+      "decision_reason": "With the label rotated, those marks resemble C\u2019s certification row more closely than D\u2019s capacity marking."
+    },
+    {
+      "alias": "B",
+      "box": [
+        138,
+        364,
+        229,
+        464
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Tall black label beside a curved recess in the silver cover.",
+      "decision_reason": "The label and cover shape match the black Seagate B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        240,
+        348,
+        342,
+        449
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue-and-white label surrounded by black circular pads.",
+      "decision_reason": "The blue WD label and pad pattern identify A."
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 3,
+    "correct_id_and_note": 3,
+    "labels_shown": 3,
+    "labels_on_correct_body": 3,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9615384615384616,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9435794101483789,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.8954578226387887,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

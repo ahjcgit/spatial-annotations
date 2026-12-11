@@ -1,0 +1,39 @@
+{
+  "repeat": 5,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t02",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:42:04.369922+00:00",
+  "request_ms": 20473.593499,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-99ad-7300-9c3c-fc8bd3d17188",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817a650bec5027-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 358,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 358,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible drives appear to be two white-label Seagates and the blue WD, leaving the black Seagate 2 TB as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [211, 572, 345, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a dark curved border on the leftmost drive.\",\n      \"decision_reason\": \"Tentative 250 GB match. The capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [349, 566, 466, 679],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Bright white label on the drive immediately left of the cover.\",\n      \"decision_reason\": \"Tentative 500 GB match by elimination among the two white Seagates.\"\n    },\n    {\n      \"bbox_1000\": [475, 501, 621, 698],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Tall rectangular barcode-covered box between the white-label drives and the blue WD.\",\n      \"decision_reason\": \"B is the remaining catalog identity. The box outline marks the concealed drive.\"\n    },\n    {\n      \"bbox_1000\": [608, 565, 737, 679],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label on the rightmost drive.\",\n      \"decision_reason\": \"The blue label bands match the catalog\u2019s blue WD.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9857142857142858,
+  "localized_correct_id": 1
+}

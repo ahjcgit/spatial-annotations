@@ -66,6 +66,10 @@ class MainActivity : AppCompatActivity(), AnnotationRenderer {
         auth = AuthState(SecureTokenStore(this))
         setupClient(prefs.getString("server", "") ?: "")
         settingsScreen()
+        val usb = intent.getStringExtra("drive_setup_url")
+        if (BuildConfig.DEBUG && usb != null && Regex("""http://127\.0\.0\.1:[0-9]{1,5}""").matches(usb) && savedInstanceState == null) {
+            startActivity(Intent(this, DriveCaptureActivity::class.java).putExtra("server", usb))
+        }
     }
     private fun setupClient(server: String) {
         userOperation?.cancel(); collector?.cancel(); controller?.clear(); api = null; controller = null
@@ -118,6 +122,9 @@ class MainActivity : AppCompatActivity(), AnnotationRenderer {
         } catch (e: Exception) { message.text = e.message; false }
         button("Save server") { if (saveServer()) { settingsScreen(); message.text = "Server saved. Sign in or browse public notes." } }
         label(auth.session?.takeIf { auth.token() != null }?.let { "Signed in: ${it.user.username}" } ?: "Guest · public notes only")
+        button("Drive labels · camera experiment") {
+            startActivity(Intent(this, DriveCaptureActivity::class.java).putExtra("server", server.text.toString()))
+        }
         val username = field("Username")
         val password = field("Password (at least 10 characters)", password = true)
         fun authenticate(register: Boolean) {

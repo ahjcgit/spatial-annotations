@@ -1,0 +1,146 @@
+{
+  "repeat": 20,
+  "model": "gpt-6.2-sol",
+  "task": "sheets",
+  "case": "scene05",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "98a910b8a821ab6a2cdaf4ea1b61907f8ebf5401cd2a5383d0035a411f6d1d5f"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T21:51:34.156864+00:00",
+  "request_ms": 7932.73408,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261f0-b3a8-7110-8609-ef23e4f8a6cb",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16065,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 37
+  },
+  "usage": {
+    "prompt_tokens": 16065,
+    "completion_tokens": 258,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\"detections\":[{\"bbox_1000\":[450,459,580,513],\"alias\":\"D\",\"label_key\":\"D\",\"cue\":\"Compact silver drive with a white label.\",\"decision_reason\":\"The smaller casing distinguishes it from the other white-label Seagate and best matches D.\"},{\"bbox_1000\":[338,539,508,648],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"The angled label has a visible blue band.\",\"decision_reason\":\"A is the only blue-label drive in the catalog.\"},{\"bbox_1000\":[501,607,630,736],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"White label on a broad silver casing with a curved stamped edge.\",\"decision_reason\":\"The larger casing distinguishes it from the compact white-label drive and best matches C.\"},{\"bbox_1000\":[331,662,542,838],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"Large dark label on the silver drive nearest the camera.\",\"decision_reason\":\"B is the only black-label Seagate in the catalog.\"}]}",
+  "detections": [
+    {
+      "alias": "D",
+      "box": [
+        216,
+        294,
+        278,
+        328
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Compact silver drive with a white label.",
+      "decision_reason": "The smaller casing distinguishes it from the other white-label Seagate and best matches D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        162,
+        345,
+        244,
+        415
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The angled label has a visible blue band.",
+      "decision_reason": "A is the only blue-label drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        388,
+        302,
+        471
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label on a broad silver casing with a curved stamped edge.",
+      "decision_reason": "The larger casing distinguishes it from the compact white-label drive and best matches C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        159,
+        424,
+        260,
+        536
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Large dark label on the silver drive nearest the camera.",
+      "decision_reason": "B is the only black-label Seagate in the catalog."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9624413145539906,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9572172619047619,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9207977207977208,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9008547008547009,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

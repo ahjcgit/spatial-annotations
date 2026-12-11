@@ -1,0 +1,6 @@
+scene,observed_drives,review_correct,review_unknown,review_wrong,qwen_boxes,qwen_matched_boxes_iou50,qwen_matched_correct_id,input_tokens,output_tokens,cached_tokens,model_processing_ms,model_http_ms,capture_start_to_display_ack_ms,replay_start_to_display_ack_ms
+scene01,4,4,0,0,5,0,0,686,374,0,28081.051,28099.478,,28823.118
+scene02,3,3,0,0,5,0,0,686,355,0,26997.694,27016.837,50492.62268,
+scene03,4,4,0,0,5,0,0,686,390,380,22194.441,22245.864,36238.997804,
+scene04,3,2,1,0,6,1,0,686,441,380,24818.024,24872.973,31598.367089,
+scene05,4,4,0,0,6,0,0,686,462,685,18729.319,18748.499,62960.441204,

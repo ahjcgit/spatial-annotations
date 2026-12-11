@@ -1,0 +1,17 @@
+model,catalog,split,planned,valid,pending,failed,wd,backup_on_wd,unfamiliar,false_note,unknown,missed,known,correct_note,unmatched,paired_valid_photos,paired_W,paired_backup_on_W
+gemma3:4b,original,planned,24,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+gemma3:4b,capacity,planned,24,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+gemma3:12b,original,planned,24,2,0,22,0,0,2,0,0,2,2,0,4,0,0,0
+gemma3:12b,capacity,planned,24,1,0,23,0,0,0,0,0,0,2,0,2,0,0,0
+gpt-6.2-astra,original,planned,24,24,0,0,8,7,16,7,9,0,36,34,0,24,8,7
+gpt-6.2-astra,capacity,planned,24,24,0,0,8,0,16,0,16,0,36,36,0,24,8,0
+gpt-6.2-sol,original,planned,24,24,0,0,8,7,16,7,9,0,36,33,0,24,8,7
+gpt-6.2-sol,capacity,planned,24,24,0,0,8,0,16,0,16,0,36,35,0,24,8,0
+gemma3:4b,original,extra,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+gemma3:4b,capacity,extra,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+gemma3:12b,original,extra,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+gemma3:12b,capacity,extra,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+gpt-6.2-astra,original,extra,3,3,0,0,3,3,4,3,1,0,8,2,0,3,3,3
+gpt-6.2-astra,capacity,extra,3,3,0,0,3,1,4,1,3,0,8,4,0,3,3,1
+gpt-6.2-sol,original,extra,3,3,0,0,3,3,4,3,1,0,8,2,0,3,3,3
+gpt-6.2-sol,capacity,extra,3,3,0,0,3,1,4,1,3,0,8,3,0,3,3,1

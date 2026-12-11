@@ -1,0 +1,11 @@
+take,session,angle_deg,area,order,start_left,focal_slot,visibility,left_x,left_y,right_x,right_y,actual_angle_deg,site,deviation
+t01,1,45,new,stay,B,right,visible,,,,,,,
+t02,1,0,enrollment,swap,A,left,visible,,,,,,,
+t03,1,45,new,stay,A,left,absent,,,,,,,
+t04,1,45,enrollment,stay,A,right,visible,,,,,,,
+t05,1,0,new,stay,B,right,visible,,,,,,,
+t06,1,45,enrollment,swap,B,right,visible,,,,,,,
+t07,1,45,new,swap,A,right,visible,,,,,,,
+t08,1,0,new,swap,B,left,visible,,,,,,,
+t09,1,0,enrollment,stay,B,left,visible,,,,,,,
+t10,2,45,enrollment,stay,B,right,covered,,,,,,,

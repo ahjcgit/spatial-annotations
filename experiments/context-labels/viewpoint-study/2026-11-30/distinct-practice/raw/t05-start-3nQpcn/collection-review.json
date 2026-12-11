@@ -1,0 +1,7 @@
+{
+  "case": "t05-start",
+  "source_sha256": "307c97e3cbfa5ba4f10b57893b140c037e0931968ddf64b2b3c0bb42c19660e2",
+  "disposition": "setup frame; awaiting full-body starting frame",
+  "observed": "Grey bottle fully visible on the left. Orange bottle on the right with the top of the lid clipped by the upper image boundary.",
+  "reason": "Both full bottle extents are used to record the starting centers for the fixed-position baseline."
+}

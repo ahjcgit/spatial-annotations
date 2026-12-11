@@ -1,0 +1,39 @@
+{
+  "repeat": 14,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:57:01.730286+00:00",
+  "request_ms": 11031.077574,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633f-4a34-7391-9a6d-6410afe6449e",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16442,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 393,
+    "reasoning_output_tokens": 17
+  },
+  "usage": {
+    "prompt_tokens": 16442,
+    "completion_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the leftmost position. Its capacity is not legible, so 250 GB is a best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the leftmost drive in the unobscured photo.\",\n      \"decision_reason\": \"The cover aligns with that drive. I guessed the 250 GB model from the label layout.\"\n    },\n    {\n      \"bbox_1000\": [367, 536, 471, 641],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label on the second drive from the left.\",\n      \"decision_reason\": \"It is the only drive that matches the catalog's black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 642],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label on the third drive from the left, partly washed out by glare.\",\n      \"decision_reason\": \"It is the other white-label drive, so I assigned it the 500 GB key after guessing C for the covered drive.\"\n    },\n    {\n      \"bbox_1000\": [608, 530, 742, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue label accents on the rightmost drive.\",\n      \"decision_reason\": \"The blue label matches the catalog's Blue WD.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 0
+}

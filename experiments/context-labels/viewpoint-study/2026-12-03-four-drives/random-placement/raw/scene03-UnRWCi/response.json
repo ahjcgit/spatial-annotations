@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"detections\": [\n    {\n      \"alias\": \"A\",\n      \"bbox_1000\": [\n        178,\n        100,\n        400,\n        500\n      ],\n      \"observable_visual_cue\": \"A blue WD hard drive with a label showing 1.0TB capacity\"\n    },\n    {\n      \"alias\": \"B\",\n      \"bbox_1000\": [\n        588,\n        100,\n        800,\n        500\n      ],\n      \"observable_visual_cue\": \"A black Seagate 2 TB hard drive with a label showing 2TB capacity\"\n    },\n    {\n      \"alias\": \"C\",\n      \"bbox_1000\": [\n        178,\n        500,\n        400,\n        800\n      ],\n      \"observable_visual_cue\": \"A white Seagate 250 GB hard drive with a label showing 250GB capacity\"\n    },\n    {\n      \"alias\": \"D\",\n      \"bbox_1000\": [\n        588,\n        500,\n        800,\n        800\n      ],\n      \"observable_visual_cue\": \"A white Seagate 500 GB hard drive with a label showing 500GB capacity\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        400,\n        300,\n        588,\n        500\n      ],\n      \"observable_visual_cue\": \"A hard drive partially obscured by the other three, with a label showing a 1.0TB capacity\"\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1796342449,
+  "model": "qwen3-vl-2b-instruct-q4_k_m",
+  "system_fingerprint": "b12554-7fce5439f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 390,
+    "prompt_tokens": 686,
+    "total_tokens": 1076,
+    "prompt_tokens_details": {
+      "cached_tokens": 380
+    }
+  },
+  "id": "chatcmpl-LlrpTXyQc6ZfPyWh4VMppajM64eBz3Xu",
+  "timings": {
+    "cache_n": 380,
+    "prompt_n": 306,
+    "prompt_ms": 6280.936,
+    "prompt_per_token_ms": 20.525934640522873,
+    "prompt_per_second": 48.71885336835147,
+    "predicted_n": 390,
+    "predicted_ms": 15913.505,
+    "predicted_per_token_ms": 40.90875321336761,
+    "predicted_per_second": 24.444646229727518
+  }
+}

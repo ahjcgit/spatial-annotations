@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:38:37.755400+00:00",
+  "request_file": "requests/r01-t04-front-only.json",
+  "request_sha256": "9ac9e00d31e32f83f23201b574ab369f8a181328b96ace8e977755214c45549c",
+  "input_image_count": 2,
+  "request_ms": 18624.809915,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1309,
+    "completion_tokens": 305,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        10,
+        269,
+        96,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "The drive on the far left has a black label and Seagate branding, matching the catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        96,
+        269,
+        192,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate, 250 GB",
+      "decision_reason": "The second drive from the left has a white label with 'Seagate' and '250 GB' visible, matching catalog key C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        269,
+        288,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, WD, 1.0 TB",
+      "decision_reason": "The third drive from the left has a blue label with 'WD' and '1.0 TB', matching catalog key A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        269,
+        384,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, Seagate, 500 GB",
+      "decision_reason": "The drive on the far right has a white label with 'Seagate' and '500 GB' visible, matching catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 2.392125,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-bfb8ae5c0adde319\",\"object\":\"chat.completion\",\"created\":1796521117,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[20,420,200,620],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The drive on the far left has a black label and Seagate branding, matching the catalog key B.\\\"},{\\\"bbox_1000\\\":[200,420,400,620],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate, 250 GB\\\",\\\"decision_reason\\\":\\\"The second drive from the left has a white label with 'Seagate' and '250 GB' visible, matching catalog key C.\\\"},{\\\"bbox_1000\\\":[400,420,600,620],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label, WD, 1.0 TB\\\",\\\"decision_reason\\\":\\\"The third drive from the left has a blue label with 'WD' and '1.0 TB', matching catalog key A.\\\"},{\\\"bbox_1000\\\":[600,420,800,620],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label, Seagate, 500 GB\\\",\\\"decision_reason\\\":\\\"The drive on the far right has a white label with 'Seagate' and '500 GB' visible, matching catalog key D.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1309,\"completion_tokens\":305,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-bfb8ae5c0adde319",
+  "finished_utc": "2026-12-06T01:38:56.381411+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:44:51.106083+00:00",
+  "request_file": "requests/r01-t04-names-only.json",
+  "request_sha256": "c2bbc9de4e9fd8cfddf7e9199c2bdbfc27261e53307f67af5cd14eacab050dfc",
+  "input_image_count": 1,
+  "request_ms": 13527.47781,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 806,
+    "completion_tokens": 222,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        5,
+        287,
+        120,
+        426
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "black casing and Seagate branding match catalog B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        287,
+        215,
+        426
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, Seagate logo visible",
+      "decision_reason": "white casing and Seagate branding match catalog C"
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        287,
+        312,
+        426
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "blue label and WD logo match catalog A"
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        287,
+        422,
+        426
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, Seagate logo visible",
+      "decision_reason": "white casing and Seagate branding match catalog D"
+    }
+  ],
+  "client_process_cpu_ms": 1.857599,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-a93e2ff9bba35df8\",\"object\":\"chat.completion\",\"created\":1796521491,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[10,448,250,666],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"black casing and Seagate branding match catalog B\\\"},{\\\"bbox_1000\\\":[250,448,448,666],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"white casing and Seagate branding match catalog C\\\"},{\\\"bbox_1000\\\":[450,448,650,666],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD logo\\\",\\\"decision_reason\\\":\\\"blue label and WD logo match catalog A\\\"},{\\\"bbox_1000\\\":[650,448,880,666],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"white casing and Seagate branding match catalog D\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":806,\"completion_tokens\":222,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-a93e2ff9bba35df8",
+  "finished_utc": "2026-12-06T01:45:04.634466+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.6706975113915177
+    }
+  ]
+}

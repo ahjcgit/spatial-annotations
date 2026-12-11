@@ -1,0 +1,32 @@
+{
+  "t01": {
+    "condition": "label-hidden",
+    "stage": "test",
+    "body": "C",
+    "identifiable": false
+  },
+  "t02": {
+    "condition": "oblique",
+    "stage": "test",
+    "body": "B",
+    "identifiable": false
+  },
+  "t03": {
+    "condition": "label-facing",
+    "stage": "test",
+    "body": "A",
+    "identifiable": true
+  },
+  "t04": {
+    "condition": "absent",
+    "stage": "test",
+    "body": "none",
+    "identifiable": false
+  },
+  "t05": {
+    "condition": "covered",
+    "stage": "test",
+    "body": "A",
+    "identifiable": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:45:08.782335+00:00",
+  "request_ms": 17621.586261,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-69fb-7e80-9211-5631919608f3",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817ee51af36c41-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 332,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The black Seagate and blue WD are visible. I guess the rightmost white Seagate is C, leaving D under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [72, 438, 324, 697],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque rectangular cover at far left.\",\n      \"decision_reason\": \"D is the remaining key if the rightmost drive is C.\"\n    },\n    {\n      \"bbox_1000\": [328, 514, 484, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on the drive immediately beside the cover.\",\n      \"decision_reason\": \"The label matches the black Seagate.\"\n    },\n    {\n      \"bbox_1000\": [496, 516, 650, 669],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands at the top and bottom of the label.\",\n      \"decision_reason\": \"The label matches the blue WD.\"\n    },\n    {\n      \"bbox_1000\": [656, 520, 812, 679],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the rightmost drive.\",\n      \"decision_reason\": \"The capacity is illegible. C is my guess between the two white Seagates.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9741973033271898,
+  "localized_correct_id": 1
+}

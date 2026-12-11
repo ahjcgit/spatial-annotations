@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:45:26.379214+00:00",
+  "request_ms": 14092.556347,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-ae02-7513-acf4-8a8a23e91d0e",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17592,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 394,
+    "reasoning_output_tokens": 40
+  },
+  "usage": {
+    "prompt_tokens": 17592,
+    "completion_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"Two white-label drives and the blue WD are visible, leaving the black Seagate 2 TB as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [211, 572, 344, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a row of certification marks near the bottom.\",\n      \"decision_reason\": \"The placement of the marks favors the 250 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [350, 567, 465, 678],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Glare obscures much of the second white label.\",\n      \"decision_reason\": \"With C favored for the leftmost drive, D is the best remaining white-label match.\"\n    },\n    {\n      \"bbox_1000\": [473, 501, 619, 698],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"An opaque rectangular cover occupies the third position from the left.\",\n      \"decision_reason\": \"B is the only catalog identity unaccounted for among the visible drives.\"\n    },\n    {\n      \"bbox_1000\": [606, 565, 739, 676],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular recesses in the metal face.\",\n      \"decision_reason\": \"Both features match the blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9857142857142858,
+  "localized_correct_id": 1
+}

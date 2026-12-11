@@ -1,4 +1,10 @@
-# Test the Spatial Notes demo, step by step
+# Spatial Notes on smart glasses
+
+**Primary experiment:** can two people look at the same drive and see exactly the fields they are authorized to read? Alice manages the four study drives and sees each name and private status. Bob sees only names. The six-photo loop checks the backend response, drive position, glasses frame and wearer readback separately. [Run the Alice/Bob experiment and inspect the pilot](experiments/access-controlled-drives/README.md)
+
+**Recognition extension:** compare VLM identification when a drive is unfamiliar, resembles another registered drive, or has obscured identifying text. [Results and condition coverage](experiments/drive-comparison/team-runs/astra-sol-15/n20/README.md)
+
+## Test the Spatial Notes demo, step by step
 
 ## Documentation
 
@@ -356,6 +362,8 @@ Install the optional requirements and weights as described in the workflow.
 Camera-image placement metrics do not establish optical/world alignment.
 
 ### Experimental two-object identity recovery
+
+The [four-drive dashboard](experiments/drive-comparison/index.html) compares operator-confirmed glasses labels with four local methods on the same photos. Open the HTML file locally to inspect the overlays or change the simulated latency deadline. [Methods and raw measurements](experiments/drive-comparison/README.md) · [Run your own vision model on the saved photos](experiments/drive-comparison/README.md#run-your-own-vision-model)
 
 Start the [runnable VLM label-judge study](docs/LABEL_JUDGE_RUN.md) to collect the 30 takes, test correct and deliberately wrong tracker suggestions, and compare requested second looks. The [executed pilot](experiments/context-labels/judge-pilot/README.md) includes raw decisions and timings.
 

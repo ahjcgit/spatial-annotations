@@ -1,0 +1,39 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:40:23.971376+00:00",
+  "request_ms": 15641.864687,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-1197-79b3-876c-676de22d73db",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16434,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 475,
+    "reasoning_output_tokens": 77
+  },
+  "usage": {
+    "prompt_tokens": 16434,
+    "completion_tokens": 475,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the exact spot covered in the target. Its label layout looks older than the other white-label drive\u2019s, so 250 GB is my best guess. The capacity is not legible.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 477, 369, 683],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Leftmost drive with a narrow white label.\",\n      \"decision_reason\": \"Its label differs from the center drive\u2019s. I guessed this was the 500 GB white Seagate.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The gray rectangle covers the white-label Seagate visible in the center of the preceding photo.\",\n      \"decision_reason\": \"The older-looking label layout favors the 250 GB entry, but the capacity is not readable.\"\n    },\n    {\n      \"bbox_1000\": [652, 467, 957, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The fully visible drive on the right has a black Seagate label.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [935, 467, 1000, 653],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A narrow portion of a fourth drive is visible at the far right edge.\",\n      \"decision_reason\": \"Its label is outside the frame, so A is a guess by elimination.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

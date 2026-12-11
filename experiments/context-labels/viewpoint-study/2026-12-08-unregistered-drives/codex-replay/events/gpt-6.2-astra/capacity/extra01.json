@@ -1,0 +1,64 @@
+{
+  "model": "gpt-6.2-astra",
+  "catalog": "capacity",
+  "case": "extra01",
+  "source_sha256": "fc70ee04163d73292e0d3d0c5cf4467a744a2590786fa09785752c09b95636ce",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "request_ms": 7286.611684,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a259f8-5d9a-7843-a6b3-66289e4b6c2a",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16875,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16875,
+    "completion_tokens": 159,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"box\": [179, 271, 275, 338],\n      \"key\": \"A\",\n      \"cue\": \"Blue-and-white WD label matches the catalog\u2019s blue WD drive.\"\n    },\n    {\n      \"box\": [129, 345, 218, 455],\n      \"key\": \"unknown\",\n      \"cue\": \"White Seagate label is visible, but the capacity is too small to distinguish C from D.\"\n    },\n    {\n      \"box\": [249, 329, 357, 448],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate label on a silver housing matches the catalog\u2019s black Seagate drive.\"\n    }\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        179,
+        271,
+        275,
+        338
+      ],
+      "key": "A",
+      "cue": "Blue-and-white WD label matches the catalog\u2019s blue WD drive."
+    },
+    {
+      "box": [
+        129,
+        345,
+        218,
+        455
+      ],
+      "key": "unknown",
+      "cue": "White Seagate label is visible, but the capacity is too small to distinguish C from D."
+    },
+    {
+      "box": [
+        249,
+        329,
+        357,
+        448
+      ],
+      "key": "B",
+      "cue": "Black Seagate label on a silver housing matches the catalog\u2019s black Seagate drive."
+    }
+  ]
+}

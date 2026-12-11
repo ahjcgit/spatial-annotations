@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Four hard drives · RayNeo field report</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+      background: #101923;
+      color: #e5eef5;
+      --muted: #b5c5d2;
+      --line: #43596c;
+      --cyan: #83e3ed;
+      --green: #93dec2;
+      --amber: #ffcb87;
+      --red: #ffaaa3;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+    }
+    main,
+    header,
+    nav,
+    footer {
+      max-width: 1180px;
+      margin: auto;
+      padding-inline: clamp(16px, 4vw, 48px);
+    }
+    header {
+      padding-top: 40px;
+    }
+    h1 {
+      font-size: 2.75rem;
+      line-height: 1.09;
+      letter-spacing: -0.035em;
+      margin: 0.3em 0;
+    }
+    h2 {
+      font-size: 1.65rem;
+      letter-spacing: -0.025em;
+      margin: 0 0 0.35em;
+    }
+    h3 {
+      font-size: 1.1rem;
+      margin: 1.4em 0 0.4em;
+    }
+    p {
+      max-width: 78ch;
+      margin: 0.4em 0 1em;
+    }
+    header p {
+      font-size: 1.13rem;
+    }
+    .muted,
+    small,
+    figcaption,
+    dt {
+      color: var(--muted);
+    }
+    small {
+      font-size: 0.86rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      padding-block: 20px;
+    }
+    a {
+      color: var(--cyan);
+      text-underline-offset: 3px;
+    }
+    a:focus-visible,
+    select:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--cyan);
+      outline-offset: 3px;
+    }
+    section {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 32px;
+    }
+    figure {
+      margin: 0;
+    }
+    figcaption {
+      font-size: 0.91rem;
+      margin-top: 8px;
+    }
+    .cols {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+      gap: 32px;
+      align-items: start;
+    }
+    .captures {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+      gap: 16px;
+      margin: 18px 0;
+    }
+    .capture {
+      display: grid;
+      align-content: start;
+      color: inherit;
+      text-decoration: none;
+    }
+    .capture img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      margin-bottom: 8px;
+    }
+    .capture strong {
+      color: var(--cyan);
+      text-decoration: underline;
+    }
+    .capture:hover strong { color: white; }
+    .capture small { font-variant-numeric: tabular-nums; }
+    .compare {
+      margin: 12px 0 20px;
+    }
+    .barrow {
+      display: grid;
+      grid-template-columns: minmax(140px, 1.15fr) 1.4fr 70px;
+      align-items: center;
+      gap: 10px;
+      margin: 8px 0;
+    }
+    .track {
+      height: 9px;
+      background: #2c3b49;
+    }
+    .fill {
+      height: 100%;
+      background: var(--green);
+    }
+    .barrow:first-child .fill {
+      background: var(--cyan);
+    }
+    .barrow b {
+      white-space: nowrap;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .drives {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 12px 0 16px;
+    }
+    .drives img {
+      display: block;
+      height: 76px;
+      width: 100%;
+      object-fit: contain;
+      background: #101923;
+    }
+    .drives figcaption {
+      margin-top: 4px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .box {
+      background: #172532;
+      padding: 16px 20px;
+    }
+    .tablebox {
+      overflow: auto;
+      max-width: 100%;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+      font-variant-numeric: tabular-nums;
+    }
+    td,
+    th {
+      padding: 9px 11px 9px 0;
+      border-bottom: 1px solid var(--line);
+      text-align: right;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+    }
+    thead th {
+      color: var(--muted);
+      font-weight: 500;
+    }
+    select {
+      font: inherit;
+      color: inherit;
+      background: #233443;
+      border: 1px solid #748799;
+      padding: 8px;
+      min-height: 44px;
+      max-width: 100%;
+    }
+    .controls label,
+    select {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 14px 0;
+    }
+    label {
+      display: grid;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+    .viewer {
+      display: grid;
+      grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.1fr);
+      gap: 28px;
+    }
+    .picture {
+      display: block;
+      background: #162430;
+      width: 100%;
+      max-height: 540px;
+    }
+    .legend span {
+      display: inline-block;
+      margin-right: 14px;
+    }
+    .good {
+      color: var(--green);
+    }
+    .bad {
+      color: var(--red);
+    }
+    .warn {
+      color: var(--amber);
+    }
+    ul {
+      padding-left: 1.3rem;
+    }
+    li {
+      margin: 0.3rem 0;
+    }
+    details {
+      margin-top: 1rem;
+    }
+    summary {
+      color: var(--cyan);
+      cursor: pointer;
+      width: fit-content;
+    }
+    footer {
+      padding-bottom: 48px;
+    }
+    code {
+      overflow-wrap: anywhere;
+    }
+    #sceneNotes {
+      color: var(--muted);
+    }
+    @media (max-width: 760px) {
+      .cols,
+      .viewer {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      .barrow {
+        grid-template-columns: minmax(112px, 1.6fr) 1fr 65px;
+      }
+      header {
+        padding-top: 24px;
+      }
+      .tablebox {
+        padding-bottom: 4px;
+      }
+      section {
+        padding-block: 22px;
+      }
+      .picture {
+        max-height: 460px;
+      }
+      nav {
+        gap: 8px 16px;
+      }
+      td,
+      th {
+        padding-right: 8px;
+      }
+    }
+    .scroll-hint {
+      display: none;
+    }
+    @media (max-width: 760px) {
+      .scroll-hint {
+        display: block;
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin: 6px 0;
+      }
+    }
+  </style>
+  <header>
+    <h1>Four hard drives, five scenes</h1>
+    <small>RayNeo X3 Pro field study · December 3, 2026 · UCLA ECE M202A</small>
+    <p>
+      Could the glasses tell which physical drive the wearer was looking at?
+      Across five arrangements, the conversational image reviewer named
+      <strong>17 of 18</strong> drive appearances correctly. It withheld one
+      label when circuit boards covered the white 250 GB drive. The operator
+      confirmed every name the reviewer gave.
+    </p>
+  </header>
+  <nav aria-label="Report sections">
+    <a href="#codex" id="codexNav" hidden>Astra &amp; Sol</a><a href="#captures">Five captures</a><a href="#results">Method comparison</a><a href="#inspect">Scene inspector</a
+    ><a href="#identity">Drive identity</a
+    ><a href="#latency">Latency simulator</a><a href="#evidence">Evidence</a>
+  </nav>
+  <main>
+    <section id="codex" hidden>
+      <h2>Astra 6.2 and Sol 6.2 on the same photos</h2>
+      <p>With all three reference views, Astra matched the correct drive ID and note in <strong>8 of 16</strong> occupied test positions and Sol in <strong>7 of 16</strong>. Both left all four empty positions unlabeled.</p>
+      <p>The original reviewer named 17 of 18 operator-confirmed drive appearances and withheld one name. In the replay, a correct ID also requires a box that overlaps the reference box by at least 50% intersection over union.</p>
+      <h3>Five rearranged scenes</h3>
+      <div class="tablebox" tabindex="0"><table><thead><tr><th>Model</th><th>Reference views</th><th>Found / 18</th><th>Correct ID / 18</th><th>Correct note / 18</th><th>Incorrect notes shown</th></tr></thead><tbody id="codexScenes"></tbody></table></div>
+      <h3>Twenty held-out rows</h3>
+      <p>The answer key records a drive in 16 test positions and an empty spot in four. Every present drive, including a covered one, needs a matching box, the correct ID and its registered note. Withholding on a present drive counts as a miss. These scores use the original saved replies; the original prompt allowed withholding when uncertain.</p>
+      <div class="tablebox" tabindex="0"><table><thead><tr><th>Model</th><th>Reference views</th><th>Correct ID + note / 16</th><th>Empty, no note / 4</th><th>Correct overall / 20</th><th>Valid calls / 25¹</th><th>Median time¹</th></tr></thead><tbody id="codexRows"></tbody></table></div>
+      <p><small>¹ Across both sets for this condition. Elapsed time includes starting Codex and receiving the final reply. Token counts include the Codex session instructions.</small></p>
+      <details>
+        <summary>Token usage across the 25 photos</summary>
+        <div class="tablebox" tabindex="0"><table><thead><tr><th>Model</th><th>Reference views</th><th>Input tokens</th><th>Output tokens</th><th>Requests reporting usage</th></tr></thead><tbody id="compareTokens"></tbody></table></div>
+      </details>
+      <h3>Compare a capture with its answer key</h3>
+      <div class="controls"><label>Capture<select id="compareCapture"></select></label><label>Reference views<select id="compareArm"><option value="all-views">Front, angled and back</option><option value="front-only">Front only</option><option value="names-only">Names only</option></select></label></div>
+      <p id="compareExplanation"></p>
+      <div class="tablebox" tabindex="0"><table><thead><tr><th>Position</th><th>Operator ID</th><th>Original review ID</th><th>Astra ID · note</th><th>Sol ID · note</th></tr></thead><tbody id="comparePositions"></tbody></table></div>
+      <p><small>A · Blue WD · Backup. B · Black 2 TB · Archive. C · White 250 GB · Dead. D · White 500 GB · Formatted. The original review predates these one-word notes.</small></p>
+      <p><a href="codex-replay-summary.csv">Summary CSV</a> · <a href="codex-replay.json">Comparison data</a> · <a href="artifacts/codex-replay-evidence.zip">Download requests, model outputs and answer keys</a></p>
+    </section>
+    <section id="captures">
+      <h2>What happened in each scene?</h2>
+      <p>Select a photo to inspect the labels. The count shows how many visible drives the reviewer named correctly.</p>
+      <div class="captures" id="captureList"></div>
+      <p id="captureTiming"></p>
+    </section>
+    <section id="results">
+      <div class="cols">
+        <div>
+          <h2>Which method named the drive?</h2>
+          <div id="bars" class="compare"></div>
+          <small
+            >Each bar counts correct names across the same 18 appearances. A local method earns credit when its box overlaps the reference box enough and its drive name matches.</small
+          >
+        </div>
+        <div class="box">
+          <strong>The four enrolled drives</strong>
+          <div id="drives" class="drives"></div>
+          <p>
+            Each Qwen request received two images: a labeled gallery with one
+            front view per drive, and the scene to inspect. The Astra and Sol
+            replay also tests the complete gallery and names alone.
+          </p>
+          <details id="reference-views">
+            <summary>Which methods used the side and back views?</summary>
+            <p>Enrollment captured a front, angled and back view of each drive.
+              SqueezeNet, SIFT and the color-grid matcher used all 12 crops.
+              The conversational reviewer also used enrollment references, but
+              its records do not specify which views it saw.</p>
+            <p>The experiment stored drive identities A–D in a registry file
+              and the reference photos in the study folders. The app database
+              contained zero drive records at the time of the run.</p>
+          </details>
+          <p>
+            These same four drives appear throughout the study. The two white
+            Seagate drives differ in capacity. In scene 05 the reviewer tentatively
+            identified the 500 GB drive, which the operator later confirmed.
+          </p>
+          <p>
+            Drive identities and positions were confirmed. Box edges came from
+            the conversational reviewer, so its own localization precision
+            cannot be scored independently.
+          </p>
+        </div>
+      </div>
+      <h3>Finding a drive was easier than naming it</h3>
+      <p>NanoDet located 17 of 18 drive appearances. Its SqueezeNet matcher named nine correctly and mixed up eight. The detector also marked 23 other regions. SIFT found five drives and named all five correctly. It missed the other 13.</p>
+      <div class="scroll-hint">
+        Scroll the table horizontally for all metrics.
+      </div>
+      <div class="tablebox" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Boxes</th>
+              <th>Matched</th>
+              <th>Extra</th>
+              <th>Missed</th>
+              <th>Box precision</th>
+              <th>Box recall</th>
+              <th>Correct ID</th>
+              <th>Wrong ID¹</th>
+            </tr>
+          </thead>
+          <tbody id="full"></tbody>
+        </table>
+      </div>
+      <small
+        >¹ Among matched boxes. Extra proposals can also put a label on the
+        wrong surface. Greedy one-to-one matching requires IoU ≥ 0.50. NanoDet
+        and YOLOX use all COCO classes as location proposals, then SqueezeNet
+        assigns the nearest enrolled drive. Qwen returned unknown on its only
+        matched box.</small
+      >
+      <details>
+        <summary>
+          Can the detector discard obvious background proposals?
+        </summary>
+        <p id="proxy"></p>
+        <p>
+          <a href="proposal-filter.csv">Random-scene filter counts</a> ·
+          <a href="row-localization.csv">Row check by condition</a>
+        </p>
+      </details>
+    </section>
+    <section id="inspect" tabindex="-1">
+      <h2>Inspect a scene</h2>
+      <div class="controls">
+        <label>Capture<select id="scene"></select></label
+        ><label>Overlay<select id="overlay"></select></label>
+      </div>
+      <div class="viewer">
+        <figure>
+          <svg
+            id="picture"
+            class="picture"
+            role="img"
+            aria-label="Captured scene with selected method’s numbered boxes"
+          ></svg>
+          <figcaption class="legend">
+            <span class="good">✓ Correct ID</span
+            ><span class="bad">× Wrong ID</span
+            ><span class="warn">? Withheld or unmatched</span>
+          </figcaption>
+        </figure>
+        <div>
+          <h3 id="sceneTitle"></h3>
+          <p id="sceneNotes"></p>
+          <div class="tablebox" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th>Box</th>
+                  <th>Proposal</th>
+                  <th>Operator ID</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody id="pred"></tbody>
+            </table>
+          </div>
+          <p>
+            <small
+              >A · Blue WD &nbsp; B · Black 2 TB Seagate<br />C · White 250 GB
+              Seagate &nbsp; D · White 500 GB Seagate</small
+            >
+          </p>
+          <a id="origin">Original capture records</a>
+        </div>
+      </div>
+    </section>
+    <section id="identity">
+      <h2>What if the location is already known?</h2>
+      <p>
+        With the reviewer’s boxes supplied, SqueezeNet recognized all five
+        appearances of the blue WD. It identified the white 250 GB drive in
+        <strong>0 of 5</strong>, calling it the white 500 GB drive four times
+        and the black drive once.
+      </p>
+      <div class="controls">
+        <label
+          >Capture set<select id="split">
+            <option value="random">Random placements · 18 drive crops</option>
+            <option value="rows">Held-out rows · 20 focal crops</option>
+          </select></label
+        ><label
+          >Identity policy<select id="policy">
+            <option value="forced">Always choose the nearest reference</option>
+            <option value="gated">Withhold below the practice margin</option>
+          </select></label
+        >
+      </div>
+      <div class="scroll-hint">
+        Scroll the table horizontally for all metrics.
+      </div>
+      <div class="tablebox" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Known-box method</th>
+              <th>Correct ID on present</th>
+              <th>Wrong ID on present</th>
+              <th>Note on empty spot</th>
+              <th>Withheld on present</th>
+              <th>ms / crop</th>
+            </tr>
+          </thead>
+          <tbody id="crops"></tbody>
+        </table>
+      </div>
+      <p id="splitNote" class="muted"></p>
+      <details>
+        <summary>Results by drive or condition</summary>
+        <div class="tablebox" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th>Subset</th>
+                <th>Targets</th>
+                <th>Color grid correct</th>
+                <th>SqueezeNet correct</th>
+              </tr>
+            </thead>
+            <tbody id="strata"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+    <section id="latency">
+      <h2>How long before a label could appear?</h2>
+      <p>
+        <strong>43.37 s</strong> median measured capture start to display
+        acknowledgement over scenes 02–05 (31.60–62.96 s). Scene 01 replayed a
+        saved image in 28.82 s and is excluded. Standalone conversational
+        inference time was unrecorded.
+      </p>
+      <div class="scroll-hint">
+        Scroll the table horizontally for all timings.
+      </div>
+      <p id="elapsed-explanation">
+        <strong>Elapsed time</strong> is what a stopwatch would show. For the
+        local methods, it starts with the photo in memory and stops when the
+        boxes and drive names are ready. For Qwen, it runs from sending the
+        request to receiving the reply. CPU time adds up work across threads.
+      </p>
+      <p>Median is the middle measured time. About 95% of runs finished
+        within the time shown under P95.</p>
+      <div class="tablebox" tabindex="0">
+        <table aria-describedby="elapsed-explanation">
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Median elapsed time</th>
+              <th>Elapsed time (P95)</th>
+              <th>Median CPU time</th>
+              <th>Detector stage</th>
+              <th>Simulated path median</th>
+            </tr>
+          </thead>
+          <tbody id="times"></tbody>
+        </table>
+      </div>
+      <p id="resources" class="muted"></p>
+      <p class="muted">On-disk weights total 8.76 MB for NanoDet with SqueezeNet, 40.81 MB for YOLOX-S with SqueezeNet, and 1.93 GB for Qwen with its vision projection. SIFT uses the enrollment photos and has no learned weights.</p>
+      <h3>Would a correct label arrive before the scene changes?</h3>
+      <p>
+        For each of scenes 02–05, add its recorded camera-save interval, the
+        method’s compute duration and its recorded submit-to-ack interval.
+        Adjust the assumed scene lifetime. A correct label counts only when the
+        modeled path finishes before that deadline.
+      </p>
+      <label
+        >Assumed time the scene stays valid<select id="deadline">
+          <option value="1000">1 second</option>
+          <option selected value="2000">2 seconds</option>
+          <option value="5000">5 seconds</option>
+          <option value="30000">30 seconds</option>
+          <option value="60000">60 seconds</option>
+        </select></label
+      >
+      <div id="sim" aria-live="polite"></div>
+      <small
+        >Local simulations omit transfer to the inference host, queueing,
+        overlay assembly, and optical response. Qwen uses the archived
+        successful HTTP time. Conversational timing uses the observed whole path
+        against the same hypothetical deadline. Scene validity was never
+        measured.</small
+      >
+    </section>
+    <section id="evidence">
+      <h2>What to test next</h2>
+      <ol>
+        <li>
+          Give the reviewer fixed NanoDet proposals and native-resolution
+          close-ups. Count wrong labels on background boxes and time saved per
+          correct drive.
+        </li>
+        <li>
+          Collect fresh examples of the white pair with readable, oblique and
+          obscured labels. Score abstentions separately from C↔D swaps. Blind
+          the reviewer and independently draw the reference boxes.
+        </li>
+        <li>
+          Run the hybrid on the glasses and log transfer, inference, display
+          commit, selection and scene expiry on compatible clocks.
+        </li>
+      </ol>
+      <h3>Evidence and reproduction</h3>
+      <p>
+        The archive contains five practice row takes, 20 held-out row takes, 12
+        shared enrollment crops and five random scenes from one gallery. Blinded
+        row VLM predictions, independent random-scene box edges, endpoint-only
+        conversational timings, power measurements and wearer selection times
+        are unavailable.
+      </p>
+      <p>
+        <a href="results.json">Measurements JSON</a> ·
+        <a href="crop-decisions.csv">Crop decisions</a> ·
+        <a href="timings.csv">CPU repeats</a> ·
+        <a href="simulation.csv">Simulation inputs</a> ·
+        <a href="README.md">Methods and commands</a> ·
+        <a id="archive">Original field archive</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <small
+      >Repeated timing runs quantify runtime variation on this host. Five scenes
+      using the same four physical drives limit generalization.</small
+    >
+  </footer>
+  <script type="application/octet-stream" id="measurements">
+    __DRIVE_DATA__
+  </script>
+  <script>
+    const D = JSON.parse(document.getElementById("measurements").textContent);
+    const names = {
+        review: "Conversational reviewer",
+        nanodet: "NanoDet + SqueezeNet",
+        yolox_s: "YOLOX-S + SqueezeNet",
+        sift: "SIFT gallery match",
+        qwen: "Qwen3-VL-2B",
+      },
+      methods = Object.keys(D.box_metrics);
+    const $ = (id) => document.getElementById(id),
+      txt = (tag, v) =>
+        Object.assign(document.createElement(tag), { textContent: v }),
+      pct = (v) => (v == null ? "—" : Math.round(v * 100) + "%"),
+      med = (a) => {
+        a = [...a].sort((x, y) => x - y);
+        return (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2;
+      },
+      msec = (v) => v.toFixed(1) + " ms",
+      sec = (v) => (v / 1000).toFixed(2) + " s";
+    const git = "https://github.com/ahjcgit/spatial-annotations/tree/734cbae/";
+    $("archive").href = git + D.scenes[0].folder.split("/random-placement/")[0];
+    function row(id, values) {
+      const el = document.createElement("tr");
+      values.forEach((v, i) => el.append(txt(i ? "td" : "th", v)));
+      $(id).append(el);
+    }
+    if (D.codex) {
+      $("codex").hidden = $("codexNav").hidden = false;
+      const run = D.codex;
+      const models = ["gpt-6.2-astra", "gpt-6.2-sol"];
+      const arms = {"all-views":"All three views", "front-only":"Front only", "names-only":"Names only"};
+      row("codexScenes", ["Original reviewer", "Enrollment references", "—", "17 / 18", "—", "—"]);
+      for (const model of models) {
+        for (const [arm, label] of Object.entries(arms)) {
+          const {scenes, rows, median_ms} = run.results[model].conditions[arm];
+          const name = model.endsWith("astra") ? "Astra" : "Sol";
+          row("codexScenes", [name,label,scenes.matched,scenes.identified,scenes.labels_on_correct_body,scenes.wrong_or_unmatched_labels]);
+          row("codexRows", [name,label,rows.present_correct_id_and_note,rows.empty_no_note,rows.correct_focal_action,rows.valid+scenes.valid,median_ms == null ? "—" : sec(median_ms)]);
+          const reported = scenes.prompt_tokens_requests_reporting + rows.prompt_tokens_requests_reporting;
+          const tokens = key => reported ? ((scenes[key] ?? 0) + (rows[key] ?? 0)).toLocaleString("en-US") : "—";
+          row("compareTokens", [name,label,tokens("prompt_tokens_reported"),tokens("completion_tokens_reported"),reported]);
+        }
+      }
+      for (const capture of run.cases) {
+        const name = capture.split === "scenes" ? "Scene " + capture.id.slice(-2) : "Held-out row " + capture.id.slice(1);
+        $("compareCapture").add(new Option(name, capture.id));
+      }
+      function compareCapture() {
+        const id = $("compareCapture").value, arm = $("compareArm").value;
+        const key = run.truth[id], scene = D.scenes.find(s => s.id === id);
+        $("comparePositions").replaceChildren();
+        $("compareExplanation").textContent = scene ? "Each row is a confirmed position. A missed box means the model had no matching detection at that position. Extra boxes elsewhere are counted in the summary." :
+          (key.body === "none" ? "The operator recorded an empty position. The correct result is no displayed note here." : "The operator recorded drive " + key.body + " here. Credit requires its ID and its registered note, even when the drive is covered.");
+        const references = scene ? scene.refs : [{position:"Focal region", truth:key.body}];
+        references.forEach((ref, i) => {
+          const results = models.map(model => {
+            const e = run.results[model].cases[id][arm];
+            if (e.status !== "ok") return "Request failed";
+            const matches = scene ? e.matches.filter(m => m.ref === i) : e.matches;
+            if (!matches.length) return scene || ref.truth !== "none" ? "Missed box" : "No box";
+            return matches.map(m => { const p = e.predictions[m.pred]; return p.alias + " · " + (p.display_label ?? "withheld"); }).join(", ");
+          });
+          row("comparePositions", [ref.position,ref.truth,scene ? ref.alias : "Unscored", ...results]);
+        });
+      }
+      $("compareCapture").onchange = $("compareArm").onchange = compareCapture;
+      compareCapture();
+    }
+    function bar(id, name, value, max) {
+      const el = document.createElement("div");
+      el.className = "barrow";
+      el.append(txt("span", name));
+      const track = document.createElement("div");
+      track.className = "track";
+      const fill = document.createElement("div");
+      fill.className = "fill";
+      fill.style.width = (100 * value) / max + "%";
+      track.append(fill);
+      el.append(track, txt("b", value + " / " + max));
+      $(id).append(el);
+    }
+    for (const [a, name] of Object.entries({
+      A: "Blue WD",
+      B: "Black 2 TB",
+      C: "White 250 GB",
+      D: "White 500 GB",
+    })) {
+      const f = document.createElement("figure"),
+        photo = document.createElement("img");
+      photo.src = D.gallery[a];
+      photo.alt = "Enrollment crop for " + name;
+      f.append(photo, txt("figcaption", a + " · " + name));
+      $("drives").append(f);
+    }
+    const reviewCorrect = (s) =>
+      s.refs.filter((r) => r.truth === r.alias).length;
+    bar(
+      "bars",
+      names.review,
+      D.scenes.reduce((n, s) => n + reviewCorrect(s), 0),
+      18,
+    );
+    for (const k of ["nanodet", "yolox_s", "sift", "qwen"]) {
+      const b = D.box_metrics[k];
+      bar("bars", names[k], b.correct, b.targets);
+      row("full", [
+        names[k],
+        b.proposals,
+        b.matched,
+        b.false_boxes,
+        b.missed,
+        pct(b.precision),
+        pct(b.recall),
+        b.correct,
+        b.wrong_matched,
+      ]);
+    }
+    D.scenes.forEach((s, i) =>
+      $("scene").add(new Option("Scene " + String(i + 1).padStart(2, "0"), i)),
+    );
+    Object.keys(names).forEach((k) =>
+      $("overlay").add(new Option(names[k], k)),
+    );
+    const svg = (tag, attrs) => {
+      const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+      return el;
+    };
+    function inspect() {
+      const s = D.scenes[+$("scene").value],
+        k = $("overlay").value,
+        baseline = k === "review",
+        p = baseline ? s.refs : s[k],
+        v = $("picture");
+      v.replaceChildren();
+      v.setAttribute("viewBox", "0 0 " + s.width + " " + s.height);
+      v.append(
+        svg("image", { href: s.photo, width: s.width, height: s.height }),
+      );
+      $("pred").replaceChildren();
+      $("sceneTitle").textContent =
+        names[k] + " · " + s.refs.length + " confirmed positions";
+      $("origin").href = git + s.folder;
+      const notes = [
+        "All four drives were visible. This scene’s timing begins with a saved image.",
+        "Three drives were confirmed. The fourth drive’s physical state was unspecified.",
+        "All four drives were visible after rearrangement.",
+        "Circuit boards covered the 250 GB label. The 500 GB drive was outside the frame.",
+        "The far white drive received a tentative 500 GB label, later confirmed.",
+      ];
+      $("sceneNotes").textContent = notes[+$("scene").value];
+      p.forEach((d, i) => {
+        const match = baseline ? i : s.pairs[k].find((m) => m[0] === i)?.[1];
+        const truth = match == null ? null : s.refs[match].truth;
+        const status =
+          truth === null
+            ? "Unmatched"
+            : d.alias === "unknown"
+              ? "Withheld"
+              : truth === d.alias
+                ? "Correct"
+                : "Wrong";
+        const color =
+          status === "Correct"
+            ? "#93dec2"
+            : status === "Wrong"
+              ? "#ffaaa3"
+              : "#ffcb87";
+        let [x, y, r, b] = d.box;
+        v.append(
+          svg("rect", {
+            x,
+            y,
+            width: r - x,
+            height: b - y,
+            fill: "none",
+            stroke: color,
+            "stroke-width": 3,
+          }),
+        );
+        v.append(svg("rect", { x, y, width: 25, height: 19, fill: "#101923" }));
+        const t = svg("text", {
+          x: x + 2,
+          y: y + 15,
+          fill: color,
+          "font-size": 15,
+          "font-weight": 700,
+        });
+        t.textContent = i + 1;
+        v.append(t);
+        row("pred", [
+          i + 1,
+          d.alias + (d.category ? " · " + d.category : ""),
+          truth ?? "—",
+          status,
+        ]);
+      });
+      if (!p.length) row("pred", ["—", "No proposals", "—", "—"]);
+    }
+    $("scene").onchange = $("overlay").onchange = inspect;
+    inspect();
+    const fieldByScene = new Map(D.field.map((r) => [r.scene, r]));
+    D.scenes.forEach((s, i) => {
+      const r = fieldByScene.get(s.id);
+      const link = document.createElement("a");
+      link.className = "capture";
+      link.href = "#inspect";
+      const photo = document.createElement("img");
+      photo.src = s.photo;
+      photo.alt = "";
+      const timing = r.capture_start_to_display_ack_ms
+        ? sec(Number(r.capture_start_to_display_ack_ms)) + " from capture"
+        : sec(Number(r.replay_start_to_display_ack_ms)) + " from replay";
+      link.append(photo, txt("strong", $("scene").options[i].text),
+        txt("span", r.review_correct + " of " + r.observed_drives + " correct"),
+        txt("small", timing));
+      link.onclick = () => {
+        $("scene").value = String(i);
+        $("overlay").value = "review";
+        inspect();
+        $("inspect").focus({preventScroll:true});
+      };
+      $("captureList").append(link);
+    });
+    const captureTimes = D.field.filter((r) => r.capture_start_to_display_ack_ms)
+      .map((r) => Number(r.capture_start_to_display_ack_ms));
+    $("captureTiming").textContent = "The glasses acknowledged the labels a median of " +
+      sec(med(captureTimes)) + " after capture started in scenes 02–05. Scene 01 started from a saved photo and is timed separately.";
+    const proxy = D.rowDetection.filter(
+      (r) =>
+        r.method === "nanodet" &&
+        r.rule === "phone" &&
+        r.identifiable === "True",
+    );
+    $("proxy").textContent =
+      "Exploratory check: NanoDet called most drives “cell phone”. Keeping only that class reduced extra boxes from 23 to 3 and retained all 17 matched boxes in these five scenes. On the separate row captures the same filter overlapped " +
+      proxy.filter((r) => r.focal_hit === "True").length +
+      " of " +
+      proxy.length +
+      " identifiable focal drives. Other row objects lack verified boxes. This proxy was selected after inspecting the five scenes and needs replication in a new setting.";
+    function cropView() {
+      const split = $("split").value,
+        policy = $("policy").value;
+      $("crops").replaceChildren();
+      $("strata").replaceChildren();
+      for (const r of D.crop_metrics.filter(
+        (r) => r.split === split && r.policy === policy,
+      )) {
+        row("crops", [
+          r.method === "color" ? "Color grid" : "SqueezeNet",
+          r.correct || 0,
+          r.wrong || 0,
+          split === "random" ? "—" : r.empty_labeled || 0,
+          r.withheld || 0,
+          msec(r.median_ms),
+        ]);
+      }
+      $("splitNote").textContent =
+        split === "rows"
+          ? "All 16 present drives count toward ID accuracy, including covered drives. The other four positions are empty."
+          : "* All 18 random positions have confirmed body IDs. This count measures physical identity; independent visual identifiability was unrecorded.";
+      const rows = D.crops.filter((r) => r.split === split),
+        key = split === "rows" ? "condition" : "truth";
+      for (const group of [...new Set(rows.map((r) => r[key]))].sort()) {
+        const sel = rows.filter((r) => r[key] === group);
+        const correct = (m) =>
+          sel.filter(
+            (r) =>
+              r.method === m &&
+              (r.truth === "none" ? !r[policy] : r[policy] === r.truth),
+          ).length;
+        row("strata", [
+          group,
+          sel.length / 2,
+          correct("color"),
+          correct("squeeze"),
+        ]);
+      }
+    }
+    $("split").onchange = $("policy").onchange = cropView;
+    cropView();
+    for (const k of ["nanodet", "yolox_s", "sift", "qwen"]) {
+      const t = D.timings[k],
+        sim = D.sim.filter((s) => s.method === k).map((s) => s.simulated_ms);
+      row("times", [
+        names[k],
+        t ? msec(t.ms.median) : sec(med(D.field.map((s) => +s.model_http_ms))),
+        t && t.ms.p95 != null ? msec(t.ms.p95) : "—",
+        t ? msec(t.cpu_ms.median) : "—",
+        t && k !== "sift" ? msec(t.detector_ms.median) : "—",
+        sec(med(sim)),
+      ]);
+    }
+    $("resources").textContent =
+      "CPU replay: " +
+      D.cpu +
+      " · " +
+      D.threads +
+      " OpenCV threads · " +
+      D.timings.nanodet.ms.n +
+      " warm timings per method on five photos. Combined runner peak RSS " +
+      D.combined_process_peak_rss_mib.toFixed(0) +
+      " MiB. Qwen’s five successful requests used 3,430 input and 2,022 output tokens. Scene 05 retried with a cached prompt. Provider cost, energy and conversational token counts are unknown.";
+    function simulation() {
+      const limit = +$("deadline").value;
+      $("sim").replaceChildren();
+      for (const k of ["review", "nanodet", "yolox_s", "sift", "qwen"]) {
+        let n = 0,
+          total = 0;
+        for (const s of D.scenes.slice(1)) {
+          total += s.refs.length;
+          const time =
+            k === "review"
+              ? s.timing.capture_start_to_display_ack_wall_ms
+              : D.sim.find((r) => r.method === k && r.scene === s.id)
+                  .simulated_ms;
+          if (time < limit)
+            n +=
+              k === "review"
+                ? reviewCorrect(s)
+                : s.pairs[k].filter(
+                    ([i, j]) => s[k][i].alias === s.refs[j].truth,
+                  ).length;
+        }
+        bar("sim", names[k], n, total);
+      }
+    }
+    $("deadline").onchange = simulation;
+    simulation();
+  </script>
+</html>

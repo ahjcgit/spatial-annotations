@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T09:18:10.188582+00:00",
+  "request_file": "requests/r01-scene01-names-only.json",
+  "request_sha256": "7f7282b093ed892e9f3a6ac6e541455e7b096e5a2a5198c7f8da07c81a1f32ac",
+  "input_image_count": 1,
+  "request_ms": 34713.159407,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 391,
+    "total_tokens": 1716
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        164,
+        266,
+        260,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table, but the label is visible."
+    },
+    {
+      "alias": "B",
+      "box": [
+        258,
+        278,
+        336,
+        363
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is partially covered by the table, but the label is visible."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        342,
+        236,
+        456
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is partially covered by the table, but the label is visible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        249,
+        368,
+        334,
+        477
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is partially covered by the table, but the label is visible."
+    }
+  ],
+  "client_process_cpu_ms": 1.359955,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I2GVUYJGGUFUIHUJ6WCUW7LZCP\",\"object\":\"chat.completion\",\"created\":1796548724,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [341, 415, 542, 530],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table, but the label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [538, 435, 700, 567],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is partially covered by the table, but the label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [291, 535, 492, 712],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is partially covered by the table, but the label is visible.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [518, 575, 695, 745],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 500 GB drive, which matches the catalog key D. It is partially covered by the table, but the label is visible.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":391,\"total_tokens\":1716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I2GVUYJGGUFUIHUJ6WCUW7LZCP",
+  "finished_utc": "2026-12-06T09:18:44.902235+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 4,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9627507163323782,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9362570117287098,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9185475956820413,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9125,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

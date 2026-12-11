@@ -1,0 +1,33 @@
+{
+  "case": "t09-test",
+  "source_sha256": "b32120c1b157a5758aacc3b444ea5d646135a309ed1211c7b0fe79a44229f60a",
+  "elapsed_since_start_ms": 256101,
+  "review_method": "Unblinded conversational practice review",
+  "boxes_xyxy_pixels": {
+    "B": [
+      166,
+      0,
+      255,
+      302
+    ],
+    "A": [
+      332,
+      0,
+      440,
+      313
+    ]
+  },
+  "visible_cues": {
+    "B": "Orange cylindrical body, metallic band and broad cap fitting on left.",
+    "A": "Narrow metallic grey body with vertical print and barcode on right."
+  },
+  "focal_identity": "B",
+  "fixed_position_prediction": "B",
+  "start_anchor_distances": {
+    "left": 0.11266384673492691,
+    "right": 0.3270074387798558
+  },
+  "angle_target_deg": 0,
+  "angle_measured_deg": null,
+  "framing": "Closer frontal view, both bases visible and tops cropped. Practice result includes scale and framing changes."
+}

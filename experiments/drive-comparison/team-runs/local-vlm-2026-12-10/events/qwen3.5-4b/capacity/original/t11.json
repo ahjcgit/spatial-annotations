@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "capacity",
+  "case": "t11",
+  "arm": "original",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "1b43af89b8d16967fc9ad84e3ba8ff1297671712ef819dbfaba12c16e57de268"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 4096
+  },
+  "think": false,
+  "execution": "local_vlm",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:17:48.426513+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:17:50.2094085Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box_2d\": [\n        238,\n        250,\n        476,\n        539\n      ],\n      \"key\": \"unknown\",\n      \"cue\": \"Seagate drive with black label, no capacity visible; does not match catalog options.\"\n    },\n    {\n      \"box_2d\": [\n        518,\n        247,\n        760,\n        539\n      ],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate label clearly shows '250GB' capacity.\"\n    },\n    {\n      \"box_2d\": [\n        814,\n        250,\n        998,\n        539\n      ],\n      \"key\": \"unknown\",\n      \"cue\": \"WD drive labeled '1.0TB', not matching any catalog option (A is WD but blue, B/C/D are Seagate).\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1736966900,
+    "load_duration": 6520400,
+    "prompt_eval_count": 504,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 135198000,
+    "eval_count": 250,
+    "eval_duration": 1575877000
+  },
+  "status": "invalid",
+  "error": "'box'",
+  "elapsed_s": 1.742
+}

@@ -1,0 +1,73 @@
+{
+  "samples": [
+    {
+      "width": 1280,
+      "wearer": "alice",
+      "sample": "marker",
+      "labels": [
+        "Blue WD 1 TB \u00b7 Backup"
+      ]
+    },
+    {
+      "width": 1280,
+      "wearer": "alice",
+      "sample": "appearance",
+      "labels": [
+        "Black Seagate 2 TB \u00b7 Archive"
+      ]
+    },
+    {
+      "width": 1280,
+      "wearer": "bob",
+      "sample": "marker",
+      "labels": [
+        "Blue WD 1 TB"
+      ]
+    },
+    {
+      "width": 1280,
+      "wearer": "bob",
+      "sample": "appearance",
+      "labels": [
+        "Black Seagate 2 TB"
+      ]
+    },
+    {
+      "width": 390,
+      "wearer": "alice",
+      "sample": "marker",
+      "labels": [
+        "Blue WD 1 TB \u00b7 Backup"
+      ]
+    },
+    {
+      "width": 390,
+      "wearer": "alice",
+      "sample": "appearance",
+      "labels": [
+        "Black Seagate 2 TB \u00b7 Archive"
+      ]
+    },
+    {
+      "width": 390,
+      "wearer": "bob",
+      "sample": "marker",
+      "labels": [
+        "Blue WD 1 TB"
+      ]
+    },
+    {
+      "width": 390,
+      "wearer": "bob",
+      "sample": "appearance",
+      "labels": [
+        "Black Seagate 2 TB"
+      ]
+    }
+  ],
+  "empty_upload_checks": 4,
+  "handoff_clear_checks": 4,
+  "results_filter_checks": 2,
+  "browser": "Chromium",
+  "physical_wearer_trials": 0
+}

@@ -1,0 +1,146 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene03",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "bebfc198c91706ab592d0a146418b32401ade5fbe207592163f71c9fc28e69ff"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:41:13.262835+00:00",
+  "request_ms": 11522.058017,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261b0-4bca-74d1-896c-c6244a07aa8b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17065,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 378,
+    "reasoning_output_tokens": 30
+  },
+  "usage": {
+    "prompt_tokens": 17065,
+    "completion_tokens": 378,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [304, 400, 583, 631],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The tilted drive has a blue-and-white WD label marked 1.0 TB.\",\n      \"decision_reason\": \"The WD logo and blue label identify the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [275, 437, 453, 630],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"A separate silver rim and part of a black label are visible beneath the WD drive.\",\n      \"decision_reason\": \"The exposed black label matches the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [475, 286, 686, 456],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The upper drive has a broad white label with faint printing and symbols near the bottom.\",\n      \"decision_reason\": \"Its label layout looks closer to the White Seagate 250 GB. The capacity text is indistinct.\"\n    },\n    {\n      \"bbox_1000\": [541, 450, 738, 642],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The lower-right drive has a narrow white label with two square codes down its right side.\",\n      \"decision_reason\": \"The code placement and label shape favor the White Seagate 500 GB. The capacity text is indistinct.\"\n    }\n  ]\n}",
+  "detections": [
+    {
+      "alias": "A",
+      "box": [
+        146,
+        256,
+        280,
+        404
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The tilted drive has a blue-and-white WD label marked 1.0 TB.",
+      "decision_reason": "The WD logo and blue label identify the Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        132,
+        280,
+        217,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "A separate silver rim and part of a black label are visible beneath the WD drive.",
+      "decision_reason": "The exposed black label matches the Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        228,
+        183,
+        329,
+        292
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "The upper drive has a broad white label with faint printing and symbols near the bottom.",
+      "decision_reason": "Its label layout looks closer to the White Seagate 250 GB. The capacity text is indistinct."
+    },
+    {
+      "alias": "D",
+      "box": [
+        260,
+        288,
+        354,
+        411
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "The lower-right drive has a narrow white label with two square codes down its right side.",
+      "decision_reason": "The code placement and label shape favor the White Seagate 500 GB. The capacity text is indistinct."
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.972156862745098,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 3,
+      "iou": 0.9647409061308029,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 1,
+      "iou": 0.9635355402453369,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9536555786555787,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

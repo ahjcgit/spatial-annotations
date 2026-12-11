@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"detections\": [\n    {\n      \"alias\": \"A\",\n      \"bbox_1000\": [\n        225,\n        348,\n        450,\n        500\n      ],\n      \"observable_visual_cue\": \"A blue Western Digital hard drive with a label showing 1.0TB capacity\"\n    },\n    {\n      \"alias\": \"B\",\n      \"bbox_1000\": [\n        588,\n        348,\n        800,\n        500\n      ],\n      \"observable_visual_cue\": \"A black Seagate hard drive with a label showing 2 TB capacity\"\n    },\n    {\n      \"alias\": \"C\",\n      \"bbox_1000\": [\n        225,\n        588,\n        450,\n        748\n      ],\n      \"observable_visual_cue\": \"A white Seagate hard drive with a label showing 250 GB capacity\"\n    },\n    {\n      \"alias\": \"D\",\n      \"bbox_1000\": [\n        588,\n        588,\n        800,\n        748\n      ],\n      \"observable_visual_cue\": \"A white Seagate hard drive with a label showing 500 GB capacity\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        375,\n        438,\n        588,\n        648\n      ],\n      \"observable_visual_cue\": \"A silver hard drive with a label showing 1.0TB capacity\"\n    },\n    {\n      \"alias\": \"unknown\",\n      \"bbox_1000\": [\n        588,\n        438,\n        798,\n        648\n      ],\n      \"observable_visual_cue\": \"A silver hard drive with a label showing 2.0TB capacity\"\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1796342550,
+  "model": "qwen3-vl-2b-instruct-q4_k_m",
+  "system_fingerprint": "b12554-7fce5439f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 441,
+    "prompt_tokens": 686,
+    "total_tokens": 1127,
+    "prompt_tokens_details": {
+      "cached_tokens": 380
+    }
+  },
+  "id": "chatcmpl-vvx3OQW0FfhVZUultKRRiCTWtekgeC0B",
+  "timings": {
+    "cache_n": 380,
+    "prompt_n": 306,
+    "prompt_ms": 6137.597,
+    "prompt_per_token_ms": 20.057506535947713,
+    "prompt_per_second": 49.856645850159275,
+    "predicted_n": 441,
+    "predicted_ms": 18680.427,
+    "predicted_per_token_ms": 42.455515909090906,
+    "predicted_per_second": 23.554065439724692
+  }
+}

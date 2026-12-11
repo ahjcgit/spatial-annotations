@@ -1,0 +1,7 @@
+Starting: Intent { cmp=org.spatial.annotations.branchdemo/org.spatial.annotations.CodexProbeActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: org.spatial.annotations.branchdemo/org.spatial.annotations.CodexProbeActivity
+TotalTime: 520
+WaitTime: 531
+Complete

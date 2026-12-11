@@ -1,0 +1,41 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t02",
+  "arm": "all-views",
+  "prompt_sha256": "4732a2f47b296ce03914e94908be867a1bad1b583a3b3d265ce37ac764b2afc6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:45:43.853076+00:00",
+  "request_ms": 19791.314609,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-f2a4-7d33-9509-d87304ba2043",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18703,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 452,
+    "reasoning_output_tokens": 78
+  },
+  "usage": {
+    "prompt_tokens": 18703,
+    "completion_tokens": 452,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The blue WD and both white-label Seagates appear visible, leaving B as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 570, 345, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The leftmost white label has a row of dark marks near its bottom edge.\",\n      \"decision_reason\": \"That row resembles the certification marks along the bottom of C's reference label.\"\n    },\n    {\n      \"bbox_1000\": [350, 566, 467, 676],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"A second white-label drive sits immediately left of the cover. Glare obscures its text.\",\n      \"decision_reason\": \"The leftmost drive more closely resembles C, making D the best fit for this drive.\"\n    },\n    {\n      \"bbox_1000\": [471, 500, 620, 697],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"An opaque rectangular cover sits between the second white-label drive and the WD.\",\n      \"decision_reason\": \"B is the only catalog identity left after matching the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [606, 564, 738, 677],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has a blue-and-white label and dark circular recesses in its metal lid.\",\n      \"decision_reason\": \"Both features match the blue WD in reference A.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9435510338037414,
+  "localized_correct_id": 1
+}

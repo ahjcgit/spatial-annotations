@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T10:03:47.676327+00:00",
+  "request_file": "requests/r01-scene02-names-only.json",
+  "request_sha256": "d59f23fc5fe591482f27574a4077439d3092971629566fdd342d99f94d59b341",
+  "input_image_count": 1,
+  "request_ms": 30923.936256,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 314,
+    "total_tokens": 1639
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        138,
+        363,
+        229,
+        466
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table and is visible in the lower-left portion of the image."
+    },
+    {
+      "alias": "B",
+      "box": [
+        203,
+        296,
+        272,
+        371
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is located in the center of the table and is visible in the upper-middle portion of the image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        244,
+        349,
+        346,
+        449
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is located on the right side of the table and is visible in the lower-right portion of the image."
+    }
+  ],
+  "client_process_cpu_ms": 1.260557,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7JXOAWVXWVJDYJEMCEM6MY3MV5\",\"object\":\"chat.completion\",\"created\":1796551458,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [288, 567, 478, 728],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a blue WD drive, which matches the catalog key A. It is partially covered by the table and is visible in the lower-left portion of the image.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [422, 462, 567, 580],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a black Seagate 2 TB drive, which matches the catalog key B. It is located in the center of the table and is visible in the upper-middle portion of the image.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [508, 545, 720, 702],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive is a white Seagate 250 GB drive, which matches the catalog key C. It is located on the right side of the table and is visible in the lower-right portion of the image.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":314,\"total_tokens\":1639}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7JXOAWVXWVJDYJEMCEM6MY3MV5",
+  "finished_utc": "2026-12-06T10:04:18.600765+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9714285714285714,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9166817934289345,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9090261705536763,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

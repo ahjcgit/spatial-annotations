@@ -1,0 +1,94 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:47:29.003132+00:00",
+  "request_file": "requests/r01-t07-front-only.json",
+  "request_sha256": "fc6eb1415b43a580caf613bd530dc88a78a960f3fb923f93d7fc1c149513c62e",
+  "input_image_count": 2,
+  "request_ms": 12559.741163,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1209,
+    "completion_tokens": 205,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        333,
+        120,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "Matches the black Seagate 2 TB drive shown in catalog B / front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        333,
+        240,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, Seagate logo, 250 GB text visible",
+      "decision_reason": "Matches the white Seagate 250 GB drive shown in catalog C / front"
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        333,
+        360,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, WD logo, 1.0 TB text visible",
+      "decision_reason": "Matches the blue WD 1.0 TB drive shown in catalog A / front"
+    }
+  ],
+  "client_process_cpu_ms": 2.39329,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ad9bd2f079eeb45b\",\"object\":\"chat.completion\",\"created\":1796521649,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,520,250,700],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, Seagate logo visible\\\",\\\"decision_reason\\\":\\\"Matches the black Seagate 2 TB drive shown in catalog B / front\\\"},{\\\"bbox_1000\\\":[350,520,500,700],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label, Seagate logo, 250 GB text visible\\\",\\\"decision_reason\\\":\\\"Matches the white Seagate 250 GB drive shown in catalog C / front\\\"},{\\\"bbox_1000\\\":[600,520,750,700],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label, WD logo, 1.0 TB text visible\\\",\\\"decision_reason\\\":\\\"Matches the blue WD 1.0 TB drive shown in catalog A / front\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1209,\"completion_tokens\":205,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-ad9bd2f079eeb45b",
+  "finished_utc": "2026-12-06T01:47:41.564050+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 1,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 1,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.5723846424797464
+    }
+  ]
+}

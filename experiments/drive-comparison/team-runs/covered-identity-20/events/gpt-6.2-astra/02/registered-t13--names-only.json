@@ -1,0 +1,38 @@
+{
+  "repeat": 2,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t13",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:33:28.447142+00:00",
+  "request_ms": 45760.365309,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-ba8a-7451-bf53-2059414bf92c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 397,
+    "reasoning_output_tokens": 27
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 397,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives have two white labels and one black label. By elimination, the Blue WD is my best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [153, 502, 303, 662],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label partly visible to the left of the cover.\",\n      \"decision_reason\": \"I tentatively assign the 250 GB Seagate here. The capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [275, 406, 510, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque rectangular cover in the second position from the left.\",\n      \"decision_reason\": \"The exposed label colors account for both white Seagates and the black Seagate, leaving the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [498, 494, 677, 659],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label on the exposed drive immediately right of the cover.\",\n      \"decision_reason\": \"Its label matches the catalog's Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [659, 502, 856, 663],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label on the rightmost drive.\",\n      \"decision_reason\": \"I tentatively assign the remaining 500 GB Seagate here. The two white-label identities could be reversed.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9809562767021179,
+  "localized_correct_id": 1
+}

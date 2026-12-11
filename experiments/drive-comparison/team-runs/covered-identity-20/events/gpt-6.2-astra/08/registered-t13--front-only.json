@@ -1,0 +1,39 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t13",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:42:48.060163+00:00",
+  "request_ms": 11106.997769,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26332-4401-7763-bd3e-a75ebe329fe4",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17592,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 358,
+    "reasoning_output_tokens": 14
+  },
+  "usage": {
+    "prompt_tokens": 17592,
+    "completion_tokens": 358,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives match D, B and C, leaving A as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [152, 503, 306, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The far-left white label has a row of certification marks across its middle.\",\n      \"decision_reason\": \"The placement of those marks matches the 500 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [275, 405, 512, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque cover hides the second drive from the left.\",\n      \"decision_reason\": \"A is the only catalog identity left after matching the exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [499, 495, 679, 659],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The drive immediately right of the cover has a black label.\",\n      \"decision_reason\": \"Its label and curved metal recess match the black Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [658, 503, 855, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The far-right white label has certification marks along its bottom edge.\",\n      \"decision_reason\": \"That bottom row matches the 250 GB reference.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9948186528497409,
+  "localized_correct_id": 1
+}

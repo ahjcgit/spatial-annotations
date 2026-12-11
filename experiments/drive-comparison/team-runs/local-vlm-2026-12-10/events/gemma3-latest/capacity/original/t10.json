@@ -1,0 +1,42 @@
+{
+  "model": "gemma3:latest",
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "task": "capacity",
+  "case": "t10",
+  "arm": "original",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "image_sha256": [
+    "a9a57251d7a3af2449c3e4941ed3af64beda1f205deceb8f433968c32e4852be"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 4096
+  },
+  "think": null,
+  "execution": "local_vlm",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:16:35.485839+00:00",
+  "reply": {
+    "model": "gemma3:latest",
+    "created_at": "2026-12-10T02:16:36.7216818Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [344, 336, 788, 616],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate 2 TB drive\"\n    },\n    {\n      \"box\": [344, 648, 788, 888],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250 GB drive\"\n    },\n    {\n      \"box\": [344, 936, 788, 996],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD drive\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1189973100,
+    "load_duration": 6048700,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 180638000,
+    "eval_count": 169,
+    "eval_duration": 975326000
+  },
+  "status": "invalid",
+  "error": "Box outside source image or degenerate",
+  "elapsed_s": 1.196
+}

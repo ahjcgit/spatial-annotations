@@ -1,0 +1,63 @@
+{
+  "id": "r01-t14-front-only",
+  "case": "t14",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:19:01.947299+00:00",
+  "request_file": "requests/r01-t14-front-only.json",
+  "request_sha256": "f9dead350632b15dd1b9eada188624b880b820bf03c2cac0d8257b0f32136db8",
+  "input_image_count": 2,
+  "request_ms": 55073.502537,
+  "usage": {
+    "prompt_tokens": 830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 228,
+    "total_tokens": 1058
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        38,
+        205,
+        173,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive is white and has a Seagate logo."
+    }
+  ],
+  "client_process_cpu_ms": 1.515062,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HWLY2NNUNUUN4ZS7HD4KDWF6XD\",\"object\":\"chat.completion\",\"created\":1796555997,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[320,180,640,480],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is blue and has a WD logo.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[160,240,480,560],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is black and has a Seagate logo.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[600,180,800,480],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is white and has a Seagate logo.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[80,320,360,600],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"The drive is white and has a Seagate logo.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":830,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":228,\"total_tokens\":1058}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HWLY2NNUNUUN4ZS7HD4KDWF6XD",
+  "finished_utc": "2026-12-06T11:19:57.021526+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

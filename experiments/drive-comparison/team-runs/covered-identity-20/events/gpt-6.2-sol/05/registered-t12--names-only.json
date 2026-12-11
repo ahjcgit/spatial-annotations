@@ -1,0 +1,39 @@
+{
+  "repeat": 5,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:42:04.380213+00:00",
+  "request_ms": 17865.380403,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-999c-7df0-bcfb-b64188dfbb54",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817a650bd8f566-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 16027,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 353,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16027,
+    "completion_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The visible drives appear to be B, D, and A from left to right, leaving C as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 496, 285, 668],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [294, 491, 465, 663],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the second drive from the left.\",\n      \"decision_reason\": \"Best guess for the visible white Seagate is D, though the capacity is not clearly legible.\"\n    },\n    {\n      \"bbox_1000\": [464, 484, 644, 651],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label immediately left of the cover.\",\n      \"decision_reason\": \"The label matches the catalog's Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [621, 382, 912, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Opaque black cover with a shipping label at the right end of the row.\",\n      \"decision_reason\": \"C is the remaining identity if the visible white Seagate is D.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.980498374864572,
+  "localized_correct_id": 1
+}

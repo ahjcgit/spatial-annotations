@@ -1,0 +1,38 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:48:22.379145+00:00",
+  "request_ms": 15063.888458,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26337-5e0f-78d2-a47e-1325f702b4e5",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17028,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 409,
+    "reasoning_output_tokens": 43
+  },
+  "usage": {
+    "prompt_tokens": 17028,
+    "completion_tokens": 409,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"D is a low-confidence layout guess. The cover hides the entire drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 473, 129, 687],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The left edge of the image clips most of the drive. Part of its white label and dark base are visible.\",\n      \"decision_reason\": \"Tentatively assigned B. The capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [138, 472, 356, 683],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The label shows the WD logo, blue bands, and 1.0 TB.\",\n      \"decision_reason\": \"The blue WD label identifies A.\"\n    },\n    {\n      \"bbox_1000\": [373, 475, 552, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"A white Seagate label is visible immediately to the right of the WD drive.\",\n      \"decision_reason\": \"The label supports a white Seagate identity. The choice of C over D is a guess because the capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The gray rectangle covers the rightmost position in the row.\",\n      \"decision_reason\": \"Assuming each catalog drive appears once, the tentative visible assignments leave D.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 0
+}

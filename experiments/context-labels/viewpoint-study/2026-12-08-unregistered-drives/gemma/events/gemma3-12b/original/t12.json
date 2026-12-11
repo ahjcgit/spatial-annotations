@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:12b",
+  "catalog": "original",
+  "case": "t12",
+  "source_sha256": "61f2e9ec5c5c0649b378f0866ea6b042e6ed544095cdee4a081b21d5c8eef463",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T10:20:15.241264+00:00",
+      "seconds": 57.49862006196054
+    }
+  ],
+  "reply": {
+    "model": "gemma3:12b",
+    "created_at": "2026-12-09T10:21:12.725205698Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\": [\n  {\n    \"box\": [170, 430, 320, 670],\n    \"key\": \"A\",\n    \"cue\": \"Blue WD label and casing visible.\"\n  },\n  {\n    \"box\": [370, 400, 520, 680],\n    \"key\": \"B\",\n    \"cue\": \"Black Seagate 2 TB label and casing visible.\"\n  }\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 57483494907,
+    "load_duration": 1607752,
+    "prompt_eval_count": 467,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 31222736000,
+    "eval_count": 115,
+    "eval_duration": 25965732000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

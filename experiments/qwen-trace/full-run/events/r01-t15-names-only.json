@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:49:22.570450+00:00",
+  "request_file": "requests/r01-t15-names-only.json",
+  "request_sha256": "294f764a3d196a0c47d691d2756723dda0f3cc6f88c8ab7bb306df356a1b0848",
+  "input_image_count": 1,
+  "request_ms": 14616.353715,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 824,
+    "completion_tokens": 240,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        326,
+        132,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label",
+      "decision_reason": "white casing and visible 250 GB capacity label match catalog C"
+    },
+    {
+      "alias": "B",
+      "box": [
+        134,
+        323,
+        211,
+        432
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, 2 TB label",
+      "decision_reason": "black casing and visible 2 TB capacity label match catalog B"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        320,
+        293,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label",
+      "decision_reason": "white casing and visible 500 GB capacity label match catalog D"
+    },
+    {
+      "alias": "A",
+      "box": [
+        298,
+        320,
+        374,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, WD logo",
+      "decision_reason": "blue label and WD logo match catalog A"
+    }
+  ],
+  "client_process_cpu_ms": 1.814375,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-aabbdec2f8ff19a5\",\"object\":\"chat.completion\",\"created\":1796521762,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,510,275,680],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, 250 GB label\\\",\\\"decision_reason\\\":\\\"white casing and visible 250 GB capacity label match catalog C\\\"},{\\\"bbox_1000\\\":[280,505,440,675],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, 2 TB label\\\",\\\"decision_reason\\\":\\\"black casing and visible 2 TB capacity label match catalog B\\\"},{\\\"bbox_1000\\\":[450,500,610,670],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, 500 GB label\\\",\\\"decision_reason\\\":\\\"white casing and visible 500 GB capacity label match catalog D\\\"},{\\\"bbox_1000\\\":[620,500,780,670],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label, WD logo\\\",\\\"decision_reason\\\":\\\"blue label and WD logo match catalog A\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":824,\"completion_tokens\":240,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-aabbdec2f8ff19a5",
+  "finished_utc": "2026-12-06T01:49:37.187706+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

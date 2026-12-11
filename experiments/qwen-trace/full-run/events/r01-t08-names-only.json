@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:37:24.484320+00:00",
+  "request_file": "requests/r01-t08-names-only.json",
+  "request_sha256": "d32e3d7f6d0e82e853408345514fa60d40bf6a3dda4be331f93410a3249381ca",
+  "input_image_count": 1,
+  "request_ms": 14895.552177,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 828,
+    "completion_tokens": 244,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        0,
+        288,
+        80,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, small label",
+      "decision_reason": "white casing and small size consistent with Seagate 250 GB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        96,
+        288,
+        184,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo",
+      "decision_reason": "black casing and Seagate branding match the 2 TB model"
+    },
+    {
+      "alias": "D",
+      "box": [
+        204,
+        288,
+        296,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, larger than C",
+      "decision_reason": "white casing and larger size consistent with Seagate 500 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        312,
+        288,
+        400,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "blue label and WD branding match the WD drive"
+    }
+  ],
+  "client_process_cpu_ms": 1.874841,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-a280e3406a1950ee\",\"object\":\"chat.completion\",\"created\":1796521044,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[0, 450, 166, 650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, small label\\\",\\\"decision_reason\\\":\\\"white casing and small size consistent with Seagate 250 GB\\\"},{\\\"bbox_1000\\\":[200, 450, 383, 650],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, visible Seagate logo\\\",\\\"decision_reason\\\":\\\"black casing and Seagate branding match the 2 TB model\\\"},{\\\"bbox_1000\\\":[425, 450, 616, 650],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, larger than C\\\",\\\"decision_reason\\\":\\\"white casing and larger size consistent with Seagate 500 GB\\\"},{\\\"bbox_1000\\\":[650, 450, 833, 650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD logo\\\",\\\"decision_reason\\\":\\\"blue label and WD branding match the WD drive\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":828,\"completion_tokens\":244,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-a280e3406a1950ee",
+  "finished_utc": "2026-12-06T01:37:39.380806+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.6358302970419317
+    }
+  ]
+}

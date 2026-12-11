@@ -1,0 +1,37 @@
+{
+  "database": "artifacts/rayneo-demo/demo.db",
+  "access": "read-only",
+  "objects": [
+    {
+      "object_name": "Hand sanitizer",
+      "annotation_count": 3
+    },
+    {
+      "object_name": "Mug A",
+      "annotation_count": 3
+    },
+    {
+      "object_name": "Mug B",
+      "annotation_count": 0
+    },
+    {
+      "object_name": "Other bottle",
+      "annotation_count": 0
+    }
+  ],
+  "total_annotations": 6,
+  "matching_annotation_text_count": 0,
+  "search_terms": [
+    "seagate",
+    "western digital",
+    "blue wd",
+    "hard drive",
+    "hard disk",
+    "barracuda",
+    "250 gb",
+    "500 gb",
+    "2 tb"
+  ],
+  "drive_objects": 0,
+  "drive_registry": "registry.csv"
+}

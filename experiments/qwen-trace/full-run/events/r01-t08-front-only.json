@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:49:57.338963+00:00",
+  "request_file": "requests/r01-t08-front-only.json",
+  "request_sha256": "b6c9e59c93f9243972222d884631427794ee792b93f8ba194fcab8c3be8dd625",
+  "input_image_count": 2,
+  "request_ms": 17837.175319,
+  "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1296,
+    "completion_tokens": 292,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        0,
+        294,
+        67,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate label, 250 GB",
+      "decision_reason": "Label clearly shows 'Seagate' and '250 GB'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        67,
+        294,
+        134,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB, visible model number",
+      "decision_reason": "The drive is black with a Seagate label, and the model number 'ST2000DM001' is visible, matching the 2 TB capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        134,
+        294,
+        202,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate label, 500 GB",
+      "decision_reason": "Label clearly shows 'Seagate' and '500 GB'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        202,
+        294,
+        269,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label, 1.0 TB",
+      "decision_reason": "The drive has a distinctive blue WD label with '1.0TB' clearly visible."
+    }
+  ],
+  "client_process_cpu_ms": 2.423551,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-846f1a90871e1db6\",\"object\":\"chat.completion\",\"created\":1796521797,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[0, 460, 140, 700],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Seagate label, 250 GB\\\",\\\"decision_reason\\\":\\\"Label clearly shows 'Seagate' and '250 GB'.\\\"},{\\\"bbox_1000\\\":[140, 460, 280, 700],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black Seagate 2 TB, visible model number\\\",\\\"decision_reason\\\":\\\"The drive is black with a Seagate label, and the model number 'ST2000DM001' is visible, matching the 2 TB capacity.\\\"},{\\\"bbox_1000\\\":[280, 460, 420, 700],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Seagate label, 500 GB\\\",\\\"decision_reason\\\":\\\"Label clearly shows 'Seagate' and '500 GB'.\\\"},{\\\"bbox_1000\\\":[420, 460, 560, 700],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Blue WD label, 1.0 TB\\\",\\\"decision_reason\\\":\\\"The drive has a distinctive blue WD label with '1.0TB' clearly visible.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1004,\"total_tokens\":1296,\"completion_tokens\":292,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-846f1a90871e1db6",
+  "finished_utc": "2026-12-06T01:50:15.177383+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.579215830875123
+    }
+  ]
+}

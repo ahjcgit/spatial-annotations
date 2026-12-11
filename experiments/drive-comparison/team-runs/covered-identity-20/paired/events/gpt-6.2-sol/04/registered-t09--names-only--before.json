@@ -1,0 +1,39 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:33:13.022468+00:00",
+  "request_ms": 15356.004607,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-7d58-7d62-bb6d-0756b55b2c91",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16438,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 495,
+    "reasoning_output_tokens": 104
+  },
+  "usage": {
+    "prompt_tokens": 16438,
+    "completion_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. Its capacity is not legible, so 250 GB is a best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [143, 478, 369, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"The label layout differs from the covered drive's. I tentatively assign this one to the 500 GB catalog entry.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The gray cover aligns with the middle white-label Seagate in the unobscured photo.\",\n      \"decision_reason\": \"The middle drive's label appears to be the older of the two white Seagate designs, making 250 GB my best guess.\"\n    },\n    {\n      \"bbox_1000\": [656, 467, 958, 719],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the drive immediately right of the cover.\",\n      \"decision_reason\": \"It matches the catalog's only black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [953, 466, 1000, 563],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a sliver of the fourth drive is visible at the right edge.\",\n      \"decision_reason\": \"The label is out of frame, so Blue WD is a guess by elimination.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

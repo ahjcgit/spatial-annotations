@@ -1,0 +1,32 @@
+{
+  "scoring": "closed-set-id-and-note-v2",
+  "plan_sha256": "9cd3473fa041f58d86486ca16297fcfaa92deeb0d6511482f4907d8c255a05ab",
+  "model": "qwen3-vl:2b-instruct",
+  "endpoint": "http://127.0.0.1:11439/v1",
+  "inference_server_operator_reported": {
+    "revision": "afc393e3572c07db0bc84aa460d928a16c75f3fbb9ca9e0dccc4fbd2dafb573e",
+    "runtime": "Ollama 0.40.21",
+    "hardware": "Intel Core i7-10700, CPU only",
+    "quantization": "Q4_K_M",
+    "threads": null,
+    "context_window": 8192,
+    "cache_policy": null
+  },
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 1536,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "timeout_s": 480.0,
+  "client": {
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "python": "3.11.16",
+    "httpx": "0.28.1"
+  },
+  "runner_sha256": "2886b7a13295ea131db1dc191404d3e72cc02e8f7013530f3fccf1971650d6b3",
+  "common_sha256": "7e90b263ce43af1bc926ba9f9a540d1db4c767c76ef6a94e8fa14b733b5fe229"
+}

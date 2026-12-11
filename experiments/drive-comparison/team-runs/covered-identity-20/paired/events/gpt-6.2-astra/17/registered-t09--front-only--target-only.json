@@ -1,0 +1,39 @@
+{
+  "repeat": 17,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:54:44.600405+00:00",
+  "request_ms": 14354.264007,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633d-32fd-7303-a077-3f67b151b83f",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17597,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 419,
+    "reasoning_output_tokens": 64
+  },
+  "usage": {
+    "prompt_tokens": 17597,
+    "completion_tokens": 419,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"D is visible on the left and B is visible on the right. I tentatively assign A to the cropped far-right drive, leaving C under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [143, 478, 360, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a large square code near the upper right.\",\n      \"decision_reason\": \"The code position and certification symbols match D\u2019s reference label.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The gray rectangle fully conceals this drive.\",\n      \"decision_reason\": \"C is my guess by elimination. It depends on the uncertain far-right identification.\"\n    },\n    {\n      \"bbox_1000\": [653, 466, 957, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label with a light border.\",\n      \"decision_reason\": \"B is the only catalog drive with this label.\"\n    },\n    {\n      \"bbox_1000\": [948, 466, 1000, 670],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a narrow metal edge and corner are visible at the far right.\",\n      \"decision_reason\": \"A is a low-confidence guess because the identifying label is outside the frame.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

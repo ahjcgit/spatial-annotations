@@ -1,0 +1,18 @@
+{
+  "identity": "B",
+  "assigned_note": "Tea",
+  "view": "side",
+  "source_sha256": "538385c43d55c59830c50bae6e090baf7cb25ecd6c78800894fa2aa4be6c8803",
+  "crop_xyxy_pixels": [
+    231,
+    113,
+    288,
+    283
+  ],
+  "reference_sha256": "5fcd30e7d108886c30b043f6abfdc0643ac240ac7a0417c6d66784ccafabefe2",
+  "visible_cue": "Vertical light lettering on the orange body, silver band and grey lid with a protruding side fitting.",
+  "reference_files": [
+    "distinct-practice/refs/B-2.jpg",
+    "distinct-field/refs/B-2.jpg"
+  ]
+}

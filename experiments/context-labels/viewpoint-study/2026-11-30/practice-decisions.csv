@@ -1,0 +1,11 @@
+take,condition,body,identifiable,visual,position,nearest_appearance,similarity_A,similarity_B
+t01,45deg/enrollment/swap/visible,B,True,B,B,B,0.8290183544158936,0.9098278284072876
+t02,45deg/new/stay/absent,none,False,,A,A,0.9311612248420715,0.9026438593864441
+t03,45deg/new/swap/visible,B,True,B,B,B,0.8230387568473816,0.9446642994880676
+t04,45deg/new/stay/visible,B,True,B,B,B,0.8623545169830322,0.9476019144058228
+t05,0deg/new/swap/visible,B,True,B,A,B,0.8693509697914124,0.9590588212013245
+t06,45deg/enrollment/stay/visible,A,True,A,B,A,0.9346707463264465,0.8876955509185791
+t07,0deg/enrollment/swap/visible,B,True,B,A,B,0.9159776568412781,0.9877370595932007
+t08,0deg/enrollment/stay/visible,A,True,A,A,A,0.9902653694152832,0.930432915687561
+t09,0deg/new/stay/visible,B,True,B,B,B,0.8268871307373047,0.9387775659561157
+t10,45deg/enrollment/stay/covered,A,False,,B,A,0.9415990114212036,0.8803493976593018

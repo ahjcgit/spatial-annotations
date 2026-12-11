@@ -1,0 +1,38 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:32:43.428110+00:00",
+  "request_ms": 12626.154683,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-0a46-7112-9246-da361e2af006",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 362,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 362,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover hides the leftmost drive. D is a guess by elimination, with the adjacent pale-label drive tentatively assigned C.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray rectangle at the left end of the row.\",\n      \"decision_reason\": \"The visible drives appear to be B, C, and A, leaving D as the best guess.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label on a silver casing immediately right of the cover.\",\n      \"decision_reason\": \"The darker face best matches the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 606, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Pale label between the dark-label drive and the blue-label drive.\",\n      \"decision_reason\": \"The face fits a white Seagate. The capacity is unreadable, so the 250 GB assignment is tentative.\"\n    },\n    {\n      \"bbox_1000\": [608, 529, 742, 638],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label on the rightmost drive.\",\n      \"decision_reason\": \"The blue label bands match the Blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-06T11:42:29.361662+00:00",
+  "request_file": "requests/r01-t20-names-only.json",
+  "request_sha256": "743f4860766c3b8aa728e206624c1c781fa4047dabc66310ebf9422fd1409338",
+  "input_image_count": 1,
+  "request_ms": 96852.512356,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 277,
+    "total_tokens": 835
+  },
+  "reported_model": "gemma3:12b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        80,
+        405,
+        137,
+        469
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color",
+      "decision_reason": "The drive is black and appears to be a Seagate based on the label."
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        401,
+        200,
+        465
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color",
+      "decision_reason": "The drive is white and appears to be a Seagate based on the label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        205,
+        399,
+        263,
+        463
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue color",
+      "decision_reason": "The drive is blue and appears to be a WD based on the label."
+    },
+    {
+      "alias": "D",
+      "box": [
+        268,
+        401,
+        325,
+        465
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color",
+      "decision_reason": "The drive is white and appears to be a Seagate based on the label."
+    }
+  ],
+  "client_process_cpu_ms": 1.611257,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I2UUBF63X3QLZ3OLWHK5E64A7K\",\"object\":\"chat.completion\",\"created\":1796557446,\"model\":\"gemma3:12b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[167,633,286,733],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color\\\",\\\"decision_reason\\\":\\\"The drive is black and appears to be a Seagate based on the label.\\\",\\\"note\\\":\\\"Black Seagate 2 TB\\\"},\\n{\\\"bbox_1000\\\":[297,627,417,727],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White color\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be a Seagate based on the label.\\\",\\\"note\\\":\\\"White Seagate 500 GB\\\"},\\n{\\\"bbox_1000\\\":[428,623,548,723],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Blue color\\\",\\\"decision_reason\\\":\\\"The drive is blue and appears to be a WD based on the label.\\\",\\\"note\\\":\\\"Blue WD\\\"},\\n{\\\"bbox_1000\\\":[559,627,678,727],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White color\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be a Seagate based on the label.\\\",\\\"note\\\":\\\"White Seagate 250 GB\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":277,\"total_tokens\":835}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I2UUBF63X3QLZ3OLWHK5E64A7K",
+  "finished_utc": "2026-12-06T11:44:06.214767+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,38 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:34:32.815370+00:00",
+  "request_ms": 10455.608989,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-b509-7bf2-b4d6-37cb2393ce55",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16030,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 341,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16030,
+    "completion_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible drives appear to be B, A, and C from left to right, leaving D as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 439, 329, 707],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with a shipping label.\",\n      \"decision_reason\": \"No drive label is visible under the cover. D is inferred by elimination.\"\n    },\n    {\n      \"bbox_1000\": [331, 515, 481, 712],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Large black label on the first exposed drive.\",\n      \"decision_reason\": \"B is the catalog's black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [499, 517, 647, 716],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label on the middle exposed drive.\",\n      \"decision_reason\": \"The blue label matches the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [658, 522, 808, 726],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the rightmost exposed drive.\",\n      \"decision_reason\": \"The white label fits either C or D. The capacity is not legible, so C is a guess.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9499254009697874,
+  "localized_correct_id": 1
+}

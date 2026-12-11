@@ -1,0 +1,39 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:53:11.854445+00:00",
+  "request_ms": 17992.483275,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633b-c8c1-75e1-a86d-5f72d2d28061",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17593,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 421,
+    "reasoning_output_tokens": 45
+  },
+  "usage": {
+    "prompt_tokens": 17593,
+    "completion_tokens": 421,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The visible drives appear to be D on the left, B on the right, and possibly A at the far-right edge. That leaves C as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 360, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with a green P and a square code near the upper right.\",\n      \"decision_reason\": \"The upper-right code and label layout match D more closely than C.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The grey cover obscures the entire drive.\",\n      \"decision_reason\": \"C is the remaining catalog entry if the partial drive at the far right is A.\"\n    },\n    {\n      \"bbox_1000\": [656, 467, 958, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label with a barcode near the bottom.\",\n      \"decision_reason\": \"The label and curved stamping at the upper right match B.\"\n    },\n    {\n      \"bbox_1000\": [950, 467, 1000, 688],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a narrow slice of metal housing and a dark sidewall are visible at the right edge.\",\n      \"decision_reason\": \"A is a low-confidence guess from the housing outline. The label is outside the frame.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

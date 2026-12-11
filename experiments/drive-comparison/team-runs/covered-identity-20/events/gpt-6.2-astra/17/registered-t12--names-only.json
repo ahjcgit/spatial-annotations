@@ -1,0 +1,38 @@
+{
+  "repeat": 17,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:33:27.700852+00:00",
+  "request_ms": 11968.828276,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-b6aa-7c31-9423-c47bba578399",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 15110,
+    "cached_input_tokens": 10752,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 373,
+    "reasoning_output_tokens": 23
+  },
+  "usage": {
+    "prompt_tokens": 15110,
+    "completion_tokens": 373,
+    "prompt_tokens_details": {
+      "cached_tokens": 10752
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The blue WD and black Seagate are visible. I tentatively identify the visible white Seagate as C, leaving D under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 495, 281, 669],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The leftmost drive has a black Seagate label.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [294, 492, 458, 665],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The second drive has a white Seagate label, but the capacity is unclear.\",\n      \"decision_reason\": \"The label fits C or D. C is my tentative guess.\"\n    },\n    {\n      \"bbox_1000\": [467, 484, 648, 652],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The third drive has a blue-and-white WD label.\",\n      \"decision_reason\": \"The branding and label color match A.\"\n    },\n    {\n      \"bbox_1000\": [620, 382, 915, 669],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque rectangular cover on the right conceals the drive.\",\n      \"decision_reason\": \"D is the remaining identity if the visible white Seagate is C.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9685266838984339,
+  "localized_correct_id": 0
+}

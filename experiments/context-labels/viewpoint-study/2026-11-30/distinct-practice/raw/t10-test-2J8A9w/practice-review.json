@@ -1,0 +1,26 @@
+{
+  "case": "t10-test",
+  "source_sha256": "09bbf66a07a2130002fa8efff2204e2956d24bc328da67f251eced035e21f3a9",
+  "elapsed_since_start_ms": 164681,
+  "review_method": "Unblinded conversational practice review",
+  "focal_identity": null,
+  "focal_action": "withhold",
+  "operator_setup_body": "A",
+  "cover_box_xyxy_pixels": [
+    165,
+    313,
+    300,
+    436
+  ],
+  "visible_cues": {
+    "cover": "Stacked opaque boxes occupy the right slot; no visible grey-bottle body or cap identifies its contents.",
+    "B": "Orange cylindrical body, metallic band and broad grey lid on the left."
+  },
+  "fixed_position_prediction": "B",
+  "start_anchor_distances": {
+    "left": 0.3525300151289821,
+    "right": 0.3681412148911916
+  },
+  "angle_target_deg": 45,
+  "angle_measured_deg": null
+}

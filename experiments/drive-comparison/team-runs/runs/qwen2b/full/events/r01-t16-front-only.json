@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T09:36:47.910406+00:00",
+  "request_file": "requests/r01-t16-front-only.json",
+  "request_sha256": "03bb409283486a11c6704f23bfa517d543ae0e249037589a7bb884618d5b94bc",
+  "input_image_count": 2,
+  "request_ms": 38375.609122,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 386,
+    "total_tokens": 2798
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        336,
+        191,
+        632
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label with Seagate logo and model information",
+      "decision_reason": "The drive in the bottom-left corner is a Seagate 250 GB drive, which matches the description of the catalog entry C: White Seagate 250 GB. The label is clearly visible, and the drive is in the foreground, making it the most likely candidate."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        310,
+        253,
+        432
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label with Seagate logo and model information",
+      "decision_reason": "The drive in the center is a Seagate 250 GB drive, which matches the description of the catalog entry B: Black Seagate 2 TB. The label is visible, and the drive is in the center, making it the most likely candidate."
+    },
+    {
+      "alias": "D",
+      "box": [
+        268,
+        310,
+        353,
+        432
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label with Seagate logo and model information",
+      "decision_reason": "The drive in the bottom-right corner is a Seagate 250 GB drive, which matches the description of the catalog entry D: White Seagate 500 GB. The label is visible, and the drive is in the foreground, making it the most likely candidate."
+    }
+  ],
+  "client_process_cpu_ms": 1.790288,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-D6YZ7KSXZVBIUEZX2CM26N4G5J\",\"object\":\"chat.completion\",\"created\":1796549846,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 525, 398, 988],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model information\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner is a Seagate 250 GB drive, which matches the description of the catalog entry C: White Seagate 250 GB. The label is clearly visible, and the drive is in the foreground, making it the most likely candidate.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [350, 485, 528, 675],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model information\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center is a Seagate 250 GB drive, which matches the description of the catalog entry B: Black Seagate 2 TB. The label is visible, and the drive is in the center, making it the most likely candidate.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [558, 485, 735, 675],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label with Seagate logo and model information\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner is a Seagate 250 GB drive, which matches the description of the catalog entry D: White Seagate 500 GB. The label is visible, and the drive is in the foreground, making it the most likely candidate.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":386,\"total_tokens\":2798}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-D6YZ7KSXZVBIUEZX2CM26N4G5J",
+  "finished_utc": "2026-12-06T09:37:26.286774+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,38 @@
+{
+  "repeat": 18,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:45:08.787375+00:00",
+  "request_ms": 10765.381564,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-69a5-7ba0-8ebe-8900ed89d599",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16030,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 355,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16030,
+    "completion_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Best guess by elimination. The three exposed drives appear to match B, C, and A.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 497, 283, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [296, 492, 461, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive from the left.\",\n      \"decision_reason\": \"The label layout appears to match the 250 GB Seagate, though the capacity is not clearly legible.\"\n    },\n    {\n      \"bbox_1000\": [467, 484, 643, 655],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label on the third drive from the left.\",\n      \"decision_reason\": \"A is the only WD drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [620, 383, 913, 664],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with a shipping label at the right end of the row.\",\n      \"decision_reason\": \"D is the remaining catalog entry if the three visible drives are B, C, and A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9750812567713976,
+  "localized_correct_id": 0
+}

@@ -1,0 +1,77 @@
+split,scene,region,method,truth,identifiable,condition,forced,margin,gated,ms
+rows,t01,t01,color,none,False,absent,C,0.0021409988403320312,,0.30669
+rows,t01,t01,squeeze,none,False,absent,A,0.08564731478691101,,4.66793
+rows,t02,t02,color,B,False,covered,A,0.019892215728759766,,0.377851
+rows,t02,t02,squeeze,B,False,covered,A,0.025984764099121094,,4.731416
+rows,t03,t03,color,D,False,label-facing,C,0.002235889434814453,,0.312549
+rows,t03,t03,squeeze,D,False,label-facing,D,0.029487788677215576,,4.73871
+rows,t04,t04,color,A,True,label-facing,A,0.018359005451202393,,0.468259
+rows,t04,t04,squeeze,A,True,label-facing,A,0.07653582096099854,,4.667268
+rows,t05,t05,color,A,True,oblique,C,0.012692570686340332,,0.366146
+rows,t05,t05,squeeze,A,True,oblique,B,0.006407201290130615,,4.659091
+rows,t06,t06,color,B,True,label-facing,A,0.018182039260864258,,0.399277
+rows,t06,t06,squeeze,B,True,label-facing,B,0.07164973020553589,,4.654366
+rows,t07,t07,color,none,False,absent,C,0.002696514129638672,,0.380134
+rows,t07,t07,squeeze,none,False,absent,C,0.004811704158782959,,4.638428
+rows,t08,t08,color,B,False,label-hidden,B,0.0861670970916748,B,0.519773
+rows,t08,t08,squeeze,B,False,label-hidden,B,0.09046995639801025,,4.717039
+rows,t09,t09,color,C,True,label-facing,A,0.0030287504196166992,,0.485097
+rows,t09,t09,squeeze,C,True,label-facing,D,0.010511040687561035,,4.650845
+rows,t10,t10,color,B,True,oblique,C,0.0006819963455200195,,0.371998
+rows,t10,t10,squeeze,B,True,oblique,B,0.08802741765975952,,4.658347
+rows,t11,t11,color,D,True,oblique,D,0.005637109279632568,,0.373848
+rows,t11,t11,squeeze,D,True,oblique,D,0.011554479598999023,,4.668219
+rows,t12,t12,color,C,False,covered,A,0.013405859470367432,,0.629043
+rows,t12,t12,squeeze,C,False,covered,C,0.005967378616333008,,4.687271
+rows,t13,t13,color,A,False,covered,A,0.02332550287246704,,0.587526
+rows,t13,t13,squeeze,A,False,covered,A,0.005669713020324707,,4.834929
+rows,t14,t14,color,none,False,absent,C,0.0003948807716369629,,0.410647
+rows,t14,t14,squeeze,none,False,absent,D,0.0023498237133026123,,4.788133
+rows,t15,t15,color,D,False,label-hidden,B,0.022024214267730713,,0.401712
+rows,t15,t15,squeeze,D,False,label-hidden,B,0.08318519592285156,,4.641196
+rows,t16,t16,color,none,False,absent,B,0.0016592144966125488,,0.383754
+rows,t16,t16,squeeze,none,False,absent,A,0.038068681955337524,,4.620949
+rows,t17,t17,color,A,True,label-hidden,A,0.011596739292144775,,0.401602
+rows,t17,t17,squeeze,A,True,label-hidden,B,0.08065283298492432,,4.602576
+rows,t18,t18,color,D,False,covered,A,0.009585082530975342,,0.547348
+rows,t18,t18,squeeze,D,False,covered,C,0.0023900270462036133,,4.775116
+rows,t19,t19,color,C,True,oblique,D,0.005875885486602783,,0.349599
+rows,t19,t19,squeeze,C,True,oblique,C,0.019917845726013184,,4.751416
+rows,t20,t20,color,C,False,label-hidden,B,0.01273488998413086,,0.390496
+rows,t20,t20,squeeze,C,False,label-hidden,B,0.06977105140686035,,4.638912
+random,scene01,upper left,color,B,,random,A,0.006925046443939209,,0.35508
+random,scene01,upper left,squeeze,B,,random,B,0.010593712329864502,,4.616095
+random,scene01,upper right,color,A,,random,A,0.005128979682922363,,0.344373
+random,scene01,upper right,squeeze,A,,random,A,0.07401543855667114,,4.609017
+random,scene01,lower left,color,C,,random,A,0.008429408073425293,,0.402974
+random,scene01,lower left,squeeze,C,,random,D,0.004894912242889404,,4.641591
+random,scene01,lower right,color,D,,random,C,0.0002345442771911621,,0.483021
+random,scene01,lower right,squeeze,D,,random,D,0.017214417457580566,,4.708808
+random,scene02,upper center,color,C,,random,A,0.002734243869781494,,0.331102
+random,scene02,upper center,squeeze,C,,random,D,0.002307415008544922,,4.697678
+random,scene02,lower left,color,B,,random,C,0.006523311138153076,,0.388353
+random,scene02,lower left,squeeze,B,,random,D,0.029561102390289307,,4.679072
+random,scene02,lower right,color,A,,random,A,0.0012305974960327148,,0.405164
+random,scene02,lower right,squeeze,A,,random,A,0.062048912048339844,,4.636707
+random,scene03,top,color,C,,random,C,0.0028774142265319824,,0.410434
+random,scene03,top,squeeze,C,,random,D,0.01566004753112793,,4.594062
+random,scene03,lower right,color,D,,random,D,0.0011304020881652832,,0.416596
+random,scene03,lower right,squeeze,D,,random,A,0.00011849403381347656,,4.626426
+random,scene03,"center-left, on top",color,A,,random,A,0.009959936141967773,,0.545656
+random,scene03,"center-left, on top",squeeze,A,,random,A,0.08263450860977173,,4.804735
+random,scene03,"lower left, partially beneath A",color,B,,random,B,0.004872798919677734,,0.420694
+random,scene03,"lower left, partially beneath A",squeeze,B,,random,A,0.05409073829650879,,4.676331
+random,scene04,upper left,color,B,,random,B,0.0074645280838012695,,0.365287
+random,scene04,upper left,squeeze,B,,random,B,0.06025576591491699,,4.655016
+random,scene04,upper right,color,C,,random,B,0.02922999858856201,B,0.372599
+random,scene04,upper right,squeeze,C,,random,B,0.07463908195495605,,4.616221
+random,scene04,bottom,color,A,,random,A,0.006497740745544434,,0.519924
+random,scene04,bottom,squeeze,A,,random,A,0.07912397384643555,,4.575234
+random,scene05,"top, farthest",color,D,,random,A,0.017834067344665527,,0.266171
+random,scene05,"top, farthest",squeeze,D,,random,D,0.0006214380264282227,,4.604793
+random,scene05,center left,color,A,,random,A,0.008062303066253662,,0.324902
+random,scene05,center left,squeeze,A,,random,A,0.03272974491119385,,4.763786
+random,scene05,center right,color,C,,random,A,0.002578556537628174,,0.332552
+random,scene05,center right,squeeze,C,,random,D,0.015791475772857666,,4.70014
+random,scene05,"bottom, nearest",color,B,,random,C,0.0005040764808654785,,0.462674
+random,scene05,"bottom, nearest",squeeze,B,,random,B,0.056010305881500244,,4.630925

@@ -1,0 +1,39 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:35:32.069349+00:00",
+  "request_ms": 11214.590244,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-9c8b-7853-95ae-26066b03051a",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16581,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 367,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16581,
+    "completion_tokens": 367,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"Best guess by elimination. The three visible drives appear to match D, B, and C from left to right.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [150, 498, 312, 660],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with square codes on the right and certification marks around the middle.\",\n      \"decision_reason\": \"The visible label layout is closer to the 500 GB Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [272, 406, 509, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque shipping cover outlined by the box edges.\",\n      \"decision_reason\": \"The drive itself is not visible. A is the remaining catalog entry after matching the exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [498, 493, 680, 657],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on a silver casing with a curved recess at the upper right.\",\n      \"decision_reason\": \"The black label and casing match the 2 TB Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [661, 503, 856, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with the Seagate logo near the upper left and certification marks near the bottom.\",\n      \"decision_reason\": \"The visible label layout is closer to the 250 GB Barracuda reference.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9639075384130131,
+  "localized_correct_id": 1
+}

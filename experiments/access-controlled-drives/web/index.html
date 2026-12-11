@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Drive label experiment</title>
+    <link rel="stylesheet" href="/study/study.css" />
+    <script src="/study/study.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Drive label experiment</h1>
+        <nav aria-label="Experiment resources">
+          <a href="/study/results/">Experiment results</a
+          ><a href="/static/index.html">Manage annotations</a>
+        </nav>
+      </header>
+      <p>
+        Alice can see a registered drive’s name and private status. Bob can see
+        its name. Try the same image under each account to compare what appears.
+      </p>
+      <form id="login">
+        <h2>Sign in as the wearer</h2>
+        <label
+          >Wearer<select id="user">
+            <option value="alice">Alice</option>
+            <option value="bob">Bob</option>
+          </select></label
+        >
+        <label
+          >Password<input
+            id="password"
+            type="password"
+            required
+            autocomplete="current-password" /></label
+        ><button>Sign in</button>
+        <small
+          >The lab operator can find the generated passwords in
+          <code>artifacts/live-drive-study/accounts.json</code> on the computer
+          running the study.</small
+        >
+      </form>
+      <section id="workspace" hidden>
+        <div class="row">
+          <h2 id="signed"></h2>
+          <button type="button" id="switch">Switch wearer</button>
+        </div>
+        <label
+          >Identify the drive using<select id="mode">
+            <option value="marker">Registered QR marker</option>
+            <option value="appearance">Appearance (SIFT)</option>
+          </select></label
+        >
+        <div class="actions">
+          <button type="button" id="sample">Try sample image</button
+          ><label class="upload"
+            >Choose photo<input id="file" type="file" accept="image/*"
+          /></label>
+        </div>
+        <p id="method"></p>
+        <figure id="result" hidden>
+          <canvas
+            id="photo"
+            role="img"
+            aria-label="Captured image with authorized drive labels"
+          ></canvas>
+          <figcaption>
+            <strong>Visible labels</strong>
+            <ul id="labels"></ul>
+          </figcaption>
+        </figure>
+      </section>
+      <p id="message" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

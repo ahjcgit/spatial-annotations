@@ -1,0 +1,39 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t06",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:33:51.717209+00:00",
+  "request_ms": 10160.028488,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-147d-7aa1-a24a-f42935ee48e8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16590,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 351,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16590,
+    "completion_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible drives match D, A, and C from left to right, leaving B as the best guess for the covered drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 473, 127, 688],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The cropped white label shows a matrix code near its upper-right corner and another below it.\",\n      \"decision_reason\": \"The stacked code placement matches D's reference label.\"\n    },\n    {\n      \"bbox_1000\": [135, 472, 358, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with visible 1.0 TB marking and round black pads.\",\n      \"decision_reason\": \"The label and pad layout match A.\"\n    },\n    {\n      \"bbox_1000\": [373, 474, 552, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a lower-left matrix code and markings along the bottom.\",\n      \"decision_reason\": \"The label layout and bottom markings match C's reference.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque cover hides the drive face.\",\n      \"decision_reason\": \"B is the only catalog entry not matched to a visible drive.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

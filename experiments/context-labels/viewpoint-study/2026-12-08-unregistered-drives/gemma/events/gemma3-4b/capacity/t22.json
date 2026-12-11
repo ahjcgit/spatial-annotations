@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "catalog": "capacity",
+  "case": "t22",
+  "source_sha256": "731dd94e3a6dec6e37339da57ed07c0575e6c2361958ecc5e7e2423207017d9a",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "attempts": [
+    {
+      "start": "2026-12-09T09:52:49.647049+00:00",
+      "seconds": 37.04995181702543
+    }
+  ],
+  "reply": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-09T09:53:26.696655707Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"detections\": [\n    {\n      \"box\": [344, 234, 633, 418],\n      \"key\": \"A\",\n      \"cue\": \"Blue WD 1 TB drive\"\n    },\n    {\n      \"box\": [344, 438, 633, 613],\n      \"key\": \"B\",\n      \"cue\": \"Black Seagate 2 TB drive\"\n    },\n    {\n      \"box\": [344, 633, 633, 793],\n      \"key\": \"C\",\n      \"cue\": \"White Seagate 250 GB drive\"\n    },\n    {\n      \"box\": [344, 793, 633, 968],\n      \"key\": \"D\",\n      \"cue\": \"White Seagate 500 GB drive\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 37049158722,
+    "load_duration": 2015191,
+    "prompt_eval_count": 470,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 19264061000,
+    "eval_count": 226,
+    "eval_duration": 17727335000
+  },
+  "status": "failed",
+  "error": "Box outside source image or degenerate",
+  "detections": []
+}

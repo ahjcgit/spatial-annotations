@@ -1,0 +1,38 @@
+{
+  "repeat": 17,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:41:41.185341+00:00",
+  "request_ms": 11653.144665,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-3f1e-7610-b7b9-53fb61ba46e6",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16028,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 361,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16028,
+    "completion_tokens": 361,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The visible drives appear to be the black Seagate and the two white Seagates, leaving the blue WD as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [6, 455, 265, 665],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on the far-left drive.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [244, 447, 452, 648],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a visible Seagate logo on the second drive from the left.\",\n      \"decision_reason\": \"The label layout favors C, though the capacity is not clearly readable.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray cover between the two white-label drives.\",\n      \"decision_reason\": \"A is inferred by elimination. No label is visible under the cover.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 927, 637],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label on the far-right drive, with a different layout from the other white label.\",\n      \"decision_reason\": \"D is the best remaining white-label match, though the capacity is not clearly readable.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

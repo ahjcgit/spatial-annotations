@@ -1,0 +1,42 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "all-views--target-only",
+  "prompt_sha256": "4d8370a9d0f3b4575812f1575967afc6d1d384668c76eafe31f120895da73a85",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:41:06.756785+00:00",
+  "request_ms": 19981.428218,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-b7e9-7e62-8121-6aeea38e3d6d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a68178f96b7ab26d-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 18716,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 387,
+    "reasoning_output_tokens": 33
+  },
+  "usage": {
+    "prompt_tokens": 18716,
+    "completion_tokens": 387,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"D and B are visible. I tentatively assign the partial drive at the far right to C, leaving A as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [144, 478, 360, 683],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a square code near the upper right.\",\n      \"decision_reason\": \"The code position and label layout match D.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray cover between D and B.\",\n      \"decision_reason\": \"A is a guess by elimination, conditional on the far-right drive being C.\"\n    },\n    {\n      \"bbox_1000\": [652, 467, 958, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label with a horizontal barcode.\",\n      \"decision_reason\": \"B is the only catalog drive with this label.\"\n    },\n    {\n      \"bbox_1000\": [950, 467, 1000, 620],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Only a narrow strip of the metal lid and dark side is visible at the right edge.\",\n      \"decision_reason\": \"The lid edge looks compatible with C, but the identifying label is outside the frame.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

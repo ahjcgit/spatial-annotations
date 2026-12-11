@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-all-views",
+  "case": "t10",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:41:00.932879+00:00",
+  "request_file": "requests/r01-t10-all-views.json",
+  "request_sha256": "d202108aacc4bcea2b1a446b8e67766c01922bba7ded9e3593c82126a60ef092",
+  "input_image_count": 4,
+  "request_ms": 19345.306874,
+  "usage": {
+    "prompt_tokens": 1844,
+    "total_tokens": 2158,
+    "completion_tokens": 314,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        304,
+        120,
+        384
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB'",
+      "decision_reason": "The blue label and 'WD' branding are visible, matching the registered A drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        120,
+        304,
+        168,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2TB'",
+      "decision_reason": "The black label and 'Seagate' branding are visible, matching the registered B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        304,
+        216,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB'",
+      "decision_reason": "The white label and 'Seagate' branding with '250 GB' capacity are visible, matching the registered C drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        304,
+        264,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB'",
+      "decision_reason": "The white label and 'Seagate' branding with '500 GB' capacity are visible, matching the registered D drive."
+    }
+  ],
+  "client_process_cpu_ms": 3.69846,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-bf0479dab18b277b\",\"object\":\"chat.completion\",\"created\":1796521260,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[150, 475, 250, 600],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB'\\\",\\\"decision_reason\\\":\\\"The blue label and 'WD' branding are visible, matching the registered A drive.\\\"},{\\\"bbox_1000\\\":[250, 475, 350, 600],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with 'Seagate' and '2TB'\\\",\\\"decision_reason\\\":\\\"The black label and 'Seagate' branding are visible, matching the registered B drive.\\\"},{\\\"bbox_1000\\\":[350, 475, 450, 600],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB'\\\",\\\"decision_reason\\\":\\\"The white label and 'Seagate' branding with '250 GB' capacity are visible, matching the registered C drive.\\\"},{\\\"bbox_1000\\\":[450, 475, 550, 600],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"The white label and 'Seagate' branding with '500 GB' capacity are visible, matching the registered D drive.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":1844,\"total_tokens\":2158,\"completion_tokens\":314,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-bf0479dab18b277b",
+  "finished_utc": "2026-12-06T01:41:20.279881+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

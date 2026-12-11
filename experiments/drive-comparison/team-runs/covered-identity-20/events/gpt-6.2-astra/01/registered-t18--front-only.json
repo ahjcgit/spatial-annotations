@@ -1,0 +1,39 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:37:35.868291+00:00",
+  "request_ms": 40148.093352,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632d-800f-7310-acbf-bc5fd1beb9e0",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17588,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 408,
+    "reasoning_output_tokens": 51
+  },
+  "usage": {
+    "prompt_tokens": 17588,
+    "completion_tokens": 408,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The exposed drives appear to be B, A and C from left to right, leaving D as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [73, 438, 323, 694],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"An opaque rectangular cover hides the leftmost drive.\",\n      \"decision_reason\": \"D is the remaining catalog identity if the exposed white-label drive is C.\"\n    },\n    {\n      \"bbox_1000\": [329, 514, 483, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on a silver case with a curved recess at the upper right.\",\n      \"decision_reason\": \"The label color and case outline match reference B.\"\n    },\n    {\n      \"bbox_1000\": [498, 517, 650, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with dark circular pads around it.\",\n      \"decision_reason\": \"The blue bands and pad positions match reference A.\"\n    },\n    {\n      \"bbox_1000\": [656, 521, 810, 678],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The white label has a row of dark symbols along its bottom edge.\",\n      \"decision_reason\": \"That bottom row resembles reference C more closely than D. The capacity text is too small to read.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9545057716558347,
+  "localized_correct_id": 1
+}

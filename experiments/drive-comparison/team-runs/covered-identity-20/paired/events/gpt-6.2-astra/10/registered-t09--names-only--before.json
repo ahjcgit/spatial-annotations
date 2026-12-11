@@ -1,0 +1,39 @@
+{
+  "repeat": 10,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:47:53.981960+00:00",
+  "request_ms": 15620.217561,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-eef9-75a3-95e0-76094758ab0c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 426,
+    "reasoning_output_tokens": 26
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 426,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered position. The capacity text is too small to verify, so 500 GB is my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [144, 478, 368, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The left drive has a narrow white label with two square codes along its right edge.\",\n      \"decision_reason\": \"I assign the 250 GB Seagate to this label layout, with low confidence in the capacity.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The reference shows a broader white Seagate label and a curved recess at the upper right of the lid.\",\n      \"decision_reason\": \"The reference fixes the drive's position under the cover. I favor the 500 GB model from the label layout.\"\n    },\n    {\n      \"bbox_1000\": [652, 467, 958, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The fully visible drive to the right of the cover has a black Seagate label.\",\n      \"decision_reason\": \"The brand and label color match the catalog's Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [950, 467, 1000, 655],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A fourth drive is partly visible at the far right, with its label outside the frame.\",\n      \"decision_reason\": \"Blue WD is my guess by elimination.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

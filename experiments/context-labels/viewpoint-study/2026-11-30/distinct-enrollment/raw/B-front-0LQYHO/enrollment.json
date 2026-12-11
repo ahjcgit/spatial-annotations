@@ -1,0 +1,18 @@
+{
+  "identity": "B",
+  "assigned_note": "Tea",
+  "view": "front",
+  "source_sha256": "e3384010bbf79a16e2ee3de63d1f1b35d133e67d6984b101de64a80982930bd6",
+  "crop_xyxy_pixels": [
+    232,
+    112,
+    282,
+    284
+  ],
+  "reference_sha256": "641edeab666804125212d233c63d8e31b77b5ecae5d5de2ee663e89d664a1385",
+  "visible_cue": "Plain orange cylindrical body, silver band and broad grey lid with horizontal ridges.",
+  "reference_files": [
+    "distinct-practice/refs/B-1.jpg",
+    "distinct-field/refs/B-1.jpg"
+  ]
+}

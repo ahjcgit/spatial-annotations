@@ -1,0 +1,41 @@
+{
+  "yolox_s": {
+    "name": "yolox_s",
+    "input_size": 640,
+    "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "confidence_threshold": 0.35,
+    "runtime": "OpenCV CPU",
+    "opencv_version": "4.13.0",
+    "threads": 2,
+    "nms_threshold": 0.5,
+    "input_color": "RGB",
+    "load_ms": 34.563811,
+    "timing": "model_call_ms includes vendor preprocessing, DNN forward and NMS; total_ms includes decode and outer resize too; no network/camera/display"
+  },
+  "squeezenet_sha256": "1eeff551a67ae8d565ca33b572fc4b66e3ef357b0eb2863bb9ff47a918cc4088",
+  "python": "3.11.16",
+  "opencv": "4.13.0",
+  "threads": 2,
+  "galleries": {
+    "front-only": [
+      "0ffe88f7e80967e8061553ce7be7a58a8cb12939fac09ea4790a67664261c840",
+      "69893f9dc588e3aabadf1bc08075cef938881ce30772c0db1f4e4b3cd8b580e5",
+      "66b528ba58e05f40db456f8c379ee3bd3e28cbc95938efdc0c8121a8113756a7",
+      "75cbe78409aa0e8e736dfda549726903c1f8290d6cacd889a85dbc70cb5ea7c0"
+    ],
+    "all-views": [
+      "0ffe88f7e80967e8061553ce7be7a58a8cb12939fac09ea4790a67664261c840",
+      "39221a94a15d5a7d569f5262f2d75598f5fb386460a85f961560afd5d59d87f3",
+      "a191d15a0032f32511696b8db20f798b976e6ba959ba8c5226fa2507d8898a5c",
+      "69893f9dc588e3aabadf1bc08075cef938881ce30772c0db1f4e4b3cd8b580e5",
+      "bc7a212a61ecde2055a4f12a918f4782fc947425514542ca9b98f36c4e1f65e5",
+      "ed018cd889e6d783cd1490b7457912653d7035a80fd5e94d6ac0d39bd56b8714",
+      "66b528ba58e05f40db456f8c379ee3bd3e28cbc95938efdc0c8121a8113756a7",
+      "cc50db4940e852948a292eba338e8839baa77faed1ac5b945e2d88fac2a3b080",
+      "3710edab122ec4c2b90d90f08b6bc3bd58a347684a508641484e16a9ca03fc07",
+      "75cbe78409aa0e8e736dfda549726903c1f8290d6cacd889a85dbc70cb5ea7c0",
+      "19f7e6e3e6e5661203c81755f2a9156372fdd01cc53314dca397ebf6545db89e",
+      "16321b6850aff659bce0abf4736d03a2ab8fe26982c54376be1b96cf25468d79"
+    ]
+  }
+}

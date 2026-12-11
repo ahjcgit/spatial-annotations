@@ -17,7 +17,7 @@ from app.identity.config import Config
 from app.identity.providers import provider_config
 from app.identity.vlm import ProviderFailure
 from .data import fresh, read, save, sha, verified
-from .methods import Inputs, JudgeAPI, PROMPT, validate
+from .methods import Inputs, JudgeAPI, judge_prompt, validate
 
 
 def resident():
@@ -165,7 +165,7 @@ async def run(args):
             "pass": "detector" if cache else "manual",
             "cache_sha256": sha(args.cache) if cache else None,
             "calibration_sha256": sha(args.calibration) if args.calibration else None,
-            "prompt_sha256": hashlib.sha256(PROMPT.encode()).hexdigest(),
+            "prompt_sha256": hashlib.sha256(judge_prompt(inputs.gallery).encode()).hexdigest(),
             "platform": platform.platform(),
             "versions": {
                 p: importlib.metadata.version(p) for p in ("pillow", "numpy", "httpx")
@@ -235,7 +235,7 @@ async def run(args):
                         + u["completion_tokens"] * cfg.output_usd_per_million
                     ) / 1e6
                 decision = validate(
-                    row["raw"], rid, request["has_prior"], request["continuity"]
+                    row["raw"], rid, request["has_prior"], request["continuity"], inputs.gallery
                 )
             except (ValueError, TypeError, ProviderFailure, TimeoutError) as exc:
                 row["error"] = (

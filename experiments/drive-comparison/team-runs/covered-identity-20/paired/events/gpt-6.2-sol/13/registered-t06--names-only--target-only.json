@@ -1,0 +1,38 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t06",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:53:42.617687+00:00",
+  "request_ms": 11878.850179,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633c-413e-7d71-b151-c9d5e4fc5220",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16031,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 389,
+    "reasoning_output_tokens": 28
+  },
+  "usage": {
+    "prompt_tokens": 16031,
+    "completion_tokens": 389,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible row includes a blue WD and two white-label drives, leaving the black Seagate as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 472, 129, 685],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"A white-label drive is partially cut off by the left edge.\",\n      \"decision_reason\": \"Guessed 500 GB. The capacity is not readable, so this could be C.\"\n    },\n    {\n      \"bbox_1000\": [135, 471, 359, 682],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The blue-and-white WD label and 1.0 TB marking are visible.\",\n      \"decision_reason\": \"The label matches the Blue WD catalog entry.\"\n    },\n    {\n      \"bbox_1000\": [373, 474, 552, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"A white Seagate label is visible immediately left of the cover.\",\n      \"decision_reason\": \"Guessed 250 GB. The capacity is not clear enough to rule out D.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque rectangle covers the fourth position in the drive row.\",\n      \"decision_reason\": \"B is the remaining catalog entry after assigning the three visible drives.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

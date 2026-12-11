@@ -1,0 +1,124 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "task": "sheets",
+  "case": "scene04",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "d83d62b5ced4dcaccf8d7d248b5eab69492dd0c63532ff8e61200cd4a34115a5"
+  ],
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "started_utc": "2026-12-10T20:40:48.799135+00:00",
+  "request_ms": 19590.69219,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261af-ec3a-7e02-8c3f-c13c786d958d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17065,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 391,
+    "reasoning_output_tokens": 214
+  },
+  "usage": {
+    "prompt_tokens": 17065,
+    "completion_tokens": 391,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\"detections\":[{\"bbox_1000\":[308,585,613,782],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"Blue-and-white WD label with a visible 1.0 TB marking.\",\"decision_reason\":\"The WD branding and blue label identify the foreground drive as A.\"},{\"bbox_1000\":[371,426,540,587],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"Dark rectangular label centered on a silver cover.\",\"decision_reason\":\"The dark label on the upper-left drive matches the black Seagate.\"},{\"bbox_1000\":[550,459,724,629],\"alias\":\"D\",\"label_key\":\"D\",\"cue\":\"Silver chassis with its dark electronics side facing up.\",\"decision_reason\":\"The capacity marking is hidden. D is a low-confidence choice between the two white Seagates.\"}]}",
+  "detections": [
+    {
+      "alias": "A",
+      "box": [
+        148,
+        374,
+        294,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue-and-white WD label with a visible 1.0 TB marking.",
+      "decision_reason": "The WD branding and blue label identify the foreground drive as A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        178,
+        273,
+        259,
+        376
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Dark rectangular label centered on a silver cover.",
+      "decision_reason": "The dark label on the upper-left drive matches the black Seagate."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        294,
+        348,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Silver chassis with its dark electronics side facing up.",
+      "decision_reason": "The capacity marking is hidden. D is a low-confidence choice between the two white Seagates."
+    }
+  ],
+  "scores": {
+    "targets": 3,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 3,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9727272727272728,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.9710726351351351,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9690697400917323,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T09:41:06.508863+00:00",
+  "request_file": "requests/r01-scene05-front-only.json",
+  "request_sha256": "c87c9d7e6d54122407e29a77e4fe7316a2e70c0adfd9a657e3f0924397014d01",
+  "input_image_count": 2,
+  "request_ms": 42815.686795,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 469,
+    "total_tokens": 2881
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        342,
+        198,
+        632
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-left corner of the image is a Seagate 250 GB drive, which matches the description of the drive in the C / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product."
+    },
+    {
+      "alias": "D",
+      "box": [
+        287,
+        349,
+        432,
+        632
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-right corner of the image is a Seagate 500 GB drive, which matches the description of the drive in the D / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product."
+    },
+    {
+      "alias": "A",
+      "box": [
+        215,
+        291,
+        282,
+        330
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the center of the image is a 1.0 TB drive, which matches the description of the drive in the A / front image. The label on the drive is visible, and the drive is clearly identifiable as a Western Digital product."
+    },
+    {
+      "alias": "B",
+      "box": [
+        192,
+        342,
+        250,
+        413
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the center of the image is a 2 TB drive, which matches the description of the drive in the B / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product."
+    }
+  ],
+  "client_process_cpu_ms": 1.663624,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7UXAQQHDJUG7Q7LNRII2SEYZ4H\",\"object\":\"chat.completion\",\"created\":1796550109,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 535, 412, 988],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner of the image is a Seagate 250 GB drive, which matches the description of the drive in the C / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [598, 545, 900, 988],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner of the image is a Seagate 500 GB drive, which matches the description of the drive in the D / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [448, 455, 588, 515],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center of the image is a 1.0 TB drive, which matches the description of the drive in the A / front image. The label on the drive is visible, and the drive is clearly identifiable as a Western Digital product.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [400, 535, 520, 645],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center of the image is a 2 TB drive, which matches the description of the drive in the B / front image. The label on the drive is visible, and the drive is clearly identifiable as a Seagate product.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":469,\"total_tokens\":2881}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7UXAQQHDJUG7Q7LNRII2SEYZ4H",
+  "finished_utc": "2026-12-06T09:41:49.325252+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 2,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.8955223880597015,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 1,
+      "iou": 0.5862177470106985,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

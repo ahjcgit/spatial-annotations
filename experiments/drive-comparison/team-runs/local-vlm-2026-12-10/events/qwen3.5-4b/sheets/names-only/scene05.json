@@ -1,0 +1,141 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "task": "sheets",
+  "case": "scene05",
+  "arm": "names-only",
+  "prompt": "Inspect the last image, the unmarked target scene. Every drive in this closed-set experiment is one of the registered drives below. Locate every visible drive, including partially covered drives. Give one bounding box per drive. Some registered drives can be absent.\nFor each drive choose the single best catalog key even if confidence is low, and set both alias and label_key to that key. Include a brief observable cue and a short reason for the choice. Each present drive requires the correct box, identity and note. Giving up, withholding a note, or missing a present drive earns zero for that drive. Leave empty locations unmarked. Return an empty list only when the entire target photo contains no drives.\nReturn JSON only, with this structure: {\"detections\":[{\"bbox_1000\":[100,200,400,500],\"alias\":\"A\",\"label_key\":\"A\",\"cue\":\"visible detail\",\"decision_reason\":\"reason for this choice\"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.\nCatalog:\nA: Blue WD\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB",
+  "image_sha256": [
+    "98a910b8a821ab6a2cdaf4ea1b61907f8ebf5401cd2a5383d0035a411f6d1d5f"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 1536,
+    "num_ctx": 8192
+  },
+  "think": false,
+  "execution": "local_vlm",
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "started_utc": "2026-12-10T02:19:09.424180+00:00",
+  "reply": {
+    "model": "qwen3.5:4b",
+    "created_at": "2026-12-10T02:19:11.1993367Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"detections\":[{\"bbox_1000\":[318,546,507,650],\"alias\":\"B\",\"label_key\":\"B\",\"cue\":\"black label on silver drive body\",\"decision_reason\":\"matches Seagate 2TB model appearance with black sticker\"}, {\"bbox_1000\":[329,538,507,648],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"white label on silver drive body\",\"decision_reason\":\"matches Seagate 250GB model appearance with white sticker\"}, {\"bbox_1000\":[450,458,609,513],\"alias\":\"D\",\"label_key\":\"D\",\"cue\":\"white label on silver drive body\",\"decision_reason\":\"matches Seagate 500GB model appearance with white sticker\"}, {\"bbox_1000\":[507,612,664,728],\"alias\":\"C\",\"label_key\":\"C\",\"cue\":\"white label on silver drive body\",\"decision_reason\":\"matches Seagate 250GB model appearance with white sticker\"}]\n\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1727531700,
+    "load_duration": 6723300,
+    "prompt_eval_count": 593,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 131414999,
+    "eval_count": 241,
+    "eval_duration": 1568895000
+  },
+  "detections": [
+    {
+      "alias": "B",
+      "box": [
+        153,
+        349,
+        243,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label on silver drive body",
+      "decision_reason": "matches Seagate 2TB model appearance with black sticker"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        344,
+        243,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label on silver drive body",
+      "decision_reason": "matches Seagate 250GB model appearance with white sticker"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        293,
+        292,
+        328
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label on silver drive body",
+      "decision_reason": "matches Seagate 500GB model appearance with white sticker"
+    },
+    {
+      "alias": "C",
+      "box": [
+        243,
+        392,
+        319,
+        466
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label on silver drive body",
+      "decision_reason": "matches Seagate 250GB model appearance with white sticker"
+    }
+  ],
+  "scores": {
+    "targets": 4,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 3,
+    "missed": 1,
+    "unmatched": 1,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 4,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9204545454545454,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.8115942028985508,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 2,
+      "iou": 0.6959605303731113,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ],
+  "status": "ok",
+  "elapsed_s": 1.734
+}

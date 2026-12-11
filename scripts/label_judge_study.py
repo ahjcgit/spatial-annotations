@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
-from judge import data
+from judge import data, drives
 from judge.collect import collect, calibrate
 from judge.methods import ARMS, VARIANTS, detection_cache
 from judge.run import run
@@ -19,6 +19,8 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     for name in (
         "init",
+        "init-drives",
+        "enroll-drive",
         "archive",
         "seal",
         "detect",
@@ -31,6 +33,12 @@ def main():
         s.add_argument("--study", type=Path, required=True)
         if name in ("run", "score", "detect", "calibrate"):
             s.add_argument("--out", type=Path, required=True)
+        if name == "init-drives":
+            s.add_argument("--seed", type=int, default=20261203)
+        if name == "enroll-drive":
+            s.add_argument("--case", required=True)
+            s.add_argument("--image", type=Path, required=True)
+            s.add_argument("--box", type=int, nargs=4, required=True)
         if name == "archive":
             s.add_argument("--link-reveal", action="store_true")
         if name == "init":
@@ -46,7 +54,7 @@ def main():
             s.add_argument("--time-ms", type=int, required=True)
             s.add_argument("--deadline-ms", type=int)
             s.add_argument("--box", type=int, nargs=4, required=True)
-            s.add_argument("--body", choices=["A", "B", "C", "none"], required=True)
+            s.add_argument("--body", choices=["A", "B", "C", "D", "none"], required=True)
             s.add_argument("--identifiable", choices=["yes", "no"], required=True)
             s.add_argument("--continuous", action="store_true")
             s.add_argument("--prior")
@@ -76,6 +84,10 @@ def main():
     a = p.parse_args()
     if a.cmd == "init":
         data.init(a.study, a.split)
+    elif a.cmd == "init-drives":
+        drives.prepare(a.study, a.seed)
+    elif a.cmd == "enroll-drive":
+        drives.enroll(a.study, a.case, a.image, a.box)
     elif a.cmd == "collect":
         collect(a)
     elif a.cmd == "calibrate":

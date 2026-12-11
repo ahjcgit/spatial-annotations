@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:36:36.925653+00:00",
+  "request_file": "requests/r01-t14-names-only.json",
+  "request_sha256": "5e286ebd4ea458308896318791dc3d8a61c8d7b49019c502a78759ad77a55c45",
+  "input_image_count": 1,
+  "request_ms": 10970.540017,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 763,
+    "completion_tokens": 179,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        23,
+        312,
+        102,
+        432
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, smaller size",
+      "decision_reason": "white Seagate 250 GB drive, smaller than the others"
+    },
+    {
+      "alias": "A",
+      "box": [
+        114,
+        309,
+        204,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "blue WD drive, distinct branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        315,
+        304,
+        414,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, larger than C",
+      "decision_reason": "white Seagate 500 GB drive, larger than the 250 GB model"
+    }
+  ],
+  "client_process_cpu_ms": 1.937363,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ad9a31ed0b357e3b\",\"object\":\"chat.completion\",\"created\":1796520996,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[48,488,212,675],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, smaller size\\\",\\\"decision_reason\\\":\\\"white Seagate 250 GB drive, smaller than the others\\\"},{\\\"bbox_1000\\\":[238,483,425,675],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"blue WD drive, distinct branding\\\"},{\\\"bbox_1000\\\":[656,475,862,650],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, larger than C\\\",\\\"decision_reason\\\":\\\"white Seagate 500 GB drive, larger than the 250 GB model\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":763,\"completion_tokens\":179,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-ad9a31ed0b357e3b",
+  "finished_utc": "2026-12-06T01:36:47.896992+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

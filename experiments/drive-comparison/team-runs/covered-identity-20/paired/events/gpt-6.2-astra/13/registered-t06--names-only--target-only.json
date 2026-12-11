@@ -1,0 +1,38 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:54:44.597813+00:00",
+  "request_ms": 12799.162301,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633d-3322-71c3-a388-52106ce0a56f",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 377,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible row appears to contain the blue WD and both white Seagates, leaving the black Seagate 2 TB as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 473, 129, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"A partially cropped silver drive with a white label.\",\n      \"decision_reason\": \"I tentatively assign the 500 GB Seagate here. The crop prevents a reliable capacity reading.\"\n    },\n    {\n      \"bbox_1000\": [140, 472, 356, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The blue-and-white WD label shows 1.0 TB.\",\n      \"decision_reason\": \"The visible branding and label color identify the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [375, 475, 552, 666],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"A silver drive with a compact white Seagate label sits immediately left of the cover.\",\n      \"decision_reason\": \"I tentatively assign the 250 GB Seagate here based on the label layout. The capacity is unclear.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The gray cover occupies the rightmost position in the row.\",\n      \"decision_reason\": \"With the three visible drives assigned to A, C and D, B is the remaining catalog identity.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

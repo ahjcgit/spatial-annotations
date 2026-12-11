@@ -1,0 +1,40 @@
+{
+  "repeat": 20,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:32:43.418600+00:00",
+  "request_ms": 12150.270604,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-0a34-7722-bcad-8cfe22cebc98",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17005,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 411,
+    "reasoning_output_tokens": 19
+  },
+  "usage": {
+    "prompt_tokens": 17005,
+    "completion_tokens": 411,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white Seagate label in the leftmost position. Its layout looks closer to D than C, though the capacity is not readable.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The cover occupies the leftmost drive position. The unobscured photo shows a white label with markings along its right side.\",\n      \"decision_reason\": \"The visible label layout is a closer match to D's white Desktop HDD label. The box follows the opaque cover.\"\n    },\n    {\n      \"bbox_1000\": [356, 536, 471, 642],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label on a silver casing, second from the left.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label and curved casing recess on the third drive. Glare obscures the label details.\",\n      \"decision_reason\": \"C is the best remaining white-label match after assigning D to the leftmost drive.\"\n    },\n    {\n      \"bbox_1000\": [606, 526, 740, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular casing features on the rightmost drive.\",\n      \"decision_reason\": \"The label colors and casing features match the WD reference A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

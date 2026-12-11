@@ -1,0 +1,32 @@
+{
+  "case": "t06-test",
+  "source_sha256": "0b62972310de1177f08bd6a681b969940b9f00ae8136cf682804d576a014598e",
+  "elapsed_since_start_ms": 86539,
+  "review_method": "Unblinded conversational practice review against enrollment crops",
+  "boxes_xyxy_pixels": {
+    "B": [
+      128,
+      235,
+      185,
+      383
+    ],
+    "A": [
+      157,
+      260,
+      208,
+      410
+    ]
+  },
+  "visible_cues": {
+    "A": "Narrow silver-grey body, ridged cap, and blue-and-white vertical lettering on the right; overlaps the orange bottle.",
+    "B": "Orange body, broad grey lid and silver band on the left."
+  },
+  "focal_identity": "A",
+  "fixed_position_prediction": "B",
+  "start_anchor_distances": {
+    "left": 0.29350159876321374,
+    "right": 0.3859062206172778
+  },
+  "angle_target_deg": 45,
+  "angle_measured_deg": null
+}

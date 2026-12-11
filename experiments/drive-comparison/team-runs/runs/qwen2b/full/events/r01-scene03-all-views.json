@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T09:42:21.268425+00:00",
+  "request_file": "requests/r01-scene03-all-views.json",
+  "request_sha256": "cc80efb2a3744e0b70664bfbfcac88bb086441bb8da84a873944fac9bdb5f6b1",
+  "input_image_count": 4,
+  "request_ms": 58361.874415,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 480,
+    "total_tokens": 5066
+  },
+  "reported_model": "qwen3-vl:2b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the top-left corner of the image is a Western Digital 1.0TB drive, which matches the description of the drive in the A / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the A / front view."
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the top-right corner of the image is a Seagate drive, which matches the description of the drive in the B / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the B / front view."
+    },
+    {
+      "alias": "C",
+      "box": [
+        48,
+        320,
+        192,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-left corner of the image is a Seagate drive, which matches the description of the drive in the C / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the C / front view."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        320,
+        336,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "The drive in the bottom-right corner of the image is a Seagate drive, which matches the description of the drive in the D / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the D / front view."
+    }
+  ],
+  "client_process_cpu_ms": 2.431534,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VIAX7XE5KGYGWDA5KXFBP3UVL3\",\"object\":\"chat.completion\",\"created\":1796550199,\"model\":\"qwen3-vl:2b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 200, 400, 500],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-left corner of the image is a Western Digital 1.0TB drive, which matches the description of the drive in the A / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the A / front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [500, 200, 700, 500],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the top-right corner of the image is a Seagate drive, which matches the description of the drive in the B / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the B / front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [100, 500, 400, 800],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-left corner of the image is a Seagate drive, which matches the description of the drive in the C / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the C / front view.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [500, 500, 700, 800],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the bottom-right corner of the image is a Seagate drive, which matches the description of the drive in the D / front view. The label on the drive is clearly visible, and the drive is in the same orientation as the D / front view.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":480,\"total_tokens\":5066}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VIAX7XE5KGYGWDA5KXFBP3UVL3",
+  "finished_utc": "2026-12-06T09:43:19.631371+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.5082264150943396,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

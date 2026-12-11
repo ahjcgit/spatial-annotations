@@ -1,0 +1,38 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:35:20.944735+00:00",
+  "request_ms": 11339.954099,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-7187-7ac0-96fd-dcc3b888bdca",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16024,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 26
+  },
+  "usage": {
+    "prompt_tokens": 16024,
+    "completion_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The right drive has a blue WD label, and the two drives to the left of the cover have white labels. That leaves B as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 572, 343, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Leftmost drive with a white label.\",\n      \"decision_reason\": \"It fits one of the two white Seagate entries. The capacity is not legible, so C is a guess.\"\n    },\n    {\n      \"bbox_1000\": [350, 567, 466, 678],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White-labeled drive immediately left of the cover.\",\n      \"decision_reason\": \"It fits the other white Seagate entry. The capacity is obscured by glare, so D is a guess.\"\n    },\n    {\n      \"bbox_1000\": [470, 503, 616, 696],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque rectangular cover between the white-labeled drives and the blue WD.\",\n      \"decision_reason\": \"The three exposed drives account for A, C, and D, leaving B by elimination.\"\n    },\n    {\n      \"bbox_1000\": [603, 567, 737, 676],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Rightmost drive with a blue-and-white WD label.\",\n      \"decision_reason\": \"A is the only blue WD drive in the catalog.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9355704697986578,
+  "localized_correct_id": 1
+}

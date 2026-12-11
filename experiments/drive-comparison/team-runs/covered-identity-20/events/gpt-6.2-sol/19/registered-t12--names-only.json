@@ -1,0 +1,38 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:34:21.189801+00:00",
+  "request_ms": 10682.571045,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-8811-7f23-9539-6fdc49b3c192",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16024,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 348,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16024,
+    "completion_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The blue WD and black Seagate are visible. The middle white Seagate looks like the 250 GB model, so the covered drive is guessed to be the 500 GB model by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 495, 285, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with Seagate branding.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [296, 491, 460, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label, with the capacity too blurry to confirm.\",\n      \"decision_reason\": \"Best guess for the visible white-label drive is C, though D is also plausible.\"\n    },\n    {\n      \"bbox_1000\": [466, 483, 642, 653],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"WD label with blue bands.\",\n      \"decision_reason\": \"The blue WD label matches A.\"\n    },\n    {\n      \"bbox_1000\": [620, 382, 911, 664],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque shipping cover hides the drive label.\",\n      \"decision_reason\": \"D remains after assigning the visible drives to B, C, and A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9734948150441108,
+  "localized_correct_id": 0
+}

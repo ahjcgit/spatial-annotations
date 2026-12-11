@@ -1,0 +1,94 @@
+{
+  "model": "gpt-6.2-astra",
+  "catalog": "capacity",
+  "case": "extra03",
+  "source_sha256": "e823988165b41b5e17c642069e40029cc92b390e9c0d255ec0c5be76ba230ecb",
+  "prompt": "Inspect the attached photo. Find every visible hard drive. Use this enrolled catalog to identify each physical drive when its appearance supports a match.\n\nA: Blue WD 1 TB\nB: Black Seagate 2 TB\nC: White Seagate 250 GB\nD: White Seagate 500 GB\n\nSome drives may be outside the catalog. Use \"unknown\" if a drive does not match or if you cannot tell. Include a box for it. Assign a catalog key only when the visible evidence supports that particular drive. Return an empty detections array if no drive is visible.\n\nReturn JSON with a \"detections\" array. For each drive give \"box\" as [left, top, right, bottom] in upright image pixels, \"key\" as A, B, C, D, or unknown, and \"cue\" as a brief description of the evidence visible in this photo. Give one box per drive.\n",
+  "reasoning_effort": "low",
+  "cli": "codex-cli 0.174.0",
+  "request_ms": 9060.361519,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a259f8-f607-7b63-a8dc-3c6f8e784db0",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16878,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 236,
+    "reasoning_output_tokens": 23
+  },
+  "usage": {
+    "prompt_tokens": 16878,
+    "completion_tokens": 236,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\"box\":[106,276,170,357],\"key\":\"unknown\",\"cue\":\"Blue-and-white WD label, but the capacity is unclear.\"},\n    {\"box\":[178,280,245,364],\"key\":\"A\",\"cue\":\"Blue-and-white WD label with a visible 1.0 TB marking.\"},\n    {\"box\":[241,264,318,346],\"key\":\"unknown\",\"cue\":\"Pale label washed out by glare, with no clear model or capacity.\"},\n    {\"box\":[103,371,182,476],\"key\":\"unknown\",\"cue\":\"White Seagate-style label, but the capacity is too small to distinguish.\"},\n    {\"box\":[191,362,273,471],\"key\":\"B\",\"cue\":\"Black Seagate label with white branding and a silver border.\"},\n    {\"box\":[267,348,360,453],\"key\":\"unknown\",\"cue\":\"White label with a curved outline. Glare obscures the capacity.\"}\n  ]\n}",
+  "status": "ok",
+  "detections": [
+    {
+      "box": [
+        106,
+        276,
+        170,
+        357
+      ],
+      "key": "unknown",
+      "cue": "Blue-and-white WD label, but the capacity is unclear."
+    },
+    {
+      "box": [
+        178,
+        280,
+        245,
+        364
+      ],
+      "key": "A",
+      "cue": "Blue-and-white WD label with a visible 1.0 TB marking."
+    },
+    {
+      "box": [
+        241,
+        264,
+        318,
+        346
+      ],
+      "key": "unknown",
+      "cue": "Pale label washed out by glare, with no clear model or capacity."
+    },
+    {
+      "box": [
+        103,
+        371,
+        182,
+        476
+      ],
+      "key": "unknown",
+      "cue": "White Seagate-style label, but the capacity is too small to distinguish."
+    },
+    {
+      "box": [
+        191,
+        362,
+        273,
+        471
+      ],
+      "key": "B",
+      "cue": "Black Seagate label with white branding and a silver border."
+    },
+    {
+      "box": [
+        267,
+        348,
+        360,
+        453
+      ],
+      "key": "unknown",
+      "cue": "White label with a curved outline. Glare obscures the capacity."
+    }
+  ]
+}

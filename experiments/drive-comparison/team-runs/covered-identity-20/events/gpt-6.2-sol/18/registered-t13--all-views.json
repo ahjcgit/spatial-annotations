@@ -1,0 +1,41 @@
+{
+  "repeat": 18,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "all-views",
+  "prompt_sha256": "4732a2f47b296ce03914e94908be867a1bad1b583a3b3d265ce37ac764b2afc6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:44:52.478628+00:00",
+  "request_ms": 10168.47457,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-2991-7470-a591-5af62037db8d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17700,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 357,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17700,
+    "completion_tokens": 357,
+    "prompt_tokens_details": {
+      "cached_tokens": 9600
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The visible drives appear to be D, B, and C, leaving A as the best guess for the drive under the opaque cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [151, 501, 312, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The exposed white label has a row of certification symbols around the middle.\",\n      \"decision_reason\": \"The visible label layout matches D more closely than C.\"\n    },\n    {\n      \"bbox_1000\": [272, 405, 511, 703],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"An opaque, shipping-labeled cover hides the drive. The box follows the cover outline.\",\n      \"decision_reason\": \"A is the only catalog entry without an apparent match among the three exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [500, 495, 678, 659],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The exposed drive has a black front label.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [659, 506, 856, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The white label has a prominent logo and certification marks near the bottom.\",\n      \"decision_reason\": \"The bottom-of-label markings are a closer match to C than D.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9725138557202722,
+  "localized_correct_id": 1
+}

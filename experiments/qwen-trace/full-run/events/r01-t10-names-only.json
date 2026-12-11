@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:34:24.043757+00:00",
+  "request_file": "requests/r01-t10-names-only.json",
+  "request_sha256": "2b93b26791698124e9a4d97a36617e8ad37793405942682db711dbf03d3292c3",
+  "input_image_count": 1,
+  "request_ms": 18820.652071,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 893,
+    "completion_tokens": 309,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        312,
+        144,
+        415
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive on the far left has a distinct blue label with the WD logo, matching the description of catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        312,
+        204,
+        415
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with 'Seagate' text",
+      "decision_reason": "The second drive from the left has a black casing and visible 'Seagate' branding, matching catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        204,
+        304,
+        264,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB'",
+      "decision_reason": "The third drive from the left has a white label with 'Seagate' and '250 GB' clearly visible, matching catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        304,
+        324,
+        415
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB'",
+      "decision_reason": "The fourth drive from the left has a white label with 'Seagate' and '500 GB', matching catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 1.820285,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-8cfe3360707ca5e5\",\"object\":\"chat.completion\",\"created\":1796520864,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[175,488,300,648],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The drive on the far left has a distinct blue label with the WD logo, matching the description of catalog key A.\\\"},{\\\"bbox_1000\\\":[300,488,425,648],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with 'Seagate' text\\\",\\\"decision_reason\\\":\\\"The second drive from the left has a black casing and visible 'Seagate' branding, matching catalog key B.\\\"},{\\\"bbox_1000\\\":[425,475,550,648],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB'\\\",\\\"decision_reason\\\":\\\"The third drive from the left has a white label with 'Seagate' and '250 GB' clearly visible, matching catalog key C.\\\"},{\\\"bbox_1000\\\":[550,475,675,648],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"The fourth drive from the left has a white label with 'Seagate' and '500 GB', matching catalog key D.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":893,\"completion_tokens\":309,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-8cfe3360707ca5e5",
+  "finished_utc": "2026-12-06T01:34:42.865281+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.6623059866962306
+    }
+  ]
+}

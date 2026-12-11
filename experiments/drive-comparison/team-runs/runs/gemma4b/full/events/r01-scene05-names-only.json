@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-06T11:05:30.246231+00:00",
+  "request_file": "requests/r01-scene05-names-only.json",
+  "request_sha256": "e29825565b8dee3005a2e1fc3f63aea60eb135ba77ebc53380b34f8255ceff9a",
+  "input_image_count": 1,
+  "request_ms": 33922.944091,
+  "usage": {
+    "prompt_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 178,
+    "total_tokens": 736
+  },
+  "reported_model": "gemma3:4b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        384,
+        96,
+        456,
+        288
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "larger size",
+      "decision_reason": "The drive is white and appears to be larger than the others."
+    }
+  ],
+  "client_process_cpu_ms": 1.204304,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PFBQCX3W2AAHJPGEVQPYSXISX2\",\"object\":\"chat.completion\",\"created\":1796555164,\"model\":\"gemma3:4b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[250,200,450,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"shiny surface\\\",\\\"decision_reason\\\":\\\"The drive is black and has a shiny surface.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[600,300,750,550],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"small size\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be smaller than the others.\\\"}],\\\"detections\\\":[{\\\"bbox_1000\\\":[800,150,950,450],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"larger size\\\",\\\"decision_reason\\\":\\\"The drive is white and appears to be larger than the others.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":558,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens\":178,\"total_tokens\":736}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PFBQCX3W2AAHJPGEVQPYSXISX2",
+  "finished_utc": "2026-12-06T11:06:04.169654+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

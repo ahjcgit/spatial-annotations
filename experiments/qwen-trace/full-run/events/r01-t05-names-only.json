@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-06T01:43:28.599824+00:00",
+  "request_file": "requests/r01-t05-names-only.json",
+  "request_sha256": "9f1b58a4b607a031745f0565e36adae59da5b454ce1a1a5999eea81f85a961ab",
+  "input_image_count": 1,
+  "request_ms": 16548.531799,
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 856,
+    "completion_tokens": 272,
+    "completion_tokens_details": null
+  },
+  "reported_model": "Qwen/Qwen3-VL-8B-Instruct",
+  "provider_reasoning": {
+    "reasoning": null
+  },
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        60,
+        275,
+        142,
+        365
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing",
+      "decision_reason": "The drive has a distinct blue casing, matching the WD Blue model in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        138,
+        275,
+        216,
+        365
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo",
+      "decision_reason": "The drive has a white label with the Seagate logo and '250 GB' capacity visible, matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        256,
+        276,
+        365
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate logo",
+      "decision_reason": "The drive has a white label with the Seagate logo and '500 GB' capacity visible, matching catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        286,
+        262,
+        372,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The drive has a black casing with the Seagate logo and '2 TB' capacity visible, matching catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 2.140874,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-898e9fbbace91017\",\"object\":\"chat.completion\",\"created\":1796521408,\"model\":\"Qwen/Qwen3-VL-8B-Instruct\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[125,430,296,570],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue casing\\\",\\\"decision_reason\\\":\\\"The drive has a distinct blue casing, matching the WD Blue model in the catalog.\\\"},{\\\"bbox_1000\\\":[288,430,450,570],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive has a white label with the Seagate logo and '250 GB' capacity visible, matching catalog C.\\\"},{\\\"bbox_1000\\\":[450,400,575,570],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive has a white label with the Seagate logo and '500 GB' capacity visible, matching catalog D.\\\"},{\\\"bbox_1000\\\":[596,410,775,570],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive has a black casing with the Seagate logo and '2 TB' capacity visible, matching catalog B.\\\"}]}\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-bc563966\",\"usage\":{\"prompt_tokens\":584,\"total_tokens\":856,\"completion_tokens\":272,\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "provider_timings": null,
+  "fingerprint": "vllm-0.34.0-bc563966",
+  "provider_request_id": "chatcmpl-898e9fbbace91017",
+  "finished_utc": "2026-12-06T01:43:45.149324+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.616068122917438
+    }
+  ]
+}

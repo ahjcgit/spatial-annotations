@@ -1,0 +1,39 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:44:44.658808+00:00",
+  "request_ms": 11974.383118,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-0bdb-70e3-b902-00f3dbae578c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 381,
+    "reasoning_output_tokens": 18
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 381,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover aligns with the leftmost white-label drive in the unobscured photo. The 500 GB capacity is a guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The reference shows a cream-white label at the covered position.\",\n      \"decision_reason\": \"The white label narrows the choice to C or D. I guess D because the capacity text is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [360, 536, 473, 645],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The second drive has a dark lower label panel.\",\n      \"decision_reason\": \"Its dark label best matches the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [487, 536, 606, 641],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The third drive has a bright white label.\",\n      \"decision_reason\": \"With D assigned to the covered drive, C is the remaining white Seagate. Glare obscures the capacity.\"\n    },\n    {\n      \"bbox_1000\": [608, 530, 740, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue bands above and below its white label.\",\n      \"decision_reason\": \"The blue bands match the Blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

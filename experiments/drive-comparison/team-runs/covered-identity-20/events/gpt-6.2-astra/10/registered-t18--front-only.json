@@ -1,0 +1,39 @@
+{
+  "repeat": 10,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:43:54.089173+00:00",
+  "request_ms": 11339.416664,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26333-457f-7c82-9aca-45216bcf2269",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17592,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 386,
+    "reasoning_output_tokens": 47
+  },
+  "usage": {
+    "prompt_tokens": 17592,
+    "completion_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The exposed drives appear to be B, A and C from left to right, leaving D as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 437, 325, 697],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque rectangular cover at the far left.\",\n      \"decision_reason\": \"D is the remaining catalog key if the exposed white drive is C.\"\n    },\n    {\n      \"bbox_1000\": [328, 516, 482, 663],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label and curved recess at the upper right.\",\n      \"decision_reason\": \"B is the only black-label drive in the reference sheet.\"\n    },\n    {\n      \"bbox_1000\": [497, 517, 647, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular pads.\",\n      \"decision_reason\": \"The label and pad positions match A.\"\n    },\n    {\n      \"bbox_1000\": [653, 524, 809, 678],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a dark curved logo near its lower-left edge.\",\n      \"decision_reason\": \"The bottom row of marks appears to match C more closely than D.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9822485207100592,
+  "localized_correct_id": 1
+}
