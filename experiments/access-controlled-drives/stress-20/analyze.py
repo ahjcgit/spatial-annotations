@@ -194,7 +194,7 @@ def make_rows():
                         assert uid not in ids
                         ids.add(uid)
                         try:
-                            rescored = proposals(case, e["response_body"])
+                            rescored = proposals(case, e["response_body"], method)
                         except (KeyError, ValueError, TypeError):
                             assert inference_status == "invalid"
                         else:

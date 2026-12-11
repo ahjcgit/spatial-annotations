@@ -1,0 +1,42 @@
+{
+  "protocol": "access-stress-1",
+  "model": "qwen3-vl-8b",
+  "endpoint": "http://127.0.0.1:8000/v1",
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 1536,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "served_models": [
+    {
+      "id": "qwen3-vl-8b",
+      "object": "model",
+      "created": 1796956915,
+      "owned_by": "vllm",
+      "root": "Qwen/Qwen3-VL-8B-Instruct",
+      "parent": null,
+      "max_model_len": 8192,
+      "permission": [
+        {
+          "id": "modelperm-a16db1ff31c5e099",
+          "object": "model_permission",
+          "created": 1796956915,
+          "allow_create_engine": false,
+          "allow_sampling": true,
+          "allow_logprobs": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "allow_fine_tuning": false,
+          "organization": "*",
+          "group": null,
+          "is_blocking": false
+        }
+      ]
+    }
+  ],
+  "repeats": 20,
+  "timeout_s": 240
+}

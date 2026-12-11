@@ -12,7 +12,9 @@ METHODS = {
     "sift": "SIFT",
     "nanodet-squeezenet": "NanoDet + SqueezeNet",
     "yolox-s-squeezenet": "YOLOX-S + SqueezeNet",
+    "qwen3-vl-8b": "Qwen3-VL 8B",
 }
+VLMS = ("gpt-6.2-astra", "gpt-6.2-sol", "qwen3-vl-8b")
 
 
 def rows(name):
@@ -29,7 +31,7 @@ def make():
     def op(r):
         return r["method"] == "fixed-identity" or r["arm"] == (
             "capacity"
-            if r["method"].startswith("gpt-") and r["task"] == "unregistered"
+            if r["method"] in VLMS and r["task"] == "unregistered"
             else "all-views"
         )
 

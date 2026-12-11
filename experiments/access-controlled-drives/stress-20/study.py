@@ -17,8 +17,9 @@ import repeat as prior
 
 
 CPU_METHODS = ("sift", "nanodet-squeezenet", "yolox-s-squeezenet")
+BBOX_1000_MODELS = ("qwen3-vl-8b",)
 # 20 passes, with 129 calls for each VLM and 77 for each CPU method per pass.
-EXPECTED_CALLS = 20 * (2 * 129 + len(CPU_METHODS) * 77)
+EXPECTED_CALLS = 20 * (3 * 129 + len(CPU_METHODS) * 77)
 EXPECTED_PAIRS = EXPECTED_CALLS + 20 * 52
 
 
@@ -91,13 +92,21 @@ def body(model, prompt, images):
     return {"model": model, "messages": [{"role": "user", "content": content}]}
 
 
-def proposals(case, raw):
+def proposals(case, raw, method=None):
     if case["task"] == "registered":
         preds = prior.matrix.parse(raw, (480, 640), dict.fromkeys("ABCD"))
         # The catalog lookup gets only a recognized key. Inconsistent or withheld assignments suppress the overlay.
         for p in preds:
             p["overlay_key"] = p["alias"] if p["alias"] == p["label_key"] else None
         return preds
+    if method in BBOX_1000_MODELS:
+        # Qwen3-VL answers the pixel-box prompt on its native 0-1000 grid regardless of the instruction.
+        answer = json.loads(raw)
+        for d in answer.get("detections", []) if isinstance(answer, dict) else []:
+            b = d.get("box") if isinstance(d, dict) else None
+            if isinstance(b, list) and len(b) == 4 and all(type(v) in (float, int) for v in b):
+                d["box"] = [b[0] * 480 / 1000, b[1] * 640 / 1000, b[2] * 480 / 1000, b[3] * 640 / 1000]
+        raw = json.dumps(answer)
     reply = {"done": True, "message": {"content": raw}}
     return [
         dict(alias=d["key"], box=d["box"], overlay_key=d["key"], cue=d.get("cue"))

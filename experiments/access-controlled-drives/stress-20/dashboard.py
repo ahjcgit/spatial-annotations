@@ -3,7 +3,7 @@
 from html import escape
 from pathlib import Path
 
-from report import METHODS, rows
+from report import METHODS, VLMS, rows
 
 HERE = Path(__file__).resolve().parent
 NAMES = dict(
@@ -30,7 +30,7 @@ CONDITIONS = {
 def gallery(row):
     if row["method"] == "fixed-identity":
         return "oracle"
-    if row["task"] == "unregistered" and row["method"].startswith("gpt-"):
+    if row["task"] == "unregistered" and row["method"] in VLMS:
         return "capacity"
     return "all-views"
 

@@ -1,0 +1,38 @@
+{
+  "base_repository": "ahjcgit/spatial-annotations",
+  "source_revision_before_study": "b8ca2adebfb43f6f10fb43766f0ab7ba1c5f380a",
+  "python": "3.11.16",
+  "vlm": {
+    "requested_models": ["gpt-6.2-astra", "gpt-6.2-sol"],
+    "cli": "codex-cli 0.174.0",
+    "workers": 16,
+    "max_queued_batch": 32,
+    "reasoning_effort": "low",
+    "decoding_temperature": null,
+    "decoding_seed": null,
+    "timeout_seconds_per_attempt": 240,
+    "max_attempts_on_adapter_error": 3,
+    "adapter": "scripts/drive_codex_vision.py"
+  },
+  "classical": {
+    "cpu": "Intel Core i7-10700",
+    "logical_cpus": 16,
+    "opencv": "4.13.0",
+    "numpy": "2.2.6",
+    "opencv_threads": 2,
+    "blas_threads": 1,
+    "concurrent_cpu_inferences": 1,
+    "settings_and_digests": "classical-settings.json"
+  },
+  "access": {
+    "fastapi": "0.115.12",
+    "sqlalchemy": "2.0.40",
+    "httpx": "0.28.1",
+    "transport": "FastAPI TestClient",
+    "storage": "isolated SQLite",
+    "viewer_order": "alternating by repeat and case",
+    "physical_headsets_measured": 0
+  },
+  "scheduling_seed": "20261210 + repeat",
+  "study_repeats": 20
+}

@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, str(ROOT / "scripts"))
 from drive_codex_vision import infer
 
-MODELS = ("gpt-6.2-astra", "gpt-6.2-sol")
+MODELS = ("gpt-6.2-astra", "gpt-6.2-sol", "qwen3-vl-8b")
 
 
 def main():
