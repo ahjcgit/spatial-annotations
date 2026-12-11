@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:01:28.686807+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "22302c5046653c60dc5264780b9cde95c7e57b68a18030d2bb900e4ee0f1d099",
+  "input_image_count": 1,
+  "request_ms": 26484.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 435,
+    "total_tokens": 1682
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        120,
+        320,
+        182,
+        365
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "small white Seagate label with '250 GB' visible",
+      "decision_reason": "The drive is white and the label partially shows 'Seagate 250 GB' text, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        326,
+        250,
+        378
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "larger white Seagate label with '500 GB' visible",
+      "decision_reason": "The drive is white and the label partially shows 'Seagate 500 GB' text, matching catalog entry D. It is also noticeably larger than the 250 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        254,
+        320,
+        322,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with 'Seagate 2TB' partially legible",
+      "decision_reason": "The drive is black, matching the black Seagate 2TB description (catalog B). The label includes '2TB' text, and the drive appears larger than the others."
+    },
+    {
+      "alias": "A",
+      "box": [
+        326,
+        314,
+        389,
+        378
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue top cover with 'WD' partially visible on label",
+      "decision_reason": "The drive has a blue top cover and the label shows 'WD,' matching the Blue WD description (catalog A)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QFHXDAYYUS33JRZDY267J5YU2Z\",\"object\":\"chat.completion\",\"created\":1796994115,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.25, 0.5, 0.38, 0.57],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"small white Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label partially shows 'Seagate 250 GB' text, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.39, 0.51, 0.52, 0.59],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"larger white Seagate label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label partially shows 'Seagate 500 GB' text, matching catalog entry D. It is also noticeably larger than the 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.5, 0.67, 0.57],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black drive with 'Seagate 2TB' partially legible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching the black Seagate 2TB description (catalog B). The label includes '2TB' text, and the drive appears larger than the others.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.68, 0.49, 0.81, 0.59],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue top cover with 'WD' partially visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue top cover and the label shows 'WD,' matching the Blue WD description (catalog A).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":435,\"total_tokens\":1682}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QFHXDAYYUS33JRZDY267J5YU2Z",
+  "finished_utc": "2026-12-11T13:01:55.200539+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

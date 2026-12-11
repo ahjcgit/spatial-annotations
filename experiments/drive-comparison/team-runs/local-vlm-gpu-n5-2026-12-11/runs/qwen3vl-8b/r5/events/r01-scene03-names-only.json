@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:17:04.044387+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "fe8a8a644568a377e482cd0e47607f567da068a46bf3a55ba3dab199b16df7fa",
+  "input_image_count": 1,
+  "request_ms": 18703.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 275,
+    "total_tokens": 1600
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        132,
+        280,
+        228,
+        399
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' and 'WD' logo",
+      "decision_reason": "The blue label and 'WD' branding match catalog key A (Blue WD)"
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        182,
+        329,
+        293
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and Seagate branding visible",
+      "decision_reason": "The black color and visible Seagate logo match catalog key B (Black Seagate 2 TB)"
+    },
+    {
+      "alias": "B",
+      "box": [
+        261,
+        289,
+        354,
+        409
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and Seagate branding visible",
+      "decision_reason": "The black color and visible Seagate logo match catalog key B (Black Seagate 2 TB)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EBR4OFRSYPU7X7VTW2MCEQJL23\",\"object\":\"chat.completion\",\"created\":1796987842,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [275, 437, 476, 624],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with '1.0TB' and 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 'WD' branding match catalog key A (Blue WD)\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [476, 285, 686, 458],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing and Seagate branding visible\\\",\\n      \\\"decision_reason\\\": \\\"The black color and visible Seagate logo match catalog key B (Black Seagate 2 TB)\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [543, 452, 738, 639],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing and Seagate branding visible\\\",\\n      \\\"decision_reason\\\": \\\"The black color and visible Seagate logo match catalog key B (Black Seagate 2 TB)\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":275,\"total_tokens\":1600}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EBR4OFRSYPU7X7VTW2MCEQJL23",
+  "finished_utc": "2026-12-11T11:17:22.831852+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 1,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9711538461538461,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9451219512195121,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 3,
+      "iou": 0.8633372701197908,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

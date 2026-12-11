@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:38:46.012478+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "c635ba4dc22d82af62c47c16c118cc7ffd44271355649999403ffef97732fcb8",
+  "input_image_count": 2,
+  "request_ms": 9375.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 201,
+    "total_tokens": 1012
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        200,
+        301,
+        426
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "label readable",
+      "decision_reason": "Visible label with 1.0TB and other details."
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        101,
+        411,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "label readable",
+      "decision_reason": "Visible label with Seagate and other details."
+    },
+    {
+      "alias": "C",
+      "box": [
+        76,
+        150,
+        219,
+        366
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "label readable",
+      "decision_reason": "Visible label with Seagate and other details."
+    },
+    {
+      "alias": "D",
+      "box": [
+        291,
+        161,
+        448,
+        381
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "label readable",
+      "decision_reason": "Visible label with Seagate and other details."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MX4YXCULCEKKHGY4Y6EIL26QNV\",\"object\":\"chat.completion\",\"created\":1797007135,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[352,312,628,666],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"label readable\\\",\\\"decision_reason\\\":\\\"Visible label with 1.0TB and other details.\\\"},{\\\"box_2d\\\":[521,158,856,510],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"label readable\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and other details.\\\"},{\\\"box_2d\\\":[158,235,457,572],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"label readable\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and other details.\\\"},{\\\"box_2d\\\":[607,252,934,596],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"label readable\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and other details.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":201,\"total_tokens\":1012}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MX4YXCULCEKKHGY4Y6EIL26QNV",
+  "finished_utc": "2026-12-11T16:38:55.401477+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

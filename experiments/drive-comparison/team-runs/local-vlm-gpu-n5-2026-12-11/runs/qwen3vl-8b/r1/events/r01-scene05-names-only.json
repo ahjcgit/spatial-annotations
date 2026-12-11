@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:46:41.070826+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "2a875f72ab1e3f04af5ddcb4e5b1bd3e6bdc009a48209c4c80b63019f5d5af77",
+  "input_image_count": 1,
+  "request_ms": 21969.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 340,
+    "total_tokens": 1665
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        160,
+        424,
+        262,
+        536
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing",
+      "decision_reason": "The drive has a distinct blue casing, matching the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        164,
+        344,
+        246,
+        414
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 250 GB text",
+      "decision_reason": "The label on this drive clearly shows '250 GB', matching the 'White Seagate 250 GB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        239,
+        388,
+        306,
+        471
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 500 GB text",
+      "decision_reason": "The label on this drive clearly shows '500 GB', matching the 'White Seagate 500 GB' catalog entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        294,
+        279,
+        327
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The drive has a black casing and the Seagate logo is visible, matching the 'Black Seagate 2 TB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-U66TXPOZRECAEW6FJFJJQAJFAX\",\"object\":\"chat.completion\",\"created\":1796982423,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [333, 662, 546, 837], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue casing\\\", \\\"decision_reason\\\": \\\"The drive has a distinct blue casing, matching the 'Blue WD' catalog entry.\\\"}, {\\\"bbox_1000\\\": [342, 538, 512, 647], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 250 GB text\\\", \\\"decision_reason\\\": \\\"The label on this drive clearly shows '250 GB', matching the 'White Seagate 250 GB' catalog entry.\\\"}, {\\\"bbox_1000\\\": [498, 607, 638, 736], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white label with 500 GB text\\\", \\\"decision_reason\\\": \\\"The label on this drive clearly shows '500 GB', matching the 'White Seagate 500 GB' catalog entry.\\\"}, {\\\"bbox_1000\\\": [453, 459, 582, 511], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and the Seagate logo is visible, matching the 'Black Seagate 2 TB' catalog entry.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":340,\"total_tokens\":1665}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-U66TXPOZRECAEW6FJFJJQAJFAX",
+  "finished_utc": "2026-12-11T09:47:03.105408+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 4,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9624413145539906,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9443555555555555,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 3,
+      "iou": 0.9299145299145299,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 0,
+      "iou": 0.8743589743589744,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

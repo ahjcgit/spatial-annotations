@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:09:47.466234+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "83014fbba28801252b9ea9f404da03949f71b22dd9320fee6c3dce099e8c5f48",
+  "input_image_count": 1,
+  "request_ms": 19000.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 284,
+    "total_tokens": 1609
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        100,
+        365,
+        165,
+        437
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label visible",
+      "decision_reason": "The drive on the left has a white label consistent with the 250 GB Seagate model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        169,
+        362,
+        228,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label visible",
+      "decision_reason": "The middle drive has a white label with '500 GB' visible, matching the 500 GB Seagate model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        293,
+        362,
+        355,
+        434
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing, WD logo visible",
+      "decision_reason": "The rightmost drive has a blue casing and visible WD branding, matching the Blue WD model."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5U6PJ5WYQAWA5VTIHX5CPMGT6K\",\"object\":\"chat.completion\",\"created\":1796983806,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [208, 571, 344, 683],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, 250 GB label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a white label consistent with the 250 GB Seagate model.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [353, 566, 474, 679],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white casing, 500 GB label visible\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white label with '500 GB' visible, matching the 500 GB Seagate model.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [611, 566, 740, 678],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue casing, WD logo visible\\\",\\n      \\\"decision_reason\\\": \\\"The rightmost drive has a blue casing and visible WD branding, matching the Blue WD model.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":284,\"total_tokens\":1609}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5U6PJ5WYQAWA5VTIHX5CPMGT6K",
+  "finished_utc": "2026-12-11T10:10:06.479179+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

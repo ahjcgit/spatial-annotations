@@ -1,0 +1,50 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "failed",
+  "started_utc": "2026-12-11T12:16:46.955922+00:00",
+  "request_file": "requests\\r01-t12-names-only.json",
+  "request_sha256": "067f4af97364e09ba649a7d6b54431c23a1099b2c620f51c7dd84adc3aedc961",
+  "input_image_count": 1,
+  "request_ms": 28859.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 496,
+    "total_tokens": 1743
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SYLGSNFHE2GOIPHA3EHBKQHN4S\",\"object\":\"chat.completion\",\"created\":1796991435,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.13, 0.49, 0.28, 0.63, \\\"Black Seagate 2 TB\\\"],\\n     \\\"alias\\\":\\\"B\\\",\\n     \\\"label_key\\\":\\\"B\\\",\\n     \\\"cue\\\":\\\"black color and 'Seagate' label visible\\\",\\n     \\\"decision_reason\\\":\\\"The drive is black and has a clearly visible 'Seagate' label, matching the catalog entry for B (Black Seagate 2 TB).\\\"},\\n\\n    {\\\"bbox\\\":[0.29, 0.49, 0.43, 0.63, \\\"White Seagate 250 GB\\\"],\\n     \\\"alias\\\":\\\"C\\\",\\n     \\\"label_key\\\":\\\"C\\\",\\n     \\\"cue\\\":\\\"white color and 'Seagate' with smaller capacity label\\\",\\n     \\\"decision_reason\\\":\\\"The second drive from the left is white and has 'Seagate' branding. The size and labeling are consistent with a 250 GB Seagate drive (catalog C).\\\"},\\n\\n    {\\\"bbox\\\":[0.43, 0.48, 0.57, 0.64, \\\"White Seagate 500 GB\\\"],\\n     \\\"alias\\\":\\\"D\\\",\\n     \\\"label_key\\\":\\\"D\\\",\\n     \\\"cue\\\":\\\"white color and 'Seagate' with larger capacity label\\\",\\n     \\\"decision_reason\\\":\\\"The third drive is white and labeled with a larger capacity, likely 500 GB, matching catalog entry D (White Seagate 500 GB).\\\"},\\n\\n    {\\\"bbox\\\":[0.55, 0.39, 0.78, 0.73, \\\"Unknown\\\"],\\n     \\\"alias\\\":\\\"None (no matching catalog entry)\\\",\\n     \\\"label_key\\\":\\\"None\\\",\\n     \\\"cue\\\":\\\"Blue label and 'WD' branding\\\",\\n     \\\"decision_reason\\\":\\\"The drive is blue with 'WD' branding and is not black. It matches catalog entry A (Blue WD). However, due to the angle it's primarily boxed packaging rather than the drive itself. The packaging is for the Blue WD, so the **actual drive is absent or obscured by packaging**. None of the visible drives appear to be a standalone Blue WD drive. So the visible drive with packaging is likely not to be counted as A.\\\"}\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":496,\"total_tokens\":1743}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SYLGSNFHE2GOIPHA3EHBKQHN4S",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T12:17:15.839181+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

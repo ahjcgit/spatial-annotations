@@ -2,7 +2,9 @@
 
 [Local Qwen stress comparison · 17 matched passes across 52 photos](qwen-stress-20/README.md)
 
-[Analysis of note placement, reference sheets, and unfamiliar drives](../ANALYSIS.md) · [Local VLM runs](local-vlm-2026-12-10/README.md) · [15 paired repeats per model on Astra 6.2 and Sol 6.2](astra-sol-15/README.md)
+[Analysis of note placement, reference sheets, and unfamiliar drives](../ANALYSIS.md) · [Local VLM runs](local-vlm-2026-12-10/README.md) · [15 paired repeats per model on Astra 6.2 and Sol 6.2](astra-sol-15/README.md) · [Five sampled rounds of three local VLMs on a laptop GPU](local-vlm-gpu-n5-2026-12-11/README.md)
+
+**December 11 laptop GPU rounds.** Qwen3-VL 8B Instruct, Ministral 3 8B and MiniCPM-V 8B each repeated the full 75-request plan five times at temperature 0.7 on an Intel Arc B390. With three sheets, Qwen placed the correct note on 12.0 ± 0.7 of 18 scene drives, against 5.0 ± 0.7 with the catalog alone. The other two models rarely boxed the right drive. [Results, runs and runner changes](local-vlm-gpu-n5-2026-12-11/README.md)
 
 The four full runs used the same 75-request plan, scoring rules, written catalog and target photos. Only the reference condition changed within a model. Each condition contains five complete scenes with 18 drive appearances, plus 20 separate photos with one scored position each. Three local smoke runs add 18 requests, all valid. The full-run aggregate contains 300 attempts and 233 valid replies. [Comparison CSV](comparison.csv) · [Downloadable experiment kit](../artifacts/drive-vlm-portable.zip)
 

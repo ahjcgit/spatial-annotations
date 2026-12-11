@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:29:07.664355+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "541530a531f495d9a79400a5c3120d25b4a57b6471f171000e637866ef7d9819",
+  "input_image_count": 1,
+  "request_ms": 10562.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 224,
+    "total_tokens": 703
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        174,
+        232,
+        262,
+        433
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white hard drive with blue label on left",
+      "decision_reason": "visible detail of blue label and white body"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        234,
+        317,
+        431
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white hard drive with gold label on right",
+      "decision_reason": "gold label and white body of a hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        307,
+        236,
+        389,
+        436
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black hard drive with silver label in the middle",
+      "decision_reason": "black body with silver label and model information"
+    },
+    {
+      "alias": "D",
+      "box": [
+        212,
+        232,
+        283,
+        427
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white hard drive with black label on right",
+      "decision_reason": "black label and white body of a hard drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VMGFN2JPMOF65FLXZKYBRYTXPS\",\"object\":\"chat.completion\",\"created\":1797006558,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[362,362,546,676],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white hard drive with blue label on left\\\",\\\"decision_reason\\\":\\\"visible detail of blue label and white body\\\"},{\\\"box_2d\\\":[500,366,660,673],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white hard drive with gold label on right\\\",\\\"decision_reason\\\":\\\"gold label and white body of a hard drive\\\"},{\\\"box_2d\\\":[640,368,810,682],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black hard drive with silver label in the middle\\\",\\\"decision_reason\\\":\\\"black body with silver label and model information\\\"},{\\\"box_2d\\\":[442,362,590,667],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white hard drive with black label on right\\\",\\\"decision_reason\\\":\\\"black label and white body of a hard drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":224,\"total_tokens\":703}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VMGFN2JPMOF65FLXZKYBRYTXPS",
+  "finished_utc": "2026-12-11T16:29:18.429897+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

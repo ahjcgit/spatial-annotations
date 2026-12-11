@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:50:09.564761+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "7ed0eb52727e2f19b7e0d993d01f7f23a0c6963e083e8b0980e18d7d724a6bd3",
+  "input_image_count": 2,
+  "request_ms": 24500.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 399,
+    "total_tokens": 2214
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        43,
+        333,
+        163,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD sticker visible",
+      "decision_reason": "The sticker and '1.0TB' labeling match the reference image for A (Blue WD)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        346,
+        298,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo, '250' partially visible under 'GB'",
+      "decision_reason": "The silver color and small size align with the reference for C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        339,
+        346,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo, '500' partially visible under 'GB'",
+      "decision_reason": "The larger capacity text ('500 GB') matches the reference for D (White Seagate 500 GB), despite partial overlap."
+    },
+    {
+      "alias": "A",
+      "box": [
+        178,
+        339,
+        240,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD sticker visible on edge",
+      "decision_reason": "Partial view of blue label and '1.0TB' text confirms it matches the Blue WD drive (A)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TBZSZ2KSSJ7H2BMNRAF36VC5CR\",\"object\":\"chat.completion\",\"created\":1796997034,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.52, 0.34, 0.66],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD sticker visible\\\",\\n      \\\"decision_reason\\\": \\\"The sticker and '1.0TB' labeling match the reference image for A (Blue WD).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.54, 0.62, 0.67],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate logo, '250' partially visible under 'GB'\\\",\\n      \\\"decision_reason\\\": \\\"The silver color and small size align with the reference for C (White Seagate 250 GB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.53, 0.72, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate logo, '500' partially visible under 'GB'\\\",\\n      \\\"decision_reason\\\": \\\"The larger capacity text ('500 GB') matches the reference for D (White Seagate 500 GB), despite partial overlap.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.37, 0.53, 0.5, 0.65],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD sticker visible on edge\\\",\\n      \\\"decision_reason\\\": \\\"Partial view of blue label and '1.0TB' text confirms it matches the Blue WD drive (A).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":399,\"total_tokens\":2214}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TBZSZ2KSSJ7H2BMNRAF36VC5CR",
+  "finished_utc": "2026-12-11T13:50:34.115306+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

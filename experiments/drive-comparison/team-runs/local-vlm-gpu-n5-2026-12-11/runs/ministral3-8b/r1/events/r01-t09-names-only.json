@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:10:32.360620+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "b6f8de179ac14e50374c4f2907c00dac1285103d363caaa3252edc913230360d",
+  "input_image_count": 1,
+  "request_ms": 22281.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 358,
+    "total_tokens": 1605
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        34,
+        346,
+        158,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front with 'Seagate' label and '250 GB' capacity sticker visible",
+      "decision_reason": "The drive has a white color and 'Seagate' branding, and the partially visible label suggests '250 GB' capacity, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        352,
+        230,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front with 'Seagate' label and '500 GB' capacity sticker visible",
+      "decision_reason": "The drive is white with 'Seagate' branding, and the visible capacity label suggests '500 GB', matching catalog entry D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        346,
+        317,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front with 'Seagate' label and '500 GB' capacity visible",
+      "decision_reason": "This drive also matches the white Seagate design with a '500 GB' label, closely resembling the second detected drive. The partial overlap confirms it as another 500 GB Seagate."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TWR5DQYHCPAUCLUA3ZJ3QYATKU\",\"object\":\"chat.completion\",\"created\":1796991054,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.54, 0.33, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' label and '250 GB' capacity sticker visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white color and 'Seagate' branding, and the partially visible label suggests '250 GB' capacity, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.55, 0.48, 0.74],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' label and '500 GB' capacity sticker visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding, and the visible capacity label suggests '500 GB', matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.54, 0.66, 0.74],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' label and '500 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive also matches the white Seagate design with a '500 GB' label, closely resembling the second detected drive. The partial overlap confirms it as another 500 GB Seagate.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":358,\"total_tokens\":1605}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TWR5DQYHCPAUCLUA3ZJ3QYATKU",
+  "finished_utc": "2026-12-11T12:10:54.729663+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

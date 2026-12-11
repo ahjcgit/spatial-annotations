@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:20:31.149650+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "49e67f1ca9476c3c8d43a76ec3bce7702d03dcd8b570e85cf6cad9215eff561b",
+  "input_image_count": 2,
+  "request_ms": 11297.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 245,
+    "total_tokens": 1056
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        301,
+        259,
+        477
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white label with blue text and numbers",
+      "decision_reason": "visible label on drive with blue text and numbers"
+    },
+    {
+      "alias": "B",
+      "box": [
+        288,
+        302,
+        408,
+        479
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with white text and a green logo",
+      "decision_reason": "black label with white text and a green logo on drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        301,
+        398,
+        479
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with black text and a green 'P' logo",
+      "decision_reason": "white label with black text and a green 'P' logo on drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        96,
+        302,
+        216,
+        478
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with black text and a green 'P' logo",
+      "decision_reason": "white label with black text and a green 'P' logo on drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2EECHZHAF5DGU6PA47N2L4ZDUL\",\"object\":\"chat.completion\",\"created\":1797002442,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[300,471,540,746],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white label with blue text and numbers\\\",\\\"decision_reason\\\":\\\"visible label on drive with blue text and numbers\\\"},{\\\"box_2d\\\":[600,472,850,749],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with white text and a green logo\\\",\\\"decision_reason\\\":\\\"black label with white text and a green logo on drive\\\"},{\\\"box_2d\\\":[580,471,830,749],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with black text and a green 'P' logo\\\",\\\"decision_reason\\\":\\\"white label with black text and a green 'P' logo on drive\\\"},{\\\"box_2d\\\":[200,472,450,747],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with black text and a green 'P' logo\\\",\\\"decision_reason\\\":\\\"white label with black text and a green 'P' logo on drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":245,\"total_tokens\":1056}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2EECHZHAF5DGU6PA47N2L4ZDUL",
+  "finished_utc": "2026-12-11T15:20:42.478642+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

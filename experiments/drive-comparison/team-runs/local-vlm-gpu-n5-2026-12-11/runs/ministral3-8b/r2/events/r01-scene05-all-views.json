@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:19:30.237022+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "f86ed234c049d88da4f57785a96566e227b7bc10e0b8d7cee533a8824ca4800f",
+  "input_image_count": 4,
+  "request_ms": 29984.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 438,
+    "total_tokens": 3389
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        62,
+        352,
+        168,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate sticker with '2 TB' label on the front side",
+      "decision_reason": "This drive has the black color typical of model B and a visible '2TB' label, matching the catalog description of Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        352,
+        230,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate sticker with '500 GB' and a QR code on the front side",
+      "decision_reason": "The visible 'ST500' and QR code match the front of the White Seagate 500 GB drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        226,
+        358,
+        293,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate sticker with '250 GB' label on the front side",
+      "decision_reason": "The front of this drive shows 'ST250' and matches the smaller capacity drive (250 GB) among the Seagate options provided."
+    },
+    {
+      "alias": "A",
+      "box": [
+        120,
+        358,
+        187,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and '1 TB' sticker on the front side",
+      "decision_reason": "The blue label and '1 TB' text match the Blue WD drive from the catalog (A)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VWU7GHBAK63CO7ZHPVX66FGA7P\",\"object\":\"chat.completion\",\"created\":1796991600,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.13, 0.55, 0.35, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate sticker with '2 TB' label on the front side\\\",\\n      \\\"decision_reason\\\": \\\"This drive has the black color typical of model B and a visible '2TB' label, matching the catalog description of Black Seagate 2 TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.55, 0.48, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate sticker with '500 GB' and a QR code on the front side\\\",\\n      \\\"decision_reason\\\": \\\"The visible 'ST500' and QR code match the front of the White Seagate 500 GB drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.47, 0.56, 0.61, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate sticker with '250 GB' label on the front side\\\",\\n      \\\"decision_reason\\\": \\\"The front of this drive shows 'ST250' and matches the smaller capacity drive (250 GB) among the Seagate options provided.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.25, 0.56, 0.39, 0.7],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label and '1 TB' sticker on the front side\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and '1 TB' text match the Blue WD drive from the catalog (A).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":438,\"total_tokens\":3389}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VWU7GHBAK63CO7ZHPVX66FGA7P",
+  "finished_utc": "2026-12-11T12:20:00.251232+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.5363044566850276,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

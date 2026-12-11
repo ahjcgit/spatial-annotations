@@ -1,0 +1,50 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:40:06.500973+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "33488ad28c95d375542147571303f70498fbdf56b1fe9d2214072afb48b5db6a",
+  "input_image_count": 4,
+  "request_ms": 70859.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AWFXIWAAQ3CZZILHFLE4W6H7LV\",\"object\":\"chat.completion\",\"created\":1797007277,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        745,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        495,\\n        5,\\n        760,\\n        312\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        255,\\n        100,\\n        490,\\n        370\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        570,\\n        13,\\n        770,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible Seagate label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        550,\\n        7,\\n        760,\\n        315\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        255,\\n        95,\\n        490,\\n        370\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        565,\\n        10,\\n        770,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible Seagate label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        59,\\n        750,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible Western Digital label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label and branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        495,\\n        10,\\n        740,\\n        312\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        255,\\n        85,\\n        490,\\n        370\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        570,\\n        13,\\n        755,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible Seagate label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        495,\\n        100,\\n        755,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        255,\\n        95,\\n        490,\\n        370\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        565,\\n        10,\\n        755,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible Seagate label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        745,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible Western Digital label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label and branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        495,\\n        5,\\n        760,\\n        312\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        255,\\n        100,\\n        490,\\n        370\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        570,\\n        13,\\n        755,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible Seagate label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        550,\\n        13,\\n        760,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible Seagate branding and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label and model number\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n       \"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AWFXIWAAQ3CZZILHFLE4W6H7LV",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T16:41:17.382117+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

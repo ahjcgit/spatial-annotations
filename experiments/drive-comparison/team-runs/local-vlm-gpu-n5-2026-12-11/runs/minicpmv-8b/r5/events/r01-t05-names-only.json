@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:41:21.574588+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "7c4860145588d363cb91c11a3d445bc66db694c7bd2e55b1ff5479b68a0de28c",
+  "input_image_count": 1,
+  "request_ms": 19656.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 443,
+    "total_tokens": 922
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        173,
+        202,
+        264,
+        386
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a drive with a blue label is visible on the left side of the table, with a white label on a drive to its right, indicating a WD brand drive",
+      "decision_reason": "the visible label shows a WD brand drive with blue label on the left side of the table, with a white label on a drive to its right, indicative of a WD brand drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        262,
+        203,
+        342,
+        382
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "a drive with a black label is visible in the middle, on the right side of the table, with a white label on a drive to its left, indicating a Seagate brand drive with 2 TB capacity",
+      "decision_reason": "the visible label shows a Seagate brand drive with a black label in the middle, on the right side of the table, with a white label on a drive to its left, indicative of a Seagate brand drive with 2 TB capacity"
+    },
+    {
+      "alias": "C",
+      "box": [
+        340,
+        209,
+        418,
+        370
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "a drive with a white label is visible on the right side of the table, indicating a Seagate brand drive with 250 GB capacity",
+      "decision_reason": "the visible label shows a Seagate brand drive with a white label on the right side of the table, indicative of a Seagate brand drive with 250 GB capacity"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        200,
+        294,
+        375
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "a drive with a white label is visible on the right side of the table, indicating a Seagate brand drive with 500 GB capacity",
+      "decision_reason": "the visible label shows a Seagate brand drive with a white label on the right side of the table, indicative of a Seagate brand drive with 500 GB capacity"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EFG7O2TIUO2YXQWAXCTJ3M6BZG\",\"object\":\"chat.completion\",\"created\":1797007301,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[361,315,549,603],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a drive with a blue label is visible on the left side of the table, with a white label on a drive to its right, indicating a WD brand drive\\\",\\\"decision_reason\\\":\\\"the visible label shows a WD brand drive with blue label on the left side of the table, with a white label on a drive to its right, indicative of a WD brand drive\\\"},{\\\"box_2d\\\":[545,317,713,597],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"a drive with a black label is visible in the middle, on the right side of the table, with a white label on a drive to its left, indicating a Seagate brand drive with 2 TB capacity\\\",\\\"decision_reason\\\":\\\"the visible label shows a Seagate brand drive with a black label in the middle, on the right side of the table, with a white label on a drive to its left, indicative of a Seagate brand drive with 2 TB capacity\\\"},{\\\"box_2d\\\":[709,326,871,578],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"a drive with a white label is visible on the right side of the table, indicating a Seagate brand drive with 250 GB capacity\\\",\\\"decision_reason\\\":\\\"the visible label shows a Seagate brand drive with a white label on the right side of the table, indicative of a Seagate brand drive with 250 GB capacity\\\"},{\\\"box_2d\\\":[449,313,613,586],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"a drive with a white label is visible on the right side of the table, indicating a Seagate brand drive with 500 GB capacity\\\",\\\"decision_reason\\\":\\\"the visible label shows a Seagate brand drive with a white label on the right side of the table, indicative of a Seagate brand drive with 500 GB capacity\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":443,\"total_tokens\":922}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EFG7O2TIUO2YXQWAXCTJ3M6BZG",
+  "finished_utc": "2026-12-11T16:41:41.256914+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:34:59.263709+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "100878be65aa86d65a66befb22afe6bcaa537e370810fd33d94f1f946d5a29d8",
+  "input_image_count": 1,
+  "request_ms": 3438.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 72,
+    "total_tokens": 551
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        264,
+        208,
+        352,
+        366
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details on drive, including the brand name and model number",
+      "decision_reason": "Drive has visible details on brand and model number, which can be used to identify it"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZZ2ID2OELB646CYJXSNQWOUXZ5\",\"object\":\"chat.completion\",\"created\":1797006902,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[550,325,733,572],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible details on drive, including the brand name and model number\\\",\\\"decision_reason\\\":\\\"Drive has visible details on brand and model number, which can be used to identify it\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":72,\"total_tokens\":551}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZZ2ID2OELB646CYJXSNQWOUXZ5",
+  "finished_utc": "2026-12-11T16:35:02.720543+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:59:05.212864+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "d14eb186d8d5a32b2cd8c8145ad26a906a31f5fa0fc4d1d38371311a18503c53",
+  "input_image_count": 1,
+  "request_ms": 24922.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 414,
+    "total_tokens": 1661
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        86,
+        358,
+        178,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate logo and '250 GB' label",
+      "decision_reason": "The drive has a white color and a visible Seagate label with '250 GB' capacity indication, matching catalog entry C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        178,
+        358,
+        240,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2 TB' label (partially visible)",
+      "decision_reason": "This drive is black with a visible capacity label that suggests 2 TB, matching catalog entry B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        352,
+        312,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' partially visible",
+      "decision_reason": "The drive has a white Seagate label indicating a 500 GB capacity, matching catalog entry D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        298,
+        352,
+        379,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate color and 'ST2000DM001' model visible",
+      "decision_reason": "The drive is black with a 2 TB model number ('ST2000DM001') visible, matching catalog entry B."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WVOBIFJOQBFSBZM45335YZV4VO\",\"object\":\"chat.completion\",\"created\":1796993970,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.56, 0.37, 0.72],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate logo and '250 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white color and a visible Seagate label with '250 GB' capacity indication, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.56, 0.50, 0.73],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and '2 TB' label (partially visible)\\\",\\n            \\\"decision_reason\\\": \\\"This drive is black with a visible capacity label that suggests 2 TB, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.50, 0.55, 0.65, 0.73],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label indicating a 500 GB capacity, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.62, 0.55, 0.79, 0.73],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate color and 'ST2000DM001' model visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a 2 TB model number ('ST2000DM001') visible, matching catalog entry B.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":414,\"total_tokens\":1661}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WVOBIFJOQBFSBZM45335YZV4VO",
+  "finished_utc": "2026-12-11T12:59:30.174071+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

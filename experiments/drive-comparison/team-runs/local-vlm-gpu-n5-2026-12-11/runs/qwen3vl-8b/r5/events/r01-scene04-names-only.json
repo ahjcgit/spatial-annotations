@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:23:25.931799+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "00e823fe65add4b1e77ecedade5a9aa52c945b1045c40af8cd04f7818e41e2fa",
+  "input_image_count": 1,
+  "request_ms": 18141.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 268,
+    "total_tokens": 1593
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        178,
+        271,
+        261,
+        374
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label with 'WD' is characteristic of the WD drive in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        150,
+        374,
+        295,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label with 'WD' is characteristic of the WD drive in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        265,
+        292,
+        349,
+        402
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible circuitry",
+      "decision_reason": "The drive casing is black and has exposed circuitry, matching the description of the Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IPO45GU6ZZ6AB56725HZR2EY5W\",\"object\":\"chat.completion\",\"created\":1796988224,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [371, 424, 544, 585],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with 'WD' is characteristic of the WD drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [312, 584, 615, 782],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with 'WD' is characteristic of the WD drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [552, 457, 728, 628],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with visible circuitry\\\",\\n      \\\"decision_reason\\\": \\\"The drive casing is black and has exposed circuitry, matching the description of the Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":268,\"total_tokens\":1593}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IPO45GU6ZZ6AB56725HZR2EY5W",
+  "finished_utc": "2026-12-11T11:23:44.140812+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.9644214527027027,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9589216944801027,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9284332688588007,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

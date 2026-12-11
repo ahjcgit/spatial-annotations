@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:49:36.454846+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "a8b4f14ed01561d6e0712eb88b222a1fdf7e538a00e0a8946866a2e9f164ebbd",
+  "input_image_count": 1,
+  "request_ms": 19172.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 282,
+    "total_tokens": 1607
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        69,
+        340,
+        166,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, visible circuit board",
+      "decision_reason": "The drive has a white plastic casing and exposed circuit board, matching the description of the White Seagate 250 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        162,
+        339,
+        244,
+        444
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible label",
+      "decision_reason": "The drive has a black casing and a visible label, matching the description of the Black Seagate 2 TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        252,
+        336,
+        342,
+        440
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive clearly displays a blue label with the 'WD' logo, matching the description of the Blue WD."
+    },
+    {
+      "alias": "D",
+      "box": [
+        334,
+        333,
+        430,
+        434
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, visible label",
+      "decision_reason": "The drive has a white plastic casing and a visible label, matching the description of the White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NSVWLZAUAPBAO4KRGVL73JLJLC\",\"object\":\"chat.completion\",\"created\":1796986195,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[144,532,346,700],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, visible circuit board\\\",\\\"decision_reason\\\":\\\"The drive has a white plastic casing and exposed circuit board, matching the description of the White Seagate 250 GB.\\\"},{\\\"bbox_1000\\\":[337,529,508,694],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, visible label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a visible label, matching the description of the Black Seagate 2 TB.\\\"},{\\\"bbox_1000\\\":[525,525,712,688],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The drive clearly displays a blue label with the 'WD' logo, matching the description of the Blue WD.\\\"},{\\\"bbox_1000\\\":[696,521,896,678],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white casing, visible label\\\",\\\"decision_reason\\\":\\\"The drive has a white plastic casing and a visible label, matching the description of the White Seagate 500 GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":282,\"total_tokens\":1607}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NSVWLZAUAPBAO4KRGVL73JLJLC",
+  "finished_utc": "2026-12-11T10:49:55.670337+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9430604982206405
+    }
+  ]
+}

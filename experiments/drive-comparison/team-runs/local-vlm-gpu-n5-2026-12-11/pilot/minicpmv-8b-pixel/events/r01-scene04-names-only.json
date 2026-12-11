@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:13:08.195919+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "168cc4f2a9b39ccac0f49e556f66d75bac86b08f14df32a75171b91e59340e8d",
+  "input_image_count": 1,
+  "request_ms": 4422.0,
+  "usage": {
+    "prompt_tokens": 483,
+    "prompt_tokens_details": {
+      "cached_tokens": 280
+    },
+    "completion_tokens": 73,
+    "total_tokens": 556
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        312,
+        322,
+        480,
+        522
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue hard drive with a white label and blue writing on it",
+      "decision_reason": "the label on the drive is blue and white and has writing on it that is blue and white"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DMT6ZX5KK7WMNBHZ2W6CRR5BTW\",\"object\":\"chat.completion\",\"created\":1796980392,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_px\\\":[312,322,522,522],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a blue hard drive with a white label and blue writing on it\\\",\\\"decision_reason\\\":\\\"the label on the drive is blue and white and has writing on it that is blue and white\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":483,\"prompt_tokens_details\":{\"cached_tokens\":280},\"completion_tokens\":73,\"total_tokens\":556}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DMT6ZX5KK7WMNBHZ2W6CRR5BTW",
+  "finished_utc": "2026-12-11T09:13:12.651083+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

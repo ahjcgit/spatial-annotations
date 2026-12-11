@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:49:44.864825+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "6e077f9ce2dfc1682b26642f880da1348457e41a6ab257f673fc8f1a2b4c4db0",
+  "input_image_count": 2,
+  "request_ms": 19813.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 315,
+    "total_tokens": 2130
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        237,
+        250,
+        384
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with '1.0TB' text",
+      "decision_reason": "Distinct blue color and 'WD' branding match catalog key A. Capacity text confirms it's the blue WD drive from the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        288,
+        179,
+        365,
+        269
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding without capacity label",
+      "decision_reason": "Black color with the visible 'Seagate' branding and no capacity text matching a 2 TB drive (as per catalog)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        182,
+        320,
+        250,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250GB' text",
+      "decision_reason": "White label with '250GB' text aligns with catalog key C (White Seagate 250 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GS3O7YZIRC7AJ2NCW7WDYQVKHM\",\"object\":\"chat.completion\",\"created\":1796993404,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.37, 0.52, 0.60],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue WD label with '1.0TB' text\\\",\\n            \\\"decision_reason\\\": \\\"Distinct blue color and 'WD' branding match catalog key A. Capacity text confirms it's the blue WD drive from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.28, 0.76, 0.42],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding without capacity label\\\",\\n            \\\"decision_reason\\\": \\\"Black color with the visible 'Seagate' branding and no capacity text matching a 2 TB drive (as per catalog)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.50, 0.52, 0.75],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250GB' text\\\",\\n            \\\"decision_reason\\\": \\\"White label with '250GB' text aligns with catalog key C (White Seagate 250 GB).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":315,\"total_tokens\":2130}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GS3O7YZIRC7AJ2NCW7WDYQVKHM",
+  "finished_utc": "2026-12-11T12:50:04.716203+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

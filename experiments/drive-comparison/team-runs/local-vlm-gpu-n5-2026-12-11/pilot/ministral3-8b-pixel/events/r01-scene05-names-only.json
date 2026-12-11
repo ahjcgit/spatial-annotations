@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:00:46.186777+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "8b8b567afefed6cce3a4e1d34bcc9f3a9190f6ccc6f11d44bb2ab84a11f9f0f2",
+  "input_image_count": 1,
+  "request_ms": 27031.0,
+  "usage": {
+    "prompt_tokens": 1257,
+    "prompt_tokens_details": {
+      "cached_tokens": 841
+    },
+    "completion_tokens": 427,
+    "total_tokens": 1684
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        320,
+        400,
+        380,
+        460
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2 TB' visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' branding and '2 TB' capacity label, matching catalog entry B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        360,
+        430,
+        420,
+        500
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' label with '500 GB' visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        400,
+        460,
+        460,
+        520
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' label with '250 GB' visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '250 GB' capacity label, matching catalog entry C."
+    },
+    {
+      "alias": "C",
+      "box": [
+        280,
+        430,
+        340,
+        490
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' label partially visible, smaller than 500 GB drive",
+      "decision_reason": "The drive is white with 'Seagate' branding and appears smaller than the 500 GB drive, likely the 250 GB model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GF2TZNYQG4WHXDGJJRSPE62IQA\",\"object\":\"chat.completion\",\"created\":1796979673,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [320, 400, 380, 460],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2 TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' branding and '2 TB' capacity label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [360, 430, 420, 500],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [400, 460, 460, 520],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '250 GB' capacity label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [280, 430, 340, 490],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label partially visible, smaller than 500 GB drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and appears smaller than the 500 GB drive, likely the 250 GB model.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1257,\"prompt_tokens_details\":{\"cached_tokens\":841},\"completion_tokens\":427,\"total_tokens\":1684}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GF2TZNYQG4WHXDGJJRSPE62IQA",
+  "finished_utc": "2026-12-11T09:01:13.250368+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

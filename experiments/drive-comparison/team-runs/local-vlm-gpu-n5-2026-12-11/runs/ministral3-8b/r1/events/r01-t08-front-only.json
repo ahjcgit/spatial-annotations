@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:16:23.029242+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "47174fe42f13bee545a8d161f958eb9166e2f9e97bd0c2718088233c4af01f07",
+  "input_image_count": 2,
+  "request_ms": 23907.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 399,
+    "total_tokens": 2214
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        43,
+        384,
+        125,
+        499
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 2TB capacity label partially visible",
+      "decision_reason": "The drive is black, matching the catalog image of the Black Seagate 2TB drive. The partial label and color distinguish it from others."
+    },
+    {
+      "alias": "B",
+      "box": [
+        130,
+        397,
+        211,
+        512
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with visible branding and connectors",
+      "decision_reason": "The exposed connectors and branding align with the Black Seagate 2TB drive, even though the label is not fully visible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        390,
+        298,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "golden color, 'Seagate Backup' label visible on the front",
+      "decision_reason": "The golden color and 'Backup' label match the White Seagate 500GB drive (D) in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        307,
+        384,
+        394,
+        506
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label on the top left corner indicating WD branding",
+      "decision_reason": "The visible blue WD branding on the front is unique to the Blue WD drive (A) in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BRENWGUVHPS72UC5II3LEBPHI5\",\"object\":\"chat.completion\",\"created\":1796991406,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.09, 0.6, 0.26, 0.78],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 2TB capacity label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching the catalog image of the Black Seagate 2TB drive. The partial label and color distinguish it from others.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.62, 0.44, 0.8],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black drive with visible branding and connectors\\\",\\n            \\\"decision_reason\\\": \\\"The exposed connectors and branding align with the Black Seagate 2TB drive, even though the label is not fully visible.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.61, 0.62, 0.8],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"golden color, 'Seagate Backup' label visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The golden color and 'Backup' label match the White Seagate 500GB drive (D) in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.64, 0.6, 0.82, 0.79],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label on the top left corner indicating WD branding\\\",\\n            \\\"decision_reason\\\": \\\"The visible blue WD branding on the front is unique to the Blue WD drive (A) in the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":399,\"total_tokens\":2214}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BRENWGUVHPS72UC5II3LEBPHI5",
+  "finished_utc": "2026-12-11T12:16:46.944676+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

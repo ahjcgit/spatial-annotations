@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:44:10.248992+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "c48f90f22ae4ca04d2d361caa51404f3406e961cec7b2ed7681faef764427ad2",
+  "input_image_count": 2,
+  "request_ms": 14609.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 302,
+    "total_tokens": 1113
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        69,
+        257,
+        292
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and branding on the drive",
+      "decision_reason": "Drive A is labeled as a 1.0TB Western Digital external hard drive, which matches the visible details on the drive in the image."
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        69,
+        364,
+        295
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and branding on the drive",
+      "decision_reason": "Drive B is labeled as a Seagate Barracuda 1TB hard drive, which matches the visible details on the drive in the image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        303,
+        65,
+        418,
+        285
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and branding on the drive",
+      "decision_reason": "Drive C is labeled as a Seagate Barracuda 250GB hard drive, which matches the visible details on the drive in the image."
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        84,
+        445,
+        295
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and branding on the drive",
+      "decision_reason": "Drive D is labeled as a Seagate Barracuda 500GB hard drive, which matches the visible details on the drive in the image."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QDZ6IQ522PLCATO7TCXKJD6GYF\",\"object\":\"chat.completion\",\"created\":1797000264,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,108,536,457],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and branding on the drive\\\",\\\"decision_reason\\\":\\\"Drive A is labeled as a 1.0TB Western Digital external hard drive, which matches the visible details on the drive in the image.\\\"},{\\\"box_2d\\\":[453,108,759,461],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on the drive\\\",\\\"decision_reason\\\":\\\"Drive B is labeled as a Seagate Barracuda 1TB hard drive, which matches the visible details on the drive in the image.\\\"},{\\\"box_2d\\\":[632,102,871,445],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and branding on the drive\\\",\\\"decision_reason\\\":\\\"Drive C is labeled as a Seagate Barracuda 250GB hard drive, which matches the visible details on the drive in the image.\\\"},{\\\"box_2d\\\":[621,132,928,461],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and branding on the drive\\\",\\\"decision_reason\\\":\\\"Drive D is labeled as a Seagate Barracuda 500GB hard drive, which matches the visible details on the drive in the image.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":302,\"total_tokens\":1113}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QDZ6IQ522PLCATO7TCXKJD6GYF",
+  "finished_utc": "2026-12-11T14:44:24.880033+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

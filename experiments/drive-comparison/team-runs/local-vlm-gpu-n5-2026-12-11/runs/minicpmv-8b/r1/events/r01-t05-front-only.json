@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:33:37.475987+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "49930e41802f418e6fa25f9e7104f63de004ab09516f5cf62da3d30f95544657",
+  "input_image_count": 2,
+  "request_ms": 12641.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 258,
+    "total_tokens": 1069
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        176,
+        257,
+        351
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that corresponds to the catalog key for a blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        300,
+        164,
+        420,
+        343
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that corresponds to the catalog key for a black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        102,
+        200,
+        242,
+        406
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that corresponds to the catalog key for a white Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        260,
+        203,
+        401,
+        400
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that corresponds to the catalog key for a white Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LXXAER337PQYZQECQQFOZ5HXXK\",\"object\":\"chat.completion\",\"created\":1796999630,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[251,275,535,549],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that corresponds to the catalog key for a blue WD drive.\\\"},{\\\"box_2d\\\":[625,256,875,536],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that corresponds to the catalog key for a black Seagate 2 TB drive.\\\"},{\\\"box_2d\\\":[212,313,505,635],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that corresponds to the catalog key for a white Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[542,317,835,625],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that corresponds to the catalog key for a white Seagate 500 GB drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":258,\"total_tokens\":1069}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LXXAER337PQYZQECQQFOZ5HXXK",
+  "finished_utc": "2026-12-11T14:33:50.138692+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

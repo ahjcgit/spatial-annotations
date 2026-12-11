@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:30:09.016676+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "864876e8dcffecd4a97c0464f9dca582310981a017b3750d824c352741f4c171",
+  "input_image_count": 2,
+  "request_ms": 12329.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 269,
+    "total_tokens": 1080
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        78,
+        142,
+        216,
+        364
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "the top of a hard drive with a label that says '1.0TB'",
+      "decision_reason": "blue hard drive with label saying 1.0TB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        236,
+        134,
+        369,
+        353
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "hard drive with a label that says '1TB' with a black label on top and a white label on the bottom",
+      "decision_reason": "black hard drive with label saying 1TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        102,
+        156,
+        243,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "hard drive with a label that says 'Seagate' and 'P' in a green box",
+      "decision_reason": "white hard drive with label saying Seagate"
+    },
+    {
+      "alias": "D",
+      "box": [
+        310,
+        146,
+        424,
+        374
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "black hard drive with a label that says 'Seagate Desktop HDD'",
+      "decision_reason": "silver hard drive with label saying Seagate Desktop HDD"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7RAAINXDJTTODS77OWGRDHAW24\",\"object\":\"chat.completion\",\"created\":1797006621,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[162,222,450,569],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '1.0TB'\\\",\\\"decision_reason\\\":\\\"blue hard drive with label saying 1.0TB\\\"},{\\\"box_2d\\\":[491,209,768,551],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"hard drive with a label that says '1TB' with a black label on top and a white label on the bottom\\\",\\\"decision_reason\\\":\\\"black hard drive with label saying 1TB\\\"},{\\\"box_2d\\\":[212,243,507,600],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"hard drive with a label that says 'Seagate' and 'P' in a green box\\\",\\\"decision_reason\\\":\\\"white hard drive with label saying Seagate\\\"},{\\\"box_2d\\\":[645,228,884,584],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"black hard drive with a label that says 'Seagate Desktop HDD'\\\",\\\"decision_reason\\\":\\\"silver hard drive with label saying Seagate Desktop HDD\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":269,\"total_tokens\":1080}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7RAAINXDJTTODS77OWGRDHAW24",
+  "finished_utc": "2026-12-11T16:30:21.365497+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

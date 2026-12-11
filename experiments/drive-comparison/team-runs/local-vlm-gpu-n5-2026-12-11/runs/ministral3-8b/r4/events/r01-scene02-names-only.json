@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:48:05.255420+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "2e1f0570826daf932629e1291093e1fb6dfcf8550b92b24e53b822f2a389a4dd",
+  "input_image_count": 1,
+  "request_ms": 20984.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 339,
+    "total_tokens": 1586
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        211,
+        333,
+        254,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "small white label with 'SEAGATE 250GB' partially visible on the top and front",
+      "decision_reason": "The size and white color match the Seagate 250 GB drive (C). The visible label confirms the capacity and color."
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        365,
+        293,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate drive larger than the others with 'SEAGATE 500GB' partially visible on the front",
+      "decision_reason": "The size and white color with a visible '500GB' label on the front edge match the Seagate 500 GB drive (D)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        264,
+        346,
+        346,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with a blue sticker on the top-left corner showing 'WD' branding",
+      "decision_reason": "The distinct blue sticker with 'WD' branding matches the Blue WD drive (A) in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5S5RHJT7LS2IHXHTS4Y6NGATW2\",\"object\":\"chat.completion\",\"created\":1796996906,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.44, 0.52, 0.53, 0.6],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"small white label with 'SEAGATE 250GB' partially visible on the top and front\\\",\\n      \\\"decision_reason\\\": \\\"The size and white color match the Seagate 250 GB drive (C). The visible label confirms the capacity and color.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.57, 0.61, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate drive larger than the others with 'SEAGATE 500GB' partially visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The size and white color with a visible '500GB' label on the front edge match the Seagate 500 GB drive (D).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.55, 0.54, 0.72, 0.7],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"drive with a blue sticker on the top-left corner showing 'WD' branding\\\",\\n      \\\"decision_reason\\\": \\\"The distinct blue sticker with 'WD' branding matches the Blue WD drive (A) in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":339,\"total_tokens\":1586}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5S5RHJT7LS2IHXHTS4Y6NGATW2",
+  "finished_utc": "2026-12-11T13:48:26.286862+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.7369606341771011,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

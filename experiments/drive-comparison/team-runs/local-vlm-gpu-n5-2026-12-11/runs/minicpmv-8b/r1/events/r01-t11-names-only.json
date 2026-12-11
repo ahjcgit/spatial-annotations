@@ -1,0 +1,141 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:41:04.191681+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "7ed41506d81a93e5912f81e1995d6609c6bc06f82db1bbf1881c93504e042ac1",
+  "input_image_count": 1,
+  "request_ms": 25000.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 543,
+    "total_tokens": 1022
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        189,
+        156,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with blue label",
+      "decision_reason": "black drive with blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        135,
+        188,
+        206,
+        325
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with blue label",
+      "decision_reason": "black drive with blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        183,
+        188,
+        255,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with blue label",
+      "decision_reason": "black drive with blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        233,
+        187,
+        306,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with blue label",
+      "decision_reason": "black drive with blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        281,
+        187,
+        352,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with blue label",
+      "decision_reason": "black drive with blue label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        113,
+        252,
+        185,
+        324
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with green label",
+      "decision_reason": "white drive with green label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        160,
+        252,
+        232,
+        324
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white drive with white label",
+      "decision_reason": "white drive with white label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZQXYXQFBEZPLI33XJHQS6EOJNR\",\"object\":\"chat.completion\",\"created\":1797000089,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        175,\\n        295,\\n        325,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"black drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        282,\\n        293,\\n        430,\\n        508\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"black drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        382,\\n        293,\\n        531,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"black drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        486,\\n        292,\\n        637,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"black drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        586,\\n        292,\\n        734,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"black drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        235,\\n        393,\\n        386,\\n        507\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white drive with green label\\\",\\n      \\\"decision_reason\\\": \\\"white drive with green label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        334,\\n        394,\\n        483,\\n        507\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"white drive with white label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":543,\"total_tokens\":1022}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZQXYXQFBEZPLI33XJHQS6EOJNR",
+  "finished_utc": "2026-12-11T14:41:29.225410+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

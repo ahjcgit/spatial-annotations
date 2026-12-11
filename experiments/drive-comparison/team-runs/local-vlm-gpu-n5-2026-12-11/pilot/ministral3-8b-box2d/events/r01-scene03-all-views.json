@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T08:47:36.420276+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "02a257a675eb55c39e710338479c7649021bea7a5fb250618f4368e912179666",
+  "input_image_count": 4,
+  "request_ms": 21437.0,
+  "usage": {
+    "prompt_tokens": 2956,
+    "prompt_tokens_details": {
+      "cached_tokens": 2540
+    },
+    "completion_tokens": 329,
+    "total_tokens": 3285
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        168,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' and 'WD' logo",
+      "decision_reason": "The drive on the left has a distinct blue label with 'WD' and '1.0TB' clearly visible, matching catalog entry A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        96,
+        336,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2TB' partially visible",
+      "decision_reason": "The drive in the middle has a black exterior with 'Seagate' branding and a capacity label consistent with a 2TB drive, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        360,
+        160,
+        456,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The drive on the right has a white label with 'Seagate' and '250 GB' visible, matching catalog entry C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5XT5AK4QNOMVEZRAZMFRD52CW2\",\"object\":\"chat.completion\",\"created\":1796978877,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [100, 200, 350, 450],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1.0TB' and 'WD' logo\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left has a distinct blue label with 'WD' and '1.0TB' clearly visible, matching catalog entry A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [500, 150, 700, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive in the middle has a black exterior with 'Seagate' branding and a capacity label consistent with a 2TB drive, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [750, 250, 950, 450],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right has a white label with 'Seagate' and '250 GB' visible, matching catalog entry C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2956,\"prompt_tokens_details\":{\"cached_tokens\":2540},\"completion_tokens\":329,\"total_tokens\":3285}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5XT5AK4QNOMVEZRAZMFRD52CW2",
+  "finished_utc": "2026-12-11T08:47:57.882542+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

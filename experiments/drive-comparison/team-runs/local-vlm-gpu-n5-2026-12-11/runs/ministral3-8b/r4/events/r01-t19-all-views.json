@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-all-views",
+  "case": "t19",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:45:52.749838+00:00",
+  "request_file": "requests\\r01-t19-all-views.json",
+  "request_sha256": "89c746b330083844f7dae299636491a8fc4094712ec33d2efbfd483c4d190a87",
+  "input_image_count": 4,
+  "request_ms": 27219.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 422,
+    "total_tokens": 3373
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        24,
+        333,
+        82,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate logo on front, 2TB label partially visible",
+      "decision_reason": "The drive on the far left has a black exterior, clearly visible Seagate branding, and the label shows a capacity close to 2TB, matching catalog item B."
+    },
+    {
+      "alias": "B",
+      "box": [
+        101,
+        320,
+        163,
+        474
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, front label partially showing",
+      "decision_reason": "The second drive from the left is black and appears consistent with the second drive in the catalog, a 2TB Seagate, despite partial obstruction."
+    },
+    {
+      "alias": "A",
+      "box": [
+        178,
+        326,
+        235,
+        474
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue sticker visible on front with WD logo and 1TB label",
+      "decision_reason": "The third drive from the left is the only one with a blue sticker and WD branding, matching the 1TB WD drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        333,
+        336,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White exterior, smaller capacity label",
+      "decision_reason": "The fourth drive from the left has a white exterior and is consistent with the smaller Seagate 250GB drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-75AW6QY5NPNZBDZBLRTPRR3VIP\",\"object\":\"chat.completion\",\"created\":1796996779,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.05, 0.52, 0.17, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, Seagate logo on front, 2TB label partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a black exterior, clearly visible Seagate branding, and the label shows a capacity close to 2TB, matching catalog item B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.21, 0.5, 0.34, 0.74],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, front label partially showing\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left is black and appears consistent with the second drive in the catalog, a 2TB Seagate, despite partial obstruction.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.37, 0.51, 0.49, 0.74],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue sticker visible on front with WD logo and 1TB label\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left is the only one with a blue sticker and WD branding, matching the 1TB WD drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.55, 0.52, 0.7, 0.73],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White exterior, smaller capacity label\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left has a white exterior and is consistent with the smaller Seagate 250GB drive in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":422,\"total_tokens\":3373}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-75AW6QY5NPNZBDZBLRTPRR3VIP",
+  "finished_utc": "2026-12-11T13:46:19.983311+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

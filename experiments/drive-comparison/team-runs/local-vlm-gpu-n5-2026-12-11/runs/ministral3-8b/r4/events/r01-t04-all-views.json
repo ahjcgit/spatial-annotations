@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-all-views",
+  "case": "t04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:23:00.736563+00:00",
+  "request_file": "requests\\r01-t04-all-views.json",
+  "request_sha256": "88b5f7d512ac3e32c3c0d4ed62b8cedf97f5d806cefdee5914d40a99ca55039a",
+  "input_image_count": 4,
+  "request_ms": 30281.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 449,
+    "total_tokens": 3400
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        14,
+        371,
+        82,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate logo with '2TB' not fully visible on label",
+      "decision_reason": "Drive on the far left has a black exterior and appears to be a Seagate model, matching the black Seagate 2TB drive reference in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        67,
+        358,
+        134,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color with 'Seagate' and '250GB' partially visible on label",
+      "decision_reason": "This drive is white and has 'Seagate' branding, consistent with the white Seagate 250GB drive from the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        149,
+        358,
+        221,
+        474
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label on front side with 'WD', '1TB' visible",
+      "decision_reason": "The blue label with 'WD' and the presence of a '1TB' capacity label matches the Blue WD drive in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        346,
+        293,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500GB' visible on label",
+      "decision_reason": "This drive is a white Seagate with '500GB' visible on the label, consistent with the white Seagate 500GB drive from the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HMQHKSQA5A5WFTE2DZ3HTJTWED\",\"object\":\"chat.completion\",\"created\":1796995411,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.03, 0.58, 0.17, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, Seagate logo with '2TB' not fully visible on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the far left has a black exterior and appears to be a Seagate model, matching the black Seagate 2TB drive reference in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.14, 0.56, 0.28, 0.72],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White color with 'Seagate' and '250GB' partially visible on label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white and has 'Seagate' branding, consistent with the white Seagate 250GB drive from the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.31, 0.56, 0.46, 0.74],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label on front side with 'WD', '1TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with 'WD' and the presence of a '1TB' capacity label matches the Blue WD drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.54, 0.61, 0.75],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate label with '500GB' visible on label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is a white Seagate with '500GB' visible on the label, consistent with the white Seagate 500GB drive from the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":449,\"total_tokens\":3400}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HMQHKSQA5A5WFTE2DZ3HTJTWED",
+  "finished_utc": "2026-12-11T13:23:31.041301+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

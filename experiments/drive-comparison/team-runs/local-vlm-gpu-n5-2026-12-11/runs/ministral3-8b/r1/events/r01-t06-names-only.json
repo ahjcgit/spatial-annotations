@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:52:29.351455+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "f5a8cde9d078e44da6cb84e9999942f3a0266d32eec1479ed4aac542ede2e2b4",
+  "input_image_count": 1,
+  "request_ms": 23328.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 380,
+    "total_tokens": 1627
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        82,
+        326,
+        182,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue branding on the label",
+      "decision_reason": "The drive has distinct blue labeling with 'WD' clearly visible, matching the catalog description for Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        178,
+        326,
+        245,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 2 TB label partially visible",
+      "decision_reason": "The drive is black with a label indicating 'ST2000DM001' (common for 2TB Seagate models) and black exterior."
+    },
+    {
+      "alias": "C",
+      "box": [
+        245,
+        333,
+        312,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate white label with 250GB capacity",
+      "decision_reason": "The drive has a white Seagate label with 'ST250LM003' (250GB model) visible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        333,
+        374,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate white label with 500GB capacity",
+      "decision_reason": "The drive has a white Seagate label with a 500GB capacity label (likely a 500GB internal drive, though slightly ambiguous, most closely matching D)"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B3DGIAXAQ6ESUJPJATF45KKLZB\",\"object\":\"chat.completion\",\"created\":1796989972,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.17, 0.51, 0.38, 0.63], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"Blue branding on the label\\\", \\\"decision_reason\\\": \\\"The drive has distinct blue labeling with 'WD' clearly visible, matching the catalog description for Blue WD.\\\"},\\n    {\\\"bbox\\\":[0.37, 0.51, 0.51, 0.64], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"Black color and 2 TB label partially visible\\\", \\\"decision_reason\\\": \\\"The drive is black with a label indicating 'ST2000DM001' (common for 2TB Seagate models) and black exterior.\\\"},\\n    {\\\"bbox\\\":[0.51, 0.52, 0.65, 0.64], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"Seagate white label with 250GB capacity\\\", \\\"decision_reason\\\": \\\"The drive has a white Seagate label with 'ST250LM003' (250GB model) visible.\\\"},\\n    {\\\"bbox\\\":[0.65, 0.52, 0.78, 0.64], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"Seagate white label with 500GB capacity\\\", \\\"decision_reason\\\": \\\"The drive has a white Seagate label with a 500GB capacity label (likely a 500GB internal drive, though slightly ambiguous, most closely matching D)\\\"}\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":380,\"total_tokens\":1627}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B3DGIAXAQ6ESUJPJATF45KKLZB",
+  "finished_utc": "2026-12-11T11:52:52.714695+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

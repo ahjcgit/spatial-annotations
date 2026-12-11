@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:11:00.713356+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "0c8615b40687a4cb5c4083ba1739794bf08223d72672f7bb7c0218624facb6f3",
+  "input_image_count": 1,
+  "request_ms": 4859.0,
+  "usage": {
+    "prompt_tokens": 483,
+    "prompt_tokens_details": {
+      "cached_tokens": 154
+    },
+    "completion_tokens": 81,
+    "total_tokens": 564
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        281,
+        321,
+        480,
+        521
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue hard drive with a white label and a blue ring around the center",
+      "decision_reason": "the drive has a blue ring around the center and a white label with blue text, which is characteristic of a WD Blue drive"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FKRQDO2IYLOY6TCUP4GQF4BZZ4\",\"object\":\"chat.completion\",\"created\":1796980265,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_px\\\":[281,321,481,521],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a blue hard drive with a white label and a blue ring around the center\\\",\\\"decision_reason\\\":\\\"the drive has a blue ring around the center and a white label with blue text, which is characteristic of a WD Blue drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":483,\"prompt_tokens_details\":{\"cached_tokens\":154},\"completion_tokens\":81,\"total_tokens\":564}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FKRQDO2IYLOY6TCUP4GQF4BZZ4",
+  "finished_utc": "2026-12-11T09:11:05.585920+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

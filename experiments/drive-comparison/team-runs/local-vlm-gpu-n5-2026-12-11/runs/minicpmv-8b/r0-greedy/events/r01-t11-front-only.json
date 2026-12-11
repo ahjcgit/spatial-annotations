@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:43:07.626800+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "85f18ce1472192d7e04e8dea77b65309224310183672350135637577ca50e21c",
+  "input_image_count": 2,
+  "request_ms": 17984.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 381,
+    "total_tokens": 1195
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        168,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number",
+      "decision_reason": "Drive with visible label and model number indicating it's a Western Digital 1.0TB hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        173,
+        128,
+        293,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number",
+      "decision_reason": "Drive with visible label and model number indicating it's a Seagate 2TB hard drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        173,
+        326,
+        293,
+        486
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number",
+      "decision_reason": "Drive with visible label and model number indicating it's a Seagate 250GB hard drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        128,
+        418,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number",
+      "decision_reason": "Drive with visible label and model number indicating it's a Seagate 500GB hard drive"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-63K7AF2SAHDUQWL5VZOS3IN25Z\",\"object\":\"chat.completion\",\"created\":1796913805,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        350,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with visible label and model number indicating it's a Western Digital 1.0TB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        360,\\n        200,\\n        610,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with visible label and model number indicating it's a Seagate 2TB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        360,\\n        510,\\n        610,\\n        760\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with visible label and model number indicating it's a Seagate 250GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        620,\\n        200,\\n        870,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Drive with visible label and model number indicating it's a Seagate 500GB hard drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":381,\"total_tokens\":1195}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-63K7AF2SAHDUQWL5VZOS3IN25Z",
+  "finished_utc": "2026-12-10T14:43:25.630096+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

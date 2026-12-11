@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:16:46.146991+00:00",
+  "request_file": "requests\\r01-t07-front-only.json",
+  "request_sha256": "f185b65d297135610b6330adf45d9015488bf74bf0d8ffc6c37f5bc6f5ca819e",
+  "input_image_count": 2,
+  "request_ms": 20313.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 325,
+    "total_tokens": 2140
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        358,
+        154,
+        531
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' sticker",
+      "decision_reason": "The drive has a black front plate and the 'ST320...' model series label with a 2 TB capacity sticker, matching catalog entry B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        397,
+        259,
+        499
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500 GB' sticker on front",
+      "decision_reason": "The front of the drive shows a white Seagate label with the '500 GB' capacity clearly visible, matching catalog entry D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        264,
+        371,
+        360,
+        525
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with '1 TB' and WD branding",
+      "decision_reason": "The drive has a blue label with the '1 TB' capacity and WD branding, matching the Blue WD drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UP7XKJFVITU7XLL7BZDPRU5OGT\",\"object\":\"chat.completion\",\"created\":1796995026,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.56, 0.32, 0.83],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front plate and the 'ST320...' model series label with a 2 TB capacity sticker, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.62, 0.54, 0.78],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500 GB' sticker on front\\\",\\n            \\\"decision_reason\\\": \\\"The front of the drive shows a white Seagate label with the '500 GB' capacity clearly visible, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.58, 0.75, 0.82],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with '1 TB' and WD branding\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with the '1 TB' capacity and WD branding, matching the Blue WD drive in the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":325,\"total_tokens\":2140}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UP7XKJFVITU7XLL7BZDPRU5OGT",
+  "finished_utc": "2026-12-11T13:17:06.482776+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

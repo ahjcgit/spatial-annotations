@@ -1,0 +1,102 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:45:53.434421+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "c8a2ed52aea9b8c8a92b40eb00ed2617995a36d12ce251592923b2c82ea31b6d",
+  "input_image_count": 1,
+  "request_ms": 14266.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 315,
+    "total_tokens": 794
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        70,
+        172,
+        150,
+        334
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible text on the label",
+      "decision_reason": "The drive is labeled with a visible model name."
+    },
+    {
+      "alias": "B",
+      "box": [
+        152,
+        172,
+        231,
+        335
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible Seagate logo and model name",
+      "decision_reason": "The drive has a visible Seagate logo and model name."
+    },
+    {
+      "alias": "C",
+      "box": [
+        252,
+        169,
+        331,
+        333
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible Seagate logo and model name",
+      "decision_reason": "The drive has a visible Seagate logo and model name."
+    },
+    {
+      "alias": "D",
+      "box": [
+        348,
+        165,
+        430,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible Seagate logo and model name",
+      "decision_reason": "The drive has a visible Seagate logo and model name."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PZNHQ5XIHG2ZKFSL3GOLKCFJ4K\",\"object\":\"chat.completion\",\"created\":1797007567,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [146, 268, 312, 522],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible text on the label\\\",\\n      \\\"decision_reason\\\": \\\"The drive is labeled with a visible model name.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [317, 268, 481, 523],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and model name\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible Seagate logo and model name.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [526, 264, 690, 521],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and model name\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible Seagate logo and model name.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [725, 258, 895, 520],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and model name\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible Seagate logo and model name.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":315,\"total_tokens\":794}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PZNHQ5XIHG2ZKFSL3GOLKCFJ4K",
+  "finished_utc": "2026-12-11T16:46:07.722997+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

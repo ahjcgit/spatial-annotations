@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:29:06.090726+00:00",
+  "request_file": "requests\\r01-t04-front-only.json",
+  "request_sha256": "b27579e216c3802deb73af7b7b2d6048e7b12fd1a504892ec60f3fc620b51973",
+  "input_image_count": 2,
+  "request_ms": 27219.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 444,
+    "total_tokens": 2259
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        14,
+        358,
+        120,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front cover with 2TB Seagate branding visible",
+      "decision_reason": "Drive is black, labeled 'Seagate,' and the label mentions '2TB,' matching the catalog description for B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        358,
+        197,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White front cover with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive is white with Seagate branding and the label includes '250,' consistent with the 250 GB Seagate drive (C)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        352,
+        288,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and '1TB' visible despite partial coverage",
+      "decision_reason": "The drive has a blue label with 'WD' and '1TB' text, matching the Blue WD drive (A). The visible '1TB' aligns with the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        358,
+        374,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate front cover with '500 GB' partially visible",
+      "decision_reason": "The white Seagate drive's label includes '500,' consistent with the 500 GB Seagate (D). The branding and color also align."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SBDSTDILUAFH7IH3ULVT4A5TBI\",\"object\":\"chat.completion\",\"created\":1796992173,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.03, 0.56, 0.25, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front cover with 2TB Seagate branding visible\\\",\\n      \\\"decision_reason\\\": \\\"Drive is black, labeled 'Seagate,' and the label mentions '2TB,' matching the catalog description for B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.25, 0.56, 0.41, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White front cover with 'Seagate' and '250 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and the label includes '250,' consistent with the 250 GB Seagate drive (C).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.40, 0.55, 0.60, 0.70],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD label and '1TB' visible despite partial coverage\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1TB' text, matching the Blue WD drive (A). The visible '1TB' aligns with the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.60, 0.56, 0.78, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate front cover with '500 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate drive's label includes '500,' consistent with the 500 GB Seagate (D). The branding and color also align.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":444,\"total_tokens\":2259}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SBDSTDILUAFH7IH3ULVT4A5TBI",
+  "finished_utc": "2026-12-11T12:29:33.340992+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

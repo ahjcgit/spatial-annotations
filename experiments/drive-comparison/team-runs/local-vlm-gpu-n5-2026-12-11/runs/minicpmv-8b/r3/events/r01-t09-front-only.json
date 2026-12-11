@@ -1,0 +1,102 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:32:56.255909+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "4e216e633361293993ae9b24f86bea9e0f61b32228f7204036eca35d7a2e90a7",
+  "input_image_count": 2,
+  "request_ms": 11625.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 233,
+    "total_tokens": 1044
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        97,
+        120,
+        202,
+        285
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "Visible label and model information matches the registered drive A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        245,
+        118,
+        361,
+        285
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of drive with black label and Seagate logo",
+      "decision_reason": "Visible label and model information matches the registered drive B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        117,
+        289,
+        286
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of drive with white label and Seagate logo",
+      "decision_reason": "Visible label and model information matches the registered drive C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        296,
+        117,
+        413,
+        286
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of drive with green label and Seagate logo",
+      "decision_reason": "Visible label and model information matches the registered drive D"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IUIFWB4VONK74BQIDMVDNCEA2A\",\"object\":\"chat.completion\",\"created\":1797003187,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[202,188,420,445],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"front of drive with blue label\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive A\\\"},{\\\"box_2d\\\":[510,184,752,446],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"front of drive with black label and Seagate logo\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive B\\\"},{\\\"box_2d\\\":[340,183,603,447],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"front of drive with white label and Seagate logo\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive C\\\"},{\\\"box_2d\\\":[617,183,860,447],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"front of drive with green label and Seagate logo\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":233,\"total_tokens\":1044}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IUIFWB4VONK74BQIDMVDNCEA2A",
+  "finished_utc": "2026-12-11T15:33:07.902266+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

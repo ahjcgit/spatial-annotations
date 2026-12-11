@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-all-views",
+  "case": "t02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:18:58.872987+00:00",
+  "request_file": "requests\\r01-t02-all-views.json",
+  "request_sha256": "b40130afd0b0bbaf252077ac834124c355e1a2d0bc41481db785bb1cddaf084c",
+  "input_image_count": 4,
+  "request_ms": 29500.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 404,
+    "total_tokens": 3355
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        110,
+        378,
+        192,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo with 'Desktop HDD' and 'ST3732031AS' label",
+      "decision_reason": "Front view of the drive on the far right shows the classic white Seagate 500 GB model with 'Desktop HDD' text and the ST3732031AS model number. Size and color match the catalog description."
+    },
+    {
+      "alias": "C",
+      "box": [
+        154,
+        378,
+        226,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo and 'ST3250312AS' label with 250 GB capacity",
+      "decision_reason": "Middle drive has a smaller capacity label ('250 GB') and the Seagate logo on the front, matching the 250 GB white Seagate model (C)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        197,
+        384,
+        274,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and large capacity label (1 TB) partially visible",
+      "decision_reason": "The drive on the left has a black exterior with the WD logo partially visible and a '1TB' capacity label, but since the catalog does not include a black WD drive, the closest black Seagate 2TB model (B) is chosen based on its black color and similar size."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4TH5M7YHKHSEESIJ7SJUTOT6XT\",\"object\":\"chat.completion\",\"created\":1796995168,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.59, 0.40, 0.73],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate logo with 'Desktop HDD' and 'ST3732031AS' label\\\",\\n            \\\"decision_reason\\\": \\\"Front view of the drive on the far right shows the classic white Seagate 500 GB model with 'Desktop HDD' text and the ST3732031AS model number. Size and color match the catalog description.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.59, 0.47, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate logo and 'ST3250312AS' label with 250 GB capacity\\\",\\n            \\\"decision_reason\\\": \\\"Middle drive has a smaller capacity label ('250 GB') and the Seagate logo on the front, matching the 250 GB white Seagate model (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.60, 0.57, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and large capacity label (1 TB) partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left has a black exterior with the WD logo partially visible and a '1TB' capacity label, but since the catalog does not include a black WD drive, the closest black Seagate 2TB model (B) is chosen based on its black color and similar size.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":404,\"total_tokens\":3355}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4TH5M7YHKHSEESIJ7SJUTOT6XT",
+  "finished_utc": "2026-12-11T13:19:28.419992+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

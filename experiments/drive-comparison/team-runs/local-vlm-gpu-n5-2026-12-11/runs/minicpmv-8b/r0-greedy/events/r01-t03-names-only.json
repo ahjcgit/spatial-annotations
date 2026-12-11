@@ -1,0 +1,89 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:48:33.426454+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "6caf5f8f2411db982687642dca4cb608dc737e2cb4d104469b1e79544070f5da",
+  "input_image_count": 1,
+  "request_ms": 12188.0,
+  "usage": {
+    "prompt_tokens": 482,
+    "prompt_tokens_details": {
+      "cached_tokens": 279
+    },
+    "completion_tokens": 253,
+    "total_tokens": 735
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        192,
+        240,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible detail of a blue WD drive with a blue label and white text on a silver casing",
+      "decision_reason": "Visible detail of a blue WD drive with a blue label and white text on a silver casing"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        192,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible detail of a black Seagate 2 TB drive with a black label and white text on a silver casing",
+      "decision_reason": "Visible detail of a black Seagate 2 TB drive with a black label and white text on a silver casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        192,
+        432,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible detail of a white Seagate 500 GB drive with a white label and black text on a silver casing",
+      "decision_reason": "Visible detail of a white Seagate 500 GB drive with a white label and black text on a silver casing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5XJA6SRENL2NEUAO7LQ472BQYZ\",\"object\":\"chat.completion\",\"created\":1796914125,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,300,500,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible detail of a blue WD drive with a blue label and white text on a silver casing\\\",\\\"decision_reason\\\":\\\"Visible detail of a blue WD drive with a blue label and white text on a silver casing\\\"},{\\\"bbox_1000\\\":[500,300,700,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible detail of a black Seagate 2 TB drive with a black label and white text on a silver casing\\\",\\\"decision_reason\\\":\\\"Visible detail of a black Seagate 2 TB drive with a black label and white text on a silver casing\\\"},{\\\"bbox_1000\\\":[700,300,900,500],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible detail of a white Seagate 500 GB drive with a white label and black text on a silver casing\\\",\\\"decision_reason\\\":\\\"Visible detail of a white Seagate 500 GB drive with a white label and black text on a silver casing\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":482,\"prompt_tokens_details\":{\"cached_tokens\":279},\"completion_tokens\":253,\"total_tokens\":735}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5XJA6SRENL2NEUAO7LQ472BQYZ",
+  "finished_utc": "2026-12-10T14:48:45.638378+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

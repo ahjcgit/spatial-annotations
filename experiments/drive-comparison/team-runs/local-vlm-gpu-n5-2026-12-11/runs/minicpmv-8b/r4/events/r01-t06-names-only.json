@@ -1,0 +1,120 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:56:30.219812+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "a0a71b286873f1e9dbc76f959e3f20fb9fcc1f8d24687bc6c196025a15816f4c",
+  "input_image_count": 1,
+  "request_ms": 11296.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 249,
+    "total_tokens": 728
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        245,
+        227,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white label with blue writing",
+      "decision_reason": "visible label with blue text"
+    },
+    {
+      "alias": "B",
+      "box": [
+        155,
+        239,
+        227,
+        431
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with white text",
+      "decision_reason": "black label with white text"
+    },
+    {
+      "alias": "C",
+      "box": [
+        155,
+        200,
+        219,
+        392
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with black text and numbers",
+      "decision_reason": "white label with black text"
+    },
+    {
+      "alias": "D",
+      "box": [
+        155,
+        136,
+        222,
+        296
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with black text and numbers",
+      "decision_reason": "white label with black text"
+    },
+    {
+      "alias": "B",
+      "box": [
+        271,
+        239,
+        343,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with white text",
+      "decision_reason": "black label with white text"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OHBXET4F55YGVFL5YCWTLTF3VP\",\"object\":\"chat.completion\",\"created\":1797004601,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,383,473,710],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white label with blue writing\\\",\\\"decision_reason\\\":\\\"visible label with blue text\\\"},{\\\"box_2d\\\":[322,373,473,673],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with white text\\\",\\\"decision_reason\\\":\\\"black label with white text\\\"},{\\\"box_2d\\\":[323,313,456,613],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with black text and numbers\\\",\\\"decision_reason\\\":\\\"white label with black text\\\"},{\\\"box_2d\\\":[322,213,463,463],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with black text and numbers\\\",\\\"decision_reason\\\":\\\"white label with black text\\\"},{\\\"box_2d\\\":[565,373,715,670],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with white text\\\",\\\"decision_reason\\\":\\\"black label with white text\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":249,\"total_tokens\":728}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OHBXET4F55YGVFL5YCWTLTF3VP",
+  "finished_utc": "2026-12-11T15:56:41.538385+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 4,
+      "iou": 0.5296803652968036
+    }
+  ]
+}

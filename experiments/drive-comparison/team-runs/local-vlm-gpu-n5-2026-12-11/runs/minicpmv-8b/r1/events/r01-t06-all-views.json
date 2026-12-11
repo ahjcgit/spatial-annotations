@@ -1,0 +1,206 @@
+{
+  "id": "r01-t06-all-views",
+  "case": "t06",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:41:29.246800+00:00",
+  "request_file": "requests\\r01-t06-all-views.json",
+  "request_sha256": "1a14ab3186571a2ad65732d80cb6926c67f120667e43c81c0b0e02235136bdc1",
+  "input_image_count": 4,
+  "request_ms": 47984.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 952,
+    "total_tokens": 2427
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        59,
+        102,
+        175,
+        289
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        221,
+        100,
+        330,
+        287
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        156,
+        100,
+        248,
+        280
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        104,
+        410,
+        290
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        21,
+        77,
+        88,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        159,
+        73,
+        221,
+        254
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        152,
+        76,
+        215,
+        259
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        273,
+        77,
+        338,
+        260
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        55,
+        149,
+        132,
+        338
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        219,
+        147,
+        303,
+        340
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        154,
+        145,
+        224,
+        338
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        145,
+        386,
+        332
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QKBEDPPLEKUGJMT4AILUWVC236\",\"object\":\"chat.completion\",\"created\":1797000137,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[122,160,364,451],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB.\\\"},{\\\"box_2d\\\":[461,157,688,449],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"},{\\\"box_2d\\\":[326,157,517,438],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB.\\\"},{\\\"box_2d\\\":[651,163,854,453],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"},{\\\"box_2d\\\":[43,121,183,400],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB.\\\"},{\\\"box_2d\\\":[331,114,461,397],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"},{\\\"box_2d\\\":[316,118,447,405],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB.\\\"},{\\\"box_2d\\\":[568,121,705,406],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"},{\\\"box_2d\\\":[115,233,275,528],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a WD brand drive, and the specific model is WD Western Digital 1.0TB.\\\"},{\\\"box_2d\\\":[457,230,631,532],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"},{\\\"box_2d\\\":[320,227,467,528],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 500GB.\\\"},{\\\"box_2d\\\":[641,226,805,519],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate brand drive, and the specific model is Seagate Barracuda 1TB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":952,\"total_tokens\":2427}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QKBEDPPLEKUGJMT4AILUWVC236",
+  "finished_utc": "2026-12-11T14:42:17.250955+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

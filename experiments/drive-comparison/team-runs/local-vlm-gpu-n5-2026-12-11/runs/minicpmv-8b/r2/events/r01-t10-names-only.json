@@ -1,0 +1,115 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:02:00.809821+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "c73fb7bbe6b9ca2c26d9d4e774f3662399bb88f76e97cdd022398d6ffe57c41b",
+  "input_image_count": 1,
+  "request_ms": 19219.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 431,
+    "total_tokens": 910
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        213,
+        177,
+        346
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with blue casing",
+      "decision_reason": "Drive with blue casing is a Seagate model, identified by label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        173,
+        223,
+        251,
+        351
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with white casing",
+      "decision_reason": "Drive with white casing is a Seagate model, identified by label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        249,
+        214,
+        334,
+        354
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with black casing",
+      "decision_reason": "Drive with black casing is a Seagate model, identified by label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        316,
+        209,
+        388,
+        349
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with white casing",
+      "decision_reason": "Drive with white casing is a Seagate model, identified by label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        359,
+        211,
+        433,
+        348
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with white casing",
+      "decision_reason": "Drive with white casing is a Seagate model, identified by label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GVZR3NRY6G3C7QF622WXSWNCPB\",\"object\":\"chat.completion\",\"created\":1797001340,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                231,\\n                333,\\n                369,\\n                540\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible label with blue casing\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue casing is a Seagate model, identified by label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                361,\\n                348,\\n                523,\\n                549\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible label with white casing\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white casing is a Seagate model, identified by label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                518,\\n                335,\\n                696,\\n                553\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible label with black casing\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black casing is a Seagate model, identified by label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                658,\\n                326,\\n                808,\\n                546\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible label with white casing\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white casing is a Seagate model, identified by label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                747,\\n                330,\\n                902,\\n                544\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible label with white casing\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white casing is a Seagate model, identified by label\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":431,\"total_tokens\":910}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GVZR3NRY6G3C7QF622WXSWNCPB",
+  "finished_utc": "2026-12-11T15:02:20.051937+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

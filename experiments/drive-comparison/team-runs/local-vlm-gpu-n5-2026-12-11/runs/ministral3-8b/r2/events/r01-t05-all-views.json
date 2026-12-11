@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:47:56.409030+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "c8687e8b7512f6e9483bb36cbcdc3c973ad7cd79b603010749874b3126ac5d5e",
+  "input_image_count": 4,
+  "request_ms": 30453.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 474,
+    "total_tokens": 3425
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        19,
+        358,
+        101,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate logo and 2 TB capacity label visible on front",
+      "decision_reason": "The drive on the far left has the Seagate logo and black casing with 'ST2000DM001' and 2 TB written on it, matching the catalog entry for Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        58,
+        352,
+        134,
+        525
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate branding and '500 GB' label on front",
+      "decision_reason": "The second drive from the left has the Seagate logo and 'ST3500320AS' model with 500 GB capacity, matching the White Seagate 500 GB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        358,
+        182,
+        525
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate branding and smaller size with 'ST3250310AS' model likely 250 GB",
+      "decision_reason": "The third drive has a smaller capacity label '250 GB' and white Seagate branding, matching the White Seagate 250 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        158,
+        358,
+        235,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate logo matching the first detected drive",
+      "decision_reason": "The fourth drive from the left has the black casing and Seagate branding, likely another Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-V32EUMGTFQ57YNQRTKYRIZKNWW\",\"object\":\"chat.completion\",\"created\":1796993306,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.04, 0.56, 0.21, 0.82],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate logo and 2 TB capacity label visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has the Seagate logo and black casing with 'ST2000DM001' and 2 TB written on it, matching the catalog entry for Black Seagate 2 TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.12, 0.55, 0.28, 0.82],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate branding and '500 GB' label on front\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has the Seagate logo and 'ST3500320AS' model with 500 GB capacity, matching the White Seagate 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.22, 0.56, 0.38, 0.82],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate branding and smaller size with 'ST3250310AS' model likely 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"The third drive has a smaller capacity label '250 GB' and white Seagate branding, matching the White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.33, 0.56, 0.49, 0.82],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate logo matching the first detected drive\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left has the black casing and Seagate branding, likely another Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":474,\"total_tokens\":3425}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-V32EUMGTFQ57YNQRTKYRIZKNWW",
+  "finished_utc": "2026-12-11T12:48:26.895457+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

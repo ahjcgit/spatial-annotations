@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:14:06.950442+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "9d1c19ca17a5da08bf06fd6425f8cf57758936581ebe0ced2282cdc57a4549de",
+  "input_image_count": 2,
+  "request_ms": 28453.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 457,
+    "total_tokens": 2272
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        58,
+        371,
+        154,
+        461
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' text",
+      "decision_reason": "Drive on the left has the blue label and '1.0TB' clearly visible, matching catalog entry A"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        352,
+        298,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate label with 'Desktop HDD' and 'ST3250310ASWW' partially visible",
+      "decision_reason": "This drive is white with a '250 GB' capacity label (smaller capacity front) and 'Seagate' branding, matching catalog entry D (500GB is larger). The partial QR code and label confirm it is a 250GB model."
+    },
+    {
+      "alias": "C",
+      "box": [
+        254,
+        339,
+        336,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate label, smaller than D, with '250 GB' visible",
+      "decision_reason": "The second Seagate drive is smaller and labeled '250 GB', matching catalog entry C. The smaller size and branding align with the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        144,
+        352,
+        226,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' text, similar to the first drive",
+      "decision_reason": "The third drive has the blue label and text '1TB' visible, matching catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BRKMUVQJILHHWVRP2IMA3763HE\",\"object\":\"chat.completion\",\"created\":1796994875,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.58, 0.32, 0.72],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' text\\\",\\n            \\\"decision_reason\\\": \\\"Drive on the left has the blue label and '1.0TB' clearly visible, matching catalog entry A\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.55, 0.62, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate label with 'Desktop HDD' and 'ST3250310ASWW' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive is white with a '250 GB' capacity label (smaller capacity front) and 'Seagate' branding, matching catalog entry D (500GB is larger). The partial QR code and label confirm it is a 250GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.53, 0.7, 0.72],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate label, smaller than D, with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The second Seagate drive is smaller and labeled '250 GB', matching catalog entry C. The smaller size and branding align with the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.3, 0.55, 0.47, 0.68],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' text, similar to the first drive\\\",\\n            \\\"decision_reason\\\": \\\"The third drive has the blue label and text '1TB' visible, matching catalog entry A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":457,\"total_tokens\":2272}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BRKMUVQJILHHWVRP2IMA3763HE",
+  "finished_utc": "2026-12-11T13:14:35.460650+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

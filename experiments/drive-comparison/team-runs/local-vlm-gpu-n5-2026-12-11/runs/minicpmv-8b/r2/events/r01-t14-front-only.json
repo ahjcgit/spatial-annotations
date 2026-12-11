@@ -1,0 +1,102 @@
+{
+  "id": "r01-t14-front-only",
+  "case": "t14",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:15:59.314570+00:00",
+  "request_file": "requests\\r01-t14-front-only.json",
+  "request_sha256": "20447aa28c67dbaca68a80554db0879dfe6351915d75bf15f760816dedcda1fe",
+  "input_image_count": 2,
+  "request_ms": 10719.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 236,
+    "total_tokens": 1047
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        131,
+        193,
+        327
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'WD Western Digital 1.0TB' with blue label on silver backing."
+    },
+    {
+      "alias": "B",
+      "box": [
+        256,
+        131,
+        401,
+        324
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'Seagate Desktop HDD' with black label on silver backing."
+    },
+    {
+      "alias": "C",
+      "box": [
+        49,
+        310,
+        193,
+        506
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'Seagate' with green label on silver backing."
+    },
+    {
+      "alias": "D",
+      "box": [
+        253,
+        308,
+        398,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'Seagate Desktop HDD' with black label on silver backing."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VPHWFESTKBJ2LWCULGZUEBZIUF\",\"object\":\"chat.completion\",\"created\":1797002170,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[101,205,403,511],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'WD Western Digital 1.0TB' with blue label on silver backing.\\\"},{\\\"box_2d\\\":[533,205,835,506],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Desktop HDD' with black label on silver backing.\\\"},{\\\"box_2d\\\":[102,485,402,791],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate' with green label on silver backing.\\\"},{\\\"box_2d\\\":[528,481,830,790],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Desktop HDD' with black label on silver backing.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":236,\"total_tokens\":1047}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VPHWFESTKBJ2LWCULGZUEBZIUF",
+  "finished_utc": "2026-12-11T15:16:10.047487+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

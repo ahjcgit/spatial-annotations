@@ -1,0 +1,207 @@
+{
+  "id": "r01-scene01-all-views",
+  "case": "scene01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:35:32.068742+00:00",
+  "request_file": "requests\\r01-scene01-all-views.json",
+  "request_sha256": "94c777c2ec3d6fc25991f631e9c07b979fde352303dbf67913f796560a038cea",
+  "input_image_count": 4,
+  "request_ms": 41422.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 809,
+    "total_tokens": 2284
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        180,
+        257,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        265,
+        135,
+        411,
+        314
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        111,
+        282,
+        257,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        265,
+        282,
+        411,
+        440
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on front of drive",
+      "decision_reason": "Visible label and model number on front of drive indicates it's a Seagate 500 GB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        111,
+        150,
+        257,
+        302
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        265,
+        150,
+        411,
+        302
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        111,
+        282,
+        257,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        265,
+        282,
+        411,
+        440
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on angled front of drive",
+      "decision_reason": "Visible label and model number on angled front of drive indicates it's a Seagate 500 GB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        111,
+        141,
+        257,
+        294
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        265,
+        141,
+        411,
+        294
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        111,
+        282,
+        257,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        265,
+        282,
+        411,
+        440
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number on back of drive",
+      "decision_reason": "Visible label and model number on back of drive indicates it's a Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DFG3S3GDKISY5OCEEQ2SAFQJAZ\",\"object\":\"chat.completion\",\"created\":1796999773,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,281,535,529],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Blue WD drive.\\\"},{\\\"box_2d\\\":[553,211,857,491],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate 2 TB drive.\\\"},{\\\"box_2d\\\":[232,440,535,688],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[553,440,857,688],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on front of drive indicates it's a Seagate 500 GB drive.\\\"},{\\\"box_2d\\\":[232,234,535,472],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Blue WD drive.\\\"},{\\\"box_2d\\\":[553,234,857,472],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate 2 TB drive.\\\"},{\\\"box_2d\\\":[232,440,535,688],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[553,440,857,688],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on angled front of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on angled front of drive indicates it's a Seagate 500 GB drive.\\\"},{\\\"box_2d\\\":[232,221,535,459],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Blue WD drive.\\\"},{\\\"box_2d\\\":[553,221,857,459],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate 2 TB drive.\\\"},{\\\"box_2d\\\":[232,440,535,688],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[553,440,857,688],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and model number on back of drive\\\",\\\"decision_reason\\\":\\\"Visible label and model number on back of drive indicates it's a Seagate 500 GB drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":809,\"total_tokens\":2284}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DFG3S3GDKISY5OCEEQ2SAFQJAZ",
+  "finished_utc": "2026-12-11T14:36:13.514624+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 12,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 12,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 12,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 12,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 12,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

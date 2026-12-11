@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T15:05:53.467507+00:00",
+  "request_file": "requests\\r01-t01-names-only.json",
+  "request_sha256": "ac5650f3a376f0c3454b60094630648034f7ee1bd81f8f1c168dcb46f3b2db28",
+  "input_image_count": 1,
+  "request_ms": 7984.0,
+  "usage": {
+    "prompt_tokens": 482,
+    "prompt_tokens_details": {
+      "cached_tokens": 481
+    },
+    "completion_tokens": 171,
+    "total_tokens": 653
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        192,
+        240,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible blue label and casing",
+      "decision_reason": "Visible blue label and casing indicates a WD Blue drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        192,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible black casing and label",
+      "decision_reason": "Visible black casing and label indicates a Seagate drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        192,
+        432,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible white casing and label",
+      "decision_reason": "Visible white casing and label indicates a Seagate drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RLYRGGADNSOJWGTCTWWLLXRTWS\",\"object\":\"chat.completion\",\"created\":1796915161,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,300,500,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible blue label and casing\\\",\\\"decision_reason\\\":\\\"Visible blue label and casing indicates a WD Blue drive.\\\"},{\\\"bbox_1000\\\":[500,300,700,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible black casing and label\\\",\\\"decision_reason\\\":\\\"Visible black casing and label indicates a Seagate drive.\\\"},{\\\"bbox_1000\\\":[700,300,900,500],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible white casing and label\\\",\\\"decision_reason\\\":\\\"Visible white casing and label indicates a Seagate drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":482,\"prompt_tokens_details\":{\"cached_tokens\":481},\"completion_tokens\":171,\"total_tokens\":653}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RLYRGGADNSOJWGTCTWWLLXRTWS",
+  "finished_utc": "2026-12-10T15:06:01.629692+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

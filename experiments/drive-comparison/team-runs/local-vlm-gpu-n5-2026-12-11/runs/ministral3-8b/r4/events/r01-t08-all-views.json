@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-all-views",
+  "case": "t08",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:41:48.183258+00:00",
+  "request_file": "requests\\r01-t08-all-views.json",
+  "request_sha256": "2d5e6302437b2df95576b175c3ff383270eafdbc0c2c18320158ed1ff0403866",
+  "input_image_count": 4,
+  "request_ms": 29938.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 467,
+    "total_tokens": 3418
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        352,
+        130,
+        480
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with '1.0TB' text and WD logo",
+      "decision_reason": "The drive on the far left has a blue WD label with a clear '1.0TB' capacity indication, matching catalog item A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        134,
+        352,
+        216,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate front label with '2 TB' partially visible near the top of the drive",
+      "decision_reason": "The second drive from the left has a black Seagate label with a capacity indication matching the 2TB Seagate drive (catalog B)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        278,
+        358,
+        346,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with '250 GB' and Seagate branding at the center of the drive",
+      "decision_reason": "The third drive from the left has a white label with 'Seagate' branding and a size indication consistent with the 250 GB Seagate drive (catalog C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        350,
+        358,
+        427,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with '500 GB' and Seagate branding, positioned next to the 250 GB drive",
+      "decision_reason": "The fourth drive from the left has a white label with 'Seagate' branding and a size indication consistent with the 500 GB Seagate drive (catalog D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DWQX63SVNFHC5QD7EOUDSA5ZN2\",\"object\":\"chat.completion\",\"created\":1796996538,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.55, 0.27, 0.75],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with '1.0TB' text and WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a blue WD label with a clear '1.0TB' capacity indication, matching catalog item A.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.28, 0.55, 0.45, 0.73],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate front label with '2 TB' partially visible near the top of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a black Seagate label with a capacity indication matching the 2TB Seagate drive (catalog B).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.56, 0.72, 0.74],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White label with '250 GB' and Seagate branding at the center of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left has a white label with 'Seagate' branding and a size indication consistent with the 250 GB Seagate drive (catalog C).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.73, 0.56, 0.89, 0.74],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White label with '500 GB' and Seagate branding, positioned next to the 250 GB drive\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left has a white label with 'Seagate' branding and a size indication consistent with the 500 GB Seagate drive (catalog D).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":467,\"total_tokens\":3418}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DWQX63SVNFHC5QD7EOUDSA5ZN2",
+  "finished_utc": "2026-12-11T13:42:18.143817+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

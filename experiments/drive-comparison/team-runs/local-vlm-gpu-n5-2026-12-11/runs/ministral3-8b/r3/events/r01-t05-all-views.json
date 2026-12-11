@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:20:16.527578+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "fc5cbba5ab2400815617d11be7b00a10e4e38318dc6046a226d4584691849d95",
+  "input_image_count": 4,
+  "request_ms": 31313.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 493,
+    "total_tokens": 3444
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        34,
+        294,
+        101,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible on right side of the drive",
+      "decision_reason": "The label shows 'ST2000DM001' and a 2TB capacity, matching the catalog entry for a black Seagate 2TB drive (B). The color and size also match the cataloged examples."
+    },
+    {
+      "alias": "C",
+      "box": [
+        110,
+        301,
+        178,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate front label with 'ST31000330AS' or similar 250GB model text",
+      "decision_reason": "The label on the second drive from the left matches the white Seagate 250GB drive (C) from the catalog. The sticker size and position confirm this identification."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        294,
+        302,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate front label with 'ST3500433AS' or similar 500GB model text",
+      "decision_reason": "The third drive from the left is a 500GB white Seagate drive (D), evidenced by the label text and matching the catalog image."
+    },
+    {
+      "alias": "B",
+      "box": [
+        322,
+        294,
+        403,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label and partial '2TB' capacity visible on the far-right drive",
+      "decision_reason": "The far-right drive matches the black Seagate 2TB (B) due to the front label and the capacity text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HYAW4SWJSLZLBNGWGQU2QYOUJH\",\"object\":\"chat.completion\",\"created\":1796995247,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.46, 0.21, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible on right side of the drive\\\",\\n            \\\"decision_reason\\\": \\\"The label shows 'ST2000DM001' and a 2TB capacity, matching the catalog entry for a black Seagate 2TB drive (B). The color and size also match the cataloged examples.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.23, 0.47, 0.37, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate front label with 'ST31000330AS' or similar 250GB model text\\\",\\n            \\\"decision_reason\\\": \\\"The label on the second drive from the left matches the white Seagate 250GB drive (C) from the catalog. The sticker size and position confirm this identification.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.46, 0.63, 0.71],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate front label with 'ST3500433AS' or similar 500GB model text\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left is a 500GB white Seagate drive (D), evidenced by the label text and matching the catalog image.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.67, 0.46, 0.84, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label and partial '2TB' capacity visible on the far-right drive\\\",\\n            \\\"decision_reason\\\": \\\"The far-right drive matches the black Seagate 2TB (B) due to the front label and the capacity text.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":493,\"total_tokens\":3444}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HYAW4SWJSLZLBNGWGQU2QYOUJH",
+  "finished_utc": "2026-12-11T13:20:47.859004+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

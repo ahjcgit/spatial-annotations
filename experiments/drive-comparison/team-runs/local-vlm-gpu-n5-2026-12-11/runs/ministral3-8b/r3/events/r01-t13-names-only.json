@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:05:24.392752+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "8a6dec837c893bcff45ac4b3e240b6752907ab7406bd1db100ea8f4245322cfb",
+  "input_image_count": 1,
+  "request_ms": 24829.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 414,
+    "total_tokens": 1661
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        86,
+        288,
+        182,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color, smaller size with '250 GB' visible on label",
+      "decision_reason": "The drive is white and appears smaller than the others, consistent with the 250 GB Seagate model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        192,
+        237,
+        264,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black box with '2 TB' label",
+      "decision_reason": "The drive is in a black box with the largest capacity label ('2 TB'), matching the Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        243,
+        312,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White box with '500 GB' label",
+      "decision_reason": "The drive is in a white box with '500 GB' on the label, consistent with the White Seagate 500 GB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        250,
+        422,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White box with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "Similar to the third drive, this one is also in a white box and likely another 500 GB Seagate, though only partially visible."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UOHVSIFXMKZKVO5S3G2TD7ZX46\",\"object\":\"chat.completion\",\"created\":1796994349,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.45, 0.38, 0.6],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color, smaller size with '250 GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and appears smaller than the others, consistent with the 250 GB Seagate model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.4, 0.37, 0.55, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black box with '2 TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is in a black box with the largest capacity label ('2 TB'), matching the Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.5, 0.38, 0.65, 0.65],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White box with '500 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is in a white box with '500 GB' on the label, consistent with the White Seagate 500 GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.7, 0.39, 0.88, 0.63],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White box with 'Seagate' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Similar to the third drive, this one is also in a white box and likely another 500 GB Seagate, though only partially visible.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":414,\"total_tokens\":1661}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UOHVSIFXMKZKVO5S3G2TD7ZX46",
+  "finished_utc": "2026-12-11T13:05:49.242847+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

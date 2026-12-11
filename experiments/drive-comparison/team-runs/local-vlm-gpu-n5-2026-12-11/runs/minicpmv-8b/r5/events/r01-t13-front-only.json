@@ -1,0 +1,76 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:29:35.558383+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "f7559903be554f3ea7afbc1be900457a0c7867ea701799b8b9d79a7e944a6974",
+  "input_image_count": 2,
+  "request_ms": 5985.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 123,
+    "total_tokens": 934
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        222,
+        296,
+        353,
+        460
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "brand label on drive",
+      "decision_reason": "the drive has a brand label on the front that matches the registered label for drive B"
+    },
+    {
+      "alias": "B",
+      "box": [
+        234,
+        312,
+        354,
+        474
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "brand label on drive",
+      "decision_reason": "the drive has a brand label on the front that matches the registered label for drive B"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TK4IYOHE45JOWNGQGERDSH2IO7\",\"object\":\"chat.completion\",\"created\":1797006581,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[462,462,736,719],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"brand label on drive\\\",\\\"decision_reason\\\":\\\"the drive has a brand label on the front that matches the registered label for drive B\\\"},{\\\"box_2d\\\":[488,488,738,741],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"brand label on drive\\\",\\\"decision_reason\\\":\\\"the drive has a brand label on the front that matches the registered label for drive B\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":123,\"total_tokens\":934}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TK4IYOHE45JOWNGQGERDSH2IO7",
+  "finished_utc": "2026-12-11T16:29:41.568710+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

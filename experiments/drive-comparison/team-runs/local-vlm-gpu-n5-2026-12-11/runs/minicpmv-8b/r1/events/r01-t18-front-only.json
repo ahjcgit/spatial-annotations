@@ -1,0 +1,128 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:29:43.665026+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "f7665be9a2eaab7b65e2602e1e7c6fddfa62c1d99cec4581c5f66a5b003ec099",
+  "input_image_count": 2,
+  "request_ms": 19266.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 408,
+    "total_tokens": 1219
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        239,
+        257,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Western Digital external hard drive, which corresponds to catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        207,
+        150,
+        318,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        160,
+        264,
+        257,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        143,
+        368,
+        359
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        114,
+        238,
+        237,
+        421
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        204,
+        154,
+        319,
+        360
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RV62VYD3DSQH5LIYTSEIVSUIKD\",\"object\":\"chat.completion\",\"created\":1796999402,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,373,535,657],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Western Digital external hard drive, which corresponds to catalog A.\\\"},{\\\"box_2d\\\":[431,235,662,570],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B.\\\"},{\\\"box_2d\\\":[333,413,535,700],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog D.\\\"},{\\\"box_2d\\\":[521,224,767,561],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B.\\\"},{\\\"box_2d\\\":[237,372,494,658],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog C.\\\"},{\\\"box_2d\\\":[426,241,665,562],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":408,\"total_tokens\":1219}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RV62VYD3DSQH5LIYTSEIVSUIKD",
+  "finished_utc": "2026-12-11T14:30:02.971863+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

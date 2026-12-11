@@ -1,0 +1,63 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:52:18.747126+00:00",
+  "request_file": "requests\\r01-t11-all-views.json",
+  "request_sha256": "05ef7b3171a5f06e1136b3c7b2c33a2042dc8bbe772bbe06f630fd12143cee53",
+  "input_image_count": 4,
+  "request_ms": 8281.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 61,
+    "total_tokens": 1536
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        180,
+        256,
+        342
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "visible detail on the label of the drive is clear and matches the catalog of A"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-X2S2DBMS5VDR4T2HDJWGBRU2EJ\",\"object\":\"chat.completion\",\"created\":1797000747,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,282,533,535],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail on the label of the drive is clear and matches the catalog of A\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":61,\"total_tokens\":1536}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-X2S2DBMS5VDR4T2HDJWGBRU2EJ",
+  "finished_utc": "2026-12-11T14:52:27.051280+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

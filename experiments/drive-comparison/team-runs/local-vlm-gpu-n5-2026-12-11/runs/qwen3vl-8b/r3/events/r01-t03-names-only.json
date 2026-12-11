@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:31:55.751930+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "e1255550280468b178a29ae391dff7b6a61470ce482dc67a00266019983e1c3e",
+  "input_image_count": 1,
+  "request_ms": 23360.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 361,
+    "total_tokens": 1686
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        349,
+        170,
+        417
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive on the far right has a blue label, which matches the WD drive (A) description."
+    },
+    {
+      "alias": "B",
+      "box": [
+        170,
+        344,
+        228,
+        412
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate logo",
+      "decision_reason": "This drive has a black casing and the visible Seagate logo matches the Black Seagate 2 TB (B) description."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        342,
+        292,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, smaller size",
+      "decision_reason": "This drive has a white casing and its smaller size matches the White Seagate 250 GB (C) description."
+    },
+    {
+      "alias": "A",
+      "box": [
+        293,
+        339,
+        356,
+        407
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive on the far right has a blue label, which matches the WD drive (A) description."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HKB2O63OEMYDNY4INTKAW2A72R\",\"object\":\"chat.completion\",\"created\":1796985139,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [225, 545, 354, 651],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a blue label, which matches the WD drive (A) description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [354, 538, 475, 644],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a black casing and the visible Seagate logo matches the Black Seagate 2 TB (B) description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [480, 535, 608, 641],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, smaller size\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a white casing and its smaller size matches the White Seagate 250 GB (C) description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [610, 529, 742, 636],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a blue label, which matches the WD drive (A) description.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":361,\"total_tokens\":1686}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HKB2O63OEMYDNY4INTKAW2A72R",
+  "finished_utc": "2026-12-11T10:32:19.150686+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9544408651633686
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:01:01.483399+00:00",
+  "request_file": "requests\\r01-t04-front-only.json",
+  "request_sha256": "d0dbcc6d36f96645bc4865442f2d8dc26b7422e7417c712108cf86848df53b7d",
+  "input_image_count": 2,
+  "request_ms": 27156.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 441,
+    "total_tokens": 2256
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        38,
+        269,
+        134,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' markings",
+      "decision_reason": "The drive is black with the 'ST' logo and visible capacity label matching the catalog description for Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        269,
+        173,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White front label with 'Seagate' and '250 GB' markings",
+      "decision_reason": "The drive is white with the 'Seagate' logo and visible capacity label, matching the description for White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        262,
+        283,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White front label with 'Seagate', 'Desktop HDD', and 500 GB capacity on the side visible in the image",
+      "decision_reason": "The drive is white and has a visible 'Seagate' branding, with the shape and layout consistent with the White Seagate 500 GB model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        298,
+        262,
+        374,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker with '1 TB' capacity",
+      "decision_reason": "The drive has a distinct blue 'WD' sticker with capacity markings matching the Blue WD 1TB description."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YF4QRPZCEHYI7ARTR27BPSYQOG\",\"object\":\"chat.completion\",\"created\":1796994088,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.08, 0.42, 0.28, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' markings\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the 'ST' logo and visible capacity label matching the catalog description for Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.26, 0.42, 0.36, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White front label with 'Seagate' and '250 GB' markings\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with the 'Seagate' logo and visible capacity label, matching the description for White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.41, 0.59, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White front label with 'Seagate', 'Desktop HDD', and 500 GB capacity on the side visible in the image\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and has a visible 'Seagate' branding, with the shape and layout consistent with the White Seagate 500 GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.62, 0.41, 0.78, 0.64],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD sticker with '1 TB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue 'WD' sticker with capacity markings matching the Blue WD 1TB description.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":441,\"total_tokens\":2256}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YF4QRPZCEHYI7ARTR27BPSYQOG",
+  "finished_utc": "2026-12-11T13:01:28.674642+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

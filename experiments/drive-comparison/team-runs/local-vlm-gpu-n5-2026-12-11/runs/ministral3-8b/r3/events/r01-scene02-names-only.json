@@ -1,0 +1,77 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:15:58.097348+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "456d8cccdf4aff4602390e23be2c472947501ee7a5e3a74f26e30caf28704f5a",
+  "input_image_count": 1,
+  "request_ms": 14516.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 228,
+    "total_tokens": 1475
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        173,
+        371,
+        250,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate 250 GB' visible on the right side",
+      "decision_reason": "The drive is white with a label matching the 'White Seagate 250 GB' description, and the size text confirms the capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        403,
+        293,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate 500 GB' partially visible",
+      "decision_reason": "The drive is white and the partially visible label aligns with 'White Seagate 500 GB' based on the size text and color."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-W674O7FBRYZO6BCWE3QTCCCJDI\",\"object\":\"chat.completion\",\"created\":1796994972,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.36, 0.58, 0.52, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate 250 GB' visible on the right side\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a label matching the 'White Seagate 250 GB' description, and the size text confirms the capacity.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.63, 0.61, 0.77],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate 500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the partially visible label aligns with 'White Seagate 500 GB' based on the size text and color.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":228,\"total_tokens\":1475}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-W674O7FBRYZO6BCWE3QTCCCJDI",
+  "finished_utc": "2026-12-11T13:16:12.697209+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 2,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 2,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

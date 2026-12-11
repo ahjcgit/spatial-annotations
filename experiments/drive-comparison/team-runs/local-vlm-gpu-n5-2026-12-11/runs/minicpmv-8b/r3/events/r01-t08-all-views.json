@@ -1,0 +1,50 @@
+{
+  "id": "r01-t08-all-views",
+  "case": "t08",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:37:51.413852+00:00",
+  "request_file": "requests\\r01-t08-all-views.json",
+  "request_sha256": "206fe097f38d34195bb378700d3bdec12bc0b34bb24924e5de63dc7d859bac8b",
+  "input_image_count": 4,
+  "request_ms": 74828.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DOED76S6Q5PLCCZGAUNFRPCCOX\",\"object\":\"chat.completion\",\"created\":1797003546,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        235,\\n        505,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        230,\\n        635,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        470,\\n        490,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        35,\\n        235,\\n        155,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        230,\\n        635,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        470,\\n        490,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        35,\\n        235,\\n        155,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        230,\\n        635,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        470,\\n        490,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        470,\\n        490,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        35,\\n        235,\\n        155,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        230,\\n        635,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        470,\\n        490,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        440,\\n        460,\\n        695,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\":\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DOED76S6Q5PLCCZGAUNFRPCCOX",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:39:06.274133+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

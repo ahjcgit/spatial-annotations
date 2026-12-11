@@ -1,0 +1,102 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:48:39.453615+00:00",
+  "request_file": "requests\\r01-t07-front-only.json",
+  "request_sha256": "96320b6c25a1889fb9ed430bffe1062479a9ae402bc6327391497aea37404bd3",
+  "input_image_count": 2,
+  "request_ms": 14187.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 295,
+    "total_tokens": 1106
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        78,
+        142,
+        215,
+        362
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "the top of a hard drive with a label that says '1.0TB'",
+      "decision_reason": "label on the drive indicates its size and brand, which matches with A from the provided catalog"
+    },
+    {
+      "alias": "B",
+      "box": [
+        258,
+        141,
+        396,
+        363
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the top of a hard drive with a label that says '2TB'",
+      "decision_reason": "label on the drive indicates its size and brand, which matches with B from the provided catalog"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        148,
+        296,
+        364
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the top of a hard drive with a label that says '250GB'",
+      "decision_reason": "label on the drive indicates its size and brand, which matches with C from the provided catalog"
+    },
+    {
+      "alias": "D",
+      "box": [
+        333,
+        148,
+        470,
+        369
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the top of a hard drive with a label that says '500GB'",
+      "decision_reason": "label on the drive indicates its size and brand, which matches with D from the provided catalog"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ACS4PJG327O6YCO7TG2D4NIJZS\",\"object\":\"chat.completion\",\"created\":1797007733,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[162,222,448,565],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '1.0TB'\\\",\\\"decision_reason\\\":\\\"label on the drive indicates its size and brand, which matches with A from the provided catalog\\\"},{\\\"box_2d\\\":[538,221,824,567],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '2TB'\\\",\\\"decision_reason\\\":\\\"label on the drive indicates its size and brand, which matches with B from the provided catalog\\\"},{\\\"box_2d\\\":[330,231,616,568],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '250GB'\\\",\\\"decision_reason\\\":\\\"label on the drive indicates its size and brand, which matches with C from the provided catalog\\\"},{\\\"box_2d\\\":[694,231,980,576],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '500GB'\\\",\\\"decision_reason\\\":\\\"label on the drive indicates its size and brand, which matches with D from the provided catalog\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":295,\"total_tokens\":1106}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ACS4PJG327O6YCO7TG2D4NIJZS",
+  "finished_utc": "2026-12-11T16:48:53.658498+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

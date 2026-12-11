@@ -1,0 +1,232 @@
+{
+  "id": "r01-t12-all-views",
+  "case": "t12",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:58:48.071797+00:00",
+  "request_file": "requests\\r01-t12-all-views.json",
+  "request_sha256": "36ff69bef87b3cd310a614e6c98a08a14cacba13202f7335d9112bc4c590362f",
+  "input_image_count": 4,
+  "request_ms": 51375.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1118,
+    "total_tokens": 2593
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        80,
+        97,
+        157,
+        240
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details such as 'WD Western Digital' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        97,
+        304,
+        240
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible details such as 'Seagate Barracuda' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        340,
+        97,
+        418,
+        240
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible details such as 'Seagate Desktop HDD' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        80,
+        301,
+        157,
+        443
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details such as 'WD Western Digital' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        301,
+        304,
+        443
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible details such as 'Seagate Barracuda' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        340,
+        301,
+        418,
+        443
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible details such as 'Seagate Desktop HDD' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        233,
+        86,
+        310,
+        223
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible details such as 'Seagate Barracuda' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        346,
+        86,
+        423,
+        223
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible details such as 'Seagate Desktop HDD' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        80,
+        311,
+        157,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details such as 'WD Western Digital' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        311,
+        304,
+        454
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible details such as 'Seagate Barracuda' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        340,
+        311,
+        418,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible details such as 'Seagate Desktop HDD' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        80,
+        505,
+        157,
+        618
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details such as 'WD Western Digital' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        505,
+        304,
+        618
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible details such as 'Seagate Barracuda' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        340,
+        505,
+        418,
+        618
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible details such as 'Seagate Desktop HDD' on the label",
+      "decision_reason": "Visible brand and model on the label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7XSXEPK4MM62ODJRYYSVMALEEN\",\"object\":\"chat.completion\",\"created\":1797004779,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [167, 152, 328, 375],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'WD Western Digital' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [473, 152, 634, 375],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Barracuda' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [709, 152, 870, 375],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Desktop HDD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [167, 470, 328, 692],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'WD Western Digital' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [473, 470, 634, 692],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Barracuda' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [709, 470, 870, 692],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Desktop HDD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [485, 134, 646, 348],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Barracuda' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [721, 134, 882, 348],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Desktop HDD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [167, 486, 328, 709],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'WD Western Digital' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [473, 486, 634, 709],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Barracuda' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [709, 486, 870, 709],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Desktop HDD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [167, 789, 328, 965],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'WD Western Digital' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [473, 789, 634, 965],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Barracuda' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [709, 789, 870, 965],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as 'Seagate Desktop HDD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand and model on the label\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1118,\"total_tokens\":2593}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7XSXEPK4MM62ODJRYYSVMALEEN",
+  "finished_utc": "2026-12-11T15:59:39.466179+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

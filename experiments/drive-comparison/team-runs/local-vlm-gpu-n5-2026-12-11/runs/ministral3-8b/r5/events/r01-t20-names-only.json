@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:55:42.688161+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "fffaea4273da0d049377e4a6a35de793c865f12b853c334de839efa90adefa50",
+  "input_image_count": 1,
+  "request_ms": 28641.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 473,
+    "total_tokens": 1720
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        365,
+        144,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2TB' visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' label and '2TB' capacity visible. This matches the catalog entry for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        144,
+        365,
+        206,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' visible",
+      "decision_reason": "The drive is white with a 'Seagate' label and '500 GB' visible, matching the catalog description for 'White Seagate 500 GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        371,
+        264,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label partially visible with '500 GB' matching the adjacent drive",
+      "decision_reason": "The second drive from the right is also white with the same Seagate branding and labeling pattern, matching the 'White Seagate 500 GB' drive (likely a duplicate or very similar model)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        269,
+        365,
+        336,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the label '250 GB' is visible, matching the 'White Seagate 250 GB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2J5RXH2ALMNWO7H2IKRZ2YGOFP\",\"object\":\"chat.completion\",\"created\":1796997371,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.57, 0.30, 0.72],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' label and '2TB' capacity visible. This matches the catalog entry for 'Black Seagate 2 TB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.30, 0.57, 0.43, 0.72],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a 'Seagate' label and '500 GB' visible, matching the catalog description for 'White Seagate 500 GB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.58, 0.55, 0.72],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label partially visible with '500 GB' matching the adjacent drive\\\",\\n            \\\"decision_reason\\\": \\\"The second drive from the right is also white with the same Seagate branding and labeling pattern, matching the 'White Seagate 500 GB' drive (likely a duplicate or very similar model).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.56, 0.57, 0.70, 0.72],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the label '250 GB' is visible, matching the 'White Seagate 250 GB' catalog entry.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":473,\"total_tokens\":1720}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2J5RXH2ALMNWO7H2IKRZ2YGOFP",
+  "finished_utc": "2026-12-11T13:56:11.361507+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

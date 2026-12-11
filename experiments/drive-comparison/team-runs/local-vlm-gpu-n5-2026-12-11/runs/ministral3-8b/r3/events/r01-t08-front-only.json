@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:20:47.869644+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "a471de53cb59dc9b0387125439a2c47066ee2ec633f5528049a05254d766029f",
+  "input_image_count": 2,
+  "request_ms": 25094.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 411,
+    "total_tokens": 2226
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        58,
+        410,
+        154,
+        518
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue 'WD' label and '1TB' text on sticker",
+      "decision_reason": "The visible blue label with 'WD' and the '1TB' capacity marking matches catalog entry A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        134,
+        410,
+        230,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate drive with '2TB' partially visible and black exterior",
+      "decision_reason": "The black casing with a partially visible '2TB' label corresponds to catalog entry B (Black Seagate 2TB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        410,
+        322,
+        518
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250' partially visible and smaller capacity",
+      "decision_reason": "The white exterior, smaller size, and visible '250' capacity align with catalog entry C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        312,
+        403,
+        398,
+        525
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue 'WD' and '1TB' sticker visible on the drive",
+      "decision_reason": "The blue label and '1TB' marking match catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2NWPWMZQ4ZGJPWBNQRZCYJ32LF\",\"object\":\"chat.completion\",\"created\":1796995272,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.64, 0.32, 0.81],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue 'WD' label and '1TB' text on sticker\\\",\\n            \\\"decision_reason\\\": \\\"The visible blue label with 'WD' and the '1TB' capacity marking matches catalog entry A.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.64, 0.48, 0.82],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate drive with '2TB' partially visible and black exterior\\\",\\n            \\\"decision_reason\\\": \\\"The black casing with a partially visible '2TB' label corresponds to catalog entry B (Black Seagate 2TB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.64, 0.67, 0.81],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate sticker with '250' partially visible and smaller capacity\\\",\\n            \\\"decision_reason\\\": \\\"The white exterior, smaller size, and visible '250' capacity align with catalog entry C (White Seagate 250 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.65, 0.63, 0.83, 0.82],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue 'WD' and '1TB' sticker visible on the drive\\\",\\n            \\\"decision_reason\\\": \\\"The blue label and '1TB' marking match catalog entry A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":411,\"total_tokens\":2226}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2NWPWMZQ4ZGJPWBNQRZCYJ32LF",
+  "finished_utc": "2026-12-11T13:21:12.995070+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

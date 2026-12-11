@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-front-only",
+  "case": "scene01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:44:53.518464+00:00",
+  "request_file": "requests\\r01-scene01-front-only.json",
+  "request_sha256": "af6ea94f9c81b4a789476b34640efa77abae61f1f401f516c66b8a51ff0a452c",
+  "input_image_count": 2,
+  "request_ms": 28203.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 435,
+    "total_tokens": 2847
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        164,
+        267,
+        260,
+        342
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "Matches the blue WD drive in the catalog image labeled 'A / front', but since 'A' is the registered key for WD, and 'B' is registered for black Seagate, this is actually the WD drive, so it should be 'A'. However, the catalog key 'A' is for 'Blue WD', which matches this drive, so the correct key is 'A'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        255,
+        280,
+        340,
+        363
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "Matches the blue WD drive in the catalog image labeled 'A / front'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        346,
+        237,
+        453
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches the white Seagate 250 GB drive in the catalog image labeled 'C / front'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        247,
+        369,
+        336,
+        470
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "Matches the white Seagate 500 GB drive in the catalog image labeled 'D / front'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4O3O27RIJUVGSQVR6YVRUHHNMX\",\"object\":\"chat.completion\",\"created\":1796982321,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [342, 417, 542, 534],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"Matches the blue WD drive in the catalog image labeled 'A / front', but since 'A' is the registered key for WD, and 'B' is registered for black Seagate, this is actually the WD drive, so it should be 'A'. However, the catalog key 'A' is for 'Blue WD', which matches this drive, so the correct key is 'A'.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [532, 437, 708, 567],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"Matches the blue WD drive in the catalog image labeled 'A / front'.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 540, 494, 708],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive in the catalog image labeled 'C / front'.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [515, 576, 700, 734],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 500 GB drive in the catalog image labeled 'D / front'.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":435,\"total_tokens\":2847}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4O3O27RIJUVGSQVR6YVRUHHNMX",
+  "finished_utc": "2026-12-11T09:45:21.750279+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9540229885057471,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9375,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9247942386831276,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9066144314868805,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

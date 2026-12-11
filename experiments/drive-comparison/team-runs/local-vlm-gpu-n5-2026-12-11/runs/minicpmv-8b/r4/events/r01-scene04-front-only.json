@@ -1,0 +1,155 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:49:39.732157+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "63f1b0e3e5f20ca230d5ef4d8902bd710517ce8f80b614fe651ef16749c1736a",
+  "input_image_count": 2,
+  "request_ms": 26735.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 579,
+    "total_tokens": 1390
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        76,
+        93,
+        200,
+        306
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "B",
+      "box": [
+        269,
+        94,
+        378,
+        305
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "C",
+      "box": [
+        73,
+        316,
+        201,
+        487
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        316,
+        378,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "A",
+      "box": [
+        78,
+        95,
+        192,
+        301
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "B",
+      "box": [
+        271,
+        95,
+        377,
+        303
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "C",
+      "box": [
+        75,
+        317,
+        201,
+        489
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    },
+    {
+      "alias": "D",
+      "box": [
+        271,
+        316,
+        377,
+        488
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label",
+      "decision_reason": "Drive label visible"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FS3ITK4CPRZO5XQGMY23GEMN6O\",\"object\":\"chat.completion\",\"created\":1797004206,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        159,\\n        146,\\n        416,\\n        478\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        561,\\n        147,\\n        787,\\n        476\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        152,\\n        494,\\n        418,\\n        761\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        561,\\n        493,\\n        788,\\n        760\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        163,\\n        149,\\n        401,\\n        471\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        565,\\n        148,\\n        785,\\n        474\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        156,\\n        495,\\n        419,\\n        764\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        565,\\n        494,\\n        786,\\n        762\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive label visible\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":579,\"total_tokens\":1390}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FS3ITK4CPRZO5XQGMY23GEMN6O",
+  "finished_utc": "2026-12-11T15:50:06.491802+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 8,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 8,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 8,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 8,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 8,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:11:27.014342+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "0842ea6157176c01360152718db940a1ad71b06809e0ca44aebf54082f417d18",
+  "input_image_count": 1,
+  "request_ms": 17969.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 230,
+    "total_tokens": 1555
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        312,
+        160,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and WD branding match catalog key A."
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        312,
+        228,
+        396
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and WD branding match catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        304,
+        300,
+        396
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The black casing and white label match catalog key B."
+    },
+    {
+      "alias": "B",
+      "box": [
+        300,
+        312,
+        372,
+        396
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The black casing and white label match catalog key B."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z4NX55ZTXKQAA45WYIBZGDBFQX\",\"object\":\"chat.completion\",\"created\":1796908305,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[175,488,333,656],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and WD branding match catalog key A.\\\"},{\\\"bbox_1000\\\":[325,488,475,618],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and WD branding match catalog key A.\\\"},{\\\"bbox_1000\\\":[475,475,625,618],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The black casing and white label match catalog key B.\\\"},{\\\"bbox_1000\\\":[625,488,775,618],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The black casing and white label match catalog key B.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":230,\"total_tokens\":1555}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z4NX55ZTXKQAA45WYIBZGDBFQX",
+  "finished_utc": "2026-12-10T13:11:45.017166+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8850498338870432
+    }
+  ]
+}

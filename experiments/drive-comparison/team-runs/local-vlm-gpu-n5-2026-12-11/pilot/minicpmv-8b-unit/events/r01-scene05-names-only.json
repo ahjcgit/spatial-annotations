@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:20:45.670931+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "24fb0b2c0cef50576ff86f19901f9598b4787ee3fd3f9268a0cc45db236bccdf",
+  "input_image_count": 1,
+  "request_ms": 3281.0,
+  "usage": {
+    "prompt_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 270
+    },
+    "completion_tokens": 48,
+    "total_tokens": 521
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        254,
+        326,
+        341,
+        480
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JC6A7IJVNLTYCJYOPMJXD2SNJK\",\"object\":\"chat.completion\",\"created\":1796980848,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox\\\":[0.53,0.51,0.71,0.75],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":473,\"prompt_tokens_details\":{\"cached_tokens\":270},\"completion_tokens\":48,\"total_tokens\":521}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JC6A7IJVNLTYCJYOPMJXD2SNJK",
+  "finished_utc": "2026-12-11T09:20:48.977914+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

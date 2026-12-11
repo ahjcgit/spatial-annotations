@@ -1,0 +1,64 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:44:36.092417+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "03d846bcf3be4acdbf95e31497f6a450321db88c0ff92e329f18c455fbf98e8f",
+  "input_image_count": 1,
+  "request_ms": 2609.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 52,
+    "total_tokens": 531
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        232,
+        269,
+        336,
+        440
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue disk with a label",
+      "decision_reason": "visible label on drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MUZMVJWEMOM4UIVMBESFDC5RUK\",\"object\":\"chat.completion\",\"created\":1797007478,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[484,421,699,687],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue disk with a label\\\",\\\"decision_reason\\\":\\\"visible label on drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":52,\"total_tokens\":531}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MUZMVJWEMOM4UIVMBESFDC5RUK",
+  "finished_utc": "2026-12-11T16:44:38.723340+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 1,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

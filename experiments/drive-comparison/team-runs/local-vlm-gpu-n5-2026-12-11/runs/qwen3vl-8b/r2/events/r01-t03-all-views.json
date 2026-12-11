@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-all-views",
+  "case": "t03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:13:34.538822+00:00",
+  "request_file": "requests\\r01-t03-all-views.json",
+  "request_sha256": "0bf4882c78961dafe0c448b2465189cbfeb95ccd343ef07748b4ccd0fa6000c4",
+  "input_image_count": 4,
+  "request_ms": 26000.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 359,
+    "total_tokens": 4945
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        348,
+        166,
+        415
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label visible",
+      "decision_reason": "The blue WD label matches the catalog key A, even though the drive is partially covered."
+    },
+    {
+      "alias": "B",
+      "box": [
+        170,
+        347,
+        228,
+        413
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label visible",
+      "decision_reason": "The black Seagate label matches the catalog key B, even though the drive is partially covered."
+    },
+    {
+      "alias": "C",
+      "box": [
+        233,
+        347,
+        290,
+        413
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' visible",
+      "decision_reason": "The white Seagate label with '250 GB' visible matches the catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        295,
+        343,
+        353,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' visible",
+      "decision_reason": "The white Seagate label with '500 GB' visible matches the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AKI7PO4ZLGSKV3PCN7MUKGKLLW\",\"object\":\"chat.completion\",\"created\":1796984040,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [225, 544, 345, 648],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD label visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue WD label matches the catalog key A, even though the drive is partially covered.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [355, 542, 475, 646],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate label visible\\\",\\n      \\\"decision_reason\\\": \\\"The black Seagate label matches the catalog key B, even though the drive is partially covered.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [485, 542, 605, 646],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate label with '250 GB' visible matches the catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [615, 536, 735, 640],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate label with '500 GB' visible matches the catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":359,\"total_tokens\":4945}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AKI7PO4ZLGSKV3PCN7MUKGKLLW",
+  "finished_utc": "2026-12-11T10:14:00.550735+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8789413118527043
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:13:08.223639+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "7c6a8a1ee9eefbe5572d01fed21bface56278c1aca7a74178bb70a311cf47873",
+  "input_image_count": 1,
+  "request_ms": 27890.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 463,
+    "total_tokens": 1710
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        110,
+        358,
+        178,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front bezel with 'Seagate' label and '2 TB' capacity visible",
+      "decision_reason": "The drive has a black front bezel and the visible label confirms it is a 2 TB Seagate drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        178,
+        358,
+        240,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "small white Seagate label and '250 GB' sticker visible on the front",
+      "decision_reason": "The front label reads 'Seagate' and indicates '250 GB', matching the catalog description for a white 250 GB Seagate."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        352,
+        302,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front bezel with 'Seagate' and '500 GB' visible on the front",
+      "decision_reason": "The front bezel is white with 'Seagate' and '500 GB' labeling, matching the catalog description of a white Seagate 500 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        307,
+        352,
+        389,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front bezel with exposed internal components, consistent with a 2 TB Seagate drive",
+      "decision_reason": "The drive is partially covered but still black, with internal components visible which is consistent with the black Seagate 2 TB drive, even though the front label is damaged."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BRDHKXN2P3ZOEKAYAPZTVVCAZ5\",\"object\":\"chat.completion\",\"created\":1796991216,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.56, 0.37, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front bezel with 'Seagate' label and '2 TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front bezel and the visible label confirms it is a 2 TB Seagate drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.56, 0.50, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"small white Seagate label and '250 GB' sticker visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The front label reads 'Seagate' and indicates '250 GB', matching the catalog description for a white 250 GB Seagate.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.55, 0.63, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front bezel with 'Seagate' and '500 GB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The front bezel is white with 'Seagate' and '500 GB' labeling, matching the catalog description of a white Seagate 500 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.64, 0.55, 0.81, 0.72],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front bezel with exposed internal components, consistent with a 2 TB Seagate drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is partially covered but still black, with internal components visible which is consistent with the black Seagate 2 TB drive, even though the front label is damaged.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":463,\"total_tokens\":1710}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BRDHKXN2P3ZOEKAYAPZTVVCAZ5",
+  "finished_utc": "2026-12-11T12:13:36.127937+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

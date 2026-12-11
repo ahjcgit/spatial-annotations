@@ -1,0 +1,206 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:42:36.944118+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "965cb8e3372744852badd8a3513ec628f607d4f568772e363fe1b73a92e87b55",
+  "input_image_count": 4,
+  "request_ms": 43141.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 921,
+    "total_tokens": 2396
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        180,
+        257,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on drive body",
+      "decision_reason": "The label on the front of the drive is clearly visible and corresponds to the A catalog key from the provided catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        290,
+        180,
+        421,
+        341
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2 TB' on drive body",
+      "decision_reason": "The label on the front of the drive is clearly visible and corresponds to the B catalog key from the provided catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        273,
+        246,
+        439
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250 GB' on drive body",
+      "decision_reason": "The label on the front of the drive is clearly visible and corresponds to the C catalog key from the provided catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        274,
+        408,
+        439
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500 GB' on drive body",
+      "decision_reason": "The label on the front of the drive is clearly visible and corresponds to the D catalog key from the provided catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        112,
+        272,
+        213,
+        440
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the A catalog key from the provided catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        291,
+        271,
+        407,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2 TB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the B catalog key from the provided catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        273,
+        245,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250 GB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the C catalog key from the provided catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        309,
+        273,
+        405,
+        439
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500 GB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the D catalog key from the provided catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        112,
+        431,
+        216,
+        586
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the A catalog key from the provided catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        291,
+        433,
+        404,
+        586
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2 TB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the B catalog key from the provided catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        435,
+        245,
+        586
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250 GB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the C catalog key from the provided catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        435,
+        405,
+        586
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500 GB' on drive body",
+      "decision_reason": "The label on the back of the drive is clearly visible and corresponds to the D catalog key from the provided catalog."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Q2DHKR4X6ZUVWOCVWOQ5OKR6JZ\",\"object\":\"chat.completion\",\"created\":1797000200,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,281,535,530],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and corresponds to the A catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[605,282,878,533],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and corresponds to the B catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[289,426,512,686],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and corresponds to the C catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[642,428,851,686],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and corresponds to the D catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[234,425,444,687],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the A catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[607,424,847,687],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the B catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[291,426,511,688],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the C catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[643,427,844,686],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the D catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[234,674,450,916],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the A catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[607,677,841,915],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the B catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[291,679,511,915],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the C catalog key from the provided catalog.\\\"},{\\\"box_2d\\\":[642,679,844,916],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on drive body\\\",\\\"decision_reason\\\":\\\"The label on the back of the drive is clearly visible and corresponds to the D catalog key from the provided catalog.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":921,\"total_tokens\":2396}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Q2DHKR4X6ZUVWOCVWOQ5OKR6JZ",
+  "finished_utc": "2026-12-11T14:43:20.113771+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

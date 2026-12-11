@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-front-only",
+  "case": "t10",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:43:00.702195+00:00",
+  "request_file": "requests\\r01-t10-front-only.json",
+  "request_sha256": "9b75a1c7b0e62630a3fa60865ca8621e7d16b06c6e97b7be86cc442a7847a6ec",
+  "input_image_count": 2,
+  "request_ms": 22062.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 326,
+    "total_tokens": 2738
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        84,
+        313,
+        157,
+        419
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo visible",
+      "decision_reason": "matches B's front view"
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        313,
+        228,
+        394
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "matches A's front view"
+    },
+    {
+      "alias": "C",
+      "box": [
+        227,
+        304,
+        299,
+        394
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "matches C's front view"
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        313,
+        371,
+        394
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "matches D's front view"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QNUE7P5D5YUTQLGABW65CWZZB2\",\"object\":\"chat.completion\",\"created\":1796985802,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [175, 489, 328, 654],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with Seagate logo visible\\\",\\n      \\\"decision_reason\\\": \\\"matches B's front view\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [325, 489, 475, 616],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"matches A's front view\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [473, 475, 623, 616],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"matches C's front view\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [621, 489, 772, 616],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"matches D's front view\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":326,\"total_tokens\":2738}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QNUE7P5D5YUTQLGABW65CWZZB2",
+  "finished_utc": "2026-12-11T10:43:22.784885+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8338134278750277
+    }
+  ]
+}

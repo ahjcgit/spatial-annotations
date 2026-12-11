@@ -1,0 +1,107 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:12:18.524959+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "4fab4e6af4459e291046cede19d1774f7f8e831e8457f42bb22dd3403bc87484",
+  "input_image_count": 1,
+  "request_ms": 21281.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 275,
+    "total_tokens": 1600
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        45,
+        333,
+        144,
+        452
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label",
+      "decision_reason": "white Seagate 250 GB drive with visible label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        145,
+        327,
+        236,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label",
+      "decision_reason": "black Seagate 2 TB drive with visible label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        248,
+        325,
+        338,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label",
+      "decision_reason": "blue WD label visible on the drive casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        338,
+        325,
+        442,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate 500 GB label",
+      "decision_reason": "white Seagate 500 GB drive with visible label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-A7G6NMQZD7LRF7TF5NGTEPY77Y\",\"object\":\"chat.completion\",\"created\":1796987559,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [93, 521, 300, 706], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label\\\", \\\"decision_reason\\\": \\\"white Seagate 250 GB drive with visible label\\\"}, {\\\"bbox_1000\\\": [302, 511, 492, 688], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label\\\", \\\"decision_reason\\\": \\\"black Seagate 2 TB drive with visible label\\\"}, {\\\"bbox_1000\\\": [516, 508, 705, 680], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label\\\", \\\"decision_reason\\\": \\\"blue WD label visible on the drive casing\\\"}, {\\\"bbox_1000\\\": [705, 508, 921, 680], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate 500 GB label\\\", \\\"decision_reason\\\": \\\"white Seagate 500 GB drive with visible label\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":275,\"total_tokens\":1600}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-A7G6NMQZD7LRF7TF5NGTEPY77Y",
+  "finished_utc": "2026-12-11T11:12:39.885766+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9296965040338071
+    }
+  ]
+}

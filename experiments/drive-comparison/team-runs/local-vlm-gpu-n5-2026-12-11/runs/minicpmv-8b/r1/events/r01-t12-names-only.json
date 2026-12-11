@@ -1,0 +1,128 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:56:44.837184+00:00",
+  "request_file": "requests\\r01-t12-names-only.json",
+  "request_sha256": "4ba0f710abc525a41d5463991861b0195bb81a69f021c2e5677a8b3ab590be57",
+  "input_image_count": 1,
+  "request_ms": 26562.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 578,
+    "total_tokens": 1057
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        126,
+        187,
+        207,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        140,
+        188,
+        222,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive on the left is a Seagate with black casing and a white label",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        140,
+        188,
+        222,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive on the left is a Seagate with black casing and a white label",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        140,
+        188,
+        222,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive on the left is a Seagate with black casing and a white label",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        140,
+        188,
+        222,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive on the left is a Seagate with black casing and a white label",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        140,
+        188,
+        222,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive on the left is a Seagate with black casing and a white label",
+      "decision_reason": "Drive on the left is a Seagate with black casing and a white label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HVFTW7UBGLYGXWFN6FDE3DGT5J\",\"object\":\"chat.completion\",\"created\":1797001031,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        262,\\n        292,\\n        432,\\n        479\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        292,\\n        293,\\n        462,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        292,\\n        293,\\n        462,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        292,\\n        293,\\n        462,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        292,\\n        293,\\n        462,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        292,\\n        293,\\n        462,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive on the left is a Seagate with black casing and a white label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":578,\"total_tokens\":1057}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HVFTW7UBGLYGXWFN6FDE3DGT5J",
+  "finished_utc": "2026-12-11T14:57:11.425404+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

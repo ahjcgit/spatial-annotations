@@ -1,0 +1,89 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:57:38.921254+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "d12b0dbb2c8897eb31f9ed5c3ff997101ac233c1533792308f6a44100d5e504c",
+  "input_image_count": 2,
+  "request_ms": 18828.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 264,
+    "total_tokens": 2676
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        156,
+        328,
+        234,
+        424
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "matches B / front image with black Seagate 2 TB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        239,
+        331,
+        312,
+        425
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' and WD logo",
+      "decision_reason": "matches A / front image with blue WD 1.0TB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        315,
+        335,
+        391,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500GB' and Seagate logo",
+      "decision_reason": "matches D / front image with white Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NCTLESBE6DCJMDISXAUPKQAAEJ\",\"object\":\"chat.completion\",\"created\":1796983077,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [325, 513, 488, 663],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"matches B / front image with black Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [497, 517, 650, 664],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with '1.0TB' and WD logo\\\",\\n      \\\"decision_reason\\\": \\\"matches A / front image with blue WD 1.0TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [656, 523, 814, 670],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with '500GB' and Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"matches D / front image with white Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":264,\"total_tokens\":2676}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NCTLESBE6DCJMDISXAUPKQAAEJ",
+  "finished_utc": "2026-12-11T09:57:57.785804+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

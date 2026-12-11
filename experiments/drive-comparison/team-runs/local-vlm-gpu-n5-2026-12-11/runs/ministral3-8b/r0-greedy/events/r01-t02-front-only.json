@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:05:57.233638+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "f6f88b70d3b0b6de91c1f3aa064fb9790cccbdc34b1614c4e1676ace9095d9ba",
+  "input_image_count": 2,
+  "request_ms": 20406.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 329,
+    "total_tokens": 2153
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        120,
+        352,
+        168,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' partially visible",
+      "decision_reason": "The drive matches the black Seagate 2 TB model (B) based on the visible black color and partial label text."
+    },
+    {
+      "alias": "A",
+      "box": [
+        168,
+        352,
+        216,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The blue label and '1.0TB' text clearly match the Blue WD 1TB drive (A)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        352,
+        264,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500 GB' partially visible and QR code",
+      "decision_reason": "The white Seagate label with '500 GB' and QR code aligns with the White Seagate 500 GB drive (D)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JSLQ7C7LI3MQP2U52BUQTOPQDM\",\"object\":\"chat.completion\",\"created\":1796911577,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [250, 550, 350, 650],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive matches the black Seagate 2 TB model (B) based on the visible black color and partial label text.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 550, 450, 650],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1.0TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The blue label and '1.0TB' text clearly match the Blue WD 1TB drive (A).\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 550, 550, 650],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500 GB' partially visible and QR code\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate label with '500 GB' and QR code aligns with the White Seagate 500 GB drive (D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":329,\"total_tokens\":2153}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JSLQ7C7LI3MQP2U52BUQTOPQDM",
+  "finished_utc": "2026-12-10T14:06:17.680951+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

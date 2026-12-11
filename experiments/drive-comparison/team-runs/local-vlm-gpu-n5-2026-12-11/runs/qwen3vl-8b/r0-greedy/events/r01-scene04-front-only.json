@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-10T13:06:59.303684+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "d177e935a050dee6e94d8118aeff7b205122ea3bf85733b7e5a8635323645123",
+  "input_image_count": 2,
+  "request_ms": 22875.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 2411
+    },
+    "completion_tokens": 339,
+    "total_tokens": 2751
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UXLPZ6FPW55UIYABJINFZFQFOI\",\"object\":\"chat.completion\",\"created\":1796908042,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [300, 580, 610, 775], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label with 1.0TB\\\", \\\"decision_reason\\\": \\\"The blue label and 1.0TB capacity match the registered drive A (Blue WD).\\\"}, {\\\"bbox_100\\\": [370, 425, 540, 580], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label\\\", \\\"decision_reason\\\": \\\"The black Seagate label matches the registered drive B (Black Seagate 2 TB).\\\"}, {\\\"bbox_1000\\\": [550, 455, 725, 620], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB\\\", \\\"decision_reason\\\": \\\"The white Seagate label with '250 GB' text matches the registered drive C (White Seagate 250 GB).\\\"}, {\\\"bbox_1000\\\": [600, 535, 800, 700], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with 500 GB\\\", \\\"decision_reason\\\": \\\"The white Seagate label with '500 GB' text matches the registered drive D (White Seagate 500 GB).\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":2411},\"completion_tokens\":339,\"total_tokens\":2751}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UXLPZ6FPW55UIYABJINFZFQFOI",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-10T13:07:22.313287+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

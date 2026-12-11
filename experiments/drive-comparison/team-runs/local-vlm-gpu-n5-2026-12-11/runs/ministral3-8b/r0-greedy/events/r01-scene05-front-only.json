@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:11:06.759383+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "aaf7f62c7320d34b5d73df3291becb14a6d0917beceb5ce53c10f427c0901aaa",
+  "input_image_count": 2,
+  "request_ms": 21204.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 342,
+    "total_tokens": 2166
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        256,
+        168,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' partially visible",
+      "decision_reason": "The drive is black with a label matching the catalog description for a 2 TB Seagate drive (B). The visible text and color align with the reference image for B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        256,
+        240,
+        352
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Desktop HDD' and '500 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate Desktop HDD' and '500 GB' clearly visible, matching the catalog description for D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        192,
+        320,
+        264,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and '250 GB' visible, matching the catalog description for C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EVISV4PRBAOJHNRHE7TW5CHMHI\",\"object\":\"chat.completion\",\"created\":1796911887,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [200, 400, 350, 500],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a label matching the catalog description for a 2 TB Seagate drive (B). The visible text and color align with the reference image for B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 400, 500, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Desktop HDD' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate Desktop HDD' and '500 GB' clearly visible, matching the catalog description for D.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [400, 500, 550, 600],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and '250 GB' visible, matching the catalog description for C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":342,\"total_tokens\":2166}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EVISV4PRBAOJHNRHE7TW5CHMHI",
+  "finished_utc": "2026-12-10T14:11:27.982365+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

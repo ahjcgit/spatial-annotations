@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:09:58.888390+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "e34b0e657f05a5a99bff1df5bbc4c2a7a549a3422faedcdc8ffd8c884fb99c75",
+  "input_image_count": 2,
+  "request_ms": 28813.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 466,
+    "total_tokens": 2281
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        301,
+        154,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' capacity visible (partially readable)",
+      "decision_reason": "The drive on the far left matches the black Seagate 2TB reference (B) based on color, branding, and the visible capacity clue."
+    },
+    {
+      "alias": "A",
+      "box": [
+        134,
+        307,
+        216,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' on front",
+      "decision_reason": "The second drive has a distinctive blue label with 'WD' and '1.0TB' capacity, matching the Blue WD (A) reference."
+    },
+    {
+      "alias": "C",
+      "box": [
+        211,
+        301,
+        283,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250GB' partially visible near top-right corner",
+      "decision_reason": "The third drive has a white label with 'Seagate' and a smaller capacity sticker ('250GB'), consistent with the White Seagate 250GB (C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        288,
+        346,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate sticker with '500GB' visible on the front",
+      "decision_reason": "The rightmost drive has a white Seagate label and a '500GB' capacity sticker, matching the White Seagate 500GB (D) reference."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FOZCQVBIXRDVMTPLLZQ3Q6UMOV\",\"object\":\"chat.completion\",\"created\":1796994627,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.47, 0.32, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' capacity visible (partially readable)\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far left matches the black Seagate 2TB reference (B) based on color, branding, and the visible capacity clue.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.48, 0.45, 0.62],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' on front\\\",\\n            \\\"decision_reason\\\": \\\"The second drive has a distinctive blue label with 'WD' and '1.0TB' capacity, matching the Blue WD (A) reference.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.47, 0.59, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate sticker with '250GB' partially visible near top-right corner\\\",\\n            \\\"decision_reason\\\": \\\"The third drive has a white label with 'Seagate' and a smaller capacity sticker ('250GB'), consistent with the White Seagate 250GB (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.45, 0.72, 0.64],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate sticker with '500GB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The rightmost drive has a white Seagate label and a '500GB' capacity sticker, matching the White Seagate 500GB (D) reference.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":466,\"total_tokens\":2281}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FOZCQVBIXRDVMTPLLZQ3Q6UMOV",
+  "finished_utc": "2026-12-11T13:10:27.721808+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T10:43:22.797572+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "616a7717c181abee267ea87480e15e11f0f7aca603c2cac3fb6b88fa117d9ca9",
+  "input_image_count": 1,
+  "request_ms": 14766.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 199,
+    "total_tokens": 1524
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        139,
+        361,
+        228,
+        464
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label",
+      "decision_reason": "blue label visible, matches WD catalog key A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        201,
+        294,
+        271,
+        369
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing",
+      "decision_reason": "black casing visible, matches Seagate 2 TB catalog key B"
+    },
+    {
+      "alias": "A",
+      "box": [
+        242,
+        348,
+        344,
+        447
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label",
+      "decision_reason": "blue label visible, matches WD catalog key A"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JFFRJ67YA3HC2BM7NUHKKD5FEV\",\"object\":\"chat.completion\",\"created\":1796985817,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [290, 564, 475, 725], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label\\\", \\\"decision_reason\\\": \\\"blue label visible, matches WD catalog key A\\\"}, {\\\"bbox_1000\\\": [419, 460, 565, 576], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing\\\", \\\"decision_reason\\\": \\\"black casing visible, matches Seagate 2 TB catalog key B\\\"}, {\\\"bbox_1000\\\": [505, 543, 716, 698], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label\\\", \\\"decision_reason\\\": \\\"blue label visible, matches WD catalog key A\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":199,\"total_tokens\":1524}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JFFRJ67YA3HC2BM7NUHKKD5FEV",
+  "finished_utc": "2026-12-11T10:43:37.602530+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9686179205409975,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9462869502523432,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9248946693533614,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

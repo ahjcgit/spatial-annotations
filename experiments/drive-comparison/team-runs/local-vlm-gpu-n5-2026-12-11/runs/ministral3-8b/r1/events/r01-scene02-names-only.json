@@ -1,0 +1,87 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:12:00.293195+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "c278b3791574744a2f4d2d35327532d62ff9dc940b264c46985daae85f405668",
+  "input_image_count": 1,
+  "request_ms": 15734.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 242,
+    "total_tokens": 1489
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        211,
+        288,
+        274,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front with 'Seagate' label and '250 GB' text",
+      "decision_reason": "The drive is white with visible Seagate branding and the capacity '250 GB' printed on it, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        314,
+        326,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front with 'Seagate' label and larger size than C",
+      "decision_reason": "This drive is also white and Seagate-branded but lacks the '250 GB' label. Its larger size and the absence of any other visible capacity text suggests it is the '500 GB' model (D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RXDSI757CLITXZJHAMMGDVNMLY\",\"object\":\"chat.completion\",\"created\":1796991136,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.44, 0.45, 0.57, 0.55],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' label and '250 GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with visible Seagate branding and the capacity '250 GB' printed on it, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.49, 0.68, 0.60],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' label and larger size than C\\\",\\n            \\\"decision_reason\\\": \\\"This drive is also white and Seagate-branded but lacks the '250 GB' label. Its larger size and the absence of any other visible capacity text suggests it is the '500 GB' model (D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":242,\"total_tokens\":1489}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RXDSI757CLITXZJHAMMGDVNMLY",
+  "finished_utc": "2026-12-11T12:12:16.049029+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 2,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 1,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 2,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 1,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.585567692816948,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

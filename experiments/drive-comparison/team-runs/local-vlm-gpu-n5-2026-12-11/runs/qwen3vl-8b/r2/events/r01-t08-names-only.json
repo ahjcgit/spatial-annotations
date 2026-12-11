@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:02:18.342065+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "beb3fb0f3d94ab7c3e7f0b8537127e37868f69e5d22b8c844e421bfd7cddd3b4",
+  "input_image_count": 1,
+  "request_ms": 22703.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 354,
+    "total_tokens": 1679
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        0,
+        293,
+        81,
+        431
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate branding",
+      "decision_reason": "The drive on the far left has a black casing and visible Seagate branding, matching the description for B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        94,
+        298,
+        200,
+        443
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, exposed circuit board",
+      "decision_reason": "This drive has a white casing and its circuit board is exposed, which matches the description for C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        214,
+        308,
+        322,
+        450
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "silver casing, visible Seagate branding",
+      "decision_reason": "This drive has a silver casing with visible Seagate branding, matching the description for B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        335,
+        296,
+        455,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "This drive has a blue label with the WD logo, which matches the description for A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KOEF4PESFJ3WWJUWXUCZ44XWP2\",\"object\":\"chat.completion\",\"created\":1796983361,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [0, 458, 168, 674],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing, visible Seagate branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a black casing and visible Seagate branding, matching the description for B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [196, 466, 416, 692],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, exposed circuit board\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a white casing and its circuit board is exposed, which matches the description for C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [445, 481, 671, 703],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"silver casing, visible Seagate branding\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a silver casing with visible Seagate branding, matching the description for B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [697, 462, 948, 680],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a blue label with the WD logo, which matches the description for A.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":354,\"total_tokens\":1679}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KOEF4PESFJ3WWJUWXUCZ44XWP2",
+  "finished_utc": "2026-12-11T10:02:41.070503+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.9770597738287561
+    }
+  ]
+}

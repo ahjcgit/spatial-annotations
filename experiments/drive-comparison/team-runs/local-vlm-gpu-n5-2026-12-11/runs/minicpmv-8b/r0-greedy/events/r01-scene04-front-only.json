@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:36:23.484395+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "5c2f8bca8bacb238e35726e1ee8a8556fb22c24231b5168522a7e75808348f45",
+  "input_image_count": 2,
+  "request_ms": 15422.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 322,
+    "total_tokens": 1136
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        96,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 1.0TB and Western Digital",
+      "decision_reason": "Visible label with 1.0TB and Western Digital indicates this drive is a 1TB Western Digital drive, which matches catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        288,
+        128,
+        384,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with Seagate and 2TB",
+      "decision_reason": "Visible label with Seagate and 2TB indicates this drive is a 2TB Seagate drive, which matches catalog key B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        96,
+        320,
+        192,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with Seagate and 250GB",
+      "decision_reason": "Visible label with Seagate and 250GB indicates this drive is a 250GB Seagate drive, which matches catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        320,
+        384,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with Seagate and 500GB",
+      "decision_reason": "Visible label with Seagate and 500GB indicates this drive is a 500GB Seagate drive, which matches catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B5TZ7VMBWGS7JHY5GG2PPEITR2\",\"object\":\"chat.completion\",\"created\":1796913398,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[200,200,400,500],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 1.0TB and Western Digital\\\",\\\"decision_reason\\\":\\\"Visible label with 1.0TB and Western Digital indicates this drive is a 1TB Western Digital drive, which matches catalog key A.\\\"},{\\\"bbox_1000\\\":[600,200,800,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with Seagate and 2TB\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and 2TB indicates this drive is a 2TB Seagate drive, which matches catalog key B.\\\"},{\\\"bbox_1000\\\":[200,500,400,700],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with Seagate and 250GB\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and 250GB indicates this drive is a 250GB Seagate drive, which matches catalog key C.\\\"},{\\\"bbox_1000\\\":[600,500,800,700],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with Seagate and 500GB\\\",\\\"decision_reason\\\":\\\"Visible label with Seagate and 500GB indicates this drive is a 500GB Seagate drive, which matches catalog key D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":322,\"total_tokens\":1136}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B5TZ7VMBWGS7JHY5GG2PPEITR2",
+  "finished_utc": "2026-12-10T14:36:38.920087+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

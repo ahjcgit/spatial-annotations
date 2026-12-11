@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T08:51:45.415922+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "9af3440a74f8f48a2caeb1d508be0002758698c4c7e3bf2d44372ca3ea4728e5",
+  "input_image_count": 4,
+  "request_ms": 27859.0,
+  "usage": {
+    "prompt_tokens": 2961,
+    "prompt_tokens_details": {
+      "cached_tokens": 2545
+    },
+    "completion_tokens": 431,
+    "total_tokens": 3392
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        200,
+        220,
+        350
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' and WD logo",
+      "decision_reason": "The drive has a distinct blue label with '1.0TB' and the WD logo, matching the catalog image for A (Blue WD)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        300,
+        180,
+        400,
+        380
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2TB' partially visible",
+      "decision_reason": "The drive has a black label with 'Seagate' and a capacity label consistent with the 2TB Seagate drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        150,
+        400,
+        250,
+        550
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and a capacity label consistent with the 250 GB Seagate drive in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        350,
+        380,
+        480,
+        550
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and a capacity label consistent with the 500 GB Seagate drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TQ5IBFW7Q6EGXVBE2PNEZHY3CL\",\"object\":\"chat.completion\",\"created\":1796979133,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [120, 200, 220, 350],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1.0TB' and WD logo\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with '1.0TB' and the WD logo, matching the catalog image for A (Blue WD).\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [300, 180, 400, 380],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with 'Seagate' and '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black label with 'Seagate' and a capacity label consistent with the 2TB Seagate drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [150, 400, 250, 550],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and a capacity label consistent with the 250 GB Seagate drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [350, 380, 480, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and a capacity label consistent with the 500 GB Seagate drive in the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2961,\"prompt_tokens_details\":{\"cached_tokens\":2545},\"completion_tokens\":431,\"total_tokens\":3392}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TQ5IBFW7Q6EGXVBE2PNEZHY3CL",
+  "finished_utc": "2026-12-11T08:52:13.279050+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

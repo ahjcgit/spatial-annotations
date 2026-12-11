@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:14:17.327714+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "e811079e8968cac62f098a635162ba0a39b1004e7bc5e3f96e370ac7dbce4aa4",
+  "input_image_count": 1,
+  "request_ms": 14109.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 315,
+    "total_tokens": 794
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        220,
+        194,
+        356
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with visible text on label",
+      "decision_reason": "Drive with visible Seagate label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        218,
+        220,
+        295,
+        348
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with visible label",
+      "decision_reason": "Drive with visible label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        111,
+        195,
+        188,
+        337
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with visible Seagate label",
+      "decision_reason": "Drive with visible Seagate label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        195,
+        294,
+        339
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with visible label",
+      "decision_reason": "Drive with visible label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NGCIYOHIDNWYC5BD5QUJQJPRHL\",\"object\":\"chat.completion\",\"created\":1797002071,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                231,\\n                343,\\n                405,\\n                556\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Drive with visible text on label\\\",\\n            \\\"decision_reason\\\": \\\"Drive with visible Seagate label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                455,\\n                343,\\n                614,\\n                544\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Drive with visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive with visible label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                231,\\n                305,\\n                391,\\n                526\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Drive with visible Seagate label\\\",\\n            \\\"decision_reason\\\": \\\"Drive with visible Seagate label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                451,\\n                305,\\n                612,\\n                530\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Drive with visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive with visible label\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":315,\"total_tokens\":794}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NGCIYOHIDNWYC5BD5QUJQJPRHL",
+  "finished_utc": "2026-12-11T15:14:31.449979+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

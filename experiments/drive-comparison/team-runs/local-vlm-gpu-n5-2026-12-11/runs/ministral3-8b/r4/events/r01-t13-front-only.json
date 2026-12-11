@@ -1,0 +1,89 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:27:01.634112+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "1694fb3becd4d23a1b1b8e04f5b21636c34200f8105ba9069d35910123d2369e",
+  "input_image_count": 2,
+  "request_ms": 19719.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 316,
+    "total_tokens": 2131
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        333,
+        216,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate branding, '2 TB' capacity visible on side",
+      "decision_reason": "The drive has a black cover with Seagate branding, and the visible text includes '2 TB', matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        346,
+        312,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color, Seagate branding, '250 GB' text on label",
+      "decision_reason": "The drive's white color and visible 'Seagate 250 GB' text align with catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        346,
+        408,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color, Seagate branding, '500 GB' text visible on label",
+      "decision_reason": "This drive is white with a clear '500 GB' label, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-POMJ5PW67VKD44QDW3UQHYU7LC\",\"object\":\"chat.completion\",\"created\":1796995641,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.20, 0.52, 0.45, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, Seagate branding, '2 TB' capacity visible on side\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black cover with Seagate branding, and the visible text includes '2 TB', matching catalog entry B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.54, 0.65, 0.72],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White color, Seagate branding, '250 GB' text on label\\\",\\n      \\\"decision_reason\\\": \\\"The drive's white color and visible 'Seagate 250 GB' text align with catalog entry C.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.65, 0.54, 0.85, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White color, Seagate branding, '500 GB' text visible on label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white with a clear '500 GB' label, matching catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":316,\"total_tokens\":2131}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-POMJ5PW67VKD44QDW3UQHYU7LC",
+  "finished_utc": "2026-12-11T13:27:21.372532+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

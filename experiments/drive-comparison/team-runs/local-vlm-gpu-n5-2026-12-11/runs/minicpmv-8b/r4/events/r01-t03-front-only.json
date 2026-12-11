@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:50:31.793895+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "106f5518f7b4df9cc6baf73a20678ce8c1cd7e4eb32c2f8a99c4eee9b211336c",
+  "input_image_count": 2,
+  "request_ms": 19297.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 424,
+    "total_tokens": 1235
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        10,
+        13,
+        211,
+        269
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible white label with 'WD' and '1.0TB' on drive",
+      "decision_reason": "Drive has a visible white label with the brand 'WD' and a capacity of '1.0TB', which matches the registered drive 'A'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        13,
+        365,
+        269
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible black label with 'Seagate' and '2TB' on drive",
+      "decision_reason": "Drive has a visible black label with the brand 'Seagate' and a capacity of '2TB', which matches the registered drive 'B'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        288,
+        250,
+        493
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible white label with 'Seagate' on drive",
+      "decision_reason": "Drive has a visible white label with the brand 'Seagate', which matches the registered drive 'C'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        288,
+        403,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible green label with 'Seagate' on drive",
+      "decision_reason": "Drive has a visible green label with the brand 'Seagate', which matches the registered drive 'D'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IDWWDJTIPC5IARXMZA5BWUZQI4\",\"object\":\"chat.completion\",\"created\":1797004251,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        20,\\n        440,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible white label with 'WD' and '1.0TB' on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive has a visible white label with the brand 'WD' and a capacity of '1.0TB', which matches the registered drive 'A'.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        520,\\n        20,\\n        760,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible black label with 'Seagate' and '2TB' on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive has a visible black label with the brand 'Seagate' and a capacity of '2TB', which matches the registered drive 'B'.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        280,\\n        450,\\n        520,\\n        770\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible white label with 'Seagate' on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive has a visible white label with the brand 'Seagate', which matches the registered drive 'C'.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        600,\\n        450,\\n        840,\\n        770\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible green label with 'Seagate' on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive has a visible green label with the brand 'Seagate', which matches the registered drive 'D'.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":424,\"total_tokens\":1235}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IDWWDJTIPC5IARXMZA5BWUZQI4",
+  "finished_utc": "2026-12-11T15:50:51.116913+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

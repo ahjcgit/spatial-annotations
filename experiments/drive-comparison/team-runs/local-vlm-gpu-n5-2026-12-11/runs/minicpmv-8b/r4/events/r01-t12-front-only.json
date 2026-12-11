@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:11:44.460716+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "dd28cbb8a3954352c690fdddf8177dde0bc68ad624629328ca26f38aed6ee486",
+  "input_image_count": 2,
+  "request_ms": 16812.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 367,
+    "total_tokens": 1178
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        90,
+        207,
+        309
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "front of drive with blue label indicates it's the blue WD drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        160,
+        90,
+        284,
+        308
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of black Seagate 2 TB drive",
+      "decision_reason": "front of black Seagate 2 TB drive with black and silver label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        57,
+        314,
+        199,
+        470
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of white Seagate 250 GB drive",
+      "decision_reason": "front of white Seagate 250 GB drive with white label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        141,
+        90,
+        271,
+        308
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of white Seagate 500 GB drive",
+      "decision_reason": "front of white Seagate 500 GB drive with white label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DPVUH4KVGFAZ46TOGI3RCNP3N2\",\"object\":\"chat.completion\",\"created\":1797005521,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        117,\\n        140,\\n        431,\\n        483\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"front of drive with blue label indicates it's the blue WD drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        334,\\n        140,\\n        591,\\n        481\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front of black Seagate 2 TB drive\\\",\\n      \\\"decision_reason\\\": \\\"front of black Seagate 2 TB drive with black and silver label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        119,\\n        491,\\n        414,\\n        734\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front of white Seagate 250 GB drive\\\",\\n      \\\"decision_reason\\\": \\\"front of white Seagate 250 GB drive with white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        293,\\n        140,\\n        564,\\n        481\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front of white Seagate 500 GB drive\\\",\\n      \\\"decision_reason\\\": \\\"front of white Seagate 500 GB drive with white label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":367,\"total_tokens\":1178}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DPVUH4KVGFAZ46TOGI3RCNP3N2",
+  "finished_utc": "2026-12-11T16:12:01.298163+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

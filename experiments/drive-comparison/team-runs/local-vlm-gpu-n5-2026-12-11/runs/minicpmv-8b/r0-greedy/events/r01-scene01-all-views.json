@@ -1,0 +1,207 @@
+{
+  "id": "r01-scene01-all-views",
+  "case": "scene01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:47:23.426776+00:00",
+  "request_file": "requests\\r01-scene01-all-views.json",
+  "request_sha256": "7b9b43e1b5398069766ec902c5c28f9641f878759aff1933063a0ebb40a9066d",
+  "input_image_count": 4,
+  "request_ms": 54250.0,
+  "usage": {
+    "prompt_tokens": 1478,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 1109,
+    "total_tokens": 2587
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "front view of a blue WD hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front view of a black Seagate 2 TB hard drive",
+      "decision_reason": "front view of a black Seagate 2 TB hard drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front view of a white Seagate 250 GB hard drive",
+      "decision_reason": "front view of a white Seagate 250 GB hard drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front view of a white Seagate 500 GB hard drive",
+      "decision_reason": "front view of a white Seagate 500 GB hard drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "angled view of a blue WD hard drive",
+      "decision_reason": "angled view of a blue WD hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "angled view of a black Seagate 2 TB hard drive",
+      "decision_reason": "angled view of a black Seagate 2 TB hard drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "angled view of a white Seagate 250 GB hard drive",
+      "decision_reason": "angled view of a white Seagate 250 GB hard drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "angled view of a white Seagate 500 GB hard drive",
+      "decision_reason": "angled view of a white Seagate 500 GB hard drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "back view of a blue WD hard drive",
+      "decision_reason": "back view of a blue WD hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "back view of a black Seagate 2 TB hard drive",
+      "decision_reason": "back view of a black Seagate 2 TB hard drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "back view of a white Seagate 250 GB hard drive",
+      "decision_reason": "back view of a white Seagate 250 GB hard drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "back view of a white Seagate 500 GB hard drive",
+      "decision_reason": "back view of a white Seagate 500 GB hard drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BZ6CXGK4OWHUNOXCCZXBA7RCDL\",\"object\":\"chat.completion\",\"created\":1796914097,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"front view of a blue WD hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front view of a black Seagate 2 TB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"front view of a black Seagate 2 TB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front view of a white Seagate 250 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"front view of a white Seagate 250 GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front view of a white Seagate 500 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"front view of a white Seagate 500 GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"angled view of a blue WD hard drive\\\",\\n      \\\"decision_reason\\\": \\\"angled view of a blue WD hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"angled view of a black Seagate 2 TB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"angled view of a black Seagate 2 TB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"angled view of a white Seagate 250 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"angled view of a white Seagate 250 GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"angled view of a white Seagate 500 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"angled view of a white Seagate 500 GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"back view of a blue WD hard drive\\\",\\n      \\\"decision_reason\\\": \\\"back view of a blue WD hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"back view of a black Seagate 2 TB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"back view of a black Seagate 2 TB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"back view of a white Seagate 250 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"back view of a white Seagate 250 GB hard drive\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"back view of a white Seagate 500 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"back view of a white Seagate 500 GB hard drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1478,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":1109,\"total_tokens\":2587}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BZ6CXGK4OWHUNOXCCZXBA7RCDL",
+  "finished_utc": "2026-12-10T14:48:17.710147+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 12,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 12,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 12,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 12,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 12,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

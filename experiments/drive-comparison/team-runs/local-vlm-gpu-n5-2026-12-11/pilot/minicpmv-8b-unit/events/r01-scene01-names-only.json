@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:14:15.818188+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "7c76ce1148d5989e0a7a1bea5954414728dda3d8dcb2c1fa0f78faabe94039bf",
+  "input_image_count": 1,
+  "request_ms": 12235.0,
+  "usage": {
+    "prompt_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 155
+    },
+    "completion_tokens": 252,
+    "total_tokens": 725
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        202,
+        262,
+        293,
+        390
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a blue hard drive with a white label and blue casing on the left side of the table."
+    },
+    {
+      "alias": "B",
+      "box": [
+        245,
+        198,
+        336,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a black hard drive with a white label and black casing on the right side of the table."
+    },
+    {
+      "alias": "C",
+      "box": [
+        245,
+        134,
+        331,
+        262
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a white hard drive with a white label and silver casing on the right side of the table."
+    },
+    {
+      "alias": "D",
+      "box": [
+        101,
+        134,
+        192,
+        262
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a white hard drive with a white label and silver casing on the left side of the table."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CNK6MIHVJB7BCIVRJIFHAYYS25\",\"object\":\"chat.completion\",\"created\":1796980468,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox\\\":[0.42,0.41,0.61,0.61],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a blue hard drive with a white label and blue casing on the left side of the table.\\\"},{\\\"bbox\\\":[0.51,0.31,0.7,0.51],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a black hard drive with a white label and black casing on the right side of the table.\\\"},{\\\"bbox\\\":[0.51,0.21,0.69,0.41],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a white hard drive with a white label and silver casing on the right side of the table.\\\"},{\\\"bbox\\\":[0.21,0.21,0.4,0.41],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a white hard drive with a white label and silver casing on the left side of the table.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":473,\"prompt_tokens_details\":{\"cached_tokens\":155},\"completion_tokens\":252,\"total_tokens\":725}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CNK6MIHVJB7BCIVRJIFHAYYS25",
+  "finished_utc": "2026-12-11T09:14:28.070541+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

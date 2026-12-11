@@ -1,0 +1,126 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:10:00.153089+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "0d06f80bda00047750f75a9da712a843dd6dfb2dc95241c36bb7838a9dea8d8c",
+  "input_image_count": 2,
+  "request_ms": 32156.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 517,
+    "total_tokens": 2332
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        43,
+        230,
+        163,
+        378
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD branding and '1.0TB' label",
+      "decision_reason": "The visible blue label and 'WD' logo match the reference image for a Blue WD drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        224,
+        283,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with 'ST3250312AS' and '250 GB'",
+      "decision_reason": "The white Seagate label with the '250 GB' capacity aligns with the reference for White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        230,
+        384,
+        378
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'ST3500418AS' and '500 GB'",
+      "decision_reason": "The white Seagate label with the '500 GB' capacity matches the reference for White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        96,
+        397,
+        158,
+        486
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD branding on the side of the plastic enclosure",
+      "decision_reason": "The partially visible blue label and 'WD' logo confirm it is another Blue WD drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        365,
+        346,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Partial visibility of Seagate branding and 500 GB label on side",
+      "decision_reason": "The visible label and logo on the side match the White Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z2CS4RQ6JKIRFB3HYIYKWSMKVF\",\"object\":\"chat.completion\",\"created\":1796991032,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.09, 0.36, 0.34, 0.59],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD branding and '1.0TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The visible blue label and 'WD' logo match the reference image for a Blue WD drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.35, 0.59, 0.6],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'ST3250312AS' and '250 GB'\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate label with the '250 GB' capacity aligns with the reference for White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.36, 0.8, 0.59],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'ST3500418AS' and '500 GB'\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate label with the '500 GB' capacity matches the reference for White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.2, 0.62, 0.33, 0.76],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD branding on the side of the plastic enclosure\\\",\\n            \\\"decision_reason\\\": \\\"The partially visible blue label and 'WD' logo confirm it is another Blue WD drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.57, 0.72, 0.76],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Partial visibility of Seagate branding and 500 GB label on side\\\",\\n            \\\"decision_reason\\\": \\\"The visible label and logo on the side match the White Seagate 500 GB drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":517,\"total_tokens\":2332}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z2CS4RQ6JKIRFB3HYIYKWSMKVF",
+  "finished_utc": "2026-12-11T12:10:32.341909+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 5,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 5,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 5,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5932982917214192,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

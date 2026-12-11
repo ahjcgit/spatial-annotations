@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:32:27.598960+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "e631bcbc783faf47264cd619b904fa92405c5925559b85d7273e295994ee7357",
+  "input_image_count": 1,
+  "request_ms": 19609.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 324,
+    "total_tokens": 1571
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        173,
+        269,
+        307,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and branding",
+      "decision_reason": "The drive on the left is the only one with a clearly visible blue coloration on its label, matching the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        254,
+        243,
+        374,
+        339
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 2.5-inch size",
+      "decision_reason": "The top-right drive is predominantly white and appears to be a smaller (2.5-inch) model, consistent with the 'White Seagate 250 GB' entry in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        333,
+        360,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500GB' markings",
+      "decision_reason": "The bottom-right drive has a white front and includes '500 GB' or similar capacity markings, matching the 'White Seagate 500 GB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MXYV6U4W6UGBKLDP6BZZMQBOKY\",\"object\":\"chat.completion\",\"created\":1796995967,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.36, 0.42, 0.64, 0.65],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label and branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left is the only one with a clearly visible blue coloration on its label, matching the 'Blue WD' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.53, 0.38, 0.78, 0.53],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color and 2.5-inch size\\\",\\n      \\\"decision_reason\\\": \\\"The top-right drive is predominantly white and appears to be a smaller (2.5-inch) model, consistent with the 'White Seagate 250 GB' entry in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.52, 0.75, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with '500GB' markings\\\",\\n      \\\"decision_reason\\\": \\\"The bottom-right drive has a white front and includes '500 GB' or similar capacity markings, matching the 'White Seagate 500 GB' catalog entry.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":324,\"total_tokens\":1571}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MXYV6U4W6UGBKLDP6BZZMQBOKY",
+  "finished_utc": "2026-12-11T13:32:47.278926+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

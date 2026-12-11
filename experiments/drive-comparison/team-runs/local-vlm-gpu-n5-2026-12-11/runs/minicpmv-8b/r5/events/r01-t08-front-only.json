@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:51:25.518996+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "e8d93c99168af3c5ee4f2ddc9157951578081790bcdb16a907a64a14bd548e6e",
+  "input_image_count": 2,
+  "request_ms": 10454.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 220,
+    "total_tokens": 1031
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        174,
+        270,
+        311,
+        492
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a silver drive with a blue label that says '1.0TB'",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        111,
+        145,
+        231,
+        329
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a silver drive with a blue label that says '1.0TB'",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "B",
+      "box": [
+        286,
+        142,
+        406,
+        332
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "a black drive with a white label that says '2TB'",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        262,
+        230,
+        484
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "a white drive with a green label that says '250GB'",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6YTAK2Y3NKPGXB5OEVDGS3MFFM\",\"object\":\"chat.completion\",\"created\":1797007895,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[362,422,648,769],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a silver drive with a blue label that says '1.0TB'\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[232,226,482,514],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a silver drive with a blue label that says '1.0TB'\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[595,222,845,518],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"a black drive with a white label that says '2TB'\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[220,409,480,757],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"a white drive with a green label that says '250GB'\\\",\\\"decision_reason\\\":\\\"visible detail\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":220,\"total_tokens\":1031}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6YTAK2Y3NKPGXB5OEVDGS3MFFM",
+  "finished_utc": "2026-12-11T16:51:35.986063+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

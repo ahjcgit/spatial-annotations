@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:26:55.238301+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "a036778a01554d157f6499eb226af9af50e50063a4c8f270c4cbf6f81b49c914",
+  "input_image_count": 2,
+  "request_ms": 12031.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 244,
+    "total_tokens": 1055
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        98,
+        241,
+        172,
+        405
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a blue WD 1TB drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        96,
+        398,
+        285
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a black Seagate 2 TB drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        98,
+        328,
+        255,
+        494
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 250 GB drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        299,
+        321,
+        415,
+        488
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 500 GB drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HH5IJ5F5QIDFPLZFICFONLGA3F\",\"object\":\"chat.completion\",\"created\":1796999227,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[204,376,359,633],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a blue WD 1TB drive\\\"},{\\\"box_2d\\\":[580,150,829,445],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a black Seagate 2 TB drive\\\"},{\\\"box_2d\\\":[204,513,531,772],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 250 GB drive\\\"},{\\\"box_2d\\\":[622,502,864,762],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 500 GB drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":244,\"total_tokens\":1055}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HH5IJ5F5QIDFPLZFICFONLGA3F",
+  "finished_utc": "2026-12-11T14:27:07.332668+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

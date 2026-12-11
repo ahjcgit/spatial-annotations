@@ -1,0 +1,89 @@
+{
+  "id": "r01-t06-all-views",
+  "case": "t06",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:36:05.113675+00:00",
+  "request_file": "requests\\r01-t06-all-views.json",
+  "request_sha256": "d901d404969cd5e07b0e70c1d989fb6d4ee657a532d4ac40b0bf73444978f36a",
+  "input_image_count": 4,
+  "request_ms": 18047.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 278,
+    "total_tokens": 1753
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        60,
+        109,
+        185,
+        307
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on the front of the drive",
+      "decision_reason": "The label and brand are clearly visible on the front of the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        235,
+        112,
+        341,
+        310
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on the front of the drive",
+      "decision_reason": "The label and brand are clearly visible on the front of the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        400,
+        338,
+        528
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on the front of the drive",
+      "decision_reason": "The label and brand are clearly visible on the front of the drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TXAF7XPPDX7WRR54MXBDPZXEKM\",\"object\":\"chat.completion\",\"created\":1797003383,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        170,\\n        385,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The label and brand are clearly visible on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        490,\\n        175,\\n        710,\\n        485\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The label and brand are clearly visible on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        490,\\n        625,\\n        705,\\n        825\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The label and brand are clearly visible on the front of the drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":278,\"total_tokens\":1753}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TXAF7XPPDX7WRR54MXBDPZXEKM",
+  "finished_utc": "2026-12-11T15:36:23.197661+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

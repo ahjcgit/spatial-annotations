@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:23:09.832133+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "aa10162338daa053b3fe3163324dfbbd133d2fefc4bd0fafc571eae55255bada",
+  "input_image_count": 2,
+  "request_ms": 16907.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 216,
+    "total_tokens": 2628
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        158,
+        346,
+        214,
+        413
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "silver casing, no visible label",
+      "decision_reason": "matches the silver Seagate drive in the catalog, and is the only one without a visible label in the target scene"
+    },
+    {
+      "alias": "C",
+      "box": [
+        218,
+        344,
+        274,
+        411
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB'",
+      "decision_reason": "the white label with 'Seagate' and '250 GB' matches catalog C exactly"
+    },
+    {
+      "alias": "A",
+      "box": [
+        276,
+        344,
+        336,
+        411
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB'",
+      "decision_reason": "the blue label with 'WD' and '1.0TB' matches catalog A exactly"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MEN5Q2DVINXROUK7MEX7YZPUPN\",\"object\":\"chat.completion\",\"created\":1796909006,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[330,540,445,645],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"silver casing, no visible label\\\",\\\"decision_reason\\\":\\\"matches the silver Seagate drive in the catalog, and is the only one without a visible label in the target scene\\\"},{\\\"bbox_1000\\\":[455,538,570,642],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB'\\\",\\\"decision_reason\\\":\\\"the white label with 'Seagate' and '250 GB' matches catalog C exactly\\\"},{\\\"bbox_1000\\\":[575,538,700,642],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB'\\\",\\\"decision_reason\\\":\\\"the blue label with 'WD' and '1.0TB' matches catalog A exactly\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":216,\"total_tokens\":2628}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MEN5Q2DVINXROUK7MEX7YZPUPN",
+  "finished_utc": "2026-12-10T13:23:26.867809+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:36:13.535034+00:00",
+  "request_file": "requests\\r01-t04-front-only.json",
+  "request_sha256": "319c67f846a3e61f313ea64f3ef6c52c93e6202133406a19d09b3d95344dbf44",
+  "input_image_count": 2,
+  "request_ms": 11656.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 234,
+    "total_tokens": 1045
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        50,
+        166,
+        256,
+        408
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "The visible label and branding indicates that this drive is the A drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        296,
+        173,
+        449,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "The visible label and branding indicates that this drive is the B drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        48,
+        335,
+        259,
+        566
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "The visible label and branding indicates that this drive is the C drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        295,
+        324,
+        453,
+        559
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "The visible label and branding indicates that this drive is the D drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MNJHBPAXBBAWA7J3ZMZRKJ6YLE\",\"object\":\"chat.completion\",\"created\":1796999785,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[105,260,533,638],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The visible label and branding indicates that this drive is the A drive.\\\"},{\\\"box_2d\\\":[616,271,935,620],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The visible label and branding indicates that this drive is the B drive.\\\"},{\\\"box_2d\\\":[101,524,540,885],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The visible label and branding indicates that this drive is the C drive.\\\"},{\\\"box_2d\\\":[614,506,943,874],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The visible label and branding indicates that this drive is the D drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":234,\"total_tokens\":1045}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MNJHBPAXBBAWA7J3ZMZRKJ6YLE",
+  "finished_utc": "2026-12-11T14:36:25.222129+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

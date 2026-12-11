@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:37:21.401075+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "bd821eb11ccbe9ef2f98afc67cde5005361ccbb048d13be128e8dd618d7bc107",
+  "input_image_count": 1,
+  "request_ms": 14875.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 333,
+    "total_tokens": 812
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        160,
+        163,
+        264,
+        323
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Drive in a black box with a sticker",
+      "decision_reason": "Visible details of the box and label suggest it's a WD Blue"
+    },
+    {
+      "alias": "B",
+      "box": [
+        114,
+        155,
+        222,
+        311
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with a blue and silver label",
+      "decision_reason": "The drive has a label with blue and silver colors"
+    },
+    {
+      "alias": "C",
+      "box": [
+        202,
+        155,
+        302,
+        308
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with a white label with blue writing",
+      "decision_reason": "Drive with a white label with blue writing and a silver and black disk"
+    },
+    {
+      "alias": "D",
+      "box": [
+        301,
+        160,
+        410,
+        307
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with a silver label with blue and white writing",
+      "decision_reason": "Drive with a silver label with blue and white writing and a silver and black disk"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TO44BLQXWCFGQVAGXN6YW3S25L\",\"object\":\"chat.completion\",\"created\":1797007056,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [334, 254, 550, 504],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Drive in a black box with a sticker\\\",\\n      \\\"decision_reason\\\": \\\"Visible details of the box and label suggest it's a WD Blue\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [238, 242, 462, 486],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive with a blue and silver label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a label with blue and silver colors\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [420, 242, 630, 482],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Drive with a white label with blue writing\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a white label with blue writing and a silver and black disk\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [628, 250, 854, 480],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Drive with a silver label with blue and white writing\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a silver label with blue and white writing and a silver and black disk\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":333,\"total_tokens\":812}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TO44BLQXWCFGQVAGXN6YW3S25L",
+  "finished_utc": "2026-12-11T16:37:36.298521+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

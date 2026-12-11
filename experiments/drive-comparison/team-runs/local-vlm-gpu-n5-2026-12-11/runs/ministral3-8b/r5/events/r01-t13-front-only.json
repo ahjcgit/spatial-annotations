@@ -1,0 +1,107 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:59:13.607256+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "5e6ac8a610234632b4250d072cd47e1c0cc5db4ebd4ebd8ad45d9aedd8c0e4eb",
+  "input_image_count": 2,
+  "request_ms": 30219.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 496,
+    "total_tokens": 2311
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        275,
+        158,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' label with '2TB' partially visible on barcode",
+      "decision_reason": "The drive is black with a visible 'Seagate' logo and '2TB' text on the barcode area, matching catalog entry B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        282,
+        211,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Partial visibility of 'Seagate' logo and smaller size than the 2TB drive",
+      "decision_reason": "The drive is white, partially visible, and lacks explicit '250 GB' text but is smaller than the clearly labeled 2TB drive, consistent with catalog entry C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        288,
+        317,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and '500 GB' visible on the barcode",
+      "decision_reason": "The drive is white with a visible '500 GB' text next to the 'Seagate' logo, matching catalog entry D: White Seagate 500 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        322,
+        275,
+        422,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color, 'Seagate' logo, and similar size to the confirmed 500 GB drive",
+      "decision_reason": "The drive appears white and matches the size and label pattern of the confirmed 500 GB Seagate drive. No explicit capacity text is visible, but the visual cues align with catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-J2SCH6UAJUSQMQ4U7GJWZT6EPO\",\"object\":\"chat.completion\",\"created\":1796997583,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.43, 0.33, 0.73],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' label with '2TB' partially visible on barcode\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible 'Seagate' logo and '2TB' text on the barcode area, matching catalog entry B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.44, 0.44, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Partial visibility of 'Seagate' logo and smaller size than the 2TB drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, partially visible, and lacks explicit '250 GB' text but is smaller than the clearly labeled 2TB drive, consistent with catalog entry C: White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.45, 0.66, 0.73],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '500 GB' visible on the barcode\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible '500 GB' text next to the 'Seagate' logo, matching catalog entry D: White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.67, 0.43, 0.88, 0.75],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color, 'Seagate' logo, and similar size to the confirmed 500 GB drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive appears white and matches the size and label pattern of the confirmed 500 GB Seagate drive. No explicit capacity text is visible, but the visual cues align with catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":496,\"total_tokens\":2311}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-J2SCH6UAJUSQMQ4U7GJWZT6EPO",
+  "finished_utc": "2026-12-11T13:59:43.864847+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.5701065500700429
+    }
+  ]
+}

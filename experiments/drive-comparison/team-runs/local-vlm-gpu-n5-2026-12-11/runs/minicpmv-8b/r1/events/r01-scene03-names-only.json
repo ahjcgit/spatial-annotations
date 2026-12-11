@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:29:18.822499+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "0fab2a82c8e8eaa8e56bf79c9d50a4416acd783862a770f31cf1b895fc93ffc8",
+  "input_image_count": 1,
+  "request_ms": 16375.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 347,
+    "total_tokens": 826
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        173,
+        205,
+        289,
+        402
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "a black seagate 2 tb hard drive",
+      "decision_reason": "a black seagate 2 tb hard drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        88,
+        155,
+        203,
+        351
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue wd hard drive",
+      "decision_reason": "a blue wd hard drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        215,
+        202,
+        324,
+        401
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a white seagate 500 gb hard drive",
+      "decision_reason": "a white seagate 500 gb hard drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        282,
+        175,
+        395,
+        351
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a white seagate 250 gb hard drive",
+      "decision_reason": "a white seagate 250 gb hard drive"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JYAXLNMKPC4UEZJXOMAE5JNI2N\",\"object\":\"chat.completion\",\"created\":1796999375,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        361,\\n        321,\\n        602,\\n        628\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"a black seagate 2 tb hard drive\\\",\\n      \\\"decision_reason\\\": \\\"a black seagate 2 tb hard drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        184,\\n        242,\\n        422,\\n        548\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"a blue wd hard drive\\\",\\n      \\\"decision_reason\\\": \\\"a blue wd hard drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        448,\\n        315,\\n        674,\\n        626\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"a white seagate 500 gb hard drive\\\",\\n      \\\"decision_reason\\\": \\\"a white seagate 500 gb hard drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        588,\\n        273,\\n        823,\\n        548\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"a white seagate 250 gb hard drive\\\",\\n      \\\"decision_reason\\\": \\\"a white seagate 250 gb hard drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":347,\"total_tokens\":826}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JYAXLNMKPC4UEZJXOMAE5JNI2N",
+  "finished_utc": "2026-12-11T14:29:35.243151+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 1,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.5714856665334448,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

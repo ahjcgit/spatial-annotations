@@ -1,0 +1,89 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:57:45.173506+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "c1d72d42ba83c047da6905808a6257046e022ee84091cfe586420612f023ae5f",
+  "input_image_count": 1,
+  "request_ms": 18687.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 304,
+    "total_tokens": 1551
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        163,
+        301,
+        216,
+        358
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color, smaller size label",
+      "decision_reason": "The drive is white and appears to be the smallest among the three visible drives, matching the description of a White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        301,
+        274,
+        365
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, larger size than C",
+      "decision_reason": "The drive is white and larger than the one identified as C, which matches the description of a White Seagate 500 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        301,
+        322,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, '2 TB' partially visible on label",
+      "decision_reason": "The drive is black with a '2 TB' label, matching the description of a Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3NPAAFCYAEJ5A6XFOIU4YEHVXW\",\"object\":\"chat.completion\",\"created\":1796990283,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.34, 0.47, 0.45, 0.56],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color, smaller size label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and appears to be the smallest among the three visible drives, matching the description of a White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.47, 0.57, 0.57],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color, larger size than C\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and larger than the one identified as C, which matches the description of a White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.47, 0.67, 0.57],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, '2 TB' partially visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a '2 TB' label, matching the description of a Black Seagate 2 TB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":304,\"total_tokens\":1551}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3NPAAFCYAEJ5A6XFOIU4YEHVXW",
+  "finished_utc": "2026-12-11T11:58:03.882186+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

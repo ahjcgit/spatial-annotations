@@ -1,0 +1,122 @@
+{
+  "id": "r01-scene01-front-only",
+  "case": "scene01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:39:20.949881+00:00",
+  "request_file": "requests\\r01-scene01-front-only.json",
+  "request_sha256": "759715aa88b0b4e5a15dd9aee330fcf121a4fe598d4aca0bc09a783bbf8f152b",
+  "input_image_count": 2,
+  "request_ms": 25156.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 406,
+    "total_tokens": 2221
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        320,
+        192,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black label and 'Seagate Barracuda 2TB' visible",
+      "decision_reason": "Black color and text match catalog entry B (Black Seagate 2 TB)"
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        320,
+        264,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label visible, 'WD10EALX' partially readable",
+      "decision_reason": "Blue color and WD branding match catalog entry A (Blue WD)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        339,
+        326,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Barracuda' and '500 GB' visible",
+      "decision_reason": "White color, Seagate branding, and '500 GB' match catalog entry D (White Seagate 500 GB)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        371,
+        216,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with smaller capacity (likely 250 GB) partially visible",
+      "decision_reason": "White Seagate label with smaller capacity size (likely 250 GB) matches catalog entry C (White Seagate 250 GB)"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XYWED6OGRSS5OEM6QNVT6F5AJO\",\"object\":\"chat.completion\",\"created\":1796992786,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.2, 0.5, 0.4, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black label and 'Seagate Barracuda 2TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Black color and text match catalog entry B (Black Seagate 2 TB)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.4, 0.5, 0.55, 0.65],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD label visible, 'WD10EALX' partially readable\\\",\\n      \\\"decision_reason\\\": \\\"Blue color and WD branding match catalog entry A (Blue WD)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.5, 0.53, 0.68, 0.7],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate label with 'Barracuda' and '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"White color, Seagate branding, and '500 GB' match catalog entry D (White Seagate 500 GB)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.3, 0.58, 0.45, 0.7],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate label with smaller capacity (likely 250 GB) partially visible\\\",\\n      \\\"decision_reason\\\": \\\"White Seagate label with smaller capacity size (likely 250 GB) matches catalog entry C (White Seagate 250 GB)\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":406,\"total_tokens\":2221}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XYWED6OGRSS5OEM6QNVT6F5AJO",
+  "finished_utc": "2026-12-11T12:39:46.156597+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 2,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 4,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "ref": 2,
+      "iou": 0.5051020408163265,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 3,
+      "iou": 0.5041752008823066,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    }
+  ]
+}

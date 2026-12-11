@@ -1,0 +1,63 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:36:18.569857+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "fdf9ba9e22b00f092ea6b42398616798c8fe335108be3a07a92e90046e8edb03",
+  "input_image_count": 1,
+  "request_ms": 2891.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 53,
+    "total_tokens": 532
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        173,
+        208,
+        248,
+        440
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "labeling on the drive",
+      "decision_reason": "visible label on the drive"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3U7OORZYW6EITAII44G634GJBJ\",\"object\":\"chat.completion\",\"created\":1797006981,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[361,325,517,688],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"labeling on the drive\\\",\\\"decision_reason\\\":\\\"visible label on the drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":53,\"total_tokens\":532}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3U7OORZYW6EITAII44G634GJBJ",
+  "finished_utc": "2026-12-11T16:36:21.489993+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

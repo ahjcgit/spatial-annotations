@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:18:09.069867+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "23e5bf6632f720e0b6c5f62cb66209367c55e48936b1dac12a4fd5254faefd5f",
+  "input_image_count": 2,
+  "request_ms": 27312.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 442,
+    "total_tokens": 2257
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        58,
+        346,
+        154,
+        467
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue 'WD' logo and '1.0TB' label visible on front",
+      "decision_reason": "The drive has the distinct blue label with 'WD' and '1.0TB' indicating it is the Blue WD drive from the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        182,
+        352,
+        259,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo and '250 GB' text partially visible on front",
+      "decision_reason": "The drive is white with the Seagate logo and smaller capacity label visible, matching the White Seagate 250 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        274,
+        346,
+        360,
+        474
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate front label with '2TB' partially obscured",
+      "decision_reason": "The black drive is consistent with the Black Seagate 2TB drive, even though the text is partially obscured, the color and Seagate branding are identifiable."
+    },
+    {
+      "alias": "D",
+      "box": [
+        360,
+        346,
+        442,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate front label with 'Desktop HDD' and QR code",
+      "decision_reason": "The white front label with 'Desktop HDD' and QR code matches the White Seagate 500 GB drive, despite the capacity not being fully visible."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PT7XDCB3UAOYF6Q6AENKZDX3KN\",\"object\":\"chat.completion\",\"created\":1796995116,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.54, 0.32, 0.73],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue 'WD' logo and '1.0TB' label visible on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has the distinct blue label with 'WD' and '1.0TB' indicating it is the Blue WD drive from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.55, 0.54, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate logo and '250 GB' text partially visible on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with the Seagate logo and smaller capacity label visible, matching the White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.57, 0.54, 0.75, 0.74],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate front label with '2TB' partially obscured\\\",\\n            \\\"decision_reason\\\": \\\"The black drive is consistent with the Black Seagate 2TB drive, even though the text is partially obscured, the color and Seagate branding are identifiable.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.75, 0.54, 0.92, 0.74],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate front label with 'Desktop HDD' and QR code\\\",\\n            \\\"decision_reason\\\": \\\"The white front label with 'Desktop HDD' and QR code matches the White Seagate 500 GB drive, despite the capacity not being fully visible.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":442,\"total_tokens\":2257}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PT7XDCB3UAOYF6Q6AENKZDX3KN",
+  "finished_utc": "2026-12-11T13:18:36.409419+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

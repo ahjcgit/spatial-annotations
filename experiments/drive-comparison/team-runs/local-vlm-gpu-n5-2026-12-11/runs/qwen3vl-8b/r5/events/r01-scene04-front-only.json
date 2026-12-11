@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:14:08.585095+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "481a3cef14357f6d18ec2d9ddf9d1ea8f345f4bd57c9d4e6be47777540d83122",
+  "input_image_count": 2,
+  "request_ms": 21016.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 303,
+    "total_tokens": 2715
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        272,
+        257,
+        374
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "The drive has a blue WD label with '1.0TB' clearly visible, matching catalog A: Blue WD."
+    },
+    {
+      "alias": "A",
+      "box": [
+        144,
+        369,
+        296,
+        498
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "The drive has a blue WD label with '1.0TB' clearly visible, matching catalog A: Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        262,
+        291,
+        347,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label with '2TB' and 'SATA' visible",
+      "decision_reason": "The drive has a black Seagate label with '2TB' and 'SATA' visible, matching catalog B: Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZPWHDQI6QAMTUOLTMPAIEAK4KJ\",\"object\":\"chat.completion\",\"created\":1796987669,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [300, 425, 536, 584],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD label with 1.0TB\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue WD label with '1.0TB' clearly visible, matching catalog A: Blue WD.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 577, 616, 778],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD label with 1.0TB\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue WD label with '1.0TB' clearly visible, matching catalog A: Blue WD.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [546, 454, 722, 620],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate label with '2TB' and 'SATA' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black Seagate label with '2TB' and 'SATA' visible, matching catalog B: Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":303,\"total_tokens\":2715}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZPWHDQI6QAMTUOLTMPAIEAK4KJ",
+  "finished_utc": "2026-12-11T11:14:29.644466+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9134391534391534,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.9085148514851485,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.6789686552072801,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:47:23.295703+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "f63f309a03712e9ba509ebdab50bbb748a148b0f7ce1e83c83b76bd3b7bfd0ff",
+  "input_image_count": 1,
+  "request_ms": 17672.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 394,
+    "total_tokens": 873
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        92,
+        198,
+        168,
+        336
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The blue WD drive has a distinctive blue label on its casing.",
+      "decision_reason": "Visible detail, including the blue label and the white casing, indicate that this drive is the A: drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        137,
+        193,
+        212,
+        315
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "The black Seagate 2 TB drive is identifiable by its black casing and the white label.",
+      "decision_reason": "Visible detail, including the black casing and white label, indicate that this drive is the B: drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        135,
+        167,
+        206,
+        303
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "The white Seagate 250 GB drive is identifiable by its white casing.",
+      "decision_reason": "Visible detail, including the white casing, indicate that this drive is the C: drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        270,
+        173,
+        347,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "The white Seagate 500 GB drive has a visible circuit board on the casing, which is distinct.",
+      "decision_reason": "Visible detail, including the white casing and the circuit board, indicate that this drive is the D: drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z26E3CSZ36VQLOGPXS2MQSDSB5\",\"object\":\"chat.completion\",\"created\":1797004060,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [191, 309, 351, 525],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"The blue WD drive has a distinctive blue label on its casing.\\\",\\n      \\\"decision_reason\\\": \\\"Visible detail, including the blue label and the white casing, indicate that this drive is the A: drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [285, 302, 441, 492],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"The black Seagate 2 TB drive is identifiable by its black casing and the white label.\\\",\\n      \\\"decision_reason\\\": \\\"Visible detail, including the black casing and white label, indicate that this drive is the B: drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [281, 261, 430, 474],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"The white Seagate 250 GB drive is identifiable by its white casing.\\\",\\n      \\\"decision_reason\\\": \\\"Visible detail, including the white casing, indicate that this drive is the C: drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [563, 270, 722, 471],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"The white Seagate 500 GB drive has a visible circuit board on the casing, which is distinct.\\\",\\n      \\\"decision_reason\\\": \\\"Visible detail, including the white casing and the circuit board, indicate that this drive is the D: drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":394,\"total_tokens\":873}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z26E3CSZ36VQLOGPXS2MQSDSB5",
+  "finished_utc": "2026-12-11T15:47:40.992013+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

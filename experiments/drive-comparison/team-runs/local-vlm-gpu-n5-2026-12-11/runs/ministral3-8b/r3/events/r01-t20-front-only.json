@@ -1,0 +1,50 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T13:12:40.879803+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "724abb73a4cda7131f13c0cb34a6121ee86a223fdad9aae55a7efb6a31d8c84d",
+  "input_image_count": 2,
+  "request_ms": 28313.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 458,
+    "total_tokens": 2273
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3UFLAWGUVXQZSALJWLH5IMGBB6\",\"object\":\"chat.completion\",\"created\":1796994789,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.57, 0.32, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color, 'Seagate' branding with '2 TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a prominent 'ST2000DM001' label indicating 2 TB capacity, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.55, 0.45, 0.7],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with '1 TB' and 'WD' branding\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'WD' and a '1.0TB' capacity stamp, matching the Blue WD drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.57, 0.6, 0.71, 0],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'ST3250312AS' and 'Seagate' branding, likely 250 GB\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label with a model number consistent with a 250 GB capacity drive, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.65, 0.56, 0.79, 0.71],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'ST3500418AS' and 'Seagate' branding, likely 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label with a model number consistent with a 500 GB capacity drive, matching catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":458,\"total_tokens\":2273}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3UFLAWGUVXQZSALJWLH5IMGBB6",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T13:13:09.223454+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

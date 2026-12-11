@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:30:39.629514+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "645a8f4151962b2f73689b79184f0a5355409c20afb8ffaea584ec9b99e1a940",
+  "input_image_count": 2,
+  "request_ms": 26031.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 423,
+    "total_tokens": 2238
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        101,
+        333,
+        149,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, 'Seagate' branding, '2TB' capacity",
+      "decision_reason": "Visible black Seagate label and '2TB' capacity stamp match the catalog entry for B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        339,
+        197,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, 'Seagate' branding",
+      "decision_reason": "Black Seagate drive with no visible size indicator, but consistent with other black Seagate drives in the catalog, likely B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        333,
+        259,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color, 'Seagate', '250 GB' label (partially visible)",
+      "decision_reason": "Smallest white Seagate drive with visible '250 GB' text, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        326,
+        322,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, 'Seagate', '500 GB' label",
+      "decision_reason": "Larger white Seagate drive with visible '500 GB' text, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-67BBZGHXGT7OY36CWE72XKU5ZU\",\"object\":\"chat.completion\",\"created\":1796995865,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.21, 0.52, 0.31, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, 'Seagate' branding, '2TB' capacity\\\",\\n      \\\"decision_reason\\\": \\\"Visible black Seagate label and '2TB' capacity stamp match the catalog entry for B (Black Seagate 2 TB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.53, 0.41, 0.66],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, 'Seagate' branding\\\",\\n      \\\"decision_reason\\\": \\\"Black Seagate drive with no visible size indicator, but consistent with other black Seagate drives in the catalog, likely B (Black Seagate 2 TB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.52, 0.54, 0.66],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color, 'Seagate', '250 GB' label (partially visible)\\\",\\n      \\\"decision_reason\\\": \\\"Smallest white Seagate drive with visible '250 GB' text, matching catalog entry C.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.51, 0.67, 0.65],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color, 'Seagate', '500 GB' label\\\",\\n      \\\"decision_reason\\\": \\\"Larger white Seagate drive with visible '500 GB' text, matching catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":423,\"total_tokens\":2238}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-67BBZGHXGT7OY36CWE72XKU5ZU",
+  "finished_utc": "2026-12-11T13:31:05.701428+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

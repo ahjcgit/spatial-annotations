@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-front-only",
+  "case": "scene01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T10:12:43.911061+00:00",
+  "request_file": "requests\\r01-scene01-front-only.json",
+  "request_sha256": "2b72e7fa634b24d843755f73855bf6910a0078a5f929de0ce1782c7df032c63f",
+  "input_image_count": 2,
+  "request_ms": 26578.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 406,
+    "total_tokens": 2818
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        164,
+        266,
+        259,
+        342
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "blue label with '1.0TB' visible",
+      "decision_reason": "The blue label and 1.0TB capacity match the WD drive (A) in the reference image, but since the catalog key for WD is A, and this drive has a black label, it matches B (Black Seagate 2 TB) in the reference image, which has a black label and 2TB capacity."
+    },
+    {
+      "alias": "A",
+      "box": [
+        255,
+        281,
+        338,
+        363
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label visible",
+      "decision_reason": "The blue WD label is clearly visible, matching the catalog key A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        344,
+        238,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' visible",
+      "decision_reason": "The white Seagate label with '250 GB' matches the catalog key C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        247,
+        367,
+        337,
+        475
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' visible",
+      "decision_reason": "The white Seagate label with '500 GB' matches the catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HI5XU7ON7IBNV5IE3P4IAD6T52\",\"object\":\"chat.completion\",\"created\":1796983990,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [342, 416, 540, 534],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"blue label with '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 1.0TB capacity match the WD drive (A) in the reference image, but since the catalog key for WD is A, and this drive has a black label, it matches B (Black Seagate 2 TB) in the reference image, which has a black label and 2TB capacity.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [532, 439, 704, 567],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD label visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue WD label is clearly visible, matching the catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 538, 495, 704],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate label with '250 GB' matches the catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [514, 574, 703, 742],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate label with '500 GB' matches the catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":406,\"total_tokens\":2818}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HI5XU7ON7IBNV5IE3P4IAD6T52",
+  "finished_utc": "2026-12-11T10:13:10.495622+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9647058823529412,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9602702430170414,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9401041666666666,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.8978615898222503,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

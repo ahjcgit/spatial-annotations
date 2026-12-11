@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:40:09.218502+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "8059fe7ba90e2f995325346f7a9e5b94ce33cb87f7497b6bdf5573a2f20e6a04",
+  "input_image_count": 1,
+  "request_ms": 26328.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 437,
+    "total_tokens": 1684
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        163,
+        371,
+        206,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with '250' visible on the front",
+      "decision_reason": "The drive has a white front panel and the partially visible label reads '250 GB', matching the catalog description for a 'White Seagate 250 GB'"
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        371,
+        245,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500' partially visible on the front",
+      "decision_reason": "This drive is white and the front label shows the number '500', matching the 'White Seagate 500 GB' description from the catalog"
+    },
+    {
+      "alias": "B",
+      "box": [
+        245,
+        365,
+        288,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with 'Seagate' partially visible and '2 TB' label visible on the front",
+      "decision_reason": "The drive is black with a label showing '2 TB', matching the 'Black Seagate 2 TB' catalog entry"
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        333,
+        350,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue drive with 'WD' logo visible on the front",
+      "decision_reason": "The drive is blue and has the 'WD' logo visible, matching the 'Blue WD' description from the catalog. This is the only blue drive present."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OYQGR3B2SRBI5EWEM36QGSXF7M\",\"object\":\"chat.completion\",\"created\":1796996435,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.34, 0.58, 0.43, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with '250' visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white front panel and the partially visible label reads '250 GB', matching the catalog description for a 'White Seagate 250 GB'\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.58, 0.51, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with '500' partially visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white and the front label shows the number '500', matching the 'White Seagate 500 GB' description from the catalog\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.51, 0.57, 0.6, 0.69],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with 'Seagate' partially visible and '2 TB' label visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black with a label showing '2 TB', matching the 'Black Seagate 2 TB' catalog entry\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.6, 0.52, 0.73, 0.7],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue drive with 'WD' logo visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is blue and has the 'WD' logo visible, matching the 'Blue WD' description from the catalog. This is the only blue drive present.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":437,\"total_tokens\":1684}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OYQGR3B2SRBI5EWEM36QGSXF7M",
+  "finished_utc": "2026-12-11T13:40:35.565516+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

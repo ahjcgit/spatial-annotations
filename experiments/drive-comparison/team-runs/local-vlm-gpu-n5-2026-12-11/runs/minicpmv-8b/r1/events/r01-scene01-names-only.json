@@ -1,0 +1,116 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:27:07.345680+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "d39df56eab238cee0b4ee7724183d2e608ab7d4b53106e1dfac25129058db5a1",
+  "input_image_count": 1,
+  "request_ms": 18281.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 390,
+    "total_tokens": 869
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        184,
+        180,
+        282,
+        310
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with black label",
+      "decision_reason": "Drive with black label and blue writing"
+    },
+    {
+      "alias": "B",
+      "box": [
+        266,
+        188,
+        358,
+        310
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with white label",
+      "decision_reason": "Drive with white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        183,
+        289,
+        282,
+        411
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with black label",
+      "decision_reason": "Drive with black label and blue writing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        260,
+        288,
+        360,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with white label",
+      "decision_reason": "Drive with white label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        172,
+        292,
+        268,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with black label",
+      "decision_reason": "Drive with black label and blue writing"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B6KUWSJQP5N4LOAGKIBUSNB3CT\",\"object\":\"chat.completion\",\"created\":1796999245,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        384,\\n        281,\\n        588,\\n        485\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and blue writing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        554,\\n        294,\\n        746,\\n        485\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        381,\\n        451,\\n        588,\\n        642\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and blue writing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        542,\\n        450,\\n        749,\\n        641\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        359,\\n        457,\\n        559,\\n        641\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and blue writing\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":390,\"total_tokens\":869}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B6KUWSJQP5N4LOAGKIBUSNB3CT",
+  "finished_utc": "2026-12-11T14:27:25.704509+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 5,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 5,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 5,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 5,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 5,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

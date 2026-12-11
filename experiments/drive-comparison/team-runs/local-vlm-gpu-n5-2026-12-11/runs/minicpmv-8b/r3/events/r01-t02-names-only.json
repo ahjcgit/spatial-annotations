@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:36:27.145363+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "a609049413b6e0bfdb5d1d3ceb9b3444309473c56fa8f1d2c34938bfaa9de596",
+  "input_image_count": 1,
+  "request_ms": 7359.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 158,
+    "total_tokens": 637
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        306,
+        252,
+        438
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "largest drive with label",
+      "decision_reason": "drive with label and visible details"
+    },
+    {
+      "alias": "B",
+      "box": [
+        271,
+        307,
+        365,
+        437
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with label and blue writing",
+      "decision_reason": "black drive with label and blue writing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        79,
+        312,
+        151,
+        439
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with label and black writing",
+      "decision_reason": "white drive with label and black writing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EUOYRMDVUB6OK4DBST3JO67AC5\",\"object\":\"chat.completion\",\"created\":1797003394,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[330,478,525,684],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"largest drive with label\\\",\\\"decision_reason\\\":\\\"drive with label and visible details\\\"},{\\\"box_2d\\\":[565,480,760,683],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive with label and blue writing\\\",\\\"decision_reason\\\":\\\"black drive with label and blue writing\\\"},{\\\"box_2d\\\":[165,487,315,686],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white drive with label and black writing\\\",\\\"decision_reason\\\":\\\"white drive with label and black writing\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":158,\"total_tokens\":637}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EUOYRMDVUB6OK4DBST3JO67AC5",
+  "finished_utc": "2026-12-11T15:36:34.539207+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

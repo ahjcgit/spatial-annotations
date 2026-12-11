@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene01-front-only",
+  "case": "scene01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:43:34.032765+00:00",
+  "request_file": "requests\\r01-scene01-front-only.json",
+  "request_sha256": "5b5d429c675baadb1a86a5ee3bd77fffa3b9316fc5ee00186b2f4fb4f7f985c9",
+  "input_image_count": 2,
+  "request_ms": 29953.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 488,
+    "total_tokens": 2303
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        333,
+        130,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, 'Seagate' branding, '2TB' partially readable",
+      "decision_reason": "The drive has a black front panel with Seagate branding and '2TB' visible, matching the Black Seagate 2 TB (B) catalog entry. The color and branding are distinctive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        115,
+        314,
+        192,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker with 'WD' and '1TB' text, mostly visible",
+      "decision_reason": "The drive has a prominent blue label with 'WD' and '1TB' text, matching the Blue WD (A) catalog entry. The blue label is a clear identifier."
+    },
+    {
+      "alias": "C",
+      "box": [
+        182,
+        339,
+        245,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "smaller drive with 'Seagate' and '250GB' partially visible",
+      "decision_reason": "The drive is the smallest among the three and has 'Seagate' branding along with size-related text, matching the White Seagate 250 GB (C) catalog entry. The relative size and branding suggest this identification."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        346,
+        302,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "larger Seagate drive with '500GB' text visible",
+      "decision_reason": "This drive has a larger size compared to the White Seagate 250 GB and includes '500GB' text, matching the White Seagate 500 GB (D) catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FQGM2U4DS7DAECVBW2D3UVH3GT\",\"object\":\"chat.completion\",\"created\":1796996644,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.12, 0.52, 0.27, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, 'Seagate' branding, '2TB' partially readable\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black front panel with Seagate branding and '2TB' visible, matching the Black Seagate 2 TB (B) catalog entry. The color and branding are distinctive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.24, 0.49, 0.4, 0.67],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue sticker with 'WD' and '1TB' text, mostly visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a prominent blue label with 'WD' and '1TB' text, matching the Blue WD (A) catalog entry. The blue label is a clear identifier.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.38, 0.53, 0.51, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"smaller drive with 'Seagate' and '250GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is the smallest among the three and has 'Seagate' branding along with size-related text, matching the White Seagate 250 GB (C) catalog entry. The relative size and branding suggest this identification.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.5, 0.54, 0.63, 0.67],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"larger Seagate drive with '500GB' text visible\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a larger size compared to the White Seagate 250 GB and includes '500GB' text, matching the White Seagate 500 GB (D) catalog entry.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":488,\"total_tokens\":2303}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FQGM2U4DS7DAECVBW2D3UVH3GT",
+  "finished_utc": "2026-12-11T13:44:04.038519+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

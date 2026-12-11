@@ -1,0 +1,115 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:04:58.505110+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "10af30e2c8b841ac3356c23f6f37a116dfe86a2046174f2fb2e344f6a4bdb777",
+  "input_image_count": 1,
+  "request_ms": 34719.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 583,
+    "total_tokens": 1839
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        128,
+        144,
+        192
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding on the box",
+      "decision_reason": "The box in the top center is black and has 'Seagate' visible, matching the description of a Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        96,
+        288,
+        168,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' branding with '250 GB' label",
+      "decision_reason": "The drive on the far left is white with 'Seagate' branding and the capacity label appears consistent with a 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        288,
+        240,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' branding, but capacity unclear",
+      "decision_reason": "This drive is white and branded 'Seagate,' but the capacity is not clearly visible. Given the ambiguity, it is closest to the 250 GB drive (C) in appearance, though it could also be a 500 GB. No definitive capacity label is visible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        288,
+        288,
+        352
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color and 'Seagate' branding with '500 GB' label",
+      "decision_reason": "The third drive from the left is white with 'Seagate' branding and the capacity label '500 GB' is visible."
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        288,
+        336,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' branding, but capacity unclear",
+      "decision_reason": "The drive on the far right is white with 'Seagate' branding, but the capacity is not clearly visible. It is closest to the 250 GB drive (C) in appearance."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LLBJOXORFIXJZ4EUMBAZR5YR45\",\"object\":\"chat.completion\",\"created\":1796911533,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 200, 300, 300],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding on the box\\\",\\n            \\\"decision_reason\\\": \\\"The box in the top center is black and has 'Seagate' visible, matching the description of a Black Seagate 2 TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [200, 450, 350, 550],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding with '250 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far left is white with 'Seagate' branding and the capacity label appears consistent with a 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 450, 500, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding, but capacity unclear\\\",\\n            \\\"decision_reason\\\": \\\"This drive is white and branded 'Seagate,' but the capacity is not clearly visible. Given the ambiguity, it is closest to the 250 GB drive (C) in appearance, though it could also be a 500 GB. No definitive capacity label is visible.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 450, 600, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding with '500 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left is white with 'Seagate' branding and the capacity label '500 GB' is visible.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [550, 450, 700, 550],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding, but capacity unclear\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far right is white with 'Seagate' branding, but the capacity is not clearly visible. It is closest to the 250 GB drive (C) in appearance.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":583,\"total_tokens\":1839}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LLBJOXORFIXJZ4EUMBAZR5YR45",
+  "finished_utc": "2026-12-10T14:05:33.253539+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:38:19.935886+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "08f58dc803fd04c73b056e91e6fb018dfe6593d58758ce64e0c11c4255055a17",
+  "input_image_count": 2,
+  "request_ms": 14469.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 299,
+    "total_tokens": 1110
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        238,
+        256,
+        396
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a WD drive with a 1TB capacity label and bar code on the drive's surface"
+    },
+    {
+      "alias": "B",
+      "box": [
+        267,
+        234,
+        413,
+        392
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail of a Seagate 1TB drive with a black label on the drive's surface",
+      "decision_reason": "visible detail of a Seagate 1TB drive with a black label on the drive's surface"
+    },
+    {
+      "alias": "C",
+      "box": [
+        54,
+        231,
+        200,
+        389
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail of a Seagate 250GB drive with a white label on the drive's surface",
+      "decision_reason": "visible detail of a Seagate 250GB drive with a white label on the drive's surface"
+    },
+    {
+      "alias": "D",
+      "box": [
+        273,
+        222,
+        419,
+        387
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail of a Seagate 500GB drive with a white label on the drive's surface",
+      "decision_reason": "visible detail of a Seagate 500GB drive with a white label on the drive's surface"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6A62HQTQRKOS5OTXLXNAKMYPKD\",\"object\":\"chat.completion\",\"created\":1796999914,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[230,372,533,619],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a WD drive with a 1TB capacity label and bar code on the drive's surface\\\"},{\\\"box_2d\\\":[557,365,860,612],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail of a Seagate 1TB drive with a black label on the drive's surface\\\",\\\"decision_reason\\\":\\\"visible detail of a Seagate 1TB drive with a black label on the drive's surface\\\"},{\\\"box_2d\\\":[113,361,416,608],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail of a Seagate 250GB drive with a white label on the drive's surface\\\",\\\"decision_reason\\\":\\\"visible detail of a Seagate 250GB drive with a white label on the drive's surface\\\"},{\\\"box_2d\\\":[569,347,872,604],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail of a Seagate 500GB drive with a white label on the drive's surface\\\",\\\"decision_reason\\\":\\\"visible detail of a Seagate 500GB drive with a white label on the drive's surface\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":299,\"total_tokens\":1110}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6A62HQTQRKOS5OTXLXNAKMYPKD",
+  "finished_utc": "2026-12-11T14:38:34.443440+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

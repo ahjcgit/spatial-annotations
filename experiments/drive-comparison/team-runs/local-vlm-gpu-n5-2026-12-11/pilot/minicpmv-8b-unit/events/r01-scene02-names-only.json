@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T09:20:48.989376+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "11baf0b85d1f7c0e570f3cafe554b45ada4358a408b0df645c890922ee210a33",
+  "input_image_count": 1,
+  "request_ms": 3953.0,
+  "usage": {
+    "prompt_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 270
+    },
+    "completion_tokens": 64,
+    "total_tokens": 537
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-N6ZCE3OZEPUHIPVLUGPM2LUAAA\",\"object\":\"chat.completion\",\"created\":1796980852,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox\\\":[321,351,521,582],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a blue hard drive with a white label and a blue sticker on the top side of the drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":473,\"prompt_tokens_details\":{\"cached_tokens\":270},\"completion_tokens\":64,\"total_tokens\":537}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-N6ZCE3OZEPUHIPVLUGPM2LUAAA",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T09:20:52.967541+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

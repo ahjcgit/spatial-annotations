@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T13:45:22.773057+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "7172b729031a0807c06bd086076543ebdfe61fc72474351b386edf9404381627",
+  "input_image_count": 1,
+  "request_ms": 29907.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 499,
+    "total_tokens": 1746
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CLFM6TWSEVNYVLASQIOREZSMBU\",\"object\":\"chat.completion\",\"created\":1796996752,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.47, 0.55, 0.61, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color with 'Seagate' and '2TB' label visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinctly black color with clear '2TB' labeling, matching the catalog description for a Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.55, 0.68, 0.63],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color with 'Seagate' and partial capacity label (likely 250 GB) visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' labeling and smaller capacity than the 500 GB model, which aligns with the catalog description for a White Seagate 250 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.62, 0.62, 0.71],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color with 'Seagate' and '500 GB' label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' and a clearly visible '500 GB' label, matching the catalog description for a White Seagate 500 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.44, 0.47, 0.56, 0.57],\\n      \\\"alias\\\": \\\"Partial_covering\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and partial visibility of 'Seagate' with one drive partially visible underneath\\\",\\n      \\\"decision_reason\\\": \\\"While obscured, the visible portion shows a black color with 'Seagate' labeling, which matches the Black Seagate 2 TB drive (B). It is likely another instance of B or a similar black Seagate drive, though confirmation is partial due to positioning.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":499,\"total_tokens\":1746}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CLFM6TWSEVNYVLASQIOREZSMBU",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T13:45:52.729871+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

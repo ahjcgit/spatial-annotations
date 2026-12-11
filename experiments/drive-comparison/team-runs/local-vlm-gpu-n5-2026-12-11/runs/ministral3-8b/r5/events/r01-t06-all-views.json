@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-all-views",
+  "case": "t06",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:11:48.326295+00:00",
+  "request_file": "requests\\r01-t06-all-views.json",
+  "request_sha256": "9c8a1a27f2001d68c0ff58c567c16336dd8ecd9c732b5391f53e72b1359e0612",
+  "input_image_count": 4,
+  "request_ms": 25156.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 391,
+    "total_tokens": 3342
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        29,
+        358,
+        120,
+        486
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' text and WD branding",
+      "decision_reason": "Drive shows the blue WD label with '1.0TB' clearly visible, matching catalog entry A"
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        346,
+        202,
+        486
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "250GB capacity indicated on the front label",
+      "decision_reason": "Front label clearly reads '250 GB' with Seagate branding, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        346,
+        269,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "500GB capacity and 'Desktop HDD' labeling",
+      "decision_reason": "Front label states '500 GB' and 'Desktop HDD', matching catalog entry D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        352,
+        341,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel, '2TB' partially visible, angled view consistent with catalog B",
+      "decision_reason": "Black Seagate drive with '2TB' partially visible on the label, matching catalog entry B"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z3OAISAUZD5DTO25A77RWHK4UL\",\"object\":\"chat.completion\",\"created\":1796998333,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.06, 0.56, 0.25, 0.76],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1.0TB' text and WD branding\\\",\\n            \\\"decision_reason\\\": \\\"Drive shows the blue WD label with '1.0TB' clearly visible, matching catalog entry A\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.54, 0.42, 0.76],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"250GB capacity indicated on the front label\\\",\\n            \\\"decision_reason\\\": \\\"Front label clearly reads '250 GB' with Seagate branding, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.54, 0.56, 0.76],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"500GB capacity and 'Desktop HDD' labeling\\\",\\n            \\\"decision_reason\\\": \\\"Front label states '500 GB' and 'Desktop HDD', matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.55, 0.71, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front panel, '2TB' partially visible, angled view consistent with catalog B\\\",\\n            \\\"decision_reason\\\": \\\"Black Seagate drive with '2TB' partially visible on the label, matching catalog entry B\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":391,\"total_tokens\":3342}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z3OAISAUZD5DTO25A77RWHK4UL",
+  "finished_utc": "2026-12-11T14:12:13.501741+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

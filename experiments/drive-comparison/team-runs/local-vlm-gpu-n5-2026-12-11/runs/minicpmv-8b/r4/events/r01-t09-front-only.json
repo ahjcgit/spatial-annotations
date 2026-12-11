@@ -1,0 +1,102 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:03:55.009844+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "adf08251a151222a8626fc773af6dd4951dfdc2bbd0fa084152e594df0276213",
+  "input_image_count": 2,
+  "request_ms": 13860.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 303,
+    "total_tokens": 1114
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        90,
+        207,
+        309
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue drive with white label",
+      "decision_reason": "visible details"
+    },
+    {
+      "alias": "B",
+      "box": [
+        214,
+        90,
+        308,
+        309
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with white label",
+      "decision_reason": "visible details"
+    },
+    {
+      "alias": "C",
+      "box": [
+        53,
+        262,
+        207,
+        482
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with green label",
+      "decision_reason": "visible details"
+    },
+    {
+      "alias": "D",
+      "box": [
+        214,
+        262,
+        308,
+        482
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver drive with green label",
+      "decision_reason": "visible details"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IR22534NGJI4FG7CQVD3XQMNQU\",\"object\":\"chat.completion\",\"created\":1797005048,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        117,\\n        140,\\n        432,\\n        483\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"visible details\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        446,\\n        140,\\n        641,\\n        483\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"visible details\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        111,\\n        410,\\n        432,\\n        753\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white drive with green label\\\",\\n      \\\"decision_reason\\\": \\\"visible details\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        446,\\n        410,\\n        641,\\n        753\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"silver drive with green label\\\",\\n      \\\"decision_reason\\\": \\\"visible details\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":303,\"total_tokens\":1114}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IR22534NGJI4FG7CQVD3XQMNQU",
+  "finished_utc": "2026-12-11T16:04:08.888028+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

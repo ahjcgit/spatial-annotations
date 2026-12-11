@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:55:37.927770+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "3f469d0e2ae18dfc055c130e99f8413971ba0cf4f7ce75df6efca345988ada5e",
+  "input_image_count": 4,
+  "request_ms": 26313.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 413,
+    "total_tokens": 3364
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        38,
+        339,
+        106,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible",
+      "decision_reason": "The drive has a black casing with the Seagate logo and visible capacity label consistent with a 2TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        134,
+        333,
+        202,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver/white Seagate front label with '500 GB' visible on label",
+      "decision_reason": "The drive has a silver casing with the Seagate branding and visible '500 GB' label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        206,
+        333,
+        269,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate front label with '250 GB' visible on label",
+      "decision_reason": "The drive's casing and label resemble the smaller 250 GB Seagate drives, confirmed by the visible capacity label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        274,
+        339,
+        350,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker with '1TB' visible on greyish casing",
+      "decision_reason": "The drive has a distinct blue sticker indicating '1TB' capacity, matching the WD Blue 1TB model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-U5PG4SETO6TKKSSOYJSZSDZXAW\",\"object\":\"chat.completion\",\"created\":1796993764,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.08, 0.53, 0.22, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black casing with the Seagate logo and visible capacity label consistent with a 2TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.52, 0.42, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"silver/white Seagate front label with '500 GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a silver casing with the Seagate branding and visible '500 GB' label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.52, 0.56, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate front label with '250 GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive's casing and label resemble the smaller 250 GB Seagate drives, confirmed by the visible capacity label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.57, 0.53, 0.73, 0.68],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue sticker with '1TB' visible on greyish casing\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue sticker indicating '1TB' capacity, matching the WD Blue 1TB model.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":413,\"total_tokens\":3364}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-U5PG4SETO6TKKSSOYJSZSDZXAW",
+  "finished_utc": "2026-12-11T12:56:04.276748+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

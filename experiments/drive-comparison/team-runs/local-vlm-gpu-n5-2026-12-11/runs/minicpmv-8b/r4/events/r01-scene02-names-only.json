@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:17:20.958888+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "e36fc5c8986974756f53f76e2f86bd20b7a125af6b85ece7bfe0845e84f9dc15",
+  "input_image_count": 1,
+  "request_ms": 11187.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 251,
+    "total_tokens": 730
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        200,
+        251,
+        392
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white drive with black label",
+      "decision_reason": "white drive with black label on the left side of the table."
+    },
+    {
+      "alias": "C",
+      "box": [
+        260,
+        203,
+        366,
+        379
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with a blue label on the right side of the table",
+      "decision_reason": "white drive with a blue label on the right side of the table."
+    },
+    {
+      "alias": "B",
+      "box": [
+        138,
+        196,
+        229,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with silver label on the left side of the table",
+      "decision_reason": "black drive with silver label on the left side of the table."
+    },
+    {
+      "alias": "D",
+      "box": [
+        300,
+        212,
+        380,
+        380
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white drive with a blue label on the right side of the table",
+      "decision_reason": "white drive with a blue label on the right side of the table."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I7XIALSPSXA23OMAXSS3PYGALZ\",\"object\":\"chat.completion\",\"created\":1797005852,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[352,313,522,612],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white drive with black label\\\",\\\"decision_reason\\\":\\\"white drive with black label on the left side of the table.\\\"},{\\\"box_2d\\\":[542,317,762,592],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white drive with a blue label on the right side of the table\\\",\\\"decision_reason\\\":\\\"white drive with a blue label on the right side of the table.\\\"},{\\\"box_2d\\\":[287,307,477,600],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive with silver label on the left side of the table\\\",\\\"decision_reason\\\":\\\"black drive with silver label on the left side of the table.\\\"},{\\\"box_2d\\\":[625,332,792,594],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white drive with a blue label on the right side of the table\\\",\\\"decision_reason\\\":\\\"white drive with a blue label on the right side of the table.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":251,\"total_tokens\":730}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I7XIALSPSXA23OMAXSS3PYGALZ",
+  "finished_utc": "2026-12-11T16:17:32.212597+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

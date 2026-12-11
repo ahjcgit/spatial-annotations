@@ -1,0 +1,50 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T12:02:36.854938+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "7324276db97b510e40d89c75ef5427fef48e2b317c4f611e64970e7bd9621d1b",
+  "input_image_count": 1,
+  "request_ms": 21547.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 353,
+    "total_tokens": 1600
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ILVOLE7TDB2EZEURUSBKIPXAY2\",\"object\":\"chat.completion\",\"created\":1796990578,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.17, 0.51, 0.27, 0.63, \\\"cue\\\"],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color and 'Seagate' label\\\",\\\"decision_reason\\\":\\\"The drive is black with the Seagate logo visible and appears to be a 2TB model based on the common size and context.\\\"},\\n    {\\\"bbox\\\":[0.28, 0.51, 0.38, 0.63, \\\"cue\\\"],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black color and 'Seagate' label\\\",\\\"decision_reason\\\":\\\"Black Seagate drive with similar characteristics to a 2TB model.\\\"},\\n    {\\\"bbox\\\":[0.39, 0.51, 0.49, 0.63, \\\"cue\\\"],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White color, 'Seagate' label, 500GB label visible (or similar capacity)\\\",\\\"decision_reason\\\":\\\"White Seagate drive, likely a 500GB model based on the size and label.\\\"},\\n    {\\\"bbox\\\":[0.50, 0.50, 0.61, 0.64, \\\"cue\\\"],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White color, smaller than 500GB model, likely 250GB\\\",\\\"decision_reason\\\":\\\"White Seagate drive that is smaller than the 500GB model, matching the 250GB description.\\\"}\\n]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":353,\"total_tokens\":1600}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ILVOLE7TDB2EZEURUSBKIPXAY2",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T12:02:58.432595+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

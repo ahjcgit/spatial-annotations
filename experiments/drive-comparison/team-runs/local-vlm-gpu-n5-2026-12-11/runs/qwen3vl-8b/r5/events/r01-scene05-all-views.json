@@ -1,0 +1,153 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:16:05.861634+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "6a2d3336fb3792d17d5aa1c9b84690591d9d6f4df1dc26f4956f73eb47ef7710",
+  "input_image_count": 4,
+  "request_ms": 32860.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 428,
+    "total_tokens": 5014
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        220,
+        296,
+        280,
+        327
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' visible",
+      "decision_reason": "The blue label and '1.0TB' text match the registered drive A: Blue WD."
+    },
+    {
+      "alias": "A",
+      "box": [
+        164,
+        349,
+        247,
+        417
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' visible",
+      "decision_reason": "The blue label and '1.0TB' text match the registered drive A: Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        159,
+        426,
+        262,
+        534
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' visible",
+      "decision_reason": "The black label and 'Seagate' text match the registered drive B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        392,
+        303,
+        470
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with '250 GB' visible",
+      "decision_reason": "The white label and '250 GB' text match the registered drive C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        228,
+        296,
+        280,
+        327
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500 GB' visible",
+      "decision_reason": "The white label and '500 GB' text match the registered drive D: White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-367ZLFHCN6WS4HNC4DTQOPHDZP\",\"object\":\"chat.completion\",\"created\":1796987798,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [458, 462, 584, 511], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with '1.0TB' visible\\\", \\\"decision_reason\\\": \\\"The blue label and '1.0TB' text match the registered drive A: Blue WD.\\\"}, {\\\"bbox_1000\\\": [342, 545, 515, 652], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with '1.0TB' visible\\\", \\\"decision_reason\\\": \\\"The blue label and '1.0TB' text match the registered drive A: Blue WD.\\\"}, {\\\"bbox_1000\\\": [332, 665, 545, 835], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black label with 'Seagate' visible\\\", \\\"decision_reason\\\": \\\"The black label and 'Seagate' text match the registered drive B: Black Seagate 2 TB.\\\"}, {\\\"bbox_1000\\\": [500, 612, 631, 735], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with '250 GB' visible\\\", \\\"decision_reason\\\": \\\"The white label and '250 GB' text match the registered drive C: White Seagate 250 GB.\\\"}, {\\\"bbox_1000\\\": [474, 462, 584, 511], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white label with '500 GB' visible\\\", \\\"decision_reason\\\": \\\"The white label and '500 GB' text match the registered drive D: White Seagate 500 GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":428,\"total_tokens\":5014}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-367ZLFHCN6WS4HNC4DTQOPHDZP",
+  "finished_utc": "2026-12-11T11:16:38.774524+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "proposals": 5,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 1,
+    "identified": 3,
+    "correct_id_and_note": 3,
+    "labels_shown": 5,
+    "labels_on_correct_body": 3,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "ref": 2,
+      "iou": 0.9140625,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 3,
+      "iou": 0.9054945054945055,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.8734667527437057,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.7948717948717948,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

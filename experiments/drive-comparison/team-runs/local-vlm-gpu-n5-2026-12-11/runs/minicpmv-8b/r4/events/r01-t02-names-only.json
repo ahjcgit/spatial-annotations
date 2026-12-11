@@ -1,0 +1,63 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:08:51.323834+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "7977bb85787f31f5782b5026fd61e457d52a35c06c430115c00aa76420e2277f",
+  "input_image_count": 1,
+  "request_ms": 3484.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 71,
+    "total_tokens": 550
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        213,
+        265,
+        308
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue labeled drive with a sticker on the top",
+      "decision_reason": "visible detail of a blue drive with a label on the top, which is the WD brand"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7NKBONFKGJVU3GCA2NO6SCJWIG\",\"object\":\"chat.completion\",\"created\":1797005334,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[352,333,552,482],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a blue labeled drive with a sticker on the top\\\",\\\"decision_reason\\\":\\\"visible detail of a blue drive with a label on the top, which is the WD brand\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":71,\"total_tokens\":550}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7NKBONFKGJVU3GCA2NO6SCJWIG",
+  "finished_utc": "2026-12-11T16:08:54.824382+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

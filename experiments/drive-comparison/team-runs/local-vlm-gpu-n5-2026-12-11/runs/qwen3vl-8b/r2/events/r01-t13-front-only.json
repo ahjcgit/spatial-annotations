@@ -1,0 +1,89 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:58:39.660354+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "2760bcb34b5b8cf169619cb0fad5a25217d8ec23f3bd1e86424cadead8aa5ae6",
+  "input_image_count": 2,
+  "request_ms": 20328.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 293,
+    "total_tokens": 2705
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        69,
+        322,
+        137,
+        421
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches the front view of drive C in the reference image, showing the 250 GB capacity."
+    },
+    {
+      "alias": "B",
+      "box": [
+        239,
+        318,
+        325,
+        418
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with Seagate logo and text",
+      "decision_reason": "Matches the front view of drive B in the reference image, showing the black Seagate casing."
+    },
+    {
+      "alias": "A",
+      "box": [
+        320,
+        324,
+        411,
+        424
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "Matches the front view of drive A in the reference image, showing the blue WD casing and 1.0TB capacity."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I6NGVEAFIY6UVVX2P3FLIIJARR\",\"object\":\"chat.completion\",\"created\":1796983140,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [144, 503, 286, 658],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the front view of drive C in the reference image, showing the 250 GB capacity.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [497, 497, 678, 653],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black label with Seagate logo and text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the front view of drive B in the reference image, showing the black Seagate casing.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [666, 506, 856, 662],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the front view of drive A in the reference image, showing the blue WD casing and 1.0TB capacity.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":293,\"total_tokens\":2705}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I6NGVEAFIY6UVVX2P3FLIIJARR",
+  "finished_utc": "2026-12-11T09:59:00.011794+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

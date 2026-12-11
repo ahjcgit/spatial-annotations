@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:22:23.812437+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "83fcdc30b2f90812430a1671203cbb167e3c5a6cf19f1fc6a36ba58a89778183",
+  "input_image_count": 1,
+  "request_ms": 23125.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 359,
+    "total_tokens": 1684
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        0,
+        292,
+        84,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive on the far right has a blue label with 'WD' visible, matching the 'Blue WD' catalog key."
+    },
+    {
+      "alias": "B",
+      "box": [
+        93,
+        296,
+        200,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible circuitry",
+      "decision_reason": "The second drive from the left has a black casing and exposed circuitry, consistent with the 'Black Seagate 2 TB' description."
+    },
+    {
+      "alias": "C",
+      "box": [
+        214,
+        307,
+        322,
+        449
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "silver casing with white label",
+      "decision_reason": "The third drive from the left has a silver casing with a white label, matching the 'White Seagate 250 GB' catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        335,
+        293,
+        456,
+        434
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver casing with white label and '1.0TB' text",
+      "decision_reason": "The drive on the far right has a white label with '1.0TB' clearly visible, matching the 'White Seagate 500 GB' catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DSBUQAMSSUW5HEMMIQVWPVVMSD\",\"object\":\"chat.completion\",\"created\":1796988166,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [0, 456, 175, 671], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' logo\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a blue label with 'WD' visible, matching the 'Blue WD' catalog key.\\\"}, {\\\"bbox_1000\\\": [194, 462, 417, 687], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with visible circuitry\\\", \\\"decision_reason\\\": \\\"The second drive from the left has a black casing and exposed circuitry, consistent with the 'Black Seagate 2 TB' description.\\\"}, {\\\"bbox_1000\\\": [445, 479, 671, 702], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"silver casing with white label\\\", \\\"decision_reason\\\": \\\"The third drive from the left has a silver casing with a white label, matching the 'White Seagate 250 GB' catalog.\\\"}, {\\\"bbox_1000\\\": [698, 458, 950, 678], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"silver casing with white label and '1.0TB' text\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a white label with '1.0TB' clearly visible, matching the 'White Seagate 500 GB' catalog.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":359,\"total_tokens\":1684}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DSBUQAMSSUW5HEMMIQVWPVVMSD",
+  "finished_utc": "2026-12-11T11:22:46.990544+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.9353677028051555
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:29:18.904984+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "e9ea6d46fd3309a6a1b15feb027920d100487e6accd62f7ee82aa0fc7b95dc2a",
+  "input_image_count": 1,
+  "request_ms": 9922.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 214,
+    "total_tokens": 693
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        239,
+        293,
+        409
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with blue label",
+      "decision_reason": "Drive with blue label and WD on it."
+    },
+    {
+      "alias": "A",
+      "box": [
+        166,
+        207,
+        251,
+        276
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with silver label",
+      "decision_reason": "Drive with silver label and Seagate on it."
+    },
+    {
+      "alias": "A",
+      "box": [
+        217,
+        211,
+        298,
+        280
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with silver label",
+      "decision_reason": "Drive with silver label and Seagate on it."
+    },
+    {
+      "alias": "A",
+      "box": [
+        127,
+        143,
+        240,
+        296
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with blue label and Seagate on it",
+      "decision_reason": "Drive with blue label and Seagate on it."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CM7YNDFZGPAMYJ4VAGSTWFLEXB\",\"object\":\"chat.completion\",\"created\":1797002968,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[352,374,610,639],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with blue label\\\",\\\"decision_reason\\\":\\\"Drive with blue label and WD on it.\\\"},{\\\"box_2d\\\":[345,324,523,432],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with silver label\\\",\\\"decision_reason\\\":\\\"Drive with silver label and Seagate on it.\\\"},{\\\"box_2d\\\":[452,329,620,438],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with silver label\\\",\\\"decision_reason\\\":\\\"Drive with silver label and Seagate on it.\\\"},{\\\"box_2d\\\":[265,224,500,463],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with blue label and Seagate on it\\\",\\\"decision_reason\\\":\\\"Drive with blue label and Seagate on it.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":214,\"total_tokens\":693}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CM7YNDFZGPAMYJ4VAGSTWFLEXB",
+  "finished_utc": "2026-12-11T15:29:28.862836+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

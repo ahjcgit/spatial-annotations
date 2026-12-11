@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:51:28.831443+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "6eb7c66f4af29b1eb63147f4e56c993d83b8efed23d7b223f39de66a882cd43d",
+  "input_image_count": 1,
+  "request_ms": 26328.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 436,
+    "total_tokens": 1683
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        365,
+        158,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with 'Seagate' and '2 TB' clearly visible",
+      "decision_reason": "The drive has a black exterior and the label explicitly mentions 'Seagate 2 TB'. This matches catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        358,
+        211,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with 'Seagate' and smaller capacity text",
+      "decision_reason": "This drive is white with a Seagate label. The capacity text ('250 GB') is partially legible, suggesting it is the 250 GB model (catalog C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        358,
+        269,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with 'Seagate' and larger capacity text likely indicating 500 GB",
+      "decision_reason": "This drive is white with a Seagate label, and the text suggests a larger capacity than C. The layout matches the 500 GB model (catalog D)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        278,
+        346,
+        346,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue front label with 'WD' visible",
+      "decision_reason": "The drive has a blue label with 'WD' visible, matching the description of catalog entry A (Blue WD)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2CBNQIPIPT5ED2XZJQ6ZD4KOST\",\"object\":\"chat.completion\",\"created\":1796993515,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.57, 0.33, 0.69],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with 'Seagate' and '2 TB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black exterior and the label explicitly mentions 'Seagate 2 TB'. This matches catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.56, 0.44, 0.7],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and smaller capacity text\\\",\\n            \\\"decision_reason\\\": \\\"This drive is white with a Seagate label. The capacity text ('250 GB') is partially legible, suggesting it is the 250 GB model (catalog C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.56, 0.56, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and larger capacity text likely indicating 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"This drive is white with a Seagate label, and the text suggests a larger capacity than C. The layout matches the 500 GB model (catalog D).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.54, 0.72, 0.71],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue front label with 'WD' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' visible, matching the description of catalog entry A (Blue WD).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":436,\"total_tokens\":1683}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2CBNQIPIPT5ED2XZJQ6ZD4KOST",
+  "finished_utc": "2026-12-11T12:51:55.190326+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5697040498442367
+    }
+  ]
+}

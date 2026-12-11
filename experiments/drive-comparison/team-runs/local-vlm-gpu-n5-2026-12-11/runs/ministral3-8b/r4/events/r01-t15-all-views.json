@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-all-views",
+  "case": "t15",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:30:12.460212+00:00",
+  "request_file": "requests\\r01-t15-all-views.json",
+  "request_sha256": "f146dbc5639d3707eb64443068fc869f6413f30b4b3cee39a72417c14d1defb5",
+  "input_image_count": 4,
+  "request_ms": 27110.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 403,
+    "total_tokens": 3354
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        48,
+        352,
+        168,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250 GB' visible",
+      "decision_reason": "The sticker and front label match Seagate's 250 GB model (C) exactly."
+    },
+    {
+      "alias": "B",
+      "box": [
+        125,
+        352,
+        221,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and lack of capacity label on sticker",
+      "decision_reason": "The only black drive in the catalog is the 2 TB Seagate model (B)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        226,
+        352,
+        322,
+        480
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with '1.0TB' and 'WD' logo visible",
+      "decision_reason": "The only blue drive in the catalog is the WD 1 TB (A)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        352,
+        398,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate sticker with QR code, no capacity label clearly visible but matches D's design",
+      "decision_reason": "This drive is white and appears to be a Seagate model with a sticker matching the 500 GB front (D)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-56XGPNUMD3YRXKAI3RDYDCYLH3\",\"object\":\"chat.completion\",\"created\":1796995839,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.10, 0.55, 0.35, 0.75],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The sticker and front label match Seagate's 250 GB model (C) exactly.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.26, 0.55, 0.46, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color and lack of capacity label on sticker\\\",\\n      \\\"decision_reason\\\": \\\"The only black drive in the catalog is the 2 TB Seagate model (B).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.47, 0.55, 0.67, 0.75],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with '1.0TB' and 'WD' logo visible\\\",\\n      \\\"decision_reason\\\": \\\"The only blue drive in the catalog is the WD 1 TB (A).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.62, 0.55, 0.83, 0.75],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with QR code, no capacity label clearly visible but matches D's design\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white and appears to be a Seagate model with a sticker matching the 500 GB front (D).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":403,\"total_tokens\":3354}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-56XGPNUMD3YRXKAI3RDYDCYLH3",
+  "finished_utc": "2026-12-11T13:30:39.606992+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

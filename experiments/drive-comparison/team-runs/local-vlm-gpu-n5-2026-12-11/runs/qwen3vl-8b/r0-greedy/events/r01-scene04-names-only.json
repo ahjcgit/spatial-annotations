@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T13:17:02.706738+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "806b2e421e7904a58a2f924863ae2a4a8efbb518c1a7eded8916ccd1e2c6c08d",
+  "input_image_count": 1,
+  "request_ms": 14204.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 1324
+    },
+    "completion_tokens": 211,
+    "total_tokens": 1536
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        147,
+        372,
+        294,
+        500
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The blue label and WD branding match catalog key A"
+    },
+    {
+      "alias": "C",
+      "box": [
+        180,
+        272,
+        260,
+        372
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible screw holes",
+      "decision_reason": "The white casing and screw hole pattern match catalog key C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        293,
+        348,
+        400
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with visible screw holes",
+      "decision_reason": "The white casing and screw hole pattern match catalog key D"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IFNA7BNTJXOHG4KJAXQZIKLM7D\",\"object\":\"chat.completion\",\"created\":1796908636,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [306, 582, 612, 782], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"The blue label and WD branding match catalog key A\\\"}, {\\\"bbox_1000\\\": [375, 425, 542, 582], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with visible screw holes\\\", \\\"decision_reason\\\": \\\"The white casing and screw hole pattern match catalog key C\\\"}, {\\\"bbox_1000\\\": [550, 458, 725, 625], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with visible screw holes\\\", \\\"decision_reason\\\": \\\"The white casing and screw hole pattern match catalog key D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":1324},\"completion_tokens\":211,\"total_tokens\":1536}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IFNA7BNTJXOHG4KJAXQZIKLM7D",
+  "finished_utc": "2026-12-10T13:17:16.995764+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9907407407407407,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.9500103284445363,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9069767441860465,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

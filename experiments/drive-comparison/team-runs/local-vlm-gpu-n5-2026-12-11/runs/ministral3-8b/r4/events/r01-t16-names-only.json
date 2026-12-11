@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:42:46.984934+00:00",
+  "request_file": "requests\\r01-t16-names-only.json",
+  "request_sha256": "b712889d3c7b4f4d4b767d8d8192afeb5fc82f3ffa7980f3c796c642316fde01",
+  "input_image_count": 1,
+  "request_ms": 20250.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 333,
+    "total_tokens": 1580
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        115,
+        288,
+        192,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate logo and black casing",
+      "decision_reason": "The drive on the left is black with the Seagate logo clearly visible and no capacity indicator matching WD, making it the Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        197,
+        282,
+        269,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front label reads 'Seagate 500 GB'",
+      "decision_reason": "The middle drive has a visible '500 GB' label on the front, matching the White Seagate 500 GB entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        274,
+        288,
+        346,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front label reads 'Seagate 250 GB' (smaller size than the 500 GB model)",
+      "decision_reason": "The drive on the right is white with a smaller capacity label indicating '250 GB,' matching the White Seagate 250 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2FCGXSRXI66IBM4M25WDT6MOPP\",\"object\":\"chat.completion\",\"created\":1796996587,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.24, 0.45, 0.4, 0.6],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate logo and black casing\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left is black with the Seagate logo clearly visible and no capacity indicator matching WD, making it the Black Seagate 2 TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.41, 0.44, 0.56, 0.62],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Front label reads 'Seagate 500 GB'\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a visible '500 GB' label on the front, matching the White Seagate 500 GB entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.57, 0.45, 0.72, 0.61],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Front label reads 'Seagate 250 GB' (smaller size than the 500 GB model)\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right is white with a smaller capacity label indicating '250 GB,' matching the White Seagate 250 GB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":333,\"total_tokens\":1580}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2FCGXSRXI66IBM4M25WDT6MOPP",
+  "finished_utc": "2026-12-11T13:43:07.276597+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

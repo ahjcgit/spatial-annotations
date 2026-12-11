@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:16:10.054346+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "18ee3d2ef9e9b99372acca92b0c34b0d1242039712e3ae8674b8bca47945ad6b",
+  "input_image_count": 1,
+  "request_ms": 14047.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 313,
+    "total_tokens": 792
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        68,
+        194,
+        167,
+        356
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "leftmost drive with visible label",
+      "decision_reason": "visible label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        180,
+        195,
+        271,
+        358
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with white label",
+      "decision_reason": "black case with a white label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        282,
+        198,
+        356,
+        347
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with black label",
+      "decision_reason": "white case with a black label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        390,
+        198,
+        458,
+        348
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "blue and white drive",
+      "decision_reason": "blue and white label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Q5YAHQT6G5OF2QPKYO2U4OY2FF\",\"object\":\"chat.completion\",\"created\":1797002184,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                142,\\n                303,\\n                348,\\n                557\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"leftmost drive with visible label\\\",\\n            \\\"decision_reason\\\": \\\"visible label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                374,\\n                304,\\n                565,\\n                560\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black drive with white label\\\",\\n            \\\"decision_reason\\\": \\\"black case with a white label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                588,\\n                310,\\n                742,\\n                542\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white drive with black label\\\",\\n            \\\"decision_reason\\\": \\\"white case with a black label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                812,\\n                309,\\n                954,\\n                544\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"blue and white drive\\\",\\n            \\\"decision_reason\\\": \\\"blue and white label\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":313,\"total_tokens\":792}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Q5YAHQT6G5OF2QPKYO2U4OY2FF",
+  "finished_utc": "2026-12-11T15:16:24.105972+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

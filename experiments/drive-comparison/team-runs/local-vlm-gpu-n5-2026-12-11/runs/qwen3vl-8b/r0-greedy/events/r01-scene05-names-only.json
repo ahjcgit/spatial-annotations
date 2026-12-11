@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T13:28:05.362893+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "2921b4eea2763bb27b9b0368144514721ae27abed4cd2534bbf70ca8bf4a108e",
+  "input_image_count": 1,
+  "request_ms": 23422.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 330,
+    "total_tokens": 1655
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        158,
+        342,
+        244,
+        413
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label visible",
+      "decision_reason": "The drive has a white casing and a visible 250 GB label, matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        158,
+        423,
+        261,
+        534
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label visible",
+      "decision_reason": "The drive has a white casing and a visible 500 GB label, matching catalog D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        239,
+        387,
+        304,
+        470
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label visible",
+      "decision_reason": "The drive has a white casing and a visible 500 GB label, matching catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        292,
+        278,
+        328
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, 2 TB label visible",
+      "decision_reason": "The drive has a black casing and a visible 2 TB label, matching catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7RT5FQYUMXPAROVOHLQD4PANPM\",\"object\":\"chat.completion\",\"created\":1796909308,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [330, 534, 508, 645], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing, 250 GB label visible\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and a visible 250 GB label, matching catalog C.\\\"}, {\\\"bbox_1000\\\": [330, 661, 544, 835], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing, 500 GB label visible\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and a visible 500 GB label, matching catalog D.\\\"}, {\\\"bbox_1000\\\": [498, 605, 634, 735], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing, 500 GB label visible\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and a visible 500 GB label, matching catalog D.\\\"}, {\\\"bbox_1000\\\": [450, 457, 580, 512], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, 2 TB label visible\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and a visible 2 TB label, matching catalog B.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":330,\"total_tokens\":1655}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7RT5FQYUMXPAROVOHLQD4PANPM",
+  "finished_utc": "2026-12-10T13:28:28.887612+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 4,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9502082201701973,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 3,
+      "iou": 0.9306471306471307,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "D",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 0,
+      "iou": 0.9034138218151541,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.8824079850280724,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

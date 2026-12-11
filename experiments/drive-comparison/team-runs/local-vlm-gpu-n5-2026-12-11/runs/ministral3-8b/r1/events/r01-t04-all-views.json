@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-all-views",
+  "case": "t04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:46:32.492963+00:00",
+  "request_file": "requests\\r01-t04-all-views.json",
+  "request_sha256": "dd5f83c2216c33895a12d5a12458468f07afc0355b0b80f9dde2d65acff0795b",
+  "input_image_count": 4,
+  "request_ms": 28781.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 449,
+    "total_tokens": 3400
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        403,
+        125,
+        512
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front cover with 'Seagate' and '2TB' label partially visible",
+      "decision_reason": "The black color and the partially visible 'ST2000DM001' label match the cataloged Black Seagate 2TB drive (B)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        397,
+        178,
+        506
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front cover with 'Seagate' and '250' GB text visible",
+      "decision_reason": "The front label shows the Seagate logo with '250' visible, matching the White Seagate 250 GB drive (C)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        197,
+        390,
+        259,
+        506
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker with '1TB' and 'WD' visible",
+      "decision_reason": "The distinct blue label with 'WD' and '1TB' matches the Blue WD drive (A)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        390,
+        336,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front cover with 'Seagate' and '500' GB text visible",
+      "decision_reason": "The front label has 'Seagate' and the size '500' visible, indicating this is the White Seagate 500 GB drive (D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WBYF3PTUT2XLDTDLKPJ4LVE2JD\",\"object\":\"chat.completion\",\"created\":1796989621,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.10, 0.63, 0.26, 0.80],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front cover with 'Seagate' and '2TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The black color and the partially visible 'ST2000DM001' label match the cataloged Black Seagate 2TB drive (B).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.62, 0.37, 0.79],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front cover with 'Seagate' and '250' GB text visible\\\",\\n            \\\"decision_reason\\\": \\\"The front label shows the Seagate logo with '250' visible, matching the White Seagate 250 GB drive (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.61, 0.54, 0.79],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue sticker with '1TB' and 'WD' visible\\\",\\n            \\\"decision_reason\\\": \\\"The distinct blue label with 'WD' and '1TB' matches the Blue WD drive (A).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.56, 0.61, 0.70, 0.79],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front cover with 'Seagate' and '500' GB text visible\\\",\\n            \\\"decision_reason\\\": \\\"The front label has 'Seagate' and the size '500' visible, indicating this is the White Seagate 500 GB drive (D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":449,\"total_tokens\":3400}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WBYF3PTUT2XLDTDLKPJ4LVE2JD",
+  "finished_utc": "2026-12-11T11:47:01.302759+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

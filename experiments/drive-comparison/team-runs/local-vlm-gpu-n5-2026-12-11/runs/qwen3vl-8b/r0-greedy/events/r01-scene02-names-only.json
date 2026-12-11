@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T13:30:24.447498+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "d98fc24e84eca1aa7fe32cd95490ddc89ecde561658f38b26c4753cea560453c",
+  "input_image_count": 1,
+  "request_ms": 17172.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 231,
+    "total_tokens": 1556
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        138,
+        360,
+        228,
+        464
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label",
+      "decision_reason": "The drive has a white casing and a visible 250 GB label, matching catalog C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        201,
+        293,
+        270,
+        368
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, silver label",
+      "decision_reason": "The drive has a black casing and a silver label, matching catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        241,
+        347,
+        343,
+        447
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label",
+      "decision_reason": "The drive has a distinct blue label with 'WD' visible, matching catalog A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RM35AH5J63J2TCT2DGOLVZMUHM\",\"object\":\"chat.completion\",\"created\":1796909441,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [288, 562, 475, 725], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing, 250 GB label\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and a visible 250 GB label, matching catalog C.\\\"}, {\\\"bbox_1000\\\": [418, 458, 562, 575], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, silver label\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and a silver label, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [503, 542, 715, 698], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label\\\", \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'WD' visible, matching catalog A.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":231,\"total_tokens\":1556}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RM35AH5J63J2TCT2DGOLVZMUHM",
+  "finished_utc": "2026-12-10T13:30:41.679723+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9702742306887168,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9342370397508701,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9090261705536763,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

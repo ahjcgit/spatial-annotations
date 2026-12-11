@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-front-only",
+  "case": "t14",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:24:14.733332+00:00",
+  "request_file": "requests\\r01-t14-front-only.json",
+  "request_sha256": "e4a53469a6416af0786ddbdd2318b975f5ea14eb17872032cb35d5edba6e8a1d",
+  "input_image_count": 2,
+  "request_ms": 21141.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 340,
+    "total_tokens": 2155
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        294,
+        182,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' label with '2TB' capacity visible on left side of drive",
+      "decision_reason": "The drive is black and has text indicating '2TB', matching the Seagate 2TB catalog entry."
+    },
+    {
+      "alias": "A",
+      "box": [
+        158,
+        307,
+        264,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue color with 'WD' and '1TB' sticker on the front",
+      "decision_reason": "The drive is blue with 'WD' branding and '1TB' label, which corresponds to the Blue WD catalog entry, even though the capacity on the catalog is 1TB rather than 1.0TB as shown."
+    },
+    {
+      "alias": "B",
+      "box": [
+        264,
+        301,
+        360,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color with 'Seagate' branding and visible capacity label",
+      "decision_reason": "Similar to the first black drive, this drive also has 'Seagate' branding and the '2TB' capacity label."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ALVKYYO3RBJBAKLHJ3LVSZ4MB3\",\"object\":\"chat.completion\",\"created\":1796999075,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.46, 0.38, 0.66],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' label with '2TB' capacity visible on left side of drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and has text indicating '2TB', matching the Seagate 2TB catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.48, 0.55, 0.65],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue color with 'WD' and '1TB' sticker on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is blue with 'WD' branding and '1TB' label, which corresponds to the Blue WD catalog entry, even though the capacity on the catalog is 1TB rather than 1.0TB as shown.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.47, 0.75, 0.64],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color with 'Seagate' branding and visible capacity label\\\",\\n            \\\"decision_reason\\\": \\\"Similar to the first black drive, this drive also has 'Seagate' branding and the '2TB' capacity label.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":340,\"total_tokens\":2155}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ALVKYYO3RBJBAKLHJ3LVSZ4MB3",
+  "finished_utc": "2026-12-11T14:24:35.899249+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

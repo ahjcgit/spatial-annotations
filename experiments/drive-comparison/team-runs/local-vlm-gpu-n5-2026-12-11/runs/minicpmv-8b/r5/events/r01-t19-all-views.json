@@ -1,0 +1,50 @@
+{
+  "id": "r01-t19-all-views",
+  "case": "t19",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:44:38.741745+00:00",
+  "request_file": "requests\\r01-t19-all-views.json",
+  "request_sha256": "d18679486b6490f3848b2e11166123b6f233da7699f421a302b761d77b39cb79",
+  "input_image_count": 4,
+  "request_ms": 70797.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YPKQG5SJYHVZYTDQXFXKURDTKB\",\"object\":\"chat.completion\",\"created\":1797007549,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        555,\\n        450\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        51,\\n        555,\\n        375\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        418,\\n        51,\\n        558,\\n        375\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        25,\\n        650,\\n        330\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        517,\\n        21,\\n        642,\\n        325\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        514,\\n        21,\\n        645,\\n        325\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        514,\\n        24,\\n        650,\\n        315\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        51,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        51,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        48,\\n        293,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        48,\\n        293,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        21,\\n        555,\\n        375\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        25,\\n        650,\\n        330\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        21,\\n        555,\\n        375\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        25,\\n        650,\\n        330\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'Seagate' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        12,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        12,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        12,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        12,\\n        285,\\n        245\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' logo and model\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        51,\\n        555,\\n        450\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and brand\\\",\\n      \\\"\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YPKQG5SJYHVZYTDQXFXKURDTKB",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T16:45:49.566458+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

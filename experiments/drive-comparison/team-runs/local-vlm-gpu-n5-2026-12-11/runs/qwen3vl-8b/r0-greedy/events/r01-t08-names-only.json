@@ -1,0 +1,107 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:15:59.855540+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "8fb8afff7735d70566d5fb5f34482dc717fc254f90e446221f919f93cd6c8a0a",
+  "input_image_count": 1,
+  "request_ms": 23078.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 326,
+    "total_tokens": 1651
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        0,
+        293,
+        81,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive on the far right has a blue label with 'WD' visible, matching the description for catalog key A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        93,
+        298,
+        200,
+        443
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible circuit board",
+      "decision_reason": "This drive has a white casing and its internal circuit board is visible, matching the description for catalog key C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        213,
+        308,
+        321,
+        451
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "This drive has a black casing and a white label, matching the description for catalog key B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        333,
+        296,
+        455,
+        436
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive on the far right has a blue label with 'WD' visible, matching the description for catalog key A."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VLNH64634QPM3VSF4TEYRC4TZB\",\"object\":\"chat.completion\",\"created\":1796908582,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [0, 458, 168, 675], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' logo\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a blue label with 'WD' visible, matching the description for catalog key A.\\\"}, {\\\"bbox_1000\\\": [194, 466, 416, 692], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with visible circuit board\\\", \\\"decision_reason\\\": \\\"This drive has a white casing and its internal circuit board is visible, matching the description for catalog key C.\\\"}, {\\\"bbox_1000\\\": [444, 481, 668, 704], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with white label\\\", \\\"decision_reason\\\": \\\"This drive has a black casing and a white label, matching the description for catalog key B.\\\"}, {\\\"bbox_1000\\\": [694, 462, 948, 682], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' logo\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a blue label with 'WD' visible, matching the description for catalog key A.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":326,\"total_tokens\":1651}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VLNH64634QPM3VSF4TEYRC4TZB",
+  "finished_utc": "2026-12-10T13:16:22.978385+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.967989756722151
+    }
+  ]
+}

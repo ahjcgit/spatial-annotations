@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-all-views",
+  "case": "t03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:44:29.825823+00:00",
+  "request_file": "requests\\r01-t03-all-views.json",
+  "request_sha256": "9d56c52e3cef936f2b4ab99c7334d363b9ba9bd823b802848e2fda2dae4675c0",
+  "input_image_count": 4,
+  "request_ms": 25500.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 398,
+    "total_tokens": 3349
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        43,
+        371,
+        144,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo + 250 GB label on sticker",
+      "decision_reason": "Front face shows white Seagate sticker with 250 GB clearly visible, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        67,
+        371,
+        168,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo + 500 GB label on sticker",
+      "decision_reason": "Front face shows white Seagate sticker with '500 GB' prominently visible, matching catalog entry D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        365,
+        254,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate front panel + 2 TB label",
+      "decision_reason": "Front face is black Seagate hard drive, likely the 2 TB variant based on size and color scheme from catalog"
+    },
+    {
+      "alias": "A",
+      "box": [
+        264,
+        358,
+        346,
+        467
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker with 1.0 TB label",
+      "decision_reason": "Front face shows blue WD sticker with 1.0 TB visible, matching catalog entry A"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GB3F35GZPG5UNC32A6YPZVIQH6\",\"object\":\"chat.completion\",\"created\":1796996695,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.58, 0.30, 0.73],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate logo + 250 GB label on sticker\\\",\\n      \\\"decision_reason\\\": \\\"Front face shows white Seagate sticker with 250 GB clearly visible, matching catalog entry C\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.14, 0.58, 0.35, 0.74],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate logo + 500 GB label on sticker\\\",\\n      \\\"decision_reason\\\": \\\"Front face shows white Seagate sticker with '500 GB' prominently visible, matching catalog entry D\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.57, 0.53, 0.73],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate front panel + 2 TB label\\\",\\n      \\\"decision_reason\\\": \\\"Front face is black Seagate hard drive, likely the 2 TB variant based on size and color scheme from catalog\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.55, 0.56, 0.72, 0.73],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD sticker with 1.0 TB label\\\",\\n      \\\"decision_reason\\\": \\\"Front face shows blue WD sticker with 1.0 TB visible, matching catalog entry A\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":398,\"total_tokens\":3349}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GB3F35GZPG5UNC32A6YPZVIQH6",
+  "finished_utc": "2026-12-11T13:44:55.347799+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

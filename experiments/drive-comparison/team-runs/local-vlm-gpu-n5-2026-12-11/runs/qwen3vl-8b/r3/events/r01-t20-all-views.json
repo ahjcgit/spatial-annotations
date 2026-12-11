@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-all-views",
+  "case": "t20",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:32:19.179369+00:00",
+  "request_file": "requests\\r01-t20-all-views.json",
+  "request_sha256": "20f226324faf30c301a2975e8d64106954488cc2435a45045426f07ae3dce0a5",
+  "input_image_count": 4,
+  "request_ms": 22140.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 267,
+    "total_tokens": 4853
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        71,
+        344,
+        164,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo on front",
+      "decision_reason": "The black casing and Seagate branding match catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        164,
+        344,
+        250,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with '1.0TB' visible",
+      "decision_reason": "The blue Western Digital label and '1.0TB' capacity match catalog A."
+    },
+    {
+      "alias": "A",
+      "box": [
+        250,
+        344,
+        336,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with '1.0TB' visible",
+      "decision_reason": "The blue Western Digital label and '1.0TB' capacity match catalog A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        344,
+        422,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500GB' visible",
+      "decision_reason": "The white Seagate label and '500GB' capacity match catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4AOEATA55PQFOCDFHCZD7CR5BJ\",\"object\":\"chat.completion\",\"created\":1796985161,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[148,538,342,700],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, visible Seagate logo on front\\\",\\\"decision_reason\\\":\\\"The black casing and Seagate branding match catalog B.\\\"},{\\\"bbox_1000\\\":[342,538,520,700],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue WD label with '1.0TB' visible\\\",\\\"decision_reason\\\":\\\"The blue Western Digital label and '1.0TB' capacity match catalog A.\\\"},{\\\"bbox_1000\\\":[520,538,700,700],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue WD label with '1.0TB' visible\\\",\\\"decision_reason\\\":\\\"The blue Western Digital label and '1.0TB' capacity match catalog A.\\\"},{\\\"bbox_1000\\\":[700,538,880,700],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white Seagate label with '500GB' visible\\\",\\\"decision_reason\\\":\\\"The white Seagate label and '500GB' capacity match catalog D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":267,\"total_tokens\":4853}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4AOEATA55PQFOCDFHCZD7CR5BJ",
+  "finished_utc": "2026-12-11T10:32:41.384975+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9415887850467289
+    }
+  ]
+}

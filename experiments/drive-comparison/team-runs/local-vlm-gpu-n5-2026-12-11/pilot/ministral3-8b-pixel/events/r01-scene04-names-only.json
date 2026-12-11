@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T08:50:50.456342+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "94db6b3bb6d995a2bcee0a1ccf5a58f7ac34440dd26c55f6a69097596fbb3833",
+  "input_image_count": 1,
+  "request_ms": 22531.0,
+  "usage": {
+    "prompt_tokens": 1257,
+    "prompt_tokens_details": {
+      "cached_tokens": 841
+    },
+    "completion_tokens": 356,
+    "total_tokens": 1613
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        200,
+        300,
+        320,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' text visible on the front",
+      "decision_reason": "The drive has a distinct blue label with 'WD' clearly visible, matching the catalog description for 'Blue WD'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        330,
+        280,
+        450,
+        400
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding partially visible on the front",
+      "decision_reason": "The drive is black with 'Seagate' branding visible, and the size appears consistent with a 2 TB model from the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        330,
+        400,
+        450,
+        520
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' branding with a larger capacity label (500 GB) visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the label suggests a 500 GB capacity, matching the 'White Seagate 500 GB' catalog entry. The partially visible '250 GB' label on the other white drive is not clearly readable, so this one is assigned to 'D'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZTNO2QH7FBYAG7I74R6B2GHH6G\",\"object\":\"chat.completion\",\"created\":1796979073,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [200, 300, 320, 420],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' text visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'WD' clearly visible, matching the catalog description for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [330, 280, 450, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding partially visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with 'Seagate' branding visible, and the size appears consistent with a 2 TB model from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [330, 400, 450, 520],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' branding with a larger capacity label (500 GB) visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the label suggests a 500 GB capacity, matching the 'White Seagate 500 GB' catalog entry. The partially visible '250 GB' label on the other white drive is not clearly readable, so this one is assigned to 'D'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1257,\"prompt_tokens_details\":{\"cached_tokens\":841},\"completion_tokens\":356,\"total_tokens\":1613}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZTNO2QH7FBYAG7I74R6B2GHH6G",
+  "finished_utc": "2026-12-11T08:51:13.015118+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

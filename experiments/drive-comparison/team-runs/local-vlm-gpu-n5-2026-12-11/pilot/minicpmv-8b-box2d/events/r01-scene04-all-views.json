@@ -1,0 +1,207 @@
+{
+  "id": "r01-scene04-all-views",
+  "case": "scene04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:09:58.911176+00:00",
+  "request_file": "requests\\r01-scene04-all-views.json",
+  "request_sha256": "d8037f895846b637c8fd13e8c60621fec2ba9ae6e71981cbe5eaff2222a753c0",
+  "input_image_count": 4,
+  "request_ms": 51359.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1117,
+    "total_tokens": 2592
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        160,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on the front",
+      "decision_reason": "Visible label with 'WD' and '1.0TB' on the front"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        160,
+        312,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2TB' on the front",
+      "decision_reason": "Visible label with 'Seagate' and '2TB' on the front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        288,
+        192,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250GB' on the front",
+      "decision_reason": "Visible label with 'Seagate' and '250GB' on the front"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        288,
+        312,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500GB' on the front",
+      "decision_reason": "Visible label with 'Seagate' and '500GB' on the front"
+    },
+    {
+      "alias": "A",
+      "box": [
+        120,
+        160,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on the angled front",
+      "decision_reason": "Visible label with 'WD' and '1.0TB' on the angled front"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        160,
+        312,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2TB' on the angled front",
+      "decision_reason": "Visible label with 'Seagate' and '2TB' on the angled front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        288,
+        192,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250GB' on the angled front",
+      "decision_reason": "Visible label with 'Seagate' and '250GB' on the angled front"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        288,
+        312,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500GB' on the angled front",
+      "decision_reason": "Visible label with 'Seagate' and '500GB' on the angled front"
+    },
+    {
+      "alias": "A",
+      "box": [
+        120,
+        160,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on the back",
+      "decision_reason": "Visible label with 'WD' and '1.0TB' on the back"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        160,
+        312,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2TB' on the back",
+      "decision_reason": "Visible label with 'Seagate' and '2TB' on the back"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        288,
+        192,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label with 'Seagate' and '250GB' on the back",
+      "decision_reason": "Visible label with 'Seagate' and '250GB' on the back"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        288,
+        312,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500GB' on the back",
+      "decision_reason": "Visible label with 'Seagate' and '500GB' on the back"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TZQJFMGBHTCPBALJDRNN6HXTIF\",\"object\":\"chat.completion\",\"created\":1796980250,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [250, 250, 400, 400],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label with 'WD' and '1.0TB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'WD' and '1.0TB' on the front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 250, 650, 400],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '2TB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '2TB' on the front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [250, 450, 400, 600],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '250GB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '250GB' on the front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 450, 650, 600],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '500GB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '500GB' on the front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [250, 250, 400, 400],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label with 'WD' and '1.0TB' on the angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'WD' and '1.0TB' on the angled front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 250, 650, 400],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '2TB' on the angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '2TB' on the angled front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [250, 450, 400, 600],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '250GB' on the angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '250GB' on the angled front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 450, 650, 600],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '500GB' on the angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '500GB' on the angled front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [250, 250, 400, 400],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label with 'WD' and '1.0TB' on the back\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'WD' and '1.0TB' on the back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 250, 650, 400],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '2TB' on the back\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '2TB' on the back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [250, 450, 400, 600],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '250GB' on the back\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '250GB' on the back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [500, 450, 650, 600],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label with 'Seagate' and '500GB' on the back\\\",\\n      \\\"decision_reason\\\": \\\"Visible label with 'Seagate' and '500GB' on the back\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1117,\"total_tokens\":2592}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TZQJFMGBHTCPBALJDRNN6HXTIF",
+  "finished_utc": "2026-12-11T09:10:50.277195+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 12,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 12,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 12,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 12,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 12,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

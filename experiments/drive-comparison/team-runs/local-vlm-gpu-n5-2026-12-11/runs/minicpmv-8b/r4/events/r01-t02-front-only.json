@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:57:51.535459+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "786f23ae5c47c8e95618f6e833d548e525a0b3c1bf8a9f56d194552796adc281",
+  "input_image_count": 2,
+  "request_ms": 15718.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 342,
+    "total_tokens": 1153
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        76,
+        93,
+        200,
+        294
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "drive with blue label and 1.0TB written on label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        204,
+        93,
+        336,
+        292
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of drive with black label",
+      "decision_reason": "drive with black label and Seagate written on label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        76,
+        300,
+        200,
+        486
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of drive with white label",
+      "decision_reason": "drive with white label and Seagate written on label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        204,
+        301,
+        334,
+        490
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of drive with white label",
+      "decision_reason": "drive with white label and Seagate written on label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Q55P4YXT5ZPG4VEYTROE6SF54W\",\"object\":\"chat.completion\",\"created\":1797004687,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        159,\\n        146,\\n        416,\\n        459\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"drive with blue label and 1.0TB written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        424,\\n        146,\\n        701,\\n        457\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front of drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"drive with black label and Seagate written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        159,\\n        469,\\n        416,\\n        760\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"drive with white label and Seagate written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        424,\\n        470,\\n        695,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"drive with white label and Seagate written on label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":342,\"total_tokens\":1153}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Q55P4YXT5ZPG4VEYTROE6SF54W",
+  "finished_utc": "2026-12-11T15:58:07.275838+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:31:35.547993+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "edd10fd4d5a99a9b0886a4ff5721c35ee4a43667000429d185f48bfbb5278918",
+  "input_image_count": 2,
+  "request_ms": 3266.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 61,
+    "total_tokens": 872
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        145,
+        369,
+        256,
+        524
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Seagate 2 TB",
+      "decision_reason": "Visible label with Seagate 2 TB written on it"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UO6SCSC2M2CE36YSOIAVQMUHXG\",\"object\":\"chat.completion\",\"created\":1797003098,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[302,576,534,819],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Seagate 2 TB\\\",\\n    \\\"decision_reason\\\":\\\"Visible label with Seagate 2 TB written on it\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":61,\"total_tokens\":872}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UO6SCSC2M2CE36YSOIAVQMUHXG",
+  "finished_utc": "2026-12-11T15:31:38.839912+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 1,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 1,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 3,
+      "iou": 0.5204165807382966,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    }
+  ]
+}

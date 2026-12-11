@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:02:42.814829+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "503633a982032537e423b42bc4c70418b827fea689b140412a8bdec362eb3522",
+  "input_image_count": 2,
+  "request_ms": 17484.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 375,
+    "total_tokens": 1186
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        101,
+        169,
+        207,
+        325
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front view of a blue WD hard drive",
+      "decision_reason": "Visible brand label and model information on the front of a hard drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        261,
+        147,
+        375,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front view of a black Seagate 2 TB hard drive",
+      "decision_reason": "Visible brand label and model information on the front of a hard drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        100,
+        284,
+        208,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front view of a white Seagate 250 GB hard drive",
+      "decision_reason": "Visible brand label and model information on the front of a hard drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        289,
+        290,
+        396,
+        441
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front view of a white Seagate 500 GB hard drive",
+      "decision_reason": "Visible brand label and model information on the front of a hard drive."
+    }
+  ],
+  "client_process_cpu_ms": 31.25,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FDJ475AYHBIRHINUYPGA3FPKWD\",\"object\":\"chat.completion\",\"created\":1797004980,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        210,\\n        264,\\n        431,\\n        508\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"front view of a blue WD hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand label and model information on the front of a hard drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        544,\\n        229,\\n        782,\\n        468\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front view of a black Seagate 2 TB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand label and model information on the front of a hard drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        208,\\n        444,\\n        433,\\n        691\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front view of a white Seagate 250 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand label and model information on the front of a hard drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        602,\\n        453,\\n        824,\\n        689\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front view of a white Seagate 500 GB hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand label and model information on the front of a hard drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":375,\"total_tokens\":1186}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FDJ475AYHBIRHINUYPGA3FPKWD",
+  "finished_utc": "2026-12-11T16:03:00.334459+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

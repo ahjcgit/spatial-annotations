@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:29:33.350462+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "5968f0f3a6fe858134b55c98a20ac1c1d0b7ab907cf8afa4532c6eeae20a3266",
+  "input_image_count": 1,
+  "request_ms": 27703.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 462,
+    "total_tokens": 1709
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        115,
+        352,
+        173,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and small silver label indicating 'ST250LM000' (250GB)",
+      "decision_reason": "Drive is white, matches Seagate 250 GB model (C) from catalog. The size is smaller than the other drives, consistent with 250GB capacity."
+    },
+    {
+      "alias": "B",
+      "box": [
+        178,
+        352,
+        240,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and silver label with 'ST2000DM001' (2TB) visible",
+      "decision_reason": "Drive is black, matches Seagate 2TB model (B) from catalog. Larger in size compared to the 250GB drive and consistent with 2TB capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        352,
+        298,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and silver label with 'ST500LM000' (500GB) visible",
+      "decision_reason": "Drive is white, similar to the 250GB model but larger and labeled with a 500GB capacity from the catalog (D)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        302,
+        352,
+        350,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color and visible WD logo on the front",
+      "decision_reason": "Drive has a distinct blue color and WD branding, matching the Blue WD model (A) from the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-A65WTMJQ6JQSQYK67C7FINSI3F\",\"object\":\"chat.completion\",\"created\":1796992201,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.24, 0.55, 0.36, 0.63],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color and small silver label indicating 'ST250LM000' (250GB)\\\",\\n      \\\"decision_reason\\\": \\\"Drive is white, matches Seagate 250 GB model (C) from catalog. The size is smaller than the other drives, consistent with 250GB capacity.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.37, 0.55, 0.5, 0.63],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and silver label with 'ST2000DM001' (2TB) visible\\\",\\n      \\\"decision_reason\\\": \\\"Drive is black, matches Seagate 2TB model (B) from catalog. Larger in size compared to the 250GB drive and consistent with 2TB capacity.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.48, 0.55, 0.62, 0.64],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color and silver label with 'ST500LM000' (500GB) visible\\\",\\n      \\\"decision_reason\\\": \\\"Drive is white, similar to the 250GB model but larger and labeled with a 500GB capacity from the catalog (D).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.63, 0.55, 0.73, 0.64],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue color and visible WD logo on the front\\\",\\n      \\\"decision_reason\\\": \\\"Drive has a distinct blue color and WD branding, matching the Blue WD model (A) from the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":462,\"total_tokens\":1709}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-A65WTMJQ6JQSQYK67C7FINSI3F",
+  "finished_utc": "2026-12-11T12:30:01.075664+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.6520547945205479
+    }
+  ]
+}

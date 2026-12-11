@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene04-all-views",
+  "case": "scene04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T14:44:36.425253+00:00",
+  "request_file": "requests\\r01-scene04-all-views.json",
+  "request_sha256": "8da110d77f4bca0e7d62c71525a855a0fb221585f43beff2ac01ad4f22e23aca",
+  "input_image_count": 4,
+  "request_ms": 70343.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4JRJCNFXTTQKSRQGWKYKXVUM3A\",\"object\":\"chat.completion\",\"created\":1797000346,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,281,535,530],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Western Digital model with a capacity of 1.0TB.\\\"},{\\\"box_2d\\\":[501,160,821,473],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[316,341,536,581],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[621,186,821,484],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 500 GB.\\\"},{\\\"box_2d\\\":[230,210,445,450],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Western Digital model with a capacity of 1.0TB.\\\"},{\\\"box_2d\\\":[500,154,823,465],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[307,276,523,550],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[576,159,822,476],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 500 GB.\\\"},{\\\"box_2d\\\":[243,215,422,451],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Western Digital model with a capacity of 1.0TB.\\\"},{\\\"box_2d\\\":[500,136,813,452],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[306,257,517,530],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[566,144,820,450],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 500 GB.\\\"},{\\\"box_2d\\\":[223,217,444,454],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Western Digital model with a capacity of 1.0TB.\\\"},{\\\"box_2d\\\":[500,130,801,442],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[296,271,524,528],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[561,136,816,434],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 500 GB.\\\"},{\\\"box_2d\\\":[236,211,428,432],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Western Digital model with a capacity of 1.0TB.\\\"},{\\\"box_2d\\\":[500,120,812,426],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2 TB' on top right\\\",\\\"decision_reason\\\":\\\"The label on the top right of the drive indicates it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[296,264,511,518],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250 GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left of the drive indicates it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[561,131,815,428],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Se\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4JRJCNFXTTQKSRQGWKYKXVUM3A",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T14:45:46.783498+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

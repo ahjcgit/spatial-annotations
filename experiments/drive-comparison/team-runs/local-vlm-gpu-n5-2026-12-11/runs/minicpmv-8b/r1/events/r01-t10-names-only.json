@@ -1,0 +1,89 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:30:02.980731+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "a452b21e073d7bbdbfeaf3c5155e7c5ba38d68241e8165f2945ee05f97a264ba",
+  "input_image_count": 1,
+  "request_ms": 12547.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 260,
+    "total_tokens": 739
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        175,
+        229,
+        244,
+        344
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 tb",
+      "decision_reason": "drive on the left"
+    },
+    {
+      "alias": "C",
+      "box": [
+        208,
+        231,
+        276,
+        342
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white seagate 250 gb",
+      "decision_reason": "drive to the right of the black drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        243,
+        227,
+        309,
+        340
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white seagate 500 gb",
+      "decision_reason": "drive to the right of the white drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RRYGFANSTMKCE3TANUYMBDHM3Q\",\"object\":\"chat.completion\",\"created\":1796999415,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        365, \\n        358, \\n        508, \\n        538\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black seagate 2 tb\\\",\\n      \\\"decision_reason\\\": \\\"drive on the left\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        433, \\n        361, \\n        574, \\n        534\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white seagate 250 gb\\\",\\n      \\\"decision_reason\\\": \\\"drive to the right of the black drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        507, \\n        354, \\n        644, \\n        531\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white seagate 500 gb\\\",\\n      \\\"decision_reason\\\": \\\"drive to the right of the white drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":260,\"total_tokens\":739}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RRYGFANSTMKCE3TANUYMBDHM3Q",
+  "finished_utc": "2026-12-11T14:30:15.542810+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

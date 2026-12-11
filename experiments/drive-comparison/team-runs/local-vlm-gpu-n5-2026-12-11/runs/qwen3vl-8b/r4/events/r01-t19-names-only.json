@@ -1,0 +1,107 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:58:42.103448+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "78a8a0a6e36e277544de96a9ffc901397f7f5123bf1a6695eda5608df58c4099",
+  "input_image_count": 1,
+  "request_ms": 19953.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 297,
+    "total_tokens": 1622
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        52,
+        280,
+        145,
+        372
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo",
+      "decision_reason": "The drive on the far left has a black casing and a visible Seagate logo, matching the description for B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        148,
+        273,
+        233,
+        373
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250 GB' clearly visible, matching C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        231,
+        280,
+        306,
+        376
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive with the blue label and 'WD' logo is clearly visible, matching A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        303,
+        280,
+        393,
+        376
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' text",
+      "decision_reason": "The drive on the far right has a white label with 'Seagate' and '500 GB', matching D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZUNLHIMPB52N4LL4KHTKUL4OC6\",\"object\":\"chat.completion\",\"created\":1796986742,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[108,437,303,582],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, visible Seagate logo\\\",\\\"decision_reason\\\":\\\"The drive on the far left has a black casing and a visible Seagate logo, matching the description for B.\\\"},{\\\"bbox_1000\\\":[309,426,486,583],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB' text\\\",\\\"decision_reason\\\":\\\"The middle drive has a white label with 'Seagate' and '250 GB' clearly visible, matching C.\\\"},{\\\"bbox_1000\\\":[481,437,637,587],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The drive with the blue label and 'WD' logo is clearly visible, matching A.\\\"},{\\\"bbox_1000\\\":[632,437,818,587],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '500 GB' text\\\",\\\"decision_reason\\\":\\\"The drive on the far right has a white label with 'Seagate' and '500 GB', matching D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":297,\"total_tokens\":1622}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZUNLHIMPB52N4LL4KHTKUL4OC6",
+  "finished_utc": "2026-12-11T10:59:02.081547+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.7587951253161647
+    }
+  ]
+}

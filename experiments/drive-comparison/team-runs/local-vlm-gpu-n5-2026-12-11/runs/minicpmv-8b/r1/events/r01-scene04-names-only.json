@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:35:16.840047+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "a606c16c7658bb462b2c042bf99e335550a2a583c023a31f08e702abaca8064f",
+  "input_image_count": 1,
+  "request_ms": 15187.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 320,
+    "total_tokens": 799
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        180,
+        211,
+        304
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "hard drive with white label",
+      "decision_reason": "visible label with Seagate and 2 TB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        248,
+        156,
+        351,
+        276
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with white label",
+      "decision_reason": "white drive with Seagate and 250 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        111,
+        94,
+        213,
+        248
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with blue label",
+      "decision_reason": "drive with blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        107,
+        68,
+        213,
+        241
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with blue label",
+      "decision_reason": "drive with blue label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2GKQGGE7RD4MVOO4JM7MKM457F\",\"object\":\"chat.completion\",\"created\":1796999732,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        233,\\n        281,\\n        440,\\n        475\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"hard drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"visible label with Seagate and 2 TB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        516,\\n        244,\\n        731,\\n        432\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"white drive with Seagate and 250 GB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        232,\\n        147,\\n        444,\\n        388\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"drive with blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        222,\\n        107,\\n        444,\\n        377\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"drive with blue label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":320,\"total_tokens\":799}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2GKQGGE7RD4MVOO4JM7MKM457F",
+  "finished_utc": "2026-12-11T14:35:32.047447+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

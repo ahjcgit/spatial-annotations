@@ -1,0 +1,19 @@
+{
+  "revision": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+  "runtime": "Ollama 0.40.21 (Windows)",
+  "hardware": "CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB",
+  "quantization": "Q4_K_M",
+  "parameter_size": "8.9B",
+  "family": "mistral3",
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools"
+  ],
+  "threads": null,
+  "context_window": 8192,
+  "cache_policy": "OLLAMA_KEEP_ALIVE=-1 (model stays loaded)",
+  "server": "http://127.0.0.1:11436",
+  "gpu_placement": "100% of 6.2 GB in GPU memory",
+  "igpu_enabled": true
+}

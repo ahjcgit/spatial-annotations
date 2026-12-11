@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:41:41.235163+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "b6eb0fff3c5605ec580fc8cd8dc5edecd86ee15ab4cd057a8a7eba557537cdcc",
+  "input_image_count": 2,
+  "request_ms": 21578.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 464,
+    "total_tokens": 1278
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        64,
+        144,
+        192
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible blue label with 'WD' and '1.0TB' on a hard drive",
+      "decision_reason": "Visible blue label with 'WD' and '1.0TB' on a hard drive indicates it is a WD brand hard drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        192,
+        64,
+        288,
+        192
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible black label with 'Seagate' and '2 TB' on a hard drive",
+      "decision_reason": "Visible black label with 'Seagate' and '2 TB' on a hard drive indicates it is a Seagate brand hard drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        192,
+        256,
+        288,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible white label with 'Seagate' and '250 GB' on a hard drive",
+      "decision_reason": "Visible white label with 'Seagate' and '250 GB' on a hard drive indicates it is a Seagate brand hard drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        336,
+        64,
+        432,
+        192
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible white label with 'Seagate' and '500 GB' on a hard drive",
+      "decision_reason": "Visible white label with 'Seagate' and '500 GB' on a hard drive indicates it is a Seagate brand hard drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HCWBOTKR5ZV4RHN5RCV2V7CEM3\",\"object\":\"chat.completion\",\"created\":1796913722,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        100,\\n        300,\\n        300\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible blue label with 'WD' and '1.0TB' on a hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible blue label with 'WD' and '1.0TB' on a hard drive indicates it is a WD brand hard drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        400,\\n        100,\\n        600,\\n        300\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible black label with 'Seagate' and '2 TB' on a hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible black label with 'Seagate' and '2 TB' on a hard drive indicates it is a Seagate brand hard drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        400,\\n        400,\\n        600,\\n        600\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible white label with 'Seagate' and '250 GB' on a hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible white label with 'Seagate' and '250 GB' on a hard drive indicates it is a Seagate brand hard drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        700,\\n        100,\\n        900,\\n        300\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible white label with 'Seagate' and '500 GB' on a hard drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible white label with 'Seagate' and '500 GB' on a hard drive indicates it is a Seagate brand hard drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":464,\"total_tokens\":1278}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HCWBOTKR5ZV4RHN5RCV2V7CEM3",
+  "finished_utc": "2026-12-10T14:42:02.845227+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

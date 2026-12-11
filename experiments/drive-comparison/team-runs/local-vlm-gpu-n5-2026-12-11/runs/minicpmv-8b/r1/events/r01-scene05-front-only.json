@@ -1,0 +1,87 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:36:45.618991+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "ed1b334cf14a4947b46e8522ec15e01e623ed34374bf058315706455c13b1036",
+  "input_image_count": 2,
+  "request_ms": 6281.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 114,
+    "total_tokens": 925
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        365,
+        256,
+        522
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a WD brand."
+    },
+    {
+      "alias": "A",
+      "box": [
+        158,
+        365,
+        256,
+        522
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a WD brand."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7T676L3EO4POYU75QH6WRR5CNY\",\"object\":\"chat.completion\",\"created\":1796999811,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[330,571,533,816],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a WD brand.\\\"},{\\\"box_2d\\\":[330,571,533,816],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a WD brand.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":114,\"total_tokens\":925}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7T676L3EO4POYU75QH6WRR5CNY",
+  "finished_utc": "2026-12-11T14:36:51.923003+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 2,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 2,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 3,
+      "iou": 0.5569121701457267,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

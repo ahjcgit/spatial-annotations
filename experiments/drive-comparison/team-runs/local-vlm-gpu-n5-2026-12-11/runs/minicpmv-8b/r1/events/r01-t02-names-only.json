@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:42:21.168979+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "6e225a4c2bbc2f9365c4add106c1dc50d9dc434feed5b616ec113d910dbca7a0",
+  "input_image_count": 1,
+  "request_ms": 15734.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 331,
+    "total_tokens": 810
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        269,
+        247,
+        400
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white seagate 250 gb",
+      "decision_reason": "white drive with 250 visible on label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        268,
+        293,
+        400
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 tb",
+      "decision_reason": "black drive with 2 tb on label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        123,
+        269,
+        196,
+        404
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue drive",
+      "decision_reason": "blue drive on left"
+    },
+    {
+      "alias": "A",
+      "box": [
+        122,
+        269,
+        198,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white seagate 500 gb",
+      "decision_reason": "white drive with 500 visible on label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KS7VVQIUHT53MLPWNR4BCKZ7FD\",\"object\":\"chat.completion\",\"created\":1797000156,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        352,\\n        421,\\n        514,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white seagate 250 gb\\\",\\n      \\\"decision_reason\\\": \\\"white drive with 250 visible on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        451,\\n        419,\\n        611,\\n        625\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black seagate 2 tb\\\",\\n      \\\"decision_reason\\\": \\\"black drive with 2 tb on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        257,\\n        420,\\n        409,\\n        632\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue drive\\\",\\n      \\\"decision_reason\\\": \\\"blue drive on left\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        254,\\n        420,\\n        412,\\n        629\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"white seagate 500 gb\\\",\\n      \\\"decision_reason\\\": \\\"white drive with 500 visible on label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":331,\"total_tokens\":810}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KS7VVQIUHT53MLPWNR4BCKZ7FD",
+  "finished_utc": "2026-12-11T14:42:36.922426+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-names-only",
+  "case": "t07",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:31:38.857545+00:00",
+  "request_file": "requests\\r01-t07-names-only.json",
+  "request_sha256": "4c3d5b4c81ffcbedfa1d284e2341936b724bb88d37173bcb8d15ae8d957f5c5f",
+  "input_image_count": 1,
+  "request_ms": 13047.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 271,
+    "total_tokens": 750
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        121,
+        180,
+        212,
+        297
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the drive with the black and silver label with a white square",
+      "decision_reason": "the drive with the black and silver label with a white square"
+    },
+    {
+      "alias": "A",
+      "box": [
+        231,
+        182,
+        327,
+        297
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the drive with the white label with a grey rectangle",
+      "decision_reason": "the drive with the white label with a grey rectangle"
+    },
+    {
+      "alias": "A",
+      "box": [
+        339,
+        172,
+        429,
+        296
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the drive with the blue label with white text",
+      "decision_reason": "the drive with the blue label with white text"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-W2K55JPHY3QPVUHB4TUNO7Z4FX\",\"object\":\"chat.completion\",\"created\":1796999511,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        252,\\n        282,\\n        442,\\n        464\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"the drive with the black and silver label with a white square\\\",\\n      \\\"decision_reason\\\": \\\"the drive with the black and silver label with a white square\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        482,\\n        284,\\n        682,\\n        464\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"the drive with the white label with a grey rectangle\\\",\\n      \\\"decision_reason\\\": \\\"the drive with the white label with a grey rectangle\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        707,\\n        269,\\n        894,\\n        462\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"the drive with the blue label with white text\\\",\\n      \\\"decision_reason\\\": \\\"the drive with the blue label with white text\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":271,\"total_tokens\":750}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-W2K55JPHY3QPVUHB4TUNO7Z4FX",
+  "finished_utc": "2026-12-11T14:31:51.920309+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

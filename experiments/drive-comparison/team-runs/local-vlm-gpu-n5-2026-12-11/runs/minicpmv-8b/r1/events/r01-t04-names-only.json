@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:45:58.914064+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "d68feb216eb297f66d205aa671cdbf60583bd41c0478850a505f7900bf62810f",
+  "input_image_count": 1,
+  "request_ms": 16765.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 355,
+    "total_tokens": 834
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        0,
+        182,
+        122,
+        333
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Black drive on the left",
+      "decision_reason": "Visible drive with black label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        122,
+        182,
+        240,
+        333
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "White drive with Seagate logo",
+      "decision_reason": "Visible drive with white label and Seagate logo"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        182,
+        357,
+        333
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White drive with Seagate logo",
+      "decision_reason": "Visible drive with white label and Seagate logo"
+    },
+    {
+      "alias": "D",
+      "box": [
+        357,
+        182,
+        475,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Silver drive on the right",
+      "decision_reason": "Visible drive with silver label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YMUQ4W5HOOKA5TEXWNRMBYWWYX\",\"object\":\"chat.completion\",\"created\":1797000375,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        0.0,\\n        285.0,\\n        254.0,\\n        520.0\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Black drive on the left\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with black label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        254.0,\\n        285.0,\\n        499.0,\\n        520.0\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"White drive with Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with white label and Seagate logo\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        499.0,\\n        285.0,\\n        744.0,\\n        520.0\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White drive with Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with white label and Seagate logo\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        744.0,\\n        285.0,\\n        989.0,\\n        520.0\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Silver drive on the right\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with silver label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":355,\"total_tokens\":834}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YMUQ4W5HOOKA5TEXWNRMBYWWYX",
+  "finished_utc": "2026-12-11T14:46:15.712796+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

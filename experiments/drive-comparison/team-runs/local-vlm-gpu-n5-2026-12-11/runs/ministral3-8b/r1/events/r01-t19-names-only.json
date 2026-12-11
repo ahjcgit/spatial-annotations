@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:58:51.858322+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "286c695b1d2e08c3166387d83c6559c436b57a8bf73aba8a1d56be691e86f514",
+  "input_image_count": 1,
+  "request_ms": 26422.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 436,
+    "total_tokens": 1683
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        34,
+        224,
+        120,
+        371
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, 2 TB label partially visible",
+      "decision_reason": "The drive is black, matches the description of the Black Seagate 2 TB model in the catalog, and the label partially confirms the 2 TB capacity."
+    },
+    {
+      "alias": "B",
+      "box": [
+        91,
+        218,
+        168,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, slightly obscured but similar to the first drive",
+      "decision_reason": "This drive is also black and aligned with the Seagate 2 TB model description, though the label is partially obscured. Similar to the first detected drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        173,
+        224,
+        245,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, 2 TB label visible",
+      "decision_reason": "This drive is clearly black, has the Seagate logo, and the label indicates 2 TB, matching the Black Seagate 2 TB model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        230,
+        218,
+        302,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, label partially visible",
+      "decision_reason": "Black color and Seagate branding suggest this is also a Black Seagate 2 TB drive, even though the label is faint and partially obscured."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6TTRZA4WTG6IBITB4QDR6RWV7F\",\"object\":\"chat.completion\",\"created\":1796990358,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.35, 0.25, 0.58],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, Seagate branding, 2 TB label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matches the description of the Black Seagate 2 TB model in the catalog, and the label partially confirms the 2 TB capacity.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.19, 0.34, 0.35, 0.61],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, Seagate branding, slightly obscured but similar to the first drive\\\",\\n            \\\"decision_reason\\\": \\\"This drive is also black and aligned with the Seagate 2 TB model description, though the label is partially obscured. Similar to the first detected drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.35, 0.51, 0.6],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, Seagate branding, 2 TB label visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive is clearly black, has the Seagate logo, and the label indicates 2 TB, matching the Black Seagate 2 TB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.34, 0.63, 0.6],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, Seagate branding, label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Black color and Seagate branding suggest this is also a Black Seagate 2 TB drive, even though the label is faint and partially obscured.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":436,\"total_tokens\":1683}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6TTRZA4WTG6IBITB4QDR6RWV7F",
+  "finished_utc": "2026-12-11T11:59:18.307999+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

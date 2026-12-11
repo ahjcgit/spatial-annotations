@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:29:18.451991+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "8acb6eb562ae4c93c449045a979959cb91e095713e68a672613f64cac3eec43c",
+  "input_image_count": 4,
+  "request_ms": 17078.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 352,
+    "total_tokens": 1827
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        202,
+        42,
+        266,
+        246
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible '1.0TB' label and 'WD' branding"
+    },
+    {
+      "alias": "B",
+      "box": [
+        202,
+        22,
+        266,
+        246
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible '2 TB' label and 'Seagate' branding"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        22,
+        240,
+        246
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible '250 GB' label and 'Seagate' branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        144,
+        42,
+        240,
+        246
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible '500 GB' label and 'Seagate' branding"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-COD6IVDMVUDHXCDJFSNVGXIE7C\",\"object\":\"chat.completion\",\"created\":1797006575,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        555,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        35,\\n        555,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '2 TB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        35,\\n        500,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '250 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        65,\\n        500,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '500 GB' label and 'Seagate' branding\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":352,\"total_tokens\":1827}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-COD6IVDMVUDHXCDJFSNVGXIE7C",
+  "finished_utc": "2026-12-11T16:29:35.542944+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

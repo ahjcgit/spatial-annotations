@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-names-only",
+  "case": "t07",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:27:21.383270+00:00",
+  "request_file": "requests\\r01-t07-names-only.json",
+  "request_sha256": "a161dbf2db9e6282711c06282bb73b4c13197bc3a3f75fce21459a6db521059a",
+  "input_image_count": 1,
+  "request_ms": 21625.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 358,
+    "total_tokens": 1605
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        91,
+        352,
+        192,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, 'Seagate' label, '2TB' visible on side",
+      "decision_reason": "The drive is black and has a '2TB' label matching the catalog description for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        346,
+        264,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, 'Seagate' label, '500GB' partially visible on side",
+      "decision_reason": "The drive is predominantly white with partial visibility of '500GB', matching the 'White Seagate 500 GB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        346,
+        346,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver/white front, 'Seagate' visible, partially obscured label but consistent with 500GB model",
+      "decision_reason": "The drive's metallic front matches the 'White Seagate 500 GB' description despite the label not being entirely clear, and its placement aligns with the catalog\u2019s 500GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WCFUZVYQH4SET5GU6KZNKJ4EVO\",\"object\":\"chat.completion\",\"created\":1796995663,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.19, 0.55, 0.40, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, 'Seagate' label, '2TB' visible on side\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and has a '2TB' label matching the catalog description for 'Black Seagate 2 TB'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.38, 0.54, 0.55, 0.75],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color, 'Seagate' label, '500GB' partially visible on side\\\",\\n      \\\"decision_reason\\\": \\\"The drive is predominantly white with partial visibility of '500GB', matching the 'White Seagate 500 GB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.56, 0.54, 0.72, 0.75],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"silver/white front, 'Seagate' visible, partially obscured label but consistent with 500GB model\\\",\\n      \\\"decision_reason\\\": \\\"The drive's metallic front matches the 'White Seagate 500 GB' description despite the label not being entirely clear, and its placement aligns with the catalog\u2019s 500GB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":358,\"total_tokens\":1605}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WCFUZVYQH4SET5GU6KZNKJ4EVO",
+  "finished_utc": "2026-12-11T13:27:43.041654+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

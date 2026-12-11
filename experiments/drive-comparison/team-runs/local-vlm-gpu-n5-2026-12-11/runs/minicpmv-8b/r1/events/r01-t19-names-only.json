@@ -1,0 +1,120 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:36:51.936588+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "295f475aa6ff5a40139ac6a60a4c8d21f5bc4f6b053f3d1aedf1ad0c8ee65b0d",
+  "input_image_count": 1,
+  "request_ms": 17625.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 376,
+    "total_tokens": 855
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        83,
+        257,
+        154,
+        408
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with silver label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        136,
+        257,
+        208,
+        408
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with blue label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        257,
+        288,
+        408
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with silver label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        271,
+        257,
+        343,
+        408
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with silver label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        327,
+        257,
+        398,
+        408
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with silver label",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QKGUQBYRQ7EOHQQZ3F3KQXWI2V\",\"object\":\"chat.completion\",\"created\":1796999829,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        172,\\n        402,\\n        320,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with silver label\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        284,\\n        402,\\n        433,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        450,\\n        402,\\n        599,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with silver label\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        565,\\n        402,\\n        714,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with silver label\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        681,\\n        402,\\n        830,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive with silver label\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":376,\"total_tokens\":855}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QKGUQBYRQ7EOHQQZ3F3KQXWI2V",
+  "finished_utc": "2026-12-11T14:37:09.581059+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.5378590078328982
+    }
+  ]
+}

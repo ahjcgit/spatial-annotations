@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:47:30.206105+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "95d3a92ee5b2c140c36d70da0842c30503ca6191b24a886feb6b164dd24f436f",
+  "input_image_count": 2,
+  "request_ms": 11141.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 222,
+    "total_tokens": 1033
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        230,
+        256,
+        418
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label and the brand matches the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        236,
+        202,
+        386,
+        388
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label and the brand matches the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        111,
+        315,
+        256,
+        502
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label and the brand matches the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        236,
+        307,
+        386,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label and the brand matches the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5THGVNVURXRZLRT75LSULWTFPG\",\"object\":\"chat.completion\",\"created\":1797000461,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,360,534,653],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label and the brand matches the catalog.\\\"},{\\\"box_2d\\\":[491,316,804,606],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label and the brand matches the catalog.\\\"},{\\\"box_2d\\\":[232,492,534,784],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label and the brand matches the catalog.\\\"},{\\\"box_2d\\\":[491,480,804,771],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label and the brand matches the catalog.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":222,\"total_tokens\":1033}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5THGVNVURXRZLRT75LSULWTFPG",
+  "finished_utc": "2026-12-11T14:47:41.401027+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

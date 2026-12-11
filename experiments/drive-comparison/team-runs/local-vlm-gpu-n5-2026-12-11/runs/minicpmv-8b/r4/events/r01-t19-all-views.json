@@ -1,0 +1,50 @@
+{
+  "id": "r01-t19-all-views",
+  "case": "t19",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:15:00.514840+00:00",
+  "request_file": "requests\\r01-t19-all-views.json",
+  "request_sha256": "bb4c63cc065169e5db847cfdc27bbb5f01e5aa603cb714e1f0e1a461ce469734",
+  "input_image_count": 4,
+  "request_ms": 51079.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1124,
+    "total_tokens": 2599
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4KYXMGRHEZYQGFIZN646L5F3YP\",\"object\":\"chat.completion\",\"created\":1797005751,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [162, 102, 329, 395],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible model and brand details on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'WD 1TB Western Digital 3.5in SATA' which matches the known catalog for A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [428, 98, 622, 380],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 2TB' which matches the known catalog for B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [131, 211, 329, 411],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 250GB' which matches the known catalog for C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [422, 210, 622, 405],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate Desktop HDD' which matches the known catalog for D.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [154, 377, 325, 575],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible model and brand details on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'WD 1TB Western Digital 3.5in SATA' which matches the known catalog for A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [422, 367, 612, 577],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 2TB' which matches the known catalog for B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [130, 670, 327, 863],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 250GB' which matches the known catalog for C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [414, 670, 613, 864],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate Desktop HDD' which matches the known catalog for D.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [150, 774, 323, 973],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible model and brand details on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'WD 1TB Western Digital 3.5in SATA' which matches the known catalog for A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [417, 772, 613, 971],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 2TB' which matches the known catalog for B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [126, 1065, 324, 1273],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate BarraCuda 250GB' which matches the known catalog for C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [410, 1062, 610, 1270],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible Seagate logo and model information on label\\\",\\n            \\\"decision_reason\\\": \\\"The label on this drive clearly reads 'Seagate Desktop HDD' which matches the known catalog for D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1124,\"total_tokens\":2599}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4KYXMGRHEZYQGFIZN646L5F3YP",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T16:15:51.615862+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

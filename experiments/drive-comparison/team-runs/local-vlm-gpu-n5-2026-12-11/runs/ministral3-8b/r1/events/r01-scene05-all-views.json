@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:47:57.070352+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "fb87dd3295c35eefc0794115bd813e3d719389462ab42760f9bcd12c60729cec",
+  "input_image_count": 4,
+  "request_ms": 24094.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 369,
+    "total_tokens": 3320
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        182,
+        390,
+        278,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel with 'Seagate' and '2TB' label partially visible",
+      "decision_reason": "The visible front label matches the black Seagate 2TB drive (B) in the catalog. The angle and color match the reference images."
+    },
+    {
+      "alias": "D",
+      "box": [
+        139,
+        390,
+        206,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold front panel with 'Seagate Backup' and '500 GB' label partially visible",
+      "decision_reason": "The label 'Seagate Backup HDD' and the capacity '500 GB' on the side match the white Seagate 500 GB (D) drive in the catalog. The gold color and layout are consistent."
+    },
+    {
+      "alias": "C",
+      "box": [
+        254,
+        384,
+        326,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "gold front panel with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive has a gold front panel like the Seagate 250 GB (C) and the partial visibility of the 'Seagate' branding along with the size hints suggests this match."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NGREDRDSXSQXZP3ABHFLPAYKLU\",\"object\":\"chat.completion\",\"created\":1796989701,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.38, 0.61, 0.58, 0.73],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front panel with 'Seagate' and '2TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The visible front label matches the black Seagate 2TB drive (B) in the catalog. The angle and color match the reference images.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.61, 0.43, 0.72],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"gold front panel with 'Seagate Backup' and '500 GB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The label 'Seagate Backup HDD' and the capacity '500 GB' on the side match the white Seagate 500 GB (D) drive in the catalog. The gold color and layout are consistent.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.6, 0.68, 0.72],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"gold front panel with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a gold front panel like the Seagate 250 GB (C) and the partial visibility of the 'Seagate' branding along with the size hints suggests this match.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":369,\"total_tokens\":3320}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NGREDRDSXSQXZP3ABHFLPAYKLU",
+  "finished_utc": "2026-12-11T11:48:21.191745+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 2,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.5020632737276479,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

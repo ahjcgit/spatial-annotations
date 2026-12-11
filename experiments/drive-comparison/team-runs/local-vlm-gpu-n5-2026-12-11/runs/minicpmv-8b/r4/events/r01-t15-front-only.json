@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-front-only",
+  "case": "t15",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:10:09.528616+00:00",
+  "request_file": "requests\\r01-t15-front-only.json",
+  "request_sha256": "c8f61edb4c2450d89ecf7cc6e01e6832ee7e6b85ae1e03aaccda95a0916c043e",
+  "input_image_count": 2,
+  "request_ms": 14844.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 307,
+    "total_tokens": 1118
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        90,
+        207,
+        309
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label",
+      "decision_reason": "Drive has visible label on top"
+    },
+    {
+      "alias": "B",
+      "box": [
+        210,
+        90,
+        329,
+        310
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label",
+      "decision_reason": "Drive has visible label on top"
+    },
+    {
+      "alias": "C",
+      "box": [
+        56,
+        318,
+        207,
+        538
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label",
+      "decision_reason": "Drive has visible label on top"
+    },
+    {
+      "alias": "D",
+      "box": [
+        210,
+        318,
+        329,
+        539
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label",
+      "decision_reason": "Drive has visible label on top"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XPZUNIUYGRPWPSZKAJ3QDWC3DA\",\"object\":\"chat.completion\",\"created\":1797005424,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        117,\\n        140,\\n        431,\\n        483\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive has visible label on top\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        438,\\n        140,\\n        685,\\n        485\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive has visible label on top\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        117,\\n        497,\\n        431,\\n        840\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive has visible label on top\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        438,\\n        497,\\n        685,\\n        842\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label\\\",\\n      \\\"decision_reason\\\": \\\"Drive has visible label on top\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":307,\"total_tokens\":1118}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XPZUNIUYGRPWPSZKAJ3QDWC3DA",
+  "finished_utc": "2026-12-11T16:10:24.397158+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

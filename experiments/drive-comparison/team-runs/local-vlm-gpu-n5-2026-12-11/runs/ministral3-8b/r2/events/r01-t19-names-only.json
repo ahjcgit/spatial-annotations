@@ -1,0 +1,107 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:30:57.995206+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "832a2d0c5b4e3f72ac94fcc5622c3e723ed0c92b17a2378ab61ceca95e62aa41",
+  "input_image_count": 1,
+  "request_ms": 23422.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 387,
+    "total_tokens": 1634
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        77,
+        275,
+        139,
+        378
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'ST2000DM001' label text",
+      "decision_reason": "Matches the black Seagate 2TB drive based on visible labeling and branding"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        275,
+        197,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with 'ST250DM001' label text",
+      "decision_reason": "Matches the white Seagate 250 GB drive based on visible labeling and branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        275,
+        264,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'ST500DM001' label text",
+      "decision_reason": "Matches the white Seagate 500 GB drive based on visible labeling and branding"
+    },
+    {
+      "alias": "A",
+      "box": [
+        269,
+        269,
+        336,
+        390
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label text and branding with 'WDC WD20EFRX' visible",
+      "decision_reason": "The only WD drive in the catalog, blue label matches Blue WD (A)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z5YFRKLWO3JCQOF3OIO4TTN3XN\",\"object\":\"chat.completion\",\"created\":1796992281,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.43, 0.29, 0.59],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black exterior with 'ST2000DM001' label text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the black Seagate 2TB drive based on visible labeling and branding\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.3, 0.43, 0.41, 0.61],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white exterior with 'ST250DM001' label text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive based on visible labeling and branding\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.43, 0.55, 0.62],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white exterior with 'ST500DM001' label text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 500 GB drive based on visible labeling and branding\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.56, 0.42, 0.7, 0.61],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label text and branding with 'WDC WD20EFRX' visible\\\",\\n      \\\"decision_reason\\\": \\\"The only WD drive in the catalog, blue label matches Blue WD (A)\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":387,\"total_tokens\":1634}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z5YFRKLWO3JCQOF3OIO4TTN3XN",
+  "finished_utc": "2026-12-11T12:31:21.450747+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.613036406855999
+    }
+  ]
+}

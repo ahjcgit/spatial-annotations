@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:32:02.944102+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "c2bbca480d5e6f20cce4553ca8b6208ff8c1472054741a31218ae670b9d6bfec",
+  "input_image_count": 2,
+  "request_ms": 24609.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 397,
+    "total_tokens": 2212
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        307,
+        206,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, 'Seagate' branding, '2TB' capacity indicated by the drive's position relative to reference drives",
+      "decision_reason": "The drive matches the Black Seagate 2TB (catalog entry B) based on color and relative placement in line with the reference images. The label is partially obscured but consistent with catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        197,
+        301,
+        283,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color, 'Seagate', '250 GB' labeling inferred from relative size and positioning",
+      "decision_reason": "The drive's white color, size, and position between a 2TB and larger white drive align with the White Seagate 250GB (catalog entry C). The label is partially obscured, but the catalog entries are the only plausible match."
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        314,
+        379,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Larger white drive, 'Seagate', size relative to others suggests higher capacity",
+      "decision_reason": "The largest of the visible white drives, size and position relative to the other two white drives suggest it is the White Seagate 500GB (catalog entry D). The label is partially visible but consistent with catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VLCBKXO2UXLOCCQBCN36T3ZEBS\",\"object\":\"chat.completion\",\"created\":1796995947,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.17, 0.48, 0.43, 0.72],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, 'Seagate' branding, '2TB' capacity indicated by the drive's position relative to reference drives\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the Black Seagate 2TB (catalog entry B) based on color and relative placement in line with the reference images. The label is partially obscured but consistent with catalog B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.41, 0.47, 0.59, 0.72],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White color, 'Seagate', '250 GB' labeling inferred from relative size and positioning\\\",\\n      \\\"decision_reason\\\": \\\"The drive's white color, size, and position between a 2TB and larger white drive align with the White Seagate 250GB (catalog entry C). The label is partially obscured, but the catalog entries are the only plausible match.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.56, 0.49, 0.79, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Larger white drive, 'Seagate', size relative to others suggests higher capacity\\\",\\n      \\\"decision_reason\\\": \\\"The largest of the visible white drives, size and position relative to the other two white drives suggest it is the White Seagate 500GB (catalog entry D). The label is partially visible but consistent with catalog D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":397,\"total_tokens\":2212}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VLCBKXO2UXLOCCQBCN36T3ZEBS",
+  "finished_utc": "2026-12-11T13:32:27.589388+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

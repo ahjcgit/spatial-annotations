@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:24:05.810810+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "11f9912b0a5a3d8046beb082a56417acc04df2df48afe1fd020301dd1bc9c0b1",
+  "input_image_count": 2,
+  "request_ms": 26500.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 428,
+    "total_tokens": 2243
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        333,
+        120,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label and 2TB marking partially visible on top drive",
+      "decision_reason": "Black color and 'ST2000DM001' label (Seagate 2TB model) are visible despite angle"
+    },
+    {
+      "alias": "D",
+      "box": [
+        144,
+        333,
+        206,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate desktop HDD logo with 'ST3500DM001' visible on third drive",
+      "decision_reason": "Label clearly reads 'Seagate Desktop HDD' with 500GB capacity indication, matching key D"
+    },
+    {
+      "alias": "A",
+      "box": [
+        202,
+        339,
+        274,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD logo and 'WD10EALX' label visible on fourth drive",
+      "decision_reason": "Blue color and WD logo with 1TB capacity align with key A"
+    },
+    {
+      "alias": "C",
+      "box": [
+        278,
+        326,
+        341,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate label with 250GB capacity visible on fifth drive",
+      "decision_reason": "Smaller Seagate drive without 'Desktop HDD' badge, likely 250GB model (key C)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PJYX67N4SEKL43EBL45ISFV72X\",\"object\":\"chat.completion\",\"created\":1796991872,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.52, 0.25, 0.7], \\t\\t\\t\\t\\t  \\t\\t    \\t  \\t\\t           \\t\\t           \\t\\t           \\t\\t           \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label and 2TB marking partially visible on top drive\\\",\\n      \\\"decision_reason\\\": \\\"Black color and 'ST2000DM001' label (Seagate 2TB model) are visible despite angle\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.3, 0.52, 0.43, 0.71],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate desktop HDD logo with 'ST3500DM001' visible on third drive\\\",\\n      \\\"decision_reason\\\": \\\"Label clearly reads 'Seagate Desktop HDD' with 500GB capacity indication, matching key D\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.53, 0.57, 0.71],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD logo and 'WD10EALX' label visible on fourth drive\\\",\\n      \\\"decision_reason\\\": \\\"Blue color and WD logo with 1TB capacity align with key A\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.51, 0.71, 0.7],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate label with 250GB capacity visible on fifth drive\\\",\\n      \\\"decision_reason\\\": \\\"Smaller Seagate drive without 'Desktop HDD' badge, likely 250GB model (key C)\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":428,\"total_tokens\":2243}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PJYX67N4SEKL43EBL45ISFV72X",
+  "finished_utc": "2026-12-11T12:24:32.333032+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

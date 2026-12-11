@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:34:28.044291+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "85830bbb24f68ada5f1e27d56c4209f4c20d623fa1d2feb55123a188ee6ce35d",
+  "input_image_count": 1,
+  "request_ms": 10203.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 225,
+    "total_tokens": 704
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        145,
+        141,
+        218,
+        293
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with bar code and white label",
+      "decision_reason": "visible detail of drive with bar code and white label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        223,
+        141,
+        297,
+        310
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with white label and blue casing",
+      "decision_reason": "visible detail of drive with white label and blue casing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        306,
+        132,
+        387,
+        279
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with black label and blue casing",
+      "decision_reason": "visible detail of drive with black label and blue casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        394,
+        144,
+        467,
+        284
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with grey label and white casing",
+      "decision_reason": "visible detail of drive with grey label and white casing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-22KNXSCHRYP5ON477BTQNSLQLP\",\"object\":\"chat.completion\",\"created\":1797003278,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[302,221,454,458],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with bar code and white label\\\",\\\"decision_reason\\\":\\\"visible detail of drive with bar code and white label\\\"},{\\\"box_2d\\\":[465,221,619,484],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"drive with white label and blue casing\\\",\\\"decision_reason\\\":\\\"visible detail of drive with white label and blue casing\\\"},{\\\"box_2d\\\":[637,207,807,436],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"drive with black label and blue casing\\\",\\\"decision_reason\\\":\\\"visible detail of drive with black label and blue casing\\\"},{\\\"box_2d\\\":[820,225,972,443],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"drive with grey label and white casing\\\",\\\"decision_reason\\\":\\\"visible detail of drive with grey label and white casing\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":225,\"total_tokens\":704}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-22KNXSCHRYP5ON477BTQNSLQLP",
+  "finished_utc": "2026-12-11T15:34:38.272605+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

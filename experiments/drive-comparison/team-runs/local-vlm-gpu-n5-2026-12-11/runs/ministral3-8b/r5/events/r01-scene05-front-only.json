@@ -1,0 +1,109 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:07:06.756630+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "65f3c876adbd48ce843a5246cffddf33d49f49c740fb63e5eee761387cd65265",
+  "input_image_count": 2,
+  "request_ms": 20844.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 333,
+    "total_tokens": 2148
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        182,
+        358,
+        264,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with '2 TB' partially visible",
+      "decision_reason": "Drive on the left at the bottom is black with a label indicating '2 TB' storage capacity, matching the Seagate 2 TB model (B)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        397,
+        302,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with '250 GB' visible and 'Seagate' branding",
+      "decision_reason": "Middle drive has a white label with 'Seagate' branding and '250 GB' capacity, matching the catalog entry for C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        358,
+        350,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with '500 GB' visible and 'Seagate' branding",
+      "decision_reason": "Drive on the right has a white label with 'Seagate' branding and '500 GB' capacity, matching the catalog entry for D"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZPQFWM5OHXVCLIV6BWOCC5AJGM\",\"object\":\"chat.completion\",\"created\":1796998047,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.38, 0.56, 0.55, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive on the left at the bottom is black with a label indicating '2 TB' storage capacity, matching the Seagate 2 TB model (B)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.62, 0.63, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with '250 GB' visible and 'Seagate' branding\\\",\\n            \\\"decision_reason\\\": \\\"Middle drive has a white label with 'Seagate' branding and '250 GB' capacity, matching the catalog entry for C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.56, 0.73, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front label with '500 GB' visible and 'Seagate' branding\\\",\\n            \\\"decision_reason\\\": \\\"Drive on the right has a white label with 'Seagate' branding and '500 GB' capacity, matching the catalog entry for D\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":333,\"total_tokens\":2148}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZPQFWM5OHXVCLIV6BWOCC5AJGM",
+  "finished_utc": "2026-12-11T14:07:27.638255+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 2,
+    "missed": 2,
+    "unmatched": 1,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.6328252585737616,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.5158371040723982,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

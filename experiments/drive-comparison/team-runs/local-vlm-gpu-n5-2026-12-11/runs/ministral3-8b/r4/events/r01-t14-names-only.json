@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:29:50.290996+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "9db1e8a8e47c0387281da4de1c9264cdc150725af85901211f4b0dd1fa3e1b16",
+  "input_image_count": 1,
+  "request_ms": 22109.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 363,
+    "total_tokens": 1610
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        120,
+        333,
+        187,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color with 'Seagate' branding and '2TB' label",
+      "decision_reason": "The drive has a black exterior, and the label clearly shows 'Seagate' along with '2TB', matching the Black Seagate 2 TB (B) catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        187,
+        314,
+        245,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Blue 'Seagate' branding with '250 GB' label",
+      "decision_reason": "The drive shows a blue 'Seagate' logo and '250 GB' on the label, matching the White Seagate 250 GB (C) description, despite the label being blue instead of white."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        339,
+        317,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Silver/White 'Seagate' branding with '500 GB' label",
+      "decision_reason": "The drive is predominantly silver/white and shows '500 GB' on the label, matching the White Seagate 500 GB (D) catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2VDYNTTWEL6TFP4CREANIJCN55\",\"object\":\"chat.completion\",\"created\":1796995812,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.25, 0.52, 0.39, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color with 'Seagate' branding and '2TB' label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black exterior, and the label clearly shows 'Seagate' along with '2TB', matching the Black Seagate 2 TB (B) catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.49, 0.51, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Blue 'Seagate' branding with '250 GB' label\\\",\\n      \\\"decision_reason\\\": \\\"The drive shows a blue 'Seagate' logo and '250 GB' on the label, matching the White Seagate 250 GB (C) description, despite the label being blue instead of white.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.53, 0.66, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Silver/White 'Seagate' branding with '500 GB' label\\\",\\n      \\\"decision_reason\\\": \\\"The drive is predominantly silver/white and shows '500 GB' on the label, matching the White Seagate 500 GB (D) catalog entry.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":363,\"total_tokens\":1610}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2VDYNTTWEL6TFP4CREANIJCN55",
+  "finished_utc": "2026-12-11T13:30:12.430726+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

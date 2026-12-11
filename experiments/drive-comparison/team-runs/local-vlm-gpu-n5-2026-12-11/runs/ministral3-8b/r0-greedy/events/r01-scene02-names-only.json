@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:24:46.664503+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "f122fb65af463a7f7834cc69925db4036bfd5a8e3a01daf9bd9adc28d4ff567d",
+  "input_image_count": 1,
+  "request_ms": 18781.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 312,
+    "total_tokens": 1568
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        144,
+        224,
+        216,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text visible",
+      "decision_reason": "The drive has a white exterior with clear Seagate branding and '250 GB' labeling, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        230,
+        250,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' text visible",
+      "decision_reason": "The drive has a white exterior with clear Seagate branding and '500 GB' labeling, matching catalog entry D"
+    },
+    {
+      "alias": "A",
+      "box": [
+        134,
+        237,
+        182,
+        294
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' visible on the front",
+      "decision_reason": "The drive has a blue exterior with 'WD' branding visible, matching catalog entry A"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-T7A3JIZWMHVMCENHEXEB7DRM2H\",\"object\":\"chat.completion\",\"created\":1796912705,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [300, 350, 450, 450],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white exterior with clear Seagate branding and '250 GB' labeling, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [380, 360, 520, 470],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white exterior with clear Seagate branding and '500 GB' labeling, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [280, 370, 380, 460],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue exterior with 'WD' branding visible, matching catalog entry A\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":312,\"total_tokens\":1568}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-T7A3JIZWMHVMCENHEXEB7DRM2H",
+  "finished_utc": "2026-12-10T14:25:05.511568+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

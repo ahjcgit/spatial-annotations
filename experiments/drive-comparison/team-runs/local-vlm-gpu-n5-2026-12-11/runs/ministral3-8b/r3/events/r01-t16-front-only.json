@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:59:57.967661+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "59cc66d9af95ce7f6aa7f3858b081b0d7e740f87fe0788dd84ef257fe01ff850",
+  "input_image_count": 2,
+  "request_ms": 20625.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 329,
+    "total_tokens": 2144
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        339,
+        154,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' not fully legible but distinctive black color",
+      "decision_reason": "Only the black Seagate drive from the catalog matches the appearance and color of the leftmost drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        339,
+        216,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White front label with smaller capacity likely '250 GB'",
+      "decision_reason": "The middle drive is white and appears to be a Seagate model with a smaller capacity label; matches the characteristics of the white 250 GB Seagate."
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        339,
+        274,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White front label with larger capacity likely '500 GB'",
+      "decision_reason": "The rightmost drive is white with 'Seagate' and a larger capacity label, fitting the 500 GB Seagate model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FWJTFVWZK6WSJBW5FMESR52U6J\",\"object\":\"chat.completion\",\"created\":1796994018,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.53, 0.32, 0.69],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' not fully legible but distinctive black color\\\",\\n            \\\"decision_reason\\\": \\\"Only the black Seagate drive from the catalog matches the appearance and color of the leftmost drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.26, 0.53, 0.45, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White front label with smaller capacity likely '250 GB'\\\",\\n            \\\"decision_reason\\\": \\\"The middle drive is white and appears to be a Seagate model with a smaller capacity label; matches the characteristics of the white 250 GB Seagate.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.53, 0.57, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White front label with larger capacity likely '500 GB'\\\",\\n            \\\"decision_reason\\\": \\\"The rightmost drive is white with 'Seagate' and a larger capacity label, fitting the 500 GB Seagate model.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":329,\"total_tokens\":2144}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FWJTFVWZK6WSJBW5FMESR52U6J",
+  "finished_utc": "2026-12-11T13:00:18.629985+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

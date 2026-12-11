@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:08:42.364020+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "d004408070e9fb2f52a262b5d1ef61a7500e1223fa80cf70afe6ba1507e18873",
+  "input_image_count": 2,
+  "request_ms": 26969.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 435,
+    "total_tokens": 2250
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        120,
+        346,
+        197,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' branding and visible '2 TB' capacity sticker",
+      "decision_reason": "Matches the black Seagate 2 TB drive from the catalog (B). The visible text and branding are consistent with the provided reference."
+    },
+    {
+      "alias": "A",
+      "box": [
+        221,
+        346,
+        288,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker with 'WD' branding and '1.0TB' label",
+      "decision_reason": "Matches the blue WD drive from the catalog (A). The prominent blue label and 'WD' logo are distinctive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        352,
+        360,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 'Desktop HDD' and '500 GB' capacity",
+      "decision_reason": "Matches the white Seagate 500 GB drive from the catalog (D). The visible text and branding align with the reference image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        365,
+        346,
+        442,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' capacity and 'Barracuda' branding",
+      "decision_reason": "Matches the white Seagate 250 GB drive from the catalog (C). The text and branding fit the reference."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GJVETYGHKY5LQPAHOGSZISTYEG\",\"object\":\"chat.completion\",\"created\":1796990949,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.25, 0.54, 0.41, 0.64],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color with 'Seagate' branding and visible '2 TB' capacity sticker\\\",\\n            \\\"decision_reason\\\": \\\"Matches the black Seagate 2 TB drive from the catalog (B). The visible text and branding are consistent with the provided reference.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.54, 0.60, 0.66],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue sticker with 'WD' branding and '1.0TB' label\\\",\\n            \\\"decision_reason\\\": \\\"Matches the blue WD drive from the catalog (A). The prominent blue label and 'WD' logo are distinctive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.55, 0.75, 0.66],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with 'Desktop HDD' and '500 GB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"Matches the white Seagate 500 GB drive from the catalog (D). The visible text and branding align with the reference image.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.76, 0.54, 0.92, 0.65],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '250 GB' capacity and 'Barracuda' branding\\\",\\n            \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive from the catalog (C). The text and branding fit the reference.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":435,\"total_tokens\":2250}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GJVETYGHKY5LQPAHOGSZISTYEG",
+  "finished_utc": "2026-12-11T12:09:09.368696+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-all-views",
+  "case": "t12",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:27:21.604488+00:00",
+  "request_file": "requests\\r01-t12-all-views.json",
+  "request_sha256": "da63dae19a5fbfcf0c37829db88accf841274a51a799b8bd768c99b31115ea0f",
+  "input_image_count": 4,
+  "request_ms": 29765.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 461,
+    "total_tokens": 3412
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        14,
+        339,
+        101,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'ST3000DM001' label text",
+      "decision_reason": "This drive matches the black Seagate 2TB (catalog key B) based on the black color and visible 2TB model indication near the front label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        58,
+        346,
+        149,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front with 'ST32500N002' or similar 250GB label text",
+      "decision_reason": "This drive matches the white Seagate 250GB (catalog key C) based on the white color and recognizable smaller model size visible on the front label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        134,
+        339,
+        230,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The blue-colored label with visible 1TB capacity and WD branding clearly identifies this as the Blue WD (catalog key A)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        333,
+        274,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front with 'ST5000DM002' or similar 500GB capacity",
+      "decision_reason": "This drive's white color and visible 500GB or larger capacity label closely aligns with the White Seagate 500GB (catalog key D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-G27Z6KLFRA5I2JMNQHMEIPF5VW\",\"object\":\"chat.completion\",\"created\":1796992071,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.03, 0.53, 0.21, 0.69],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front with 'ST3000DM001' label text\\\",\\n      \\\"decision_reason\\\": \\\"This drive matches the black Seagate 2TB (catalog key B) based on the black color and visible 2TB model indication near the front label.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.12, 0.54, 0.31, 0.70],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white front with 'ST32500N002' or similar 250GB label text\\\",\\n      \\\"decision_reason\\\": \\\"This drive matches the white Seagate 250GB (catalog key C) based on the white color and recognizable smaller model size visible on the front label.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.28, 0.53, 0.48, 0.70],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue-colored label with visible 1TB capacity and WD branding clearly identifies this as the Blue WD (catalog key A).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.38, 0.52, 0.57, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white front with 'ST5000DM002' or similar 500GB capacity\\\",\\n      \\\"decision_reason\\\": \\\"This drive's white color and visible 500GB or larger capacity label closely aligns with the White Seagate 500GB (catalog key D).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":461,\"total_tokens\":3412}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-G27Z6KLFRA5I2JMNQHMEIPF5VW",
+  "finished_utc": "2026-12-11T12:27:51.404215+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

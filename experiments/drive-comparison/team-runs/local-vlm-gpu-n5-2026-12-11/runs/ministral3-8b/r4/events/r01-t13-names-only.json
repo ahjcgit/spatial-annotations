@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:37:32.392647+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "fa9dea6f5888014c7c026f84900aa55ef208f63edd10692106bc6a125e2f1675",
+  "input_image_count": 1,
+  "request_ms": 28031.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 469,
+    "total_tokens": 1716
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        77,
+        333,
+        130,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with '250' visible on front",
+      "decision_reason": "The drive is white, and the '250' marking corresponds to the Seagate 250 GB model in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        139,
+        307,
+        211,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with '2 TB' visible on front",
+      "decision_reason": "The drive is black with '2 TB' clearly marked, matching the Black Seagate 2 TB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        294,
+        274,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500' visible on front",
+      "decision_reason": "The drive is white with '500' clearly marked, indicating the Seagate 500 GB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        294,
+        346,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, similar to the other white drive with no '250' visible",
+      "decision_reason": "This drive looks like a white Seagate with no '250' visible on the front. Given the context and the other white drive being 250 GB, this one is likely also a Seagate but cannot definitively rule out 500 GB without closer inspection. Given no '250' is visible, the most probable match among remaining options is Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZXS4FCAGZWH7A6Y7AS54IB547N\",\"object\":\"chat.completion\",\"created\":1796996280,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.52, 0.27, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with '250' visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white, and the '250' marking corresponds to the Seagate 250 GB model in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.48, 0.44, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black label with '2 TB' visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black with '2 TB' clearly marked, matching the Black Seagate 2 TB model.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.46, 0.57, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with '500' visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with '500' clearly marked, indicating the Seagate 500 GB model.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.46, 0.72, 0.73],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label, similar to the other white drive with no '250' visible\\\",\\n      \\\"decision_reason\\\": \\\"This drive looks like a white Seagate with no '250' visible on the front. Given the context and the other white drive being 250 GB, this one is likely also a Seagate but cannot definitively rule out 500 GB without closer inspection. Given no '250' is visible, the most probable match among remaining options is Seagate 500 GB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":469,\"total_tokens\":1716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZXS4FCAGZWH7A6Y7AS54IB547N",
+  "finished_utc": "2026-12-11T13:38:00.454249+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

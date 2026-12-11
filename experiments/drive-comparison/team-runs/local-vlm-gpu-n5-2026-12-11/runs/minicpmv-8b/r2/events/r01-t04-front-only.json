@@ -1,0 +1,50 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:06:20.908163+00:00",
+  "request_file": "requests\\r01-t04-front-only.json",
+  "request_sha256": "2527e9f930cb661cb247dea7a2cd397ce679e10c606b3e7b659b6be430f9bcad",
+  "input_image_count": 2,
+  "request_ms": 69313.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 2347
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YMQL5MAJBPZLGQ2LJ4SS4MW4S3\",\"object\":\"chat.completion\",\"created\":1797001650,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[430,421,615,620],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black seagate 2 TB\\\",\\\"decision_reason\\\":\\\"black seagate 2 TB label on the drive in the middle of the table top.\\\"},{\\\"box_2d\\\":[135,250,390,439],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue wd label on the drive on the left in the table top. blue WD label is on the drive in the middle on the table top. blue WD label is on the drive on the right in the table top. blue WD label is on the drive on the far left in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label is on the drive on the far right in the table top. blue WD label\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1536,\"total_tokens\":2347}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YMQL5MAJBPZLGQ2LJ4SS4MW4S3",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:07:30.236722+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

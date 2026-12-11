@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:51:24.067111+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "77dce1b68481d029ae0a1a34d539f2fbee18c2ff6104286440ed3ba7d21fec47",
+  "input_image_count": 1,
+  "request_ms": 15906.0,
+  "usage": {
+    "prompt_tokens": 482,
+    "prompt_tokens_details": {
+      "cached_tokens": 279
+    },
+    "completion_tokens": 337,
+    "total_tokens": 819
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        53,
+        141,
+        154,
+        269
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Visible Seagate branding and size"
+    },
+    {
+      "alias": "B",
+      "box": [
+        106,
+        141,
+        202,
+        269
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "White Seagate 250 GB",
+      "decision_reason": "Visible Seagate branding and size"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        141,
+        254,
+        269
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Visible Seagate branding and size"
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        141,
+        307,
+        269
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Visible Seagate branding and size"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ERIM5WG6MP3IKXJMGYR72JLX3X\",\"object\":\"chat.completion\",\"created\":1796914300,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        110,\\n        220,\\n        320,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate branding and size\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        220,\\n        220,\\n        420,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate branding and size\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        330,\\n        220,\\n        530,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate branding and size\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        440,\\n        220,\\n        640,\\n        420\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate branding and size\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":482,\"prompt_tokens_details\":{\"cached_tokens\":279},\"completion_tokens\":337,\"total_tokens\":819}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ERIM5WG6MP3IKXJMGYR72JLX3X",
+  "finished_utc": "2026-12-10T14:51:40.019400+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

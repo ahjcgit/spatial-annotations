@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:53:01.737762+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "291e10172399a56b1dc87d195e70ce53d40c70b08f6ae9efa5b48c596049a771",
+  "input_image_count": 4,
+  "request_ms": 21015.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 282,
+    "total_tokens": 4868
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        342,
+        136,
+        445
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label visible",
+      "decision_reason": "The label on this drive clearly shows the WD logo and '1.0TB' capacity, matching catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        336,
+        228,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label visible",
+      "decision_reason": "This drive has a black label with the Seagate logo and is consistent with the 2 TB capacity of catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        238,
+        336,
+        322,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate 250 GB label visible",
+      "decision_reason": "The label on this drive clearly shows 'Seagate' and '250 GB', matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        330,
+        336,
+        418,
+        440
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate 500 GB label visible",
+      "decision_reason": "The label on this drive clearly shows 'Seagate' and '500GB', matching catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DTU7OBTTNVVIAPM3GWRR7VJ6T6\",\"object\":\"chat.completion\",\"created\":1796986402,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,535,284,695],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue WD label visible\\\",\\\"decision_reason\\\":\\\"The label on this drive clearly shows the WD logo and '1.0TB' capacity, matching catalog A.\\\"},{\\\"bbox_1000\\\":[298,525,475,680],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black Seagate label visible\\\",\\\"decision_reason\\\":\\\"This drive has a black label with the Seagate logo and is consistent with the 2 TB capacity of catalog B.\\\"},{\\\"bbox_1000\\\":[495,525,671,680],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white Seagate 250 GB label visible\\\",\\\"decision_reason\\\":\\\"The label on this drive clearly shows 'Seagate' and '250 GB', matching catalog C.\\\"},{\\\"bbox_1000\\\":[687,525,870,688],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white Seagate 500 GB label visible\\\",\\\"decision_reason\\\":\\\"The label on this drive clearly shows 'Seagate' and '500GB', matching catalog D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":282,\"total_tokens\":4868}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DTU7OBTTNVVIAPM3GWRR7VJ6T6",
+  "finished_utc": "2026-12-11T10:53:22.788503+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.8404435256530727
+    }
+  ]
+}

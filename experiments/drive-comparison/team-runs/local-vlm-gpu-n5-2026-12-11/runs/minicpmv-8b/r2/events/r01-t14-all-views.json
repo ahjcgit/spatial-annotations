@@ -1,0 +1,63 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:10:27.457096+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "23eede962c800a60b545584863b4f461cb2ae27c3b691990a8571a43d24a0179",
+  "input_image_count": 4,
+  "request_ms": 4031.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 68,
+    "total_tokens": 1543
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        166,
+        271,
+        326,
+        468
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 1 TB and Western Digital",
+      "decision_reason": "Visible label with 1 TB and Western Digital on front top right corner of drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-22KEGDTJSEPVBDRI6PF3M54VP2\",\"object\":\"chat.completion\",\"created\":1797001831,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,423,680,732],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 1 TB and Western Digital\\\",\\\"decision_reason\\\":\\\"Visible label with 1 TB and Western Digital on front top right corner of drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":68,\"total_tokens\":1543}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-22KEGDTJSEPVBDRI6PF3M54VP2",
+  "finished_utc": "2026-12-11T15:10:31.519504+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

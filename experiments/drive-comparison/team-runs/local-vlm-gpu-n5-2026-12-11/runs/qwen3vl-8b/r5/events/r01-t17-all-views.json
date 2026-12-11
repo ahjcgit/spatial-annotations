@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:19:21.248574+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "31ffb5b61f09233b2f5c4f402b7ae9645270e84b94b6a4e3780f8d3f35ebaddc",
+  "input_image_count": 4,
+  "request_ms": 25625.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 339,
+    "total_tokens": 4925
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        47,
+        340,
+        137,
+        445
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label visible",
+      "decision_reason": "The drive on the far left has a blue WD label, matching drive A's front view."
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        335,
+        233,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label visible",
+      "decision_reason": "The second drive from the left has a black Seagate label, matching drive B's front view."
+    },
+    {
+      "alias": "C",
+      "box": [
+        239,
+        336,
+        329,
+        440
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB text",
+      "decision_reason": "The third drive from the left has a white Seagate label with '250 GB' visible, matching drive C's front view."
+    },
+    {
+      "alias": "D",
+      "box": [
+        331,
+        336,
+        421,
+        445
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 500 GB text",
+      "decision_reason": "The drive on the far right has a white Seagate label with '500 GB' visible, matching drive D's front view."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GM762O7Y6ASH42A3VB4RNULI4V\",\"object\":\"chat.completion\",\"created\":1796987986,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [98, 531, 285, 695], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label visible\\\", \\\"decision_reason\\\": \\\"The drive on the far left has a blue WD label, matching drive A's front view.\\\"}, {\\\"bbox_1000\\\": [298, 524, 486, 687], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label visible\\\", \\\"decision_reason\\\": \\\"The second drive from the left has a black Seagate label, matching drive B's front view.\\\"}, {\\\"bbox_1000\\\": [497, 525, 686, 687], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB text\\\", \\\"decision_reason\\\": \\\"The third drive from the left has a white Seagate label with '250 GB' visible, matching drive C's front view.\\\"}, {\\\"bbox_1000\\\": [689, 525, 878, 695], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with 500 GB text\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a white Seagate label with '500 GB' visible, matching drive D's front view.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":339,\"total_tokens\":4925}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GM762O7Y6ASH42A3VB4RNULI4V",
+  "finished_utc": "2026-12-11T11:19:46.942858+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.843883778121869
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:15:34.541005+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "4ae276a3ba9477fc177db99d126bd2c3c41a688bec3c5e9df5280417c2440cf7",
+  "input_image_count": 1,
+  "request_ms": 16812.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 236,
+    "total_tokens": 1561
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        66,
+        306,
+        177,
+        437
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB text",
+      "decision_reason": "Label clearly shows 'Seagate' and '250 GB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        180,
+        304,
+        291,
+        444
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB text",
+      "decision_reason": "Label clearly shows 'Seagate' and '250 GB'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        318,
+        301,
+        458,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label with 2 TB text",
+      "decision_reason": "Label clearly shows 'Seagate' and '2 TB'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QB7PQLNUT24YRAPUNB3CVXHZJI\",\"object\":\"chat.completion\",\"created\":1796984151,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [137, 478, 368, 683], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB text\\\", \\\"decision_reason\\\": \\\"Label clearly shows 'Seagate' and '250 GB'.\\\"}, {\\\"bbox_1000\\\": [375, 475, 607, 694], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB text\\\", \\\"decision_reason\\\": \\\"Label clearly shows 'Seagate' and '250 GB'.\\\"}, {\\\"bbox_1000\\\": [663, 470, 955, 721], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label with 2 TB text\\\", \\\"decision_reason\\\": \\\"Label clearly shows 'Seagate' and '2 TB'.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":236,\"total_tokens\":1561}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QB7PQLNUT24YRAPUNB3CVXHZJI",
+  "finished_utc": "2026-12-11T10:15:51.384886+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.9568965517241379
+    }
+  ]
+}

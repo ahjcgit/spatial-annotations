@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:22:07.630029+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "b971cb6e7990562ba97220b76c162950f603d81cde1884c56172ab08cf32e00c",
+  "input_image_count": 1,
+  "request_ms": 16485.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 368,
+    "total_tokens": 847
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        117,
+        194,
+        228,
+        392
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Visible label and model number on drive 1 indicates it is a blue branded 3.5 inch SATA hard drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        235,
+        191,
+        320,
+        367
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and model number on drive 2 indicates it is a black branded 3.5 inch SATA hard drive with 2 TB of capacity.",
+      "decision_reason": "Visible label and model number on drive 2 indicates it is a black branded 3.5 inch SATA hard drive with 2 TB of capacity."
+    },
+    {
+      "alias": "C",
+      "box": [
+        316,
+        190,
+        396,
+        364
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and model number on drive 3 indicates it is a white branded 3.5 inch SATA hard drive with 250 GB of capacity.",
+      "decision_reason": "Visible label and model number on drive 3 indicates it is a white branded 3.5 inch SATA hard drive with 250 GB of capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        409,
+        199,
+        479,
+        346
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and model number on drive 4 indicates it is a white branded 3.5 inch SATA hard drive with 500 GB of capacity.",
+      "decision_reason": "Visible label and model number on drive 4 indicates it is a white branded 3.5 inch SATA hard drive with 500 GB of capacity."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EZBTV5RJBV466WTVBXKRXKVA47\",\"object\":\"chat.completion\",\"created\":1797006144,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[244,303,474,613],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Visible label and model number on drive 1 indicates it is a blue branded 3.5 inch SATA hard drive.\\\"},{\\\"box_2d\\\":[490,299,667,574],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible label and model number on drive 2 indicates it is a black branded 3.5 inch SATA hard drive with 2 TB of capacity.\\\", \\\"decision_reason\\\":\\\"Visible label and model number on drive 2 indicates it is a black branded 3.5 inch SATA hard drive with 2 TB of capacity.\\\"},{\\\"box_2d\\\":[658,297,825,569],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible label and model number on drive 3 indicates it is a white branded 3.5 inch SATA hard drive with 250 GB of capacity.\\\", \\\"decision_reason\\\":\\\"Visible label and model number on drive 3 indicates it is a white branded 3.5 inch SATA hard drive with 250 GB of capacity.\\\"},{\\\"box_2d\\\":[852,311,998,540],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible label and model number on drive 4 indicates it is a white branded 3.5 inch SATA hard drive with 500 GB of capacity.\\\", \\\"decision_reason\\\":\\\"Visible label and model number on drive 4 indicates it is a white branded 3.5 inch SATA hard drive with 500 GB of capacity.\\\"}] }\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":368,\"total_tokens\":847}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EZBTV5RJBV466WTVBXKRXKVA47",
+  "finished_utc": "2026-12-11T16:22:24.148869+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

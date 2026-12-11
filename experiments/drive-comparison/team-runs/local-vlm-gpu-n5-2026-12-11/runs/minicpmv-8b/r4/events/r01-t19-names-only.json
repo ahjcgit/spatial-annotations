@@ -1,0 +1,133 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:03:00.349861+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "1f4e1d3ca7bcdf95fb3e924f0dd6a97996245520ffef0eeb1dd7d5b837ccf2e3",
+  "input_image_count": 1,
+  "request_ms": 12844.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 288,
+    "total_tokens": 767
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        252,
+        173,
+        376
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with black label and blue casing."
+    },
+    {
+      "alias": "B",
+      "box": [
+        164,
+        252,
+        221,
+        374
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and blue casing."
+    },
+    {
+      "alias": "C",
+      "box": [
+        208,
+        252,
+        264,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and black casing."
+    },
+    {
+      "alias": "D",
+      "box": [
+        255,
+        247,
+        313,
+        380
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and black casing."
+    },
+    {
+      "alias": "D",
+      "box": [
+        297,
+        246,
+        361,
+        378
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and black casing."
+    },
+    {
+      "alias": "D",
+      "box": [
+        390,
+        252,
+        449,
+        373
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and black casing."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SQJ2HMR3GQM2BPAU7FAGUQZTW2\",\"object\":\"chat.completion\",\"created\":1797004993,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[231,393,361,587],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with black label and blue casing.\\\"},{\\\"box_2d\\\":[341,394,461,584],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and blue casing.\\\"},{\\\"box_2d\\\":[433,393,550,590],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and black casing.\\\"},{\\\"box_2d\\\":[531,386,652,593],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and black casing.\\\"},{\\\"box_2d\\\":[619,385,752,591],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and black casing.\\\"},{\\\"box_2d\\\":[813,393,935,583],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and black casing.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":288,\"total_tokens\":767}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SQJ2HMR3GQM2BPAU7FAGUQZTW2",
+  "finished_utc": "2026-12-11T16:03:13.228352+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.5894590846047156
+    }
+  ]
+}

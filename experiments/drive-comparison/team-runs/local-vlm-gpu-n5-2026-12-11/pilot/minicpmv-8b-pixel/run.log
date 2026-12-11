@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "%USERPROFILE%\Downloads\drive-vlm-qwen3vl-8b\kit-n5\drive_vlm_matrix.py", line 912, in <module>
+    args.matrix_action(args)
+  File "%USERPROFILE%\Downloads\drive-vlm-qwen3vl-8b\kit-n5\drive_vlm_matrix.py", line 770, in benchmark
+    summarize(a.out, events)
+  File "%USERPROFILE%\Downloads\drive-vlm-qwen3vl-8b\kit-n5\drive_vlm_matrix.py", line 510, in summarize
+    left, right = arms[first], arms[second]
+                  ~~~~^^^^^^^
+KeyError: 'front-only'
+EXIT 1 

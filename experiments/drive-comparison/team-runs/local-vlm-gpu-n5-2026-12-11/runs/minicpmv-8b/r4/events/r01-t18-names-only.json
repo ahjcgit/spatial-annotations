@@ -1,0 +1,107 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:04:08.897092+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "5744b308afcc92e9b504879bc925638f3d2d2233a3bff93debec05d2d79d0182",
+  "input_image_count": 1,
+  "request_ms": 10781.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 237,
+    "total_tokens": 716
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        169,
+        232,
+        275,
+        458
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white seagate 250 gb drive with blue label",
+      "decision_reason": "white seagate drive with blue label and writing on label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        236,
+        220,
+        328,
+        452
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 tb drive with green label",
+      "decision_reason": "black seagate drive with green label and writing on label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        12,
+        230,
+        146,
+        446
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "blue wd drive in box",
+      "decision_reason": "blue wd drive in box with bar code label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        332,
+        225,
+        432,
+        445
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white seagate 500 gb drive with blue label",
+      "decision_reason": "white seagate drive with blue label and writing on label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JZU3ZNWUIGXGTCRAM4R6GQVPXU\",\"object\":\"chat.completion\",\"created\":1797005059,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[352,363,572,715],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white seagate 250 gb drive with blue label\\\",\\\"decision_reason\\\":\\\"white seagate drive with blue label and writing on label\\\"},{\\\"box_2d\\\":[492,343,684,707],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black seagate 2 tb drive with green label\\\",\\\"decision_reason\\\":\\\"black seagate drive with green label and writing on label\\\"},{\\\"box_2d\\\":[25,360,304,697],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"blue wd drive in box\\\",\\\"decision_reason\\\":\\\"blue wd drive in box with bar code label\\\"},{\\\"box_2d\\\":[691,352,899,695],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white seagate 500 gb drive with blue label\\\",\\\"decision_reason\\\":\\\"white seagate drive with blue label and writing on label\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":237,\"total_tokens\":716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JZU3ZNWUIGXGTCRAM4R6GQVPXU",
+  "finished_utc": "2026-12-11T16:04:19.706761+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.6061313111672824
+    }
+  ]
+}

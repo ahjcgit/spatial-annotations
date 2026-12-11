@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:48:49.008328+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "b787da93c5488b1412e8dfca9c474bc280b1960d4852ac7611e44a7461978ca4",
+  "input_image_count": 1,
+  "request_ms": 22140.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 362,
+    "total_tokens": 1609
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        77,
+        256,
+        211,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo and '1TB' capacity",
+      "decision_reason": "The drive has a distinct blue label with the WD logo and '1TB' marking, matching the catalog description for 'Blue WD'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        202,
+        198,
+        312,
+        339
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, partially readable 'Seagate' and '250' visible",
+      "decision_reason": "The drive has a white label with partial visibility of 'Seagate' and '250 GB' text, matching the catalog description for 'White Seagate 250 GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        283,
+        179,
+        370,
+        314
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, 'Seagate' and '500' partially visible, similar size to the known 500GB model",
+      "decision_reason": "The drive's white label matches the 500 GB Seagate model in size and partial text visibility, aligning with the catalog description for 'White Seagate 500 GB'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-M6KHRXPPAUHWH2TGG2EVBQLWJG\",\"object\":\"chat.completion\",\"created\":1796989751,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.16, 0.4, 0.44, 0.68],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' logo and '1TB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo and '1TB' marking, matching the catalog description for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.42, 0.31, 0.65, 0.53],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label, partially readable 'Seagate' and '250' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with partial visibility of 'Seagate' and '250 GB' text, matching the catalog description for 'White Seagate 250 GB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.59, 0.28, 0.77, 0.49],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label, 'Seagate' and '500' partially visible, similar size to the known 500GB model\\\",\\n            \\\"decision_reason\\\": \\\"The drive's white label matches the 500 GB Seagate model in size and partial text visibility, aligning with the catalog description for 'White Seagate 500 GB'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":362,\"total_tokens\":1609}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-M6KHRXPPAUHWH2TGG2EVBQLWJG",
+  "finished_utc": "2026-12-11T11:49:11.199755+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:48:35.034750+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "9975a5177be63454cc63d74d12aba6e817fd9225e9259e81106178719aab5bf0",
+  "input_image_count": 2,
+  "request_ms": 3063.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 58,
+    "total_tokens": 869
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        10,
+        13,
+        154,
+        275
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue wd front",
+      "decision_reason": "front of drive with blue label and white background with green label on side"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RY2PF4XA6FMFOI2EI75JNIFAM2\",\"object\":\"chat.completion\",\"created\":1797004118,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[20,20,320,430],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue wd front\\\",\\\"decision_reason\\\":\\\"front of drive with blue label and white background with green label on side\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":58,\"total_tokens\":869}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RY2PF4XA6FMFOI2EI75JNIFAM2",
+  "finished_utc": "2026-12-11T15:48:38.118648+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

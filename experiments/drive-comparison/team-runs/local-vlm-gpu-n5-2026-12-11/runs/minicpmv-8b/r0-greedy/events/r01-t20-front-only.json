@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-10T15:00:31.620618+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "55251bd2eb1c1be8f80088fb3959d5edb21446cd2350d2ded2a865dfa472e7a3",
+  "input_image_count": 2,
+  "request_ms": 16140.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 334,
+    "total_tokens": 1148
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible detail",
+      "decision_reason": "Drive with blue label and 'WD' on it"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible detail",
+      "decision_reason": "Drive with black label and 'Seagate' on it"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible detail",
+      "decision_reason": "Drive with white label and 'Seagate' on it"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible detail",
+      "decision_reason": "Drive with white label and 'Seagate' on it"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DQJY7LQX525QRCVDNPOU5OBZ7Z\",\"object\":\"chat.completion\",\"created\":1796914847,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible detail\\\",\\n      \\\"decision_reason\\\": \\\"Drive with blue label and 'WD' on it\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible detail\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and 'Seagate' on it\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible detail\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and 'Seagate' on it\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible detail\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and 'Seagate' on it\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":334,\"total_tokens\":1148}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DQJY7LQX525QRCVDNPOU5OBZ7Z",
+  "finished_utc": "2026-12-10T15:00:47.790766+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:03:04.253480+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "11975ad0b7e840339662cd3f9d9c70934cbafad9209cb6bbc6a3c0720726a217",
+  "input_image_count": 1,
+  "request_ms": 16390.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 364,
+    "total_tokens": 843
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        87,
+        233,
+        164,
+        365
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Drive with white casing and blue sticker",
+      "decision_reason": "Visible drive with white casing and blue sticker indicating a WD brand hard drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        122,
+        232,
+        202,
+        364
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with white casing and black sticker",
+      "decision_reason": "Visible drive with white casing and black sticker indicating a Seagate brand hard drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        161,
+        228,
+        242,
+        360
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with black casing and white sticker",
+      "decision_reason": "Visible drive with black casing and white sticker indicating a Seagate brand hard drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        228,
+        281,
+        356
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with black casing and no visible sticker",
+      "decision_reason": "Visible drive with black casing and no visible sticker indicating a Seagate brand hard drive"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-J4YJK6PEP6XSQKWEKOVEO6PCYZ\",\"object\":\"chat.completion\",\"created\":1797001400,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                181,\\n                364,\\n                342,\\n                570\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Drive with white casing and blue sticker\\\",\\n            \\\"decision_reason\\\": \\\"Visible drive with white casing and blue sticker indicating a WD brand hard drive\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                255,\\n                363,\\n                420,\\n                569\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Drive with white casing and black sticker\\\",\\n            \\\"decision_reason\\\": \\\"Visible drive with white casing and black sticker indicating a Seagate brand hard drive\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                335,\\n                357,\\n                505,\\n                562\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Drive with black casing and white sticker\\\",\\n            \\\"decision_reason\\\": \\\"Visible drive with black casing and white sticker indicating a Seagate brand hard drive\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                421,\\n                356,\\n                585,\\n                556\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Drive with black casing and no visible sticker\\\",\\n            \\\"decision_reason\\\": \\\"Visible drive with black casing and no visible sticker indicating a Seagate brand hard drive\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":364,\"total_tokens\":843}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-J4YJK6PEP6XSQKWEKOVEO6PCYZ",
+  "finished_utc": "2026-12-11T15:03:20.659998+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

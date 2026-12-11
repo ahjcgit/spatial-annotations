@@ -1,0 +1,115 @@
+{
+  "id": "r01-t08-all-views",
+  "case": "t08",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:05:27.951134+00:00",
+  "request_file": "requests\\r01-t08-all-views.json",
+  "request_sha256": "44157a0070fc160ecffab63d6597a826e8172754d432c3103f2e9ef58d433592",
+  "input_image_count": 4,
+  "request_ms": 34094.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 521,
+    "total_tokens": 3472
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        269,
+        240,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and '2 TB' text partially visible on the sticker",
+      "decision_reason": "The drive is black with the 'Seagate' branding and partial visibility of the '2 TB' label on the front, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        288,
+        312,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Small capacity sticker with 'Seagate' branding and '250 GB' partially visible",
+      "decision_reason": "The drive has a smaller capacity sticker compared to the others and the 'Seagate' branding matches catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        256,
+        384,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Larger 'Seagate' branding with '500 GB' label visible",
+      "decision_reason": "The size of the label and the '500 GB' visible on the front matches catalog entry D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        288,
+        216,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Seagate branding with black case and partially visible '2 TB' text",
+      "decision_reason": "Consistent with the second drive from the left in the target image, the black casing and '2 TB' capacity align with catalog entry B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        374,
+        352,
+        432,
+        512
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue sticker with 'WD' and '1 TB' visible on a gold casing",
+      "decision_reason": "Distinctive blue sticker with 'WD' branding and the '1 TB' label matches catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NVZPITSEISTA5EW7MM6LZ5PABE\",\"object\":\"chat.completion\",\"created\":1796990762,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.2, 0.42, 0.5, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and '2 TB' text partially visible on the sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the 'Seagate' branding and partial visibility of the '2 TB' label on the front, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.45, 0.65, 0.7],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Small capacity sticker with 'Seagate' branding and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a smaller capacity sticker compared to the others and the 'Seagate' branding matches catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.65, 0.4, 0.8, 0.72],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Larger 'Seagate' branding with '500 GB' label visible\\\",\\n            \\\"decision_reason\\\": \\\"The size of the label and the '500 GB' visible on the front matches catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.3, 0.45, 0.45, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Seagate branding with black case and partially visible '2 TB' text\\\",\\n            \\\"decision_reason\\\": \\\"Consistent with the second drive from the left in the target image, the black casing and '2 TB' capacity align with catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.78, 0.55, 0.9, 0.8],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue sticker with 'WD' and '1 TB' visible on a gold casing\\\",\\n            \\\"decision_reason\\\": \\\"Distinctive blue sticker with 'WD' branding and the '1 TB' label matches catalog entry A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":521,\"total_tokens\":3472}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NVZPITSEISTA5EW7MM6LZ5PABE",
+  "finished_utc": "2026-12-11T12:06:02.057841+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

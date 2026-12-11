@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:39:45.091338+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "472df1d7cd341fb3831aa6471ed79a11bfc8188813a4ed7697a301c0e035860e",
+  "input_image_count": 2,
+  "request_ms": 24078.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 390,
+    "total_tokens": 2205
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        221,
+        397,
+        312,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate branding with '2TB' sticker partially visible",
+      "decision_reason": "The drive has a black cover and is a Seagate model. The '2TB' sticker is not fully legible but matches the catalog key B for Black Seagate 2TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        283,
+        397,
+        370,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Gold color, Seagate branding, '500 GB' label visible",
+      "decision_reason": "The drive is gold-colored and has the Seagate logo with '500 GB' clearly visible, matching catalog key D for White Seagate 500 GB (color similarity and branding)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        187,
+        397,
+        240,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Gold color, Seagate branding, smaller size compared to others, '250 GB' partially visible or inferred",
+      "decision_reason": "The drive is gold, Seagate branded, and smaller than the 500 GB drive. Given the absence of a visible '250 GB' label, the size and branding strongly suggest catalog key C for White Seagate 250 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AP6M6OCTRW5HFQ323QVQEBIOMY\",\"object\":\"chat.completion\",\"created\":1796996409,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.46, 0.62, 0.65, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color, Seagate branding with '2TB' sticker partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black cover and is a Seagate model. The '2TB' sticker is not fully legible but matches the catalog key B for Black Seagate 2TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.59, 0.62, 0.77, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Gold color, Seagate branding, '500 GB' label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is gold-colored and has the Seagate logo with '500 GB' clearly visible, matching catalog key D for White Seagate 500 GB (color similarity and branding).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.62, 0.50, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Gold color, Seagate branding, smaller size compared to others, '250 GB' partially visible or inferred\\\",\\n      \\\"decision_reason\\\": \\\"The drive is gold, Seagate branded, and smaller than the 500 GB drive. Given the absence of a visible '250 GB' label, the size and branding strongly suggest catalog key C for White Seagate 250 GB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":390,\"total_tokens\":2205}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AP6M6OCTRW5HFQ323QVQEBIOMY",
+  "finished_utc": "2026-12-11T13:40:09.207934+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

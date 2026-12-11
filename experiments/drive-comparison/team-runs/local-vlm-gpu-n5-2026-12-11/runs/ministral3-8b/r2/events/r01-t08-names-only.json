@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:26:55.066079+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "b9692229a030526bc09fa591adc8114ec0158fc0044fb6f3c1ea8e80f51b81b6",
+  "input_image_count": 1,
+  "request_ms": 26437.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 439,
+    "total_tokens": 1686
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        139,
+        371,
+        211,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Silver/white front panel, 'Seagate' branding and '250 GB' label visible",
+      "decision_reason": "The drive\u2019s size (relative to others) and the label \u2018250 GB\u2019 on the front panel matches catalog item C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        365,
+        288,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Silver/white front panel with '500 GB' and 'Seagate' branding visible",
+      "decision_reason": "The front label \u2018500 GB\u2019 and similar Seagate branding confirm this matches catalog item D (White Seagate 500 GB)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        293,
+        365,
+        365,
+        499
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black exterior with 'Seagate' and '2 TB' visible on the front panel",
+      "decision_reason": "The black color and '2 TB' label directly match catalog item B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        370,
+        371,
+        446,
+        512
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue front panel with 'WD' branding visible",
+      "decision_reason": "The blue color and 'WD' logo on the front indicate this is the Blue WD drive from catalog item A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YSR3HUF2YXAD36YEIQ52JBLVFU\",\"object\":\"chat.completion\",\"created\":1796992041,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.29, 0.58, 0.44, 0.8],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Silver/white front panel, 'Seagate' branding and '250 GB' label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive\u2019s size (relative to others) and the label \u2018250 GB\u2019 on the front panel matches catalog item C (White Seagate 250 GB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.57, 0.6, 0.79],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Silver/white front panel with '500 GB' and 'Seagate' branding visible\\\",\\n      \\\"decision_reason\\\": \\\"The front label \u2018500 GB\u2019 and similar Seagate branding confirm this matches catalog item D (White Seagate 500 GB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.61, 0.57, 0.76, 0.78],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black exterior with 'Seagate' and '2 TB' visible on the front panel\\\",\\n      \\\"decision_reason\\\": \\\"The black color and '2 TB' label directly match catalog item B (Black Seagate 2 TB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.77, 0.58, 0.93, 0.8],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue front panel with 'WD' branding visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue color and 'WD' logo on the front indicate this is the Blue WD drive from catalog item A.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":439,\"total_tokens\":1686}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YSR3HUF2YXAD36YEIQ52JBLVFU",
+  "finished_utc": "2026-12-11T12:27:21.542492+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

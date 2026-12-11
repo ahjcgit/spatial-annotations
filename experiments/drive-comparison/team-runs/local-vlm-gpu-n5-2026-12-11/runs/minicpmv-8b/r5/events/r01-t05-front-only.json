@@ -1,0 +1,63 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:32:39.959871+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "e4cde3edc8931f96777fac3ea1a9c833a39380ce5c8756bcae54a2b9941521a1",
+  "input_image_count": 2,
+  "request_ms": 4734.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 92,
+    "total_tokens": 903
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        175,
+        202,
+        301,
+        445
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a silver hard drive with a label that reads '1.0TB' on it",
+      "decision_reason": "drives A and B are similar, but drive A has a visible label that reads '1.0TB' and it is the drive in the target scene"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IQ77CW3S4ZCJY23CFYGRPCEYST\",\"object\":\"chat.completion\",\"created\":1797006764,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[365,315,628,695],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a silver hard drive with a label that reads '1.0TB' on it\\\",\\\"decision_reason\\\":\\\"drives A and B are similar, but drive A has a visible label that reads '1.0TB' and it is the drive in the target scene\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":92,\"total_tokens\":903}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IQ77CW3S4ZCJY23CFYGRPCEYST",
+  "finished_utc": "2026-12-11T16:32:44.722765+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

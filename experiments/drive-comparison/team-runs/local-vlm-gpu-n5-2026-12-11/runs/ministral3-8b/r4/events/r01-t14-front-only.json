@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-front-only",
+  "case": "t14",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:51:18.239121+00:00",
+  "request_file": "requests\\r01-t14-front-only.json",
+  "request_sha256": "271785051d0b5df9f2bcb97fa620c2988b5de46c72db0870f6f07fddb0c74589",
+  "input_image_count": 2,
+  "request_ms": 20422.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 329,
+    "total_tokens": 2144
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        333,
+        206,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate logo with '2TB' capacity label partially visible",
+      "decision_reason": "The drive matches the cataloged black Seagate 2TB (B) based on color and visible labeling despite partial obscurity."
+    },
+    {
+      "alias": "A",
+      "box": [
+        154,
+        339,
+        254,
+        499
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD sticker and '1TB' label",
+      "decision_reason": "The blue label with 'WD' and the '1TB' capacity confirms this is a Blue WD drive (A)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        352,
+        403,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "golden metallic color, Seagate logo with 'Desktop HDD' and 500GB capacity label",
+      "decision_reason": "Matches the white/golden Seagate 500GB (D) drive from the catalog due to visible 500GB label and branding."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4YQJKYU3F3TYQ3DTGLYJKOCSU7\",\"object\":\"chat.completion\",\"created\":1796997098,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.17, 0.52, 0.43, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate logo with '2TB' capacity label partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the cataloged black Seagate 2TB (B) based on color and visible labeling despite partial obscurity.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.53, 0.53, 0.78],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD sticker and '1TB' label\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with 'WD' and the '1TB' capacity confirms this is a Blue WD drive (A).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.55, 0.84, 0.77],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"golden metallic color, Seagate logo with 'Desktop HDD' and 500GB capacity label\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white/golden Seagate 500GB (D) drive from the catalog due to visible 500GB label and branding.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":329,\"total_tokens\":2144}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4YQJKYU3F3TYQ3DTGLYJKOCSU7",
+  "finished_utc": "2026-12-11T13:51:38.678353+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:25:39.319458+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "b592552ba89773236344e7441fcb64789200f06dbd13a3f014f61cc762cd4c67",
+  "input_image_count": 1,
+  "request_ms": 16812.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 236,
+    "total_tokens": 1561
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        314,
+        160,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The blue label and WD branding are visible, matching catalog A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        156,
+        314,
+        226,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, matching catalog B"
+    },
+    {
+      "alias": "B",
+      "box": [
+        226,
+        303,
+        296,
+        396
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, matching catalog B"
+    },
+    {
+      "alias": "B",
+      "box": [
+        296,
+        312,
+        370,
+        400
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, matching catalog B"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MQPMQPELT772665FLYIJRHQHN2\",\"object\":\"chat.completion\",\"created\":1796984756,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[175,490,334,660],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD logo\\\",\\\"decision_reason\\\":\\\"The blue label and WD branding are visible, matching catalog A\\\"},{\\\"bbox_1000\\\":[325,490,471,620],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a white label, matching catalog B\\\"},{\\\"bbox_1000\\\":[471,474,617,618],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a white label, matching catalog B\\\"},{\\\"bbox_1000\\\":[617,488,771,625],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and a white label, matching catalog B\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":236,\"total_tokens\":1561}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MQPMQPELT772665FLYIJRHQHN2",
+  "finished_utc": "2026-12-11T10:25:56.182848+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8850498338870432
+    }
+  ]
+}

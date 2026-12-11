@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:24:44.762710+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "b243fa9073717aae983cc0fd474ac2a09b12d91ce5f632dfa1314922c657b0d1",
+  "input_image_count": 2,
+  "request_ms": 26547.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 431,
+    "total_tokens": 2246
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        43,
+        333,
+        120,
+        499
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, 2TB label not visible but format matches catalog example",
+      "decision_reason": "Matches the catalog image for 'Black Seagate 2 TB' (B) based on branding and visible drive structure. No capacity label visible but design aligns perfectly."
+    },
+    {
+      "alias": "B",
+      "box": [
+        120,
+        339,
+        187,
+        506
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and drive structure, partially obscured but consistent with B",
+      "decision_reason": "Likely another Black Seagate 2 TB drive due to visual similarity to the first detected drive (B) and catalog reference."
+    },
+    {
+      "alias": "A",
+      "box": [
+        187,
+        333,
+        254,
+        506
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue stripe on the top edge, WD branding partially visible",
+      "decision_reason": "Matches the catalog reference for 'Blue WD' (A) due to the distinctive blue stripe and WD branding."
+    },
+    {
+      "alias": "C",
+      "box": [
+        250,
+        339,
+        322,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate branding with 250GB label (partially obscured) and silver finish",
+      "decision_reason": "Matches the catalog reference for 'White Seagate 250 GB' (C) despite the capacity label not being completely visible."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6V5PRKZ7XHEYCEWEB34QXLTL6S\",\"object\":\"chat.completion\",\"created\":1796995511,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.52, 0.25, 0.78],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate branding, 2TB label not visible but format matches catalog example\\\",\\n      \\\"decision_reason\\\": \\\"Matches the catalog image for 'Black Seagate 2 TB' (B) based on branding and visible drive structure. No capacity label visible but design aligns perfectly.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.25, 0.53, 0.39, 0.79],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and drive structure, partially obscured but consistent with B\\\",\\n      \\\"decision_reason\\\": \\\"Likely another Black Seagate 2 TB drive due to visual similarity to the first detected drive (B) and catalog reference.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.52, 0.53, 0.79],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue stripe on the top edge, WD branding partially visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the catalog reference for 'Blue WD' (A) due to the distinctive blue stripe and WD branding.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.53, 0.67, 0.80],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate branding with 250GB label (partially obscured) and silver finish\\\",\\n      \\\"decision_reason\\\": \\\"Matches the catalog reference for 'White Seagate 250 GB' (C) despite the capacity label not being completely visible.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":431,\"total_tokens\":2246}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6V5PRKZ7XHEYCEWEB34QXLTL6S",
+  "finished_utc": "2026-12-11T13:25:11.348754+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

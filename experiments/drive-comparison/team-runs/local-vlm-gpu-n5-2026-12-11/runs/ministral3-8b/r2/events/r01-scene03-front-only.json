@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:42:08.149879+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "4aae710884e77e0d333c029de55072294c0597164fff39d79acd1c4d769b01cc",
+  "input_image_count": 2,
+  "request_ms": 28203.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 461,
+    "total_tokens": 2276
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        62,
+        307,
+        182,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD logo and 1TB label clearly visible",
+      "decision_reason": "The drive is gold-colored with a prominent blue label showing '1TB' and the WD logo, matching the catalog entry for 'Blue WD'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        154,
+        307,
+        254,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD logo visible (partially obscured but recognizable)",
+      "decision_reason": "The second drive shows a partially visible blue WD logo on the label, consistent with the 'Blue WD' catalog item despite partial obstruction."
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        307,
+        336,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250 GB' partially visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and a partially visible '250 GB' capacity, matching the 'White Seagate 250 GB' catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        256,
+        283,
+        307
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "QR code and 'Seagate Backup' label visible on transparent plastic packaging",
+      "decision_reason": "The drive inside the clear packaging shows a QR code and 'Seagate Backup' text, consistent with the 'White Seagate 500 GB' catalog but not directly readable. The packaging strongly implies it's a Seagate 500 GB drive based on context and size."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XH2CH5Y5A76SGBQEAJVMXVTB3A\",\"object\":\"chat.completion\",\"created\":1796992956,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.13, 0.48, 0.38, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD logo and 1TB label clearly visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is gold-colored with a prominent blue label showing '1TB' and the WD logo, matching the catalog entry for 'Blue WD'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.48, 0.53, 0.69],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD logo visible (partially obscured but recognizable)\\\",\\n      \\\"decision_reason\\\": \\\"The second drive shows a partially visible blue WD logo on the label, consistent with the 'Blue WD' catalog item despite partial obstruction.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.55, 0.48, 0.7, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '250 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and a partially visible '250 GB' capacity, matching the 'White Seagate 250 GB' catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.4, 0.59, 0.48],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"QR code and 'Seagate Backup' label visible on transparent plastic packaging\\\",\\n      \\\"decision_reason\\\": \\\"The drive inside the clear packaging shows a QR code and 'Seagate Backup' text, consistent with the 'White Seagate 500 GB' catalog but not directly readable. The packaging strongly implies it's a Seagate 500 GB drive based on context and size.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":461,\"total_tokens\":2276}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XH2CH5Y5A76SGBQEAJVMXVTB3A",
+  "finished_utc": "2026-12-11T12:42:36.399667+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.5255102040816326,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

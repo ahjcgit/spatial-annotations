@@ -1,0 +1,146 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:05:07.746615+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "aeb0e2752176360071c4578f7b9d7310b0aca8cc71bcb26663f3f677de368fb7",
+  "input_image_count": 1,
+  "request_ms": 26047.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 588,
+    "total_tokens": 1067
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        107,
+        194,
+        220,
+        360
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black surface and white Seagate logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        107,
+        288,
+        219,
+        443
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB",
+      "decision_reason": "Drive with white surface and Seagate 250 logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        108,
+        400,
+        216,
+        559
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Drive with white surface and Seagate 500 logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        300,
+        285,
+        413,
+        438
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black surface and white Seagate logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        300,
+        195,
+        409,
+        360
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black surface and white Seagate logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        294,
+        285,
+        413,
+        438
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black surface and white Seagate logo"
+    },
+    {
+      "alias": "A",
+      "box": [
+        300,
+        401,
+        414,
+        559
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black surface and white Seagate logo"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EMANVJ5JUDXE7G3STOW6J6LHH4\",\"object\":\"chat.completion\",\"created\":1797001533,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                222,\\n                303,\\n                459,\\n                563\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black surface and white Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                223,\\n                450,\\n                457,\\n                692\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate 250 GB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white surface and Seagate 250 logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                226,\\n                625,\\n                451,\\n                874\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white surface and Seagate 500 logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                625,\\n                445,\\n                861,\\n                685\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black surface and white Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                624,\\n                304,\\n                853,\\n                563\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black surface and white Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                613,\\n                445,\\n                861,\\n                684\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black surface and white Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                626,\\n                626,\\n                862,\\n                874\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black surface and white Seagate logo\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":588,\"total_tokens\":1067}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EMANVJ5JUDXE7G3STOW6J6LHH4",
+  "finished_utc": "2026-12-11T15:05:33.807828+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.685111444381238
+    }
+  ]
+}

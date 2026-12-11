@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T09:12:06.654656+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "8f3c05f293fb2efdd710c5e982e6381355b8211fd38803c5b5af74bd2951d69f",
+  "input_image_count": 4,
+  "request_ms": 61516.0,
+  "usage": {
+    "prompt_tokens": 1479,
+    "prompt_tokens_details": {
+      "cached_tokens": 280
+    },
+    "completion_tokens": 1231,
+    "total_tokens": 2710
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SHAX7M2LLZV3BF6TGDHYAUAM5I\",\"object\":\"chat.completion\",\"created\":1796980388,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        111,\\n        351,\\n        351\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the catalog key for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        111,\\n        691,\\n        351\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the catalog key for a Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        451,\\n        351,\\n        691\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the catalog key for a White Seagate 250 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        451,\\n        691,\\n        691\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the catalog key for a White Seagate 500 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        731,\\n        351,\\n        971\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the catalog key for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        731,\\n        691,\\n        971\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the catalog key for a Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        1071,\\n        351,\\n        1311\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the catalog key for a White Seagate 250 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        1071,\\n        691,\\n        1311\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the catalog key for a White Seagate 500 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        1391,\\n        351,\\n        1631\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the catalog key for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        1391,\\n        691,\\n        1631\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the catalog key for a Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        111,\\n        1731,\\n        351,\\n        1971\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the catalog key for a White Seagate 250 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox_px\\\": [\\n        451,\\n        1731,\\n        691,\\n        1971\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the catalog key for a White Seagate 500 GB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1479,\"prompt_tokens_details\":{\"cached_tokens\":280},\"completion_tokens\":1231,\"total_tokens\":2710}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SHAX7M2LLZV3BF6TGDHYAUAM5I",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T09:13:08.186939+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

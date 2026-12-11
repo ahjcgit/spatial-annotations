@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:42:18.164422+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "bbc6e8b809573056fe89eea4b91b7d45bdd72f9939a20bd1d26d56996a4d67f7",
+  "input_image_count": 2,
+  "request_ms": 28766.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 471,
+    "total_tokens": 2286
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        29,
+        333,
+        82,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate branding, 2TB label visible on sticker",
+      "decision_reason": "The drive on the far left is black and has a prominent 'ST2000DM001' label (2TB) visible on the side. Matches catalog entry B: Black Seagate 2TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        91,
+        339,
+        154,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color, Seagate branding, capacity sticker partially visible (lower capacity)",
+      "decision_reason": "The second drive from the left is white with a Seagate logo and smaller capacity sticker. Matches catalog entry C: White Seagate 250 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        163,
+        333,
+        226,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label, 'WD' branding, 1TB capacity sticker",
+      "decision_reason": "The third drive from the left has a distinct blue label with 'WD' branding and 1TB capacity, matching catalog entry A: Blue WD."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        307,
+        307,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, Seagate branding, 500GB capacity sticker visible",
+      "decision_reason": "The drive on the far right is white with 'Seagate' branding and a 500GB capacity sticker, matching catalog entry D: White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CGWAXKRASZNIP5WM42FWXD7BD3\",\"object\":\"chat.completion\",\"created\":1796996566,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.06, 0.52, 0.17, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate branding, 2TB label visible on sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left is black and has a prominent 'ST2000DM001' label (2TB) visible on the side. Matches catalog entry B: Black Seagate 2TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.19, 0.53, 0.32, 0.66],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color, Seagate branding, capacity sticker partially visible (lower capacity)\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left is white with a Seagate logo and smaller capacity sticker. Matches catalog entry C: White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.34, 0.52, 0.47, 0.67],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label, 'WD' branding, 1TB capacity sticker\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left has a distinct blue label with 'WD' branding and 1TB capacity, matching catalog entry A: Blue WD.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.49, 0.48, 0.64, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color, Seagate branding, 500GB capacity sticker visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right is white with 'Seagate' branding and a 500GB capacity sticker, matching catalog entry D: White Seagate 500 GB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":471,\"total_tokens\":2286}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CGWAXKRASZNIP5WM42FWXD7BD3",
+  "finished_utc": "2026-12-11T13:42:46.968495+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

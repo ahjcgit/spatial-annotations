@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene01-front-only",
+  "case": "scene01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:45:46.794825+00:00",
+  "request_file": "requests\\r01-scene01-front-only.json",
+  "request_sha256": "819435a2a8b720345f111de78d8736763b7cdd20039081159576d43680fb573f",
+  "input_image_count": 2,
+  "request_ms": 12078.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 245,
+    "total_tokens": 1056
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        98,
+        250,
+        256,
+        402
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that says '1.0TB' and 'Western Digital'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        280,
+        132,
+        416,
+        312
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that says 'Seagate Barracuda 2TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        97,
+        308,
+        256,
+        489
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that says 'Seagate Barracuda 250GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        281,
+        297,
+        417,
+        487
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive that says 'Seagate Desktop HDD'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4FZUK2O2HYVGTMDEKGDWEIIREL\",\"object\":\"chat.completion\",\"created\":1797000358,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[204,390,533,628],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that says '1.0TB' and 'Western Digital'.\\\"},{\\\"box_2d\\\":[584,206,866,488],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that says 'Seagate Barracuda 2TB'.\\\"},{\\\"box_2d\\\":[203,482,533,764],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that says 'Seagate Barracuda 250GB'.\\\"},{\\\"box_2d\\\":[585,464,868,761],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive that says 'Seagate Desktop HDD'.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":245,\"total_tokens\":1056}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4FZUK2O2HYVGTMDEKGDWEIIREL",
+  "finished_utc": "2026-12-11T14:45:58.900142+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

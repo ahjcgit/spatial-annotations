@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:54:01.537527+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "748686d4135add8706dd6edef629c457f51a81820bdca7791e554dd94e4187b7",
+  "input_image_count": 1,
+  "request_ms": 27360.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 458,
+    "total_tokens": 1705
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        403,
+        134,
+        474
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'Seagate' and '2TB' partially visible on top",
+      "decision_reason": "The drive is black with 'Seagate' branding and appears to have a 2TB capacity label, matching the catalog entry for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        173,
+        403,
+        216,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' branding and '500GB' visible on top",
+      "decision_reason": "The drive has a white casing with 'Seagate' branding and the label '500GB' visible, matching the catalog entry for D: White Seagate 500 GB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        403,
+        283,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with 'Seagate' branding and '250GB' visible",
+      "decision_reason": "This drive is white, with 'Seagate' branding and a visible '250GB' label, matching the catalog entry for C: White Seagate 250 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        197,
+        403,
+        235,
+        467
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue exterior with 'WD' branding visible",
+      "decision_reason": "The drive has a blue casing with 'WD' branding visible, matching the catalog entry for A: Blue WD."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-J4Z4KGWDL4GHMNDHMY2OKMIDUE\",\"object\":\"chat.completion\",\"created\":1796993668,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.20, 0.63, 0.28, 0.74],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior with 'Seagate' and '2TB' partially visible on top\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with 'Seagate' branding and appears to have a 2TB capacity label, matching the catalog entry for B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.63, 0.45, 0.73],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' branding and '500GB' visible on top\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white casing with 'Seagate' branding and the label '500GB' visible, matching the catalog entry for D: White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.50, 0.63, 0.59, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' branding and '250GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive is white, with 'Seagate' branding and a visible '250GB' label, matching the catalog entry for C: White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.63, 0.49, 0.73],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue exterior with 'WD' branding visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue casing with 'WD' branding visible, matching the catalog entry for A: Blue WD.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":458,\"total_tokens\":1705}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-J4Z4KGWDL4GHMNDHMY2OKMIDUE",
+  "finished_utc": "2026-12-11T12:54:28.936091+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

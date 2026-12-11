@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:38:08.065744+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "be49dcb4443e885c5bac6cbf984b69c7b649953f6638906ba7c41b39a520eccf",
+  "input_image_count": 1,
+  "request_ms": 21968.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 237,
+    "total_tokens": 1562
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        138,
+        360,
+        226,
+        466
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label",
+      "decision_reason": "the drive has a blue label which matches the WD catalog entry"
+    },
+    {
+      "alias": "B",
+      "box": [
+        199,
+        293,
+        269,
+        367
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "the drive has a black casing and white label, matching the Black Seagate 2 TB description"
+    },
+    {
+      "alias": "C",
+      "box": [
+        239,
+        347,
+        343,
+        446
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible Seagate logo",
+      "decision_reason": "the drive has a white casing and is partially covered, but the Seagate logo is visible, matching the White Seagate 250 GB description"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FNFJM3HHEFWG4M2TCFPK7X4QP2\",\"object\":\"chat.completion\",\"created\":1796989110,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [288, 562, 471, 728], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label\\\", \\\"decision_reason\\\": \\\"the drive has a blue label which matches the WD catalog entry\\\"}, {\\\"bbox_1000\\\": [414, 458, 560, 573], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with white label\\\", \\\"decision_reason\\\": \\\"the drive has a black casing and white label, matching the Black Seagate 2 TB description\\\"}, {\\\"bbox_1000\\\": [498, 542, 714, 697], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with visible Seagate logo\\\", \\\"decision_reason\\\": \\\"the drive has a white casing and is partially covered, but the Seagate logo is visible, matching the White Seagate 250 GB description\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":237,\"total_tokens\":1562}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FNFJM3HHEFWG4M2TCFPK7X4QP2",
+  "finished_utc": "2026-12-11T11:38:30.089750+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9493775933609958,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9430298589485254,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9095763616945532,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

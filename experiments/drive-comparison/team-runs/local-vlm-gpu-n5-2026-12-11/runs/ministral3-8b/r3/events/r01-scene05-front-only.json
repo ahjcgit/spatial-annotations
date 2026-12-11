@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:02:22.667400+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "fc2464d872c14019e9c82432d7fe0931a5802b9b78ac588669ca2e6ee2e119ae",
+  "input_image_count": 2,
+  "request_ms": 29344.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 478,
+    "total_tokens": 2293
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        106,
+        365,
+        168,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible",
+      "decision_reason": "The drive has a black casing and is positioned in a way that the front label of a Seagate hard drive with '2TB' capacity is visible, matching catalog entry B (Black Seagate 2 TB)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        358,
+        250,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate sticker with 'Desktop HDD' and '500 GB' visible",
+      "decision_reason": "The drive has a white casing and the label includes 'Seagate Desktop HDD' along with '500 GB' markings, matching catalog entry D (White Seagate 500 GB)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        358,
+        341,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate sticker with 'Desktop HDD' partially visible",
+      "decision_reason": "Similar to the other white Seagate drive, this one also has a white casing and 'Seagate Desktop HDD' label, consistent with catalog entry D (White Seagate 500 GB)"
+    },
+    {
+      "alias": "B",
+      "box": [
+        158,
+        384,
+        202,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with a partially visible Seagate label",
+      "decision_reason": "The casing is black, and the drive appears similar to the known 2TB Seagate model, matching catalog entry B (Black Seagate 2 TB)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FX2UEBUV7OSAXWQG2R5PRDIOB6\",\"object\":\"chat.completion\",\"created\":1796994172,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.22, 0.57, 0.35, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black casing and is positioned in a way that the front label of a Seagate hard drive with '2TB' capacity is visible, matching catalog entry B (Black Seagate 2 TB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.42, 0.56, 0.52, 0.64],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate sticker with 'Desktop HDD' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white casing and the label includes 'Seagate Desktop HDD' along with '500 GB' markings, matching catalog entry D (White Seagate 500 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.56, 0.71, 0.66],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate sticker with 'Desktop HDD' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Similar to the other white Seagate drive, this one also has a white casing and 'Seagate Desktop HDD' label, consistent with catalog entry D (White Seagate 500 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.6, 0.42, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black casing with a partially visible Seagate label\\\",\\n            \\\"decision_reason\\\": \\\"The casing is black, and the drive appears similar to the known 2TB Seagate model, matching catalog entry B (Black Seagate 2 TB)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":478,\"total_tokens\":2293}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FX2UEBUV7OSAXWQG2R5PRDIOB6",
+  "finished_utc": "2026-12-11T13:02:52.065221+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

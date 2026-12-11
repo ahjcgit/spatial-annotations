@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:34:36.859829+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "05a99c44f915b2c48e7189632f7df50786c5c24b79171ba70b83f0290104a0d2",
+  "input_image_count": 2,
+  "request_ms": 28453.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 463,
+    "total_tokens": 2278
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        178,
+        371,
+        226,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'Seagate' and '2TB' partially visible label",
+      "decision_reason": "The drive has a black cover and the Seagate logo with visible capacity markings consistent with the catalog entry for the Black Seagate 2TB (B)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        134,
+        365,
+        187,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold front with 'Seagate Barracuda' and '500 GB' visible",
+      "decision_reason": "The drive\u2019s gold color and visible 'Seagate Barracuda' label with '500 GB' clearly match the White Seagate 500GB (D) in the catalog"
+    },
+    {
+      "alias": "B",
+      "box": [
+        254,
+        365,
+        302,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'Seagate' logo and partial capacity label",
+      "decision_reason": "Black cover and partial visibility of capacity markings align with the Black Seagate 2TB (B) even though full details are obscured"
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        358,
+        264,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "gold front with 'Seagate' and '250 GB' partially visible on the label",
+      "decision_reason": "Gold Seagate drive with visible '250 GB' capacity label aligns with the White Seagate 250GB (C), despite the partial visibility"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QSMXRAEJN43RI52J4ELRNX7KF4\",\"object\":\"chat.completion\",\"created\":1796996105,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.37, 0.58, 0.47, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front with 'Seagate' and '2TB' partially visible label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black cover and the Seagate logo with visible capacity markings consistent with the catalog entry for the Black Seagate 2TB (B)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.28, 0.57, 0.39, 0.67],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"gold front with 'Seagate Barracuda' and '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive\u2019s gold color and visible 'Seagate Barracuda' label with '500 GB' clearly match the White Seagate 500GB (D) in the catalog\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.53, 0.57, 0.63, 0.66],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front with 'Seagate' logo and partial capacity label\\\",\\n      \\\"decision_reason\\\": \\\"Black cover and partial visibility of capacity markings align with the Black Seagate 2TB (B) even though full details are obscured\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.56, 0.55, 0.66],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"gold front with 'Seagate' and '250 GB' partially visible on the label\\\",\\n      \\\"decision_reason\\\": \\\"Gold Seagate drive with visible '250 GB' capacity label aligns with the White Seagate 250GB (C), despite the partial visibility\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":463,\"total_tokens\":2278}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QSMXRAEJN43RI52J4ELRNX7KF4",
+  "finished_utc": "2026-12-11T13:35:05.350012+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

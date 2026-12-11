@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:56:04.299169+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "b50bc49626e686cdddf7df769c1d5720ebdd515e5cdf7ffe7574dabf3e3aaec2",
+  "input_image_count": 2,
+  "request_ms": 33328.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 544,
+    "total_tokens": 2359
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        269,
+        168,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' capacity visible (partially cut off by the edge of the table)",
+      "decision_reason": "The drive's black color and the '2 TB' label on the front strongly match the catalog entry for 'Black Seagate 2 TB'. This is the only black Seagate 2 TB drive in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        173,
+        288,
+        254,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Desktop HDD' text and 'ST3500320AS' model number (500 GB capacity inferred from model line)",
+      "decision_reason": "The drive is white with a Seagate label that includes 'Desktop HDD'. The model number suggests a 500 GB capacity, matching the 'White Seagate 500 GB' entry in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        259,
+        288,
+        341,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label with 'WD Blue' branding and '1TB' capacity visible",
+      "decision_reason": "The distinct blue color and the 'WD Blue' logo on the front, along with the '1TB' label, uniquely matches the 'Blue WD' drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        346,
+        294,
+        422,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with 'Barracuda' branding and smaller capacity compared to '500 GB' drive (250 GB inferred)",
+      "decision_reason": "This is a white Seagate drive, and the size and smaller capacity label (compared to the other white Seagate 500 GB drive) points to the 'White Seagate 250 GB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IXSBYHYF2CEBB57STBRMWT3K6O\",\"object\":\"chat.completion\",\"created\":1796993797,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.42, 0.35, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' capacity visible (partially cut off by the edge of the table)\\\",\\n            \\\"decision_reason\\\": \\\"The drive's black color and the '2 TB' label on the front strongly match the catalog entry for 'Black Seagate 2 TB'. This is the only black Seagate 2 TB drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.45, 0.53, 0.68],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Desktop HDD' text and 'ST3500320AS' model number (500 GB capacity inferred from model line)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label that includes 'Desktop HDD'. The model number suggests a 500 GB capacity, matching the 'White Seagate 500 GB' entry in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.45, 0.71, 0.69],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label with 'WD Blue' branding and '1TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The distinct blue color and the 'WD Blue' logo on the front, along with the '1TB' label, uniquely matches the 'Blue WD' drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.72, 0.46, 0.88, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Barracuda' branding and smaller capacity compared to '500 GB' drive (250 GB inferred)\\\",\\n            \\\"decision_reason\\\": \\\"This is a white Seagate drive, and the size and smaller capacity label (compared to the other white Seagate 500 GB drive) points to the 'White Seagate 250 GB' catalog entry.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":544,\"total_tokens\":2359}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IXSBYHYF2CEBB57STBRMWT3K6O",
+  "finished_utc": "2026-12-11T12:56:37.674177+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

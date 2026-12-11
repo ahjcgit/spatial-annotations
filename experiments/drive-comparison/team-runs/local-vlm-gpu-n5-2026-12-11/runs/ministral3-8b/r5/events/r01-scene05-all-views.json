@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:56:11.391013+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "978ae40501f6e596da3072fb00411a0c1fecdcc6e6b8829462570236568a7e6a",
+  "input_image_count": 4,
+  "request_ms": 33625.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 491,
+    "total_tokens": 3442
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        86,
+        294,
+        206,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2TB' label partially visible on the side",
+      "decision_reason": "The drive is black, matching the 2TB Seagate drive reference from the catalog. The partially visible 'ST2000DM00' (or similar) model series aligns with the 2TB Seagate drives."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        301,
+        259,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate branding with '500GB' visible on the sticker",
+      "decision_reason": "The drive shows a white Seagate label, and the '500GB' capacity is clearly visible on the label sticker."
+    },
+    {
+      "alias": "C",
+      "box": [
+        278,
+        320,
+        360,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate branding and '250GB' visible on the sticker",
+      "decision_reason": "The drive is white and the Seagate logo with '250GB' capacity aligns perfectly with the provided catalog for the 250GB Seagate drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        206,
+        339,
+        288,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1TB' and 'WD' branding",
+      "decision_reason": "The drive has a distinct blue label with 'Western Digital' branding and '1TB' capacity, which matches the Blue WD drive from the catalog, even though the catalog uses 1.0TB as an example. This is the only blue drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MNFRNJJPR4CXRWCBZ4LUSNIGVL\",\"object\":\"chat.completion\",\"created\":1796997405,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.46, 0.43, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2TB' label partially visible on the side\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching the 2TB Seagate drive reference from the catalog. The partially visible 'ST2000DM00' (or similar) model series aligns with the 2TB Seagate drives.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.47, 0.54, 0.64],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate branding with '500GB' visible on the sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive shows a white Seagate label, and the '500GB' capacity is clearly visible on the label sticker.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.50, 0.75, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate branding and '250GB' visible on the sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the Seagate logo with '250GB' capacity aligns perfectly with the provided catalog for the 250GB Seagate drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.53, 0.60, 0.68],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1TB' and 'WD' branding\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'Western Digital' branding and '1TB' capacity, which matches the Blue WD drive from the catalog, even though the catalog uses 1.0TB as an example. This is the only blue drive in the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":491,\"total_tokens\":3442}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MNFRNJJPR4CXRWCBZ4LUSNIGVL",
+  "finished_utc": "2026-12-11T13:56:45.086558+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

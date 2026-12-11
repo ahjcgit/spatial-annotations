@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-front-only",
+  "case": "t17",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:39:21.729065+00:00",
+  "request_file": "requests\\r01-t17-front-only.json",
+  "request_sha256": "676894170efec27e064980dfa72ce52f096edd48ed2ce31b06031eb5ababb349",
+  "input_image_count": 2,
+  "request_ms": 15047.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 328,
+    "total_tokens": 1139
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        91,
+        70,
+        213,
+        278
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "the top of a hard drive with a label that says '1.0TB'",
+      "decision_reason": "drives A and C have similar shapes and labels, but A is the only one with '1.0TB' clearly visible on the label."
+    },
+    {
+      "alias": "B",
+      "box": [
+        275,
+        72,
+        388,
+        271
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the top of a hard drive with a label that says 'Seagate Barracuda 1 TB'",
+      "decision_reason": "the label on drive B includes the word 'Seagate' and 'Barracuda 1 TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        171,
+        205,
+        271,
+        459
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the top of a hard drive with a label that says 'Seagate Barracuda 250 GB'",
+      "decision_reason": "the label on drive C includes the word 'Seagate' and 'Barracuda 250 GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        322,
+        195,
+        409,
+        447
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the top of a hard drive with a label that says 'Seagate Desktop HDD'",
+      "decision_reason": "the label on drive D includes the word 'Seagate' and 'Desktop HDD'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JIQHTX3GKR2PRD4AWIC2S3F4SM\",\"object\":\"chat.completion\",\"created\":1797007176,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[190,110,443,434],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says '1.0TB'\\\",\\\"decision_reason\\\":\\\"drives A and C have similar shapes and labels, but A is the only one with '1.0TB' clearly visible on the label.\\\"},{\\\"box_2d\\\":[573,113,809,423],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says 'Seagate Barracuda 1 TB'\\\",\\\"decision_reason\\\":\\\"the label on drive B includes the word 'Seagate' and 'Barracuda 1 TB'.\\\"},{\\\"box_2d\\\":[356,320,565,717],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says 'Seagate Barracuda 250 GB'\\\",\\\"decision_reason\\\":\\\"the label on drive C includes the word 'Seagate' and 'Barracuda 250 GB'.\\\"},{\\\"box_2d\\\":[671,304,852,699],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"the top of a hard drive with a label that says 'Seagate Desktop HDD'\\\",\\\"decision_reason\\\":\\\"the label on drive D includes the word 'Seagate' and 'Desktop HDD'.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":328,\"total_tokens\":1139}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JIQHTX3GKR2PRD4AWIC2S3F4SM",
+  "finished_utc": "2026-12-11T16:39:36.805722+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:15:51.324662+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "a3f68bddf1bf273e9a83526a87e713428c5c228ed9985a1ba533a5dd1aa2e939",
+  "input_image_count": 4,
+  "request_ms": 31656.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 504,
+    "total_tokens": 3455
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        101,
+        294,
+        178,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front cover with 'Seagate' and '2TB' label partially visible",
+      "decision_reason": "The first drive from the left has a black front cover, matching the catalog entry for a Black Seagate 2TB drive (B)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        294,
+        197,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front cover with 'Seagate' and 'ST3160022' label indicating 250 GB",
+      "decision_reason": "The second drive from the left has a white front cover and the '250 GB' size label is visible near the barcode. This matches the White Seagate 250 GB drive (C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        294,
+        240,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front cover with 'Seagate' and 'ST3500433AS' label indicating 500 GB",
+      "decision_reason": "The third drive from the left has a white front cover and the 'ST3500433AS' indicates a 500 GB Seagate drive, matching catalog entry for a White Seagate 500 GB (D)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        294,
+        274,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front cover and similar positioning to the second drive",
+      "decision_reason": "This drive visually matches the one previously identified as C but is partially covered. The front label and shape still suggest it's a White Seagate 250 GB (C)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DFMMT44M4GNCYBKQEZ45IVK7US\",\"object\":\"chat.completion\",\"created\":1796991383,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.21, 0.46, 0.37, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front cover with 'Seagate' and '2TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The first drive from the left has a black front cover, matching the catalog entry for a Black Seagate 2TB drive (B).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.46, 0.41, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front cover with 'Seagate' and 'ST3160022' label indicating 250 GB\\\",\\n            \\\"decision_reason\\\": \\\"The second drive from the left has a white front cover and the '250 GB' size label is visible near the barcode. This matches the White Seagate 250 GB drive (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.46, 0.50, 0.70],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front cover with 'Seagate' and 'ST3500433AS' label indicating 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left has a white front cover and the 'ST3500433AS' indicates a 500 GB Seagate drive, matching catalog entry for a White Seagate 500 GB (D).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.46, 0.57, 0.70],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front cover and similar positioning to the second drive\\\",\\n            \\\"decision_reason\\\": \\\"This drive visually matches the one previously identified as C but is partially covered. The front label and shape still suggest it's a White Seagate 250 GB (C).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":504,\"total_tokens\":3455}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DFMMT44M4GNCYBKQEZ45IVK7US",
+  "finished_utc": "2026-12-11T12:16:23.007594+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

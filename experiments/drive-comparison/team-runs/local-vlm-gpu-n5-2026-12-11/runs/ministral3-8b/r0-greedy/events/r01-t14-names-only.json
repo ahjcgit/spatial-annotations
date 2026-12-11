@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:06:17.695625+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "63d9722121f9cc9568267d968aa09f3eb89f7a6880f545f71408cc06ac78ac0a",
+  "input_image_count": 1,
+  "request_ms": 20218.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 335,
+    "total_tokens": 1591
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        256,
+        144,
+        352
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2 TB' capacity visible",
+      "decision_reason": "The drive is black with a visible 'Seagate' branding and the '2 TB' capacity label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        243,
+        216,
+        346
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' label with '250 GB' capacity visible",
+      "decision_reason": "The drive is white with a visible 'Seagate' branding and the '250 GB' capacity label, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        243,
+        288,
+        346
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' label with '500 GB' capacity visible",
+      "decision_reason": "The drive is white with a visible 'Seagate' branding and the '500 GB' capacity label, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YPXGA23FZUIPUOVBQECPNNRNNE\",\"object\":\"chat.completion\",\"created\":1796911597,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [150, 400, 300, 550],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2 TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible 'Seagate' branding and the '2 TB' capacity label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [300, 380, 450, 540],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '250 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible 'Seagate' branding and the '250 GB' capacity label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 380, 600, 540],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '500 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible 'Seagate' branding and the '500 GB' capacity label, matching catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":335,\"total_tokens\":1591}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YPXGA23FZUIPUOVBQECPNNRNNE",
+  "finished_utc": "2026-12-10T14:06:37.948160+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

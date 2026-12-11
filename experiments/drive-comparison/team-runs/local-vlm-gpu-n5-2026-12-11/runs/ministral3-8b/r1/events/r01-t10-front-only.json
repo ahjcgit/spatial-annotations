@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-front-only",
+  "case": "t10",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:11:31.950031+00:00",
+  "request_file": "requests\\r01-t10-front-only.json",
+  "request_sha256": "db229c1d7265221fd1b0831017175984439fb23e9a91c9504ce767b005e80c1c",
+  "input_image_count": 2,
+  "request_ms": 28296.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 444,
+    "total_tokens": 2259
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        34,
+        288,
+        110,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and partially visible 'Seagate' branding on top-left edge",
+      "decision_reason": "The drive is black, matching the catalog entry for the 'Black Seagate 2 TB' drive. The visible branding aligns with the expected Seagate label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        115,
+        282,
+        187,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1.0TB' text visible",
+      "decision_reason": "The blue color and 'WD' branding align with the 'Blue WD' drive catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        197,
+        269,
+        269,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate branding with '250 GB' text partially visible",
+      "decision_reason": "The drive has a white label with Seagate branding and the capacity of '250 GB' visible, matching the 'White Seagate 250 GB' drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        269,
+        346,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding with '500 GB' text partially visible and QR code",
+      "decision_reason": "The drive has a white label with Seagate branding and a visible '500 GB' capacity, matching the 'White Seagate 500 GB' drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5HAKAP35ZYGLGDPLNEUPZZH46X\",\"object\":\"chat.completion\",\"created\":1796991120,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.45, 0.23, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and partially visible 'Seagate' branding on top-left edge\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching the catalog entry for the 'Black Seagate 2 TB' drive. The visible branding aligns with the expected Seagate label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.24, 0.44, 0.39, 0.7],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1.0TB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The blue color and 'WD' branding align with the 'Blue WD' drive catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.42, 0.56, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate branding with '250 GB' text partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with Seagate branding and the capacity of '250 GB' visible, matching the 'White Seagate 250 GB' drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.42, 0.72, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate branding with '500 GB' text partially visible and QR code\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with Seagate branding and a visible '500 GB' capacity, matching the 'White Seagate 500 GB' drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":444,\"total_tokens\":2259}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5HAKAP35ZYGLGDPLNEUPZZH46X",
+  "finished_utc": "2026-12-11T12:12:00.283278+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

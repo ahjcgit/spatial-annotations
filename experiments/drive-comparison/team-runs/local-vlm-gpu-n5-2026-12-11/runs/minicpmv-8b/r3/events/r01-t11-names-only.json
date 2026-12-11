@@ -1,0 +1,107 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:35:52.182289+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "5345110e5d4e7224be24503ac5b3228ecc46c5e91cb5537dbc685ef02df75b75",
+  "input_image_count": 1,
+  "request_ms": 12891.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 285,
+    "total_tokens": 764
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        239,
+        204,
+        436
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "the drive with the blue label and black casing on the left",
+      "decision_reason": "the drive with the blue label and black casing on the left is a registered drive with the alias A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        204,
+        240,
+        286,
+        433
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the drive with the white label and black casing in the middle",
+      "decision_reason": "the drive with the white label and black casing in the middle is a registered drive with the alias B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        286,
+        234,
+        367,
+        426
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the drive with the white label and silver casing on the right",
+      "decision_reason": "the drive with the white label and silver casing on the right is a registered drive with the alias C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        367,
+        237,
+        449,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the drive with the white label and gold casing on the right",
+      "decision_reason": "the drive with the white label and gold casing on the right is a registered drive with the alias D"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-44QAFWKYVLXJQREWTXYGZQK7WL\",\"object\":\"chat.completion\",\"created\":1797003365,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[250,373,425,681],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the drive with the blue label and black casing on the left\\\",\\\"decision_reason\\\":\\\"the drive with the blue label and black casing on the left is a registered drive with the alias A\\\"},{\\\"box_2d\\\":[425,375,595,676],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"the drive with the white label and black casing in the middle\\\",\\\"decision_reason\\\":\\\"the drive with the white label and black casing in the middle is a registered drive with the alias B\\\"},{\\\"box_2d\\\":[595,365,765,666],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"the drive with the white label and silver casing on the right\\\",\\\"decision_reason\\\":\\\"the drive with the white label and silver casing on the right is a registered drive with the alias C\\\"},{\\\"box_2d\\\":[765,371,935,670],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"the drive with the white label and gold casing on the right\\\",\\\"decision_reason\\\":\\\"the drive with the white label and gold casing on the right is a registered drive with the alias D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":285,\"total_tokens\":764}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-44QAFWKYVLXJQREWTXYGZQK7WL",
+  "finished_utc": "2026-12-11T15:36:05.089262+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.5357502517623364
+    }
+  ]
+}

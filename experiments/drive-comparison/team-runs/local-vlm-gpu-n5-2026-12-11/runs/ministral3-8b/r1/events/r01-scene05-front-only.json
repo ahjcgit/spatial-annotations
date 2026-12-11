@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:58:32.102611+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "b6dbb136bfc17415a31461528f251b4f123d1708aa270923ad15dd0df1c278ba",
+  "input_image_count": 2,
+  "request_ms": 19719.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 315,
+    "total_tokens": 2130
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        211,
+        365,
+        274,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' label and 2TB indication on the front",
+      "decision_reason": "The drive is black with 'Seagate' branding and the model appears to match the 2TB Seagate drive from the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        378,
+        197,
+        454
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' partially visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and the visible capacity suggests 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        390,
+        312,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and the capacity '500 GB' clearly visible."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2RUPKNETPTHGH2LMTDBKUDQ7YN\",\"object\":\"chat.completion\",\"created\":1796990331,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.44, 0.57, 0.57, 0.66],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color with 'Seagate' label and 2TB indication on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with 'Seagate' branding and the model appears to match the 2TB Seagate drive from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.30, 0.59, 0.41, 0.71],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and the visible capacity suggests 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.61, 0.65, 0.73],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and the capacity '500 GB' clearly visible.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":315,\"total_tokens\":2130}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2RUPKNETPTHGH2LMTDBKUDQ7YN",
+  "finished_utc": "2026-12-11T11:58:51.845110+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.514018691588785,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

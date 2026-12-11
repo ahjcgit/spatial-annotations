@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:50:52.679507+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "655ac5faa70b49760fe789520660b9be4e0f2b841e3d32ea0f6bb1513220ccbb",
+  "input_image_count": 1,
+  "request_ms": 15516.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 339,
+    "total_tokens": 818
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        113,
+        172,
+        224,
+        334
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible blue label",
+      "decision_reason": "The drive has a visible blue label indicating it's a WD Blue drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        151,
+        170,
+        242,
+        317
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black with a white label",
+      "decision_reason": "The drive is black with a visible white label, indicating it's a Seagate 2 TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        247,
+        164,
+        344,
+        329
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white with a black label",
+      "decision_reason": "The drive is white with a black label, indicating it's a Seagate 250 GB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        337,
+        163,
+        456,
+        316
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "blue label with white writing",
+      "decision_reason": "The drive has a blue label with white writing, indicating it's a Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6HTBX3GE3BWSTLWUVXJKZFLEVL\",\"object\":\"chat.completion\",\"created\":1797007868,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [236, 268, 466, 522],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible blue label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible blue label indicating it's a WD Blue drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [314, 265, 505, 496],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black with a white label\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black with a visible white label, indicating it's a Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [514, 256, 716, 514],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white with a black label\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with a black label, indicating it's a Seagate 250 GB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [702, 254, 950, 494],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"blue label with white writing\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue label with white writing, indicating it's a Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":339,\"total_tokens\":818}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6HTBX3GE3BWSTLWUVXJKZFLEVL",
+  "finished_utc": "2026-12-11T16:51:08.221543+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T15:53:37.112300+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "edd1c71e270c1ffcb28e1eb7a2f54910342a317a9b02852ea270af9d3e440967",
+  "input_image_count": 4,
+  "request_ms": 70031.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TKVVT5H5A2E274E2ZGV3FNLSZ2\",\"object\":\"chat.completion\",\"created\":1797004487,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [375, 125, 523, 390],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as blue color and 'WD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive A is visible with distinct labeling and color that matches the A catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [322, 125, 450, 390],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black casing with a Seagate logo\\\",\\n            \\\"decision_reason\\\": \\\"Drive B is visible with distinct labeling and color that matches the B catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [322, 425, 450, 690],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White casing with a Seagate label\\\",\\n            \\\"decision_reason\\\": \\\"Drive C is visible with distinct labeling and color that matches the C catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [322, 425, 450, 690],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White casing with a Seagate label\\\",\\n            \\\"decision_reason\\\": \\\"Drive D is visible with distinct labeling and color that matches the D catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [292, 305, 428, 570],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as blue color and 'WD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive A is angled but still visible with distinct labeling and color that matches the A catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [292, 305, 428, 570],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as black color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive B is angled but still visible with distinct labeling and color that matches the B catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [292, 305, 428, 570],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive C is angled but still visible with distinct labeling and color that matches the C catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [292, 305, 428, 570],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive D is angled but still visible with distinct labeling and color that matches the D catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [150, 225, 350, 490],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as blue color and 'WD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive A is visible with distinct labeling and color that matches the A catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [232, 225, 432, 490],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as black color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive B is visible with distinct labeling and color that matches the B catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [232, 225, 432, 490],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive C is visible with distinct labeling and color that matches the C catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [232, 225, 432, 490],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive D is visible with distinct labeling and color that matches the D catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [358, 225, 558, 490],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as blue color and 'WD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive A is visible with distinct labeling and color that matches the A catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [330, 225, 520, 490],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible details such as black color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive B is visible with distinct labeling and color that matches the B catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [330, 225, 520, 490],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive C is visible with distinct labeling and color that matches the C catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [330, 225, 520, 490],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible details such as white color and 'Seagate' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive D is visible with distinct labeling and color that matches the D catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [150, 305, 350, 570],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible details such as blue color and 'WD' on the label\\\",\\n            \\\"decision_reason\\\": \\\"Drive A is visible with distinct labeling and color that matches the A catalog key\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [232, 305, 432, 570],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TKVVT5H5A2E274E2ZGV3FNLSZ2",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:54:47.151481+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

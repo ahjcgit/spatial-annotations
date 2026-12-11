@@ -1,0 +1,207 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:20:45.585273+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "251e92ca878dd50420d1436169116f54642bb8a2701a34e0ddf10ae3f5d54372",
+  "input_image_count": 4,
+  "request_ms": 45265.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 983,
+    "total_tokens": 2458
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        106,
+        16,
+        221,
+        253
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "Drive with Western Digital label and 1.0TB capacity"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        16,
+        355,
+        253
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of black Seagate drive",
+      "decision_reason": "Drive with Seagate label and black casing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        16,
+        274,
+        253
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        331,
+        16,
+        446,
+        253
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        291,
+        221,
+        461
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "angled view of drive with blue label",
+      "decision_reason": "Drive with Western Digital label and 1.0TB capacity"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        291,
+        355,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "angled view of black Seagate drive",
+      "decision_reason": "Drive with Seagate label and black casing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        291,
+        274,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "angled view of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        331,
+        291,
+        446,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "angled view of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        461,
+        221,
+        634
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "back of drive with blue label",
+      "decision_reason": "Drive with Western Digital label and 1.0TB capacity"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        461,
+        355,
+        634
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "back of black Seagate drive",
+      "decision_reason": "Drive with Seagate label and black casing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        461,
+        274,
+        634
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "back of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        331,
+        461,
+        446,
+        634
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "back of white Seagate drive",
+      "decision_reason": "Drive with Seagate label and white casing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-N7BXO7JUNEAPGNLOVWQ4AJCQQ3\",\"object\":\"chat.completion\",\"created\":1797002490,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        25,\\n        460,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Western Digital label and 1.0TB capacity\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        500,\\n        25,\\n        740,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front of black Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and black casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        25,\\n        570,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        690,\\n        25,\\n        930,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        455,\\n        460,\\n        720\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"angled view of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Western Digital label and 1.0TB capacity\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        500,\\n        455,\\n        740,\\n        720\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"angled view of black Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and black casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        455,\\n        570,\\n        720\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"angled view of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        690,\\n        455,\\n        930,\\n        720\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"angled view of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        720,\\n        460,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"back of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Western Digital label and 1.0TB capacity\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        500,\\n        720,\\n        740,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"back of black Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and black casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        720,\\n        570,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"back of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        690,\\n        720,\\n        930,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"back of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with Seagate label and white casing\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":983,\"total_tokens\":2458}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-N7BXO7JUNEAPGNLOVWQ4AJCQQ3",
+  "finished_utc": "2026-12-11T15:21:30.870143+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 12,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 12,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 12,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 12,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 12,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

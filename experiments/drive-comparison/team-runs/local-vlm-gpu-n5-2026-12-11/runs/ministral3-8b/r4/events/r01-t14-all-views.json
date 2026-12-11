@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:40:35.607541+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "dec0dc217165c0bf36f2b5c36bf714dab500c38739a9305a42b0731a5f10b962",
+  "input_image_count": 4,
+  "request_ms": 20891.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 320,
+    "total_tokens": 3271
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        333,
+        216,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label and '2 TB' text visible on the front",
+      "decision_reason": "The front label is clearly visible with black color and Seagate logo, along with the '2 TB' capacity label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        168,
+        339,
+        264,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue stripe and '1.0TB' label on the front",
+      "decision_reason": "The blue stripe and WD logo along with the '1.0TB' capacity distinguish it as a Blue WD drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        288,
+        333,
+        408,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label and partial '250 GB' text",
+      "decision_reason": "The white color and Seagate logo with likely smaller capacity (compared to the 2TB and 1TB drives) suggest this is the 250 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YSZOERGD64LMCWTMIQELXIKFA6\",\"object\":\"chat.completion\",\"created\":1796996456,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.52, 0.45, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate label and '2 TB' text visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The front label is clearly visible with black color and Seagate logo, along with the '2 TB' capacity label.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.35, 0.53, 0.55, 0.7],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue stripe and '1.0TB' label on the front\\\",\\n      \\\"decision_reason\\\": \\\"The blue stripe and WD logo along with the '1.0TB' capacity distinguish it as a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.6, 0.52, 0.85, 0.74],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label and partial '250 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"The white color and Seagate logo with likely smaller capacity (compared to the 2TB and 1TB drives) suggest this is the 250 GB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":320,\"total_tokens\":3271}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YSZOERGD64LMCWTMIQELXIKFA6",
+  "finished_utc": "2026-12-11T13:40:56.521343+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

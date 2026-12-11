@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:47:41.413146+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "0432976bb3613d167856e0a361f4becdaf34382484db6a91a3866482ccf33fd2",
+  "input_image_count": 1,
+  "request_ms": 15656.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 329,
+    "total_tokens": 808
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        212,
+        244,
+        301,
+        350
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with black casing and Seagate label",
+      "decision_reason": "Drive with black casing and Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        204,
+        207,
+        275,
+        308
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with white casing and Seagate label",
+      "decision_reason": "Drive with white casing and Seagate label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        114,
+        224,
+        204,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Drive with blue casing",
+      "decision_reason": "Drive with blue casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        81,
+        198,
+        154,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with white casing and black label",
+      "decision_reason": "Drive with white casing and black label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SNMNJZ45CG7JN5C3WREGISEXQY\",\"object\":\"chat.completion\",\"created\":1797000477,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        442,\\n        382,\\n        628,\\n        547\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive with black casing and Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black casing and Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        425,\\n        323,\\n        572,\\n        482\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Drive with white casing and Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        237,\\n        350,\\n        424,\\n        530\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Drive with blue casing\\\",\\n      \\\"decision_reason\\\": \\\"Drive with blue casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        168,\\n        310,\\n        321,\\n        471\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Drive with white casing and black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and black label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":329,\"total_tokens\":808}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SNMNJZ45CG7JN5C3WREGISEXQY",
+  "finished_utc": "2026-12-11T14:47:57.096530+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

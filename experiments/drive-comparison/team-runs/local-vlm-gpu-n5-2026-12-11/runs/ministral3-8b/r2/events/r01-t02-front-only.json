@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:25:20.012655+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "188f049b8d0b473ac7aa5aa9d1c325cd32a1e768621393305143749a691d5a27",
+  "input_image_count": 2,
+  "request_ms": 18844.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 302,
+    "total_tokens": 2117
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        101,
+        378,
+        173,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo, 250 GB label (partially visible near barcode)",
+      "decision_reason": "The drive is white with Seagate branding and capacity markings that match catalog entry C (250 GB)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        178,
+        378,
+        250,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker and 1.0TB label visible",
+      "decision_reason": "Distinctive blue WD label with 1.0TB capacity aligns with catalog entry A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        254,
+        378,
+        307,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo, 500 GB label (partially visible under barcode)",
+      "decision_reason": "White Seagate drive with 500 GB capacity matches catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5CFDHE6CNTQDEHKWZKU66C3NIP\",\"object\":\"chat.completion\",\"created\":1796991938,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.21, 0.59, 0.36, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate logo, 250 GB label (partially visible near barcode)\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and capacity markings that match catalog entry C (250 GB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.37, 0.59, 0.52, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD sticker and 1.0TB label visible\\\",\\n      \\\"decision_reason\\\": \\\"Distinctive blue WD label with 1.0TB capacity aligns with catalog entry A.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.53, 0.59, 0.64, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate logo, 500 GB label (partially visible under barcode)\\\",\\n      \\\"decision_reason\\\": \\\"White Seagate drive with 500 GB capacity matches catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":302,\"total_tokens\":2117}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5CFDHE6CNTQDEHKWZKU66C3NIP",
+  "finished_utc": "2026-12-11T12:25:38.885023+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

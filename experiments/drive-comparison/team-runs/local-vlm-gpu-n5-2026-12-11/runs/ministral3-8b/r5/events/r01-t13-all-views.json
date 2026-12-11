@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-all-views",
+  "case": "t13",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:21:11.138519+00:00",
+  "request_file": "requests\\r01-t13-all-views.json",
+  "request_sha256": "885b38d074b94b510acaa8f966852e75714269ae444049e71d3ec53e14aa1006",
+  "input_image_count": 4,
+  "request_ms": 25141.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 394,
+    "total_tokens": 3345
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        38,
+        326,
+        101,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo + 250 GB label",
+      "decision_reason": "Label on front matches Seagate 250 GB drive from catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        115,
+        320,
+        182,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB sticker and black drive enclosure",
+      "decision_reason": "Drive has black casing with a 'ST2000DM001' or similar 2TB model label."
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        326,
+        254,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo + 'Barracuda' branding, partial 500 GB label",
+      "decision_reason": "Seagate branding and size relative to other drives suggest 500 GB capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        259,
+        320,
+        326,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Top-right drive resembles D with similar Seagate branding and size",
+      "decision_reason": "Only two 500 GB drives exist in catalog, and one is already identified; likely duplicate of the previous D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MI52F3L4IMNUXS6ACEEKMXWRL2\",\"object\":\"chat.completion\",\"created\":1796998896,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.08, 0.51, 0.21, 0.66],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate logo + 250 GB label\\\",\\n            \\\"decision_reason\\\": \\\"Label on front matches Seagate 250 GB drive from catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.24, 0.5, 0.38, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB sticker and black drive enclosure\\\",\\n            \\\"decision_reason\\\": \\\"Drive has black casing with a 'ST2000DM001' or similar 2TB model label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.39, 0.51, 0.53, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate logo + 'Barracuda' branding, partial 500 GB label\\\",\\n            \\\"decision_reason\\\": \\\"Seagate branding and size relative to other drives suggest 500 GB capacity.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.5, 0.68, 0.66],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Top-right drive resembles D with similar Seagate branding and size\\\",\\n            \\\"decision_reason\\\": \\\"Only two 500 GB drives exist in catalog, and one is already identified; likely duplicate of the previous D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":394,\"total_tokens\":3345}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MI52F3L4IMNUXS6ACEEKMXWRL2",
+  "finished_utc": "2026-12-11T14:21:36.300743+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

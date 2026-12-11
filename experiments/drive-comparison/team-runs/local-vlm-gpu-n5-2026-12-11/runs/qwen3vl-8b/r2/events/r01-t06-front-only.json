@@ -1,0 +1,107 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:18:28.773229+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "bc6070bfd5ab794a6c77aa2760c0de55c85db445a7c84922c7751b5b9b534900",
+  "input_image_count": 2,
+  "request_ms": 24797.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 375,
+    "total_tokens": 2787
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        0,
+        299,
+        60,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '250 GB', matching catalog C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        62,
+        299,
+        169,
+        433
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The blue WD label and '1.0TB' capacity match catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        175,
+        301,
+        270,
+        424
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '250 GB', matching catalog C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        274,
+        303,
+        364,
+        418
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2 TB' visible",
+      "decision_reason": "The black Seagate label and '2 TB' capacity match catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CISEFBMQ26QUGHO2CGHBCTZBBY\",\"object\":\"chat.completion\",\"created\":1796984333,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [0, 467, 125, 680],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The label clearly shows 'Seagate' and '250 GB', matching catalog C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [130, 467, 352, 676],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue WD label and '1.0TB' capacity match catalog A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [365, 471, 562, 663],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The label clearly shows 'Seagate' and '250 GB', matching catalog C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [570, 473, 759, 653],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black label with 'Seagate' and '2 TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The black Seagate label and '2 TB' capacity match catalog B.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":375,\"total_tokens\":2787}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CISEFBMQ26QUGHO2CGHBCTZBBY",
+  "finished_utc": "2026-12-11T10:18:53.619166+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.8970709006296195
+    }
+  ]
+}

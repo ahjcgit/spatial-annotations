@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T10:24:27.978388+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "5b674e6ec046a0a81883ebd2d735679f13297edcb0a2410f7600847b9d2e0cd8",
+  "input_image_count": 1,
+  "request_ms": 23750.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 371,
+    "total_tokens": 1696
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        132,
+        285,
+        218,
+        399
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "The blue label and 'WD' branding match catalog A: Blue WD."
+    },
+    {
+      "alias": "A",
+      "box": [
+        153,
+        258,
+        276,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "The blue label and 'WD' branding match catalog A: Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        184,
+        330,
+        292
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label and 'Seagate' text",
+      "decision_reason": "The black casing and 'Seagate' branding match catalog B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        262,
+        291,
+        358,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label and 'Seagate' text",
+      "decision_reason": "The black casing and 'Seagate' branding match catalog B: Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3SOBSGZMEMTGVMRPBNESD4VWRW\",\"object\":\"chat.completion\",\"created\":1796984691,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [275, 446, 455, 624],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 'WD' branding match catalog A: Blue WD.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [318, 403, 575, 630],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 'WD' branding match catalog A: Blue WD.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [475, 287, 687, 456],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with white label and 'Seagate' text\\\",\\n      \\\"decision_reason\\\": \\\"The black casing and 'Seagate' branding match catalog B: Black Seagate 2 TB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [545, 455, 745, 641],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with white label and 'Seagate' text\\\",\\n      \\\"decision_reason\\\": \\\"The black casing and 'Seagate' branding match catalog B: Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":371,\"total_tokens\":1696}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3SOBSGZMEMTGVMRPBNESD4VWRW",
+  "finished_utc": "2026-12-11T10:24:51.785864+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 4,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9542619542619543,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 3,
+      "iou": 0.9193548387096774,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 1,
+      "iou": 0.9097410604192355,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.8742647058823529,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

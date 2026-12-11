@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:35:41.725608+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "77fb3436f9caa4c4cafcbd211a540ff6c01dd4d5aa9e0ab30052d850a4a61664",
+  "input_image_count": 2,
+  "request_ms": 21547.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 347,
+    "total_tokens": 2162
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        149,
+        410,
+        226,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250' visible",
+      "decision_reason": "The drive on the left has a white label, matching catalog entry C, and the 'ST250' marking is consistent with a 250 GB Seagate."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        410,
+        298,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate sticker with '500' visible on the second drive from the left",
+      "decision_reason": "The second drive has a white label with 'ST500' visible, matching the catalog entry for a 500 GB Seagate drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        283,
+        403,
+        360,
+        454
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with '2 TB' partially visible",
+      "decision_reason": "The third drive has a black label with the Seagate logo, matching catalog entry B, and the drive appears to be a 2 TB model based on its size and the visible text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-U3FKXJPV2G6RU3M6D27AOIIHUY\",\"object\":\"chat.completion\",\"created\":1796992563,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.31, 0.64, 0.47, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '250' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a white label, matching catalog entry C, and the 'ST250' marking is consistent with a 250 GB Seagate.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.49, 0.64, 0.62, 0.7],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '500' visible on the second drive from the left\\\",\\n      \\\"decision_reason\\\": \\\"The second drive has a white label with 'ST500' visible, matching the catalog entry for a 500 GB Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.59, 0.63, 0.75, 0.71],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label with '2 TB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The third drive has a black label with the Seagate logo, matching catalog entry B, and the drive appears to be a 2 TB model based on its size and the visible text.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":347,\"total_tokens\":2162}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-U3FKXJPV2G6RU3M6D27AOIIHUY",
+  "finished_utc": "2026-12-11T12:36:03.301435+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

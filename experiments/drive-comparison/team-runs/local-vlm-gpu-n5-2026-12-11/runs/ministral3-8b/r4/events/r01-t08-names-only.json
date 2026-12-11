@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:31:05.711190+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "1dafc1f055b214b63720d8c3d6d0378bbad1f2e4352c5dc624f225740228e5ac",
+  "input_image_count": 1,
+  "request_ms": 26765.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 443,
+    "total_tokens": 1690
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        62,
+        371,
+        130,
+        499
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The drive has a white casing and the 'Seagate' branding with '250 GB' text on the label, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        139,
+        365,
+        211,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and partially visible '500 GB' text",
+      "decision_reason": "The drive casing is white and the label shows 'Seagate' with '500 GB' partially visible, matching catalog entry D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        221,
+        365,
+        293,
+        506
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with '2 TB' and black casing",
+      "decision_reason": "The casing is black with a Seagate label showing '2 TB', matching catalog entry B"
+    },
+    {
+      "alias": "B",
+      "box": [
+        307,
+        365,
+        379,
+        499
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label, partially visible but consistent with other 2 TB drives",
+      "decision_reason": "Similar to the second drive (B), this drive also has a black casing and matches the Seagate 2 TB profile. The slight angle prevents clear visibility of '2 TB', but the context supports this choice."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EG6PB2I4WKEMKSBOHMCDDVOOTN\",\"object\":\"chat.completion\",\"created\":1796995892,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.13, 0.58, 0.27, 0.78],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white casing and the 'Seagate' branding with '250 GB' text on the label, matching catalog entry C\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.57, 0.44, 0.79],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White label with 'Seagate' and partially visible '500 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"The drive casing is white and the label shows 'Seagate' with '500 GB' partially visible, matching catalog entry D\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.57, 0.61, 0.79],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label with '2 TB' and black casing\\\",\\n      \\\"decision_reason\\\": \\\"The casing is black with a Seagate label showing '2 TB', matching catalog entry B\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.64, 0.57, 0.79, 0.78],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label, partially visible but consistent with other 2 TB drives\\\",\\n      \\\"decision_reason\\\": \\\"Similar to the second drive (B), this drive also has a black casing and matches the Seagate 2 TB profile. The slight angle prevents clear visibility of '2 TB', but the context supports this choice.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":443,\"total_tokens\":1690}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EG6PB2I4WKEMKSBOHMCDDVOOTN",
+  "finished_utc": "2026-12-11T13:31:32.509881+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

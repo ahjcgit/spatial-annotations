@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:48:53.673829+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "f8b9f8753a2363bab8842a6d687b51ce52a9ba9047cc6567c735f24ede091fb9",
+  "input_image_count": 1,
+  "request_ms": 9422.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 204,
+    "total_tokens": 683
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        115,
+        205,
+        216,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "larger drive with visible label",
+      "decision_reason": "larger drive with visible label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        205,
+        317,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "medium drive with visible label",
+      "decision_reason": "medium drive with visible label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        317,
+        202,
+        418,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "smaller drive with visible label",
+      "decision_reason": "smaller drive with visible label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        418,
+        202,
+        480,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "smallest drive with visible label",
+      "decision_reason": "smallest drive with visible label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WHQSDEJAEHIPTWSHGWHXULE6Y2\",\"object\":\"chat.completion\",\"created\":1797007743,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[240,320,450,650],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"larger drive with visible label\\\",\\\"decision_reason\\\":\\\"larger drive with visible label\\\"},{\\\"box_2d\\\":[450,320,660,650],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"medium drive with visible label\\\",\\\"decision_reason\\\":\\\"medium drive with visible label\\\"},{\\\"box_2d\\\":[660,315,870,650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"smaller drive with visible label\\\",\\\"decision_reason\\\":\\\"smaller drive with visible label\\\"},{\\\"box_2d\\\":[870,315,1000,640],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"smallest drive with visible label\\\",\\\"decision_reason\\\":\\\"smallest drive with visible label\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":204,\"total_tokens\":683}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WHQSDEJAEHIPTWSHGWHXULE6Y2",
+  "finished_utc": "2026-12-11T16:49:03.112505+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

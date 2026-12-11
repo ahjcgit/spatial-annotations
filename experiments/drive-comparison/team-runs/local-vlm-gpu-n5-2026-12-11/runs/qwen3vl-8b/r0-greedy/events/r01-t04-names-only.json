@@ -1,0 +1,107 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:26:49.819260+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "bd8718306e9f6f8efeb2451784997e394c1de577c8d88996bf3cc4fa94a881f0",
+  "input_image_count": 1,
+  "request_ms": 21125.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 273,
+    "total_tokens": 1598
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        5,
+        290,
+        120,
+        424
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with Seagate logo",
+      "decision_reason": "The label is black with the Seagate logo, matching catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        116,
+        287,
+        219,
+        417
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo and 250 GB text",
+      "decision_reason": "The label is white with Seagate branding and clearly shows '250 GB'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        224,
+        283,
+        333,
+        415
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo and 1.0 TB text",
+      "decision_reason": "The label is blue with the WD logo and clearly shows '1.0 TB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        324,
+        280,
+        444,
+        408
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate logo and 500 GB text",
+      "decision_reason": "The label is white with Seagate branding and clearly shows '500 GB'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6EHBC5H624JAUY2LOY6ZZEX62W\",\"object\":\"chat.completion\",\"created\":1796909231,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[10,453,250,662],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with Seagate logo\\\",\\\"decision_reason\\\":\\\"The label is black with the Seagate logo, matching catalog B.\\\"},{\\\"bbox_1000\\\":[242,448,456,652],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with Seagate logo and 250 GB text\\\",\\\"decision_reason\\\":\\\"The label is white with Seagate branding and clearly shows '250 GB'.\\\"},{\\\"bbox_1000\\\":[466,442,694,648],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD logo and 1.0 TB text\\\",\\\"decision_reason\\\":\\\"The label is blue with the WD logo and clearly shows '1.0 TB'.\\\"},{\\\"bbox_1000\\\":[675,438,925,638],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with Seagate logo and 500 GB text\\\",\\\"decision_reason\\\":\\\"The label is white with Seagate branding and clearly shows '500 GB'.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":273,\"total_tokens\":1598}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6EHBC5H624JAUY2LOY6ZZEX62W",
+  "finished_utc": "2026-12-10T13:27:11.084907+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9431661750245821
+    }
+  ]
+}

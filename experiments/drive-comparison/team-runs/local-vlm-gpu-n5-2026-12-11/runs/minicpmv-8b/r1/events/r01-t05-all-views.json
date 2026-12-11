@@ -1,0 +1,50 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:54:24.847081+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "9400fc018203d18748248967b5f2e353e1a29235a01466f8e81d830f11ba0621",
+  "input_image_count": 4,
+  "request_ms": 70438.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MWKA3ZHUDBZIJ4VIIVHVQCLRIK\",\"object\":\"chat.completion\",\"created\":1797000935,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,282,534,530],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'WD' on a drive indicates it is a Western Digital drive. The model 'WD1008EBK' is a Western Digital drive.\\\"},{\\\"box_2d\\\":[421,232,688,500],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate 2 TB' on a drive indicates it is a Seagate drive. The model 'ST3200054AS' is a Seagate drive.\\\"},{\\\"box_2d\\\":[243,422,553,690],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST250DM005' is a Seagate drive.\\\"},{\\\"box_2d\\\":[411,421,691,689],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST1000DM004' is a Seagate drive.\\\"},{\\\"box_2d\\\":[128,280,464,526],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'WD' on a drive indicates it is a Western Digital drive. The model 'WD1008EBK' is a Western Digital drive.\\\"},{\\\"box_2d\\\":[403,230,690,503],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate 2 TB' on a drive indicates it is a Seagate drive. The model 'ST3200054AS' is a Seagate drive.\\\"},{\\\"box_2d\\\":[231,419,558,691],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST250DM005' is a Seagate drive.\\\"},{\\\"box_2d\\\":[396,415,684,685],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST1000DM004' is a Seagate drive.\\\"},{\\\"box_2d\\\":[140,278,473,527],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'WD' on a drive indicates it is a Western Digital drive. The model 'WD1008EBK' is a Western Digital drive.\\\"},{\\\"box_2d\\\":[399,229,683,502],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate 2 TB' on a drive indicates it is a Seagate drive. The model 'ST3200054AS' is a Seagate drive.\\\"},{\\\"box_2d\\\":[229,418,560,689],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST250DM005' is a Seagate drive.\\\"},{\\\"box_2d\\\":[393,416,689,686],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST1000DM004' is a Seagate drive.\\\"},{\\\"box_2d\\\":[230,277,554,524],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'WD' on a drive indicates it is a Western Digital drive. The model 'WD1008EBK' is a Western Digital drive.\\\"},{\\\"box_2d\\\":[395,229,682,501],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate 2 TB' on a drive indicates it is a Seagate drive. The model 'ST3200054AS' is a Seagate drive.\\\"},{\\\"box_2d\\\":[227,415,559,689],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST250DM005' is a Seagate drive.\\\"},{\\\"box_2d\\\":[392,415,687,685],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST1000DM004' is a Seagate drive.\\\"},{\\\"box_2d\\\":[140,276,473,526],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'WD' on a drive indicates it is a Western Digital drive. The model 'WD1008EBK' is a Western Digital drive.\\\"},{\\\"box_2d\\\":[395,228,682,502],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate 2 TB' on a drive indicates it is a Seagate drive. The model 'ST3200054AS' is a Seagate drive.\\\"},{\\\"box_2d\\\":[230,418,556,689],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Seagate drive. The model 'ST250DM005' is a Seagate drive.\\\"},{\\\"box_2d\\\":[394,415,689,686],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label with 'Seagate' on a drive indicates it is a Se\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MWKA3ZHUDBZIJ4VIIVHVQCLRIK",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T14:55:35.309453+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

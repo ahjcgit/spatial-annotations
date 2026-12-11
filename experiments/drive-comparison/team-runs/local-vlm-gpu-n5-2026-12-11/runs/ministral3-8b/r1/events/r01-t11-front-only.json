@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:52:01.119989+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "a4796c5eff4b9fc61fd4f2e52a3041699d2657dfdf5f8a9b433301994168f836",
+  "input_image_count": 2,
+  "request_ms": 28219.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 461,
+    "total_tokens": 2276
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        101,
+        294,
+        163,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label and 2TB capacity printed on the drive",
+      "decision_reason": "The drive is black, has the Seagate logo with '2TB' clearly visible, matching the catalog entry for B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        288,
+        230,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo with '500 GB' visible on the label",
+      "decision_reason": "The drive is white, the label indicates 'Seagate' and 'Desktop HDD' with '500 GB' capacity, matching the catalog entry for D (White Seagate 500 GB)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        288,
+        307,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker with '1TB' clearly visible",
+      "decision_reason": "The drive has a blue label with the WD logo and '1TB' capacity, matching the catalog entry for A (Blue WD)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        336,
+        282,
+        389,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo with '250 GB' visible on the label",
+      "decision_reason": "The drive is white, and the label shows 'Seagate' and capacity of '250 GB', matching the catalog entry for C (White Seagate 250 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-L76XAMACFV4O5HWYNHXU57JSHS\",\"object\":\"chat.completion\",\"created\":1796989949,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.21, 0.46, 0.34, 0.64],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate label and 2TB capacity printed on the drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, has the Seagate logo with '2TB' clearly visible, matching the catalog entry for B (Black Seagate 2 TB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.45, 0.48, 0.63],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate logo with '500 GB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, the label indicates 'Seagate' and 'Desktop HDD' with '500 GB' capacity, matching the catalog entry for D (White Seagate 500 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.45, 0.64, 0.63],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD sticker with '1TB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with the WD logo and '1TB' capacity, matching the catalog entry for A (Blue WD).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.70, 0.44, 0.81, 0.64],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate logo with '250 GB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, and the label shows 'Seagate' and capacity of '250 GB', matching the catalog entry for C (White Seagate 250 GB).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":461,\"total_tokens\":2276}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-L76XAMACFV4O5HWYNHXU57JSHS",
+  "finished_utc": "2026-12-11T11:52:29.341214+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

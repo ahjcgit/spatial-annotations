@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:12:25.453546+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "49378a0ef8dc0cd12944ca7b3d72234750db6814bd451616b33ffc2a60661e64",
+  "input_image_count": 2,
+  "request_ms": 23750.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 385,
+    "total_tokens": 2209
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        144,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2 TB' capacity label visible on the front",
+      "decision_reason": "The drive is black with a clear 'Seagate' logo and '2 TB' label, matching the catalog description for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        320,
+        264,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with 'ST32000' visible on the front",
+      "decision_reason": "The drive is black with a 'Seagate' logo and 'ST32000' (likely a 2 TB model), matching the catalog description for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        288,
+        320,
+        384,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with 'ST32000' visible on the front",
+      "decision_reason": "The drive is black with a 'Seagate' logo and 'ST32000' (likely a 2 TB model), matching the catalog description for B: Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LNZYQ4LFQJDEZACGWAOU2IZOFO\",\"object\":\"chat.completion\",\"created\":1796911969,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 500, 300, 650],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2 TB' capacity label visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' logo and '2 TB' label, matching the catalog description for B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 500, 550, 650],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with 'ST32000' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a 'Seagate' logo and 'ST32000' (likely a 2 TB model), matching the catalog description for B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [600, 500, 800, 650],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with 'ST32000' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a 'Seagate' logo and 'ST32000' (likely a 2 TB model), matching the catalog description for B: Black Seagate 2 TB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":385,\"total_tokens\":2209}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LNZYQ4LFQJDEZACGWAOU2IZOFO",
+  "finished_utc": "2026-12-10T14:12:49.229555+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

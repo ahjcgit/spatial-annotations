@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:12:49.241752+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "f9f4c5dff09aee2e171b0c2e8e48a794060bd0c5f2287a6445cf067a509bf3d4",
+  "input_image_count": 1,
+  "request_ms": 28407.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 479,
+    "total_tokens": 1735
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        160,
+        120,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and packaging design",
+      "decision_reason": "The drive on the far left is the only blue-colored drive in the image, matching the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        173,
+        216,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2 TB' label",
+      "decision_reason": "The second drive from the left is black with 'Seagate' branding and a visible '2 TB' label, matching the 'Black Seagate 2 TB' catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        173,
+        288,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' branding with '250 GB' label (inferred from size and context)",
+      "decision_reason": "The third drive from the left is white with 'Seagate' branding and appears smaller than the 2 TB drive, likely the 'Seagate 250 GB' model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        173,
+        336,
+        256
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' branding with '500 GB' label (inferred from size and context)",
+      "decision_reason": "The fourth drive from the left is white with 'Seagate' branding and appears larger than the 250 GB drive but smaller than the 2 TB drive, likely the 'Seagate 500 GB' model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BFK7KGNP4XG76UHYQKSKCJF2PY\",\"object\":\"chat.completion\",\"created\":1796911997,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 250, 250, 450],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label and packaging design\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far left is the only blue-colored drive in the image, matching the 'Blue WD' catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [300, 270, 450, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2 TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The second drive from the left is black with 'Seagate' branding and a visible '2 TB' label, matching the 'Black Seagate 2 TB' catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 270, 600, 400],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' branding with '250 GB' label (inferred from size and context)\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left is white with 'Seagate' branding and appears smaller than the 2 TB drive, likely the 'Seagate 250 GB' model.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [550, 270, 700, 400],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' branding with '500 GB' label (inferred from size and context)\\\",\\n            \\\"decision_reason\\\": \\\"The fourth drive from the left is white with 'Seagate' branding and appears larger than the 250 GB drive but smaller than the 2 TB drive, likely the 'Seagate 500 GB' model.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":479,\"total_tokens\":1735}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BFK7KGNP4XG76UHYQKSKCJF2PY",
+  "finished_utc": "2026-12-10T14:13:17.697844+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

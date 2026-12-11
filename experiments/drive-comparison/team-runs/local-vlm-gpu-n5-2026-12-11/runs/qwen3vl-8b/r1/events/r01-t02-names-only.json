@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:42:01.261377+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "849e7541298e36c67b216f2f6e2729f977c10a15a539e3935facbb808b49cb6f",
+  "input_image_count": 1,
+  "request_ms": 20047.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 300,
+    "total_tokens": 1625
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        100,
+        365,
+        163,
+        436
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label",
+      "decision_reason": "The drive has a white plastic casing and a visible label indicating 250 GB, matching the description of C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        167,
+        362,
+        226,
+        434
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label",
+      "decision_reason": "This drive has a white casing and a label showing 500 GB, matching the description of D: White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        290,
+        360,
+        355,
+        433
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing with WD logo",
+      "decision_reason": "The drive has a distinct blue casing with the WD logo visible, matching the description of A: Blue WD."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PJFZLS5FIJ46MIJSD255RG52LT\",\"object\":\"chat.completion\",\"created\":1796982141,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [208, 570, 340, 682],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, 250 GB label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white plastic casing and a visible label indicating 250 GB, matching the description of C: White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [348, 565, 470, 678],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white casing, 500 GB label\\\",\\n      \\\"decision_reason\\\": \\\"This drive has a white casing and a label showing 500 GB, matching the description of D: White Seagate 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [605, 562, 739, 677],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue casing with WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue casing with the WD logo visible, matching the description of A: Blue WD.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":300,\"total_tokens\":1625}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PJFZLS5FIJ46MIJSD255RG52LT",
+  "finished_utc": "2026-12-11T09:42:21.328237+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

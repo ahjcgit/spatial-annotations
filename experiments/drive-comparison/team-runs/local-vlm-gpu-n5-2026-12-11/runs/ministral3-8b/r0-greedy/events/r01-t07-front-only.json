@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:25:38.158134+00:00",
+  "request_file": "requests\\r01-t07-front-only.json",
+  "request_sha256": "7cad526f6d9d5f5a7099e515527da4782d656c5cf1a13f87dd93dced1509b174",
+  "input_image_count": 2,
+  "request_ms": 20875.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 336,
+    "total_tokens": 2160
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        192,
+        144,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' label with '2 TB' partially visible",
+      "decision_reason": "The drive on the left has a black exterior and the visible label indicates it is a Seagate 2 TB drive, matching catalog entry B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        168,
+        205,
+        264,
+        333
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1 TB' clearly visible",
+      "decision_reason": "The drive in the center has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        198,
+        360,
+        326
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500 GB' partially visible and QR code",
+      "decision_reason": "The drive on the right has a white label with 'Seagate' and a QR code, matching the 500 GB Seagate drive (catalog entry D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OQLSCMMVRWYP2HF7WA25GASXRK\",\"object\":\"chat.completion\",\"created\":1796912759,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 300, 300, 500],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' label with '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left has a black exterior and the visible label indicates it is a Seagate 2 TB drive, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 320, 550, 520],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1 TB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive in the center has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [600, 310, 750, 510],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500 GB' partially visible and QR code\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right has a white label with 'Seagate' and a QR code, matching the 500 GB Seagate drive (catalog entry D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":336,\"total_tokens\":2160}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OQLSCMMVRWYP2HF7WA25GASXRK",
+  "finished_utc": "2026-12-10T14:25:59.065371+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

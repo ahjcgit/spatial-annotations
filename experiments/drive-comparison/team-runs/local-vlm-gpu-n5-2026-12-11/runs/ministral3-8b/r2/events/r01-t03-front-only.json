@@ -1,0 +1,89 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:18:42.705335+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "4a6b7f2779727cbc2f0bb5e5dd2373051d85a051f64cbb67a2ff0339b712422f",
+  "input_image_count": 2,
+  "request_ms": 22234.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 351,
+    "total_tokens": 2166
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        139,
+        352,
+        216,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250' visible near capacity",
+      "decision_reason": "The sticker and label color match catalog entry C (White Seagate 250 GB) and the capacity number '250' is legible on the front."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        352,
+        293,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate sticker with '500' visible near capacity",
+      "decision_reason": "The label and sticker design align with catalog entry D (White Seagate 500 GB), and the capacity number '500' is readable."
+    },
+    {
+      "alias": "B",
+      "box": [
+        283,
+        346,
+        355,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate sticker with '2 TB' partially visible on the front",
+      "decision_reason": "The color and branding match catalog entry B (Black Seagate 2 TB), despite the capacity not being fully legible, the black color and model shape confirm this as the correct drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PMMYHRMU4LPCHWO7XJBZFTQWJO\",\"object\":\"chat.completion\",\"created\":1796991544,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.29, 0.55, 0.45, 0.63],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '250' visible near capacity\\\",\\n      \\\"decision_reason\\\": \\\"The sticker and label color match catalog entry C (White Seagate 250 GB) and the capacity number '250' is legible on the front.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.55, 0.61, 0.63],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '500' visible near capacity\\\",\\n      \\\"decision_reason\\\": \\\"The label and sticker design align with catalog entry D (White Seagate 500 GB), and the capacity number '500' is readable.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.59, 0.54, 0.74, 0.63],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate sticker with '2 TB' partially visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The color and branding match catalog entry B (Black Seagate 2 TB), despite the capacity not being fully legible, the black color and model shape confirm this as the correct drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":351,\"total_tokens\":2166}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PMMYHRMU4LPCHWO7XJBZFTQWJO",
+  "finished_utc": "2026-12-11T12:19:04.958665+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

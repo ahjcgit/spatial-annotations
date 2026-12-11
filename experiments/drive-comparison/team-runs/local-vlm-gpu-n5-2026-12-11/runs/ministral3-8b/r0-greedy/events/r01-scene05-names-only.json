@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:22:14.009430+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "0cd23021110c45c98e6050a56846b45f9c367418fa1ab21441b1538414696d64",
+  "input_image_count": 1,
+  "request_ms": 26547.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 442,
+    "total_tokens": 1698
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        168,
+        288,
+        216,
+        352
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel with 'Seagate' label and '2 TB' capacity visible",
+      "decision_reason": "The drive has a black front panel with clear 'Seagate' branding and the '2 TB' label, matching catalog entry B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        288,
+        264,
+        352
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front panel with 'Seagate' label and '500 GB' capacity visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the '500 GB' label, matching catalog entry D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        256,
+        288,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front panel with 'Seagate' label and '250 GB' capacity visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the '250 GB' label, matching catalog entry C."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        256,
+        192,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front panel with 'Seagate' label and '250 GB' partially visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the '250 GB' label partially visible, matching catalog entry C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PE5OM7ZLHFLEXLMX35CQWIDLSE\",\"object\":\"chat.completion\",\"created\":1796912560,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [350, 450, 450, 550],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front panel with 'Seagate' label and '2 TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front panel with clear 'Seagate' branding and the '2 TB' label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 450, 550, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' label and '500 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the '500 GB' label, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [500, 400, 600, 500],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' label and '250 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the '250 GB' label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [300, 400, 400, 500],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' label and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the '250 GB' label partially visible, matching catalog entry C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":442,\"total_tokens\":1698}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PE5OM7ZLHFLEXLMX35CQWIDLSE",
+  "finished_utc": "2026-12-10T14:22:40.631037+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

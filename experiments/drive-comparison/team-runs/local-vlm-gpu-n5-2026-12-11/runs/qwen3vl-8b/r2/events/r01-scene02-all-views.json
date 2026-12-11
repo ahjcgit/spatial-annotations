@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:58:20.218572+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "c82dc7f659a8cd92e57bbbbfc317b2c0b135943aa63c4f82e23dfe7f126ee425",
+  "input_image_count": 4,
+  "request_ms": 19360.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 251,
+    "total_tokens": 4837
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        140,
+        363,
+        229,
+        466
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo on front",
+      "decision_reason": "Matches B's front view, black casing, and Seagate branding."
+    },
+    {
+      "alias": "A",
+      "box": [
+        239,
+        348,
+        343,
+        446
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "Matches A's front view, blue WD label, and 1.0TB capacity."
+    },
+    {
+      "alias": "C",
+      "box": [
+        200,
+        295,
+        274,
+        370
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches C's front view, white Seagate label, and 250 GB capacity."
+    }
+  ],
+  "client_process_cpu_ms": 31.25,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3HJXY4ATDBBU6EIMAXV7QUAFSS\",\"object\":\"chat.completion\",\"created\":1796983119,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [292, 567, 478, 728], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, visible Seagate logo on front\\\", \\\"decision_reason\\\": \\\"Matches B's front view, black casing, and Seagate branding.\\\"}, {\\\"bbox_1000\\\": [497, 544, 715, 697], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\", \\\"decision_reason\\\": \\\"Matches A's front view, blue WD label, and 1.0TB capacity.\\\"}, {\\\"bbox_1000\\\": [417, 461, 570, 578], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\", \\\"decision_reason\\\": \\\"Matches C's front view, white Seagate label, and 250 GB capacity.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":251,\"total_tokens\":4837}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3HJXY4ATDBBU6EIMAXV7QUAFSS",
+  "finished_utc": "2026-12-11T09:58:39.643189+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 3,
+    "correct_id_and_note": 3,
+    "labels_shown": 3,
+    "labels_on_correct_body": 3,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9502773997697058,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9477009477009477,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.9335043048177322,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

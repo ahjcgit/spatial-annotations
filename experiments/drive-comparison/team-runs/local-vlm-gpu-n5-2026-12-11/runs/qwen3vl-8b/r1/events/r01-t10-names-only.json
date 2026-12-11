@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:30:17.373632+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "6ffaaa75afde23e425e75d422e45c91b5d38de869f19e25bbf8f738070ee3802",
+  "input_image_count": 1,
+  "request_ms": 22594.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 349,
+    "total_tokens": 1674
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        312,
+        161,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label on the drive",
+      "decision_reason": "The blue label is characteristic of WD drives, matching catalog key A."
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        312,
+        229,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label on the drive",
+      "decision_reason": "The blue label is characteristic of WD drives, matching catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        303,
+        300,
+        396
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, consistent with the Black Seagate 2 TB drive in catalog B."
+    },
+    {
+      "alias": "B",
+      "box": [
+        298,
+        312,
+        373,
+        400
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white label",
+      "decision_reason": "The drive has a black casing and a white label, consistent with the Black Seagate 2 TB drive in catalog B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MUTSLPPZMJP7BT5HKMHCSD36YH\",\"object\":\"chat.completion\",\"created\":1796981440,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [175, 488, 335, 657],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label on the drive\\\",\\n      \\\"decision_reason\\\": \\\"The blue label is characteristic of WD drives, matching catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [325, 488, 478, 620],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label on the drive\\\",\\n      \\\"decision_reason\\\": \\\"The blue label is characteristic of WD drives, matching catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [473, 473, 625, 618],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with white label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black casing and a white label, consistent with the Black Seagate 2 TB drive in catalog B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [621, 488, 778, 625],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with white label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black casing and a white label, consistent with the Black Seagate 2 TB drive in catalog B.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":349,\"total_tokens\":1674}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MUTSLPPZMJP7BT5HKMHCSD36YH",
+  "finished_utc": "2026-12-11T09:30:40.020978+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8970099667774086
+    }
+  ]
+}

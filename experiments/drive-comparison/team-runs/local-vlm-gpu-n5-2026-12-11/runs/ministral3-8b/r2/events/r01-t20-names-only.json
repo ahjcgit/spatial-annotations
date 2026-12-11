@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:19:04.970657+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "ec782bc7604fc75df3d8f182d2ad2836829aaaf8bee644f55330f558527b6575",
+  "input_image_count": 1,
+  "request_ms": 25218.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 421,
+    "total_tokens": 1668
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        339,
+        130,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with '2 TB' partially visible on label",
+      "decision_reason": "The drive is black and clearly shows 'Seagate 2TB' text on the label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        352,
+        202,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with 'Seagate' text and smaller capacity label (250 GB inferred from position and relative size)",
+      "decision_reason": "Positioned between a 2TB and 500 GB drive, this white drive must be the 250 GB Seagate based on catalog order and label text ('Seagate')."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        346,
+        283,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' and '500 GB' clearly visible",
+      "decision_reason": "The white Seagate drive with '500 GB' text matches catalog entry D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        283,
+        352,
+        360,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' text visible",
+      "decision_reason": "The blue color and 'WD' branding correspond to catalog entry A for the Blue WD drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GP3XRT2DMCAB4Y2YRBNRB3LDML\",\"object\":\"chat.completion\",\"created\":1796991570,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.10, 0.53, 0.27, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black exterior with '2 TB' partially visible on label\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and clearly shows 'Seagate 2TB' text on the label, matching catalog entry B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.27, 0.55, 0.42, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white exterior with 'Seagate' text and smaller capacity label (250 GB inferred from position and relative size)\\\",\\n      \\\"decision_reason\\\": \\\"Positioned between a 2TB and 500 GB drive, this white drive must be the 250 GB Seagate based on catalog order and label text ('Seagate').\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.54, 0.59, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white exterior with 'Seagate' and '500 GB' clearly visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate drive with '500 GB' text matches catalog entry D.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.59, 0.55, 0.75, 0.67],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' text visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue color and 'WD' branding correspond to catalog entry A for the Blue WD drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":421,\"total_tokens\":1668}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GP3XRT2DMCAB4Y2YRBNRB3LDML",
+  "finished_utc": "2026-12-11T12:19:30.205330+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-all-views",
+  "case": "t15",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:02:43.564432+00:00",
+  "request_file": "requests\\r01-t15-all-views.json",
+  "request_sha256": "1835ada373e2ecdfdf0844099b6353324d1ac29646166631856057e6e01a4594",
+  "input_image_count": 4,
+  "request_ms": 27516.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 426,
+    "total_tokens": 3377
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        34,
+        410,
+        115,
+        538
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "Matching the blue WD drive with 1TB capacity shown in the reference images."
+    },
+    {
+      "alias": "C",
+      "box": [
+        91,
+        410,
+        178,
+        538
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate', 'Barracuda', and 'ST3250312AS' model visible",
+      "decision_reason": "Matching the white Seagate drive with 250 GB capacity and the reference image for label C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        163,
+        403,
+        254,
+        544
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label with 'ST32000DM001' model visible",
+      "decision_reason": "Matching the black Seagate drive with 2TB capacity based on the reference image for label B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        416,
+        326,
+        550
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold-colored enclosure with 'Seagate', 'ST3500433AS', and '500 GB' visible",
+      "decision_reason": "Matching the white Seagate drive with 500 GB capacity shown in reference image for label D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3LCLOCNYI4C2OU7PY6MK5JEG5F\",\"object\":\"chat.completion\",\"created\":1796997791,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.64, 0.24, 0.84],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n            \\\"decision_reason\\\": \\\"Matching the blue WD drive with 1TB capacity shown in the reference images.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.19, 0.64, 0.37, 0.84],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate', 'Barracuda', and 'ST3250312AS' model visible\\\",\\n            \\\"decision_reason\\\": \\\"Matching the white Seagate drive with 250 GB capacity and the reference image for label C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.63, 0.53, 0.85],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate label with 'ST32000DM001' model visible\\\",\\n            \\\"decision_reason\\\": \\\"Matching the black Seagate drive with 2TB capacity based on the reference image for label B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.50, 0.65, 0.68, 0.86],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"gold-colored enclosure with 'Seagate', 'ST3500433AS', and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"Matching the white Seagate drive with 500 GB capacity shown in reference image for label D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":426,\"total_tokens\":3377}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3LCLOCNYI4C2OU7PY6MK5JEG5F",
+  "finished_utc": "2026-12-11T14:03:11.116630+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

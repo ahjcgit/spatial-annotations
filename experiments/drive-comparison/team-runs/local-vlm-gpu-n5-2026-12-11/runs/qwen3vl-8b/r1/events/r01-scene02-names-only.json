@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:48:49.055299+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "48bdd7852995e7c1bf00e64f36f77a8877d35deb39fde96de27fb6862ea72be2",
+  "input_image_count": 1,
+  "request_ms": 19016.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 285,
+    "total_tokens": 1610
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        140,
+        360,
+        228,
+        466
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible Seagate logo",
+      "decision_reason": "The drive has a white casing and the visible Seagate logo matches the description for C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        293,
+        270,
+        367
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with visible Seagate logo",
+      "decision_reason": "The drive has a white casing and the visible Seagate logo matches the description for D: White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        241,
+        347,
+        344,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with visible WD logo",
+      "decision_reason": "The drive has a blue label and the visible WD logo matches the description for A: Blue WD."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SLX3S4LR6HMUCJKZPGLLMUQXQX\",\"object\":\"chat.completion\",\"created\":1796982548,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [292, 562, 476, 728],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing with visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white casing and the visible Seagate logo matches the description for C: White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [420, 458, 563, 573],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white casing with visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white casing and the visible Seagate logo matches the description for D: White Seagate 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [502, 542, 716, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with visible WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue label and the visible WD logo matches the description for A: Blue WD.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":285,\"total_tokens\":1610}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SLX3S4LR6HMUCJKZPGLLMUQXQX",
+  "finished_utc": "2026-12-11T09:49:08.109245+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9528301886792453,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9493775933609958,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.8839031339031339,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

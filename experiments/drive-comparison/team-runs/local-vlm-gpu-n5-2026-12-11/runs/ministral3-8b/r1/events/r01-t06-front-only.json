@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:14:05.792259+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "2939d9945ab0c264c972835fcb8f2c193756e26f27617328abe9d2272ac32228",
+  "input_image_count": 2,
+  "request_ms": 24313.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 395,
+    "total_tokens": 2210
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        101,
+        358,
+        187,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker with '1.0TB' text",
+      "decision_reason": "Visible WD branding and blue label match catalog entry A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        182,
+        358,
+        259,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2TB' partially visible",
+      "decision_reason": "The drive has a black exterior and partially visible '2TB' label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        274,
+        358,
+        341,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and a small capacity label, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        346,
+        352,
+        422,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and a larger capacity label, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SQO6COSSXUOMYYDZEPO3FZ4J3C\",\"object\":\"chat.completion\",\"created\":1796991270,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.21, 0.56, 0.39, 0.70],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD sticker with '1.0TB' text\\\",\\n            \\\"decision_reason\\\": \\\"Visible WD branding and blue label match catalog entry A.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.56, 0.54, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black exterior and partially visible '2TB' label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.57, 0.56, 0.71, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and a small capacity label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.72, 0.55, 0.88, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and a larger capacity label, matching catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":395,\"total_tokens\":2210}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SQO6COSSXUOMYYDZEPO3FZ4J3C",
+  "finished_utc": "2026-12-11T12:14:30.142017+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

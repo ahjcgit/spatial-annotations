@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:20:48.495298+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "3321e793c14829e06e59d6be25292e64ac1c853eba7c48481fea1f5e1ee0f624",
+  "input_image_count": 1,
+  "request_ms": 25938.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 431,
+    "total_tokens": 1687
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        96,
+        120,
+        192
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2 TB' label visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' logo and '2 TB' capacity label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        96,
+        192,
+        192
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' branding with '250 GB' label visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '250 GB' label, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        197,
+        96,
+        264,
+        192
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color and 'Seagate' branding with '500 GB' label visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '500 GB' label, matching catalog entry D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        269,
+        96,
+        336,
+        192
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2 TB' label partially visible",
+      "decision_reason": "The drive is black with 'Seagate' branding and a partially visible '2 TB' label, matching catalog entry B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-THWI2XZYWFYB6FBR6MOYY7WESZ\",\"object\":\"chat.completion\",\"created\":1796912474,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 150, 250, 300],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2 TB' label visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' logo and '2 TB' capacity label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [260, 150, 400, 300],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding with '250 GB' label visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '250 GB' label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [410, 150, 550, 300],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding with '500 GB' label visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '500 GB' label, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [560, 150, 700, 300],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2 TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with 'Seagate' branding and a partially visible '2 TB' label, matching catalog entry B.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":431,\"total_tokens\":1687}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-THWI2XZYWFYB6FBR6MOYY7WESZ",
+  "finished_utc": "2026-12-10T14:21:14.464571+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

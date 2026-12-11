@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:19:08.414898+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "f7f4461bb231982e869bdfecbc0946995b5bacd69b571fc62360b539152bce85",
+  "input_image_count": 2,
+  "request_ms": 25360.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 413,
+    "total_tokens": 2228
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        58,
+        250,
+        144,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and '1TB' text",
+      "decision_reason": "The label prominently displays the blue WD logo and '1.0TB' capacity, matching the catalog entry for A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        205,
+        245,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and '250GB' text",
+      "decision_reason": "The drive has a white label with the Seagate logo and '250GB' visible, matching the catalog entry for C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        269,
+        186,
+        350,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with '2TB' partially readable",
+      "decision_reason": "The drive is black with a Seagate label and '2TB' capacity visible, matching the catalog entry for B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        326,
+        269,
+        394,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and '500GB' text",
+      "decision_reason": "The label shows a Seagate 'Desktop HDD' with '500GB' capacity, matching catalog entry for D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-H7MURAQF3X34LH6ZYRZZ6M52ZN\",\"object\":\"chat.completion\",\"created\":1796998773,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.39, 0.30, 0.63],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label and '1TB' text\\\",\\n            \\\"decision_reason\\\": \\\"The label prominently displays the blue WD logo and '1.0TB' capacity, matching the catalog entry for A.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.32, 0.51, 0.65],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '250GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with the Seagate logo and '250GB' visible, matching the catalog entry for C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.56, 0.29, 0.73, 0.61],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate label with '2TB' partially readable\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a Seagate label and '2TB' capacity visible, matching the catalog entry for B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.68, 0.42, 0.82, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '500GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The label shows a Seagate 'Desktop HDD' with '500GB' capacity, matching catalog entry for D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":413,\"total_tokens\":2228}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-H7MURAQF3X34LH6ZYRZZ6M52ZN",
+  "finished_utc": "2026-12-11T14:19:33.816830+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

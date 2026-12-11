@@ -1,0 +1,25 @@
+Unloaded minicpm-v:8b
+CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB
+Warm-up: loading model...
+Warm-up reply 'OK' in 26.6s
+Loaded models: ['qwen3-vl:8b-instruct'] | placement: 100% of 6.4 GB in GPU memory
+{
+  "revision": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+  "runtime": "Ollama 0.40.21 (Windows)",
+  "hardware": "CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB",
+  "quantization": "Q4_K_M",
+  "parameter_size": "8.2B",
+  "family": "qwen3vl",
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools"
+  ],
+  "threads": null,
+  "context_window": 8192,
+  "cache_policy": "OLLAMA_KEEP_ALIVE=-1 (model stays loaded)",
+  "server": "http://127.0.0.1:11436",
+  "gpu_placement": "100% of 6.4 GB in GPU memory",
+  "igpu_enabled": true
+}
+SETUP_JSON_WRITTEN setup-qwen3vl-8b-n5.json

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:54:52.730235+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "c66de9cc6eae0271aaefd0b3bebb0e00bc4f8f9d772681eba5f6a78b37361120",
+  "input_image_count": 2,
+  "request_ms": 25360.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 408,
+    "total_tokens": 2223
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        86,
+        314,
+        168,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' not fully legible but characteristic black color",
+      "decision_reason": "Matches the black Seagate 2 TB drive (B) by color and general shape, despite some angle distortion."
+    },
+    {
+      "alias": "B",
+      "box": [
+        139,
+        307,
+        216,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate branding visible on front, matching B's description",
+      "decision_reason": "Second drive from the left clearly matches the black Seagate 2 TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        294,
+        302,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate branding and '500 GB' label on front",
+      "decision_reason": "Third drive shows the white front typical of Seagate 500 GB drives and visible capacity labeling."
+    },
+    {
+      "alias": "C",
+      "box": [
+        278,
+        307,
+        355,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White front label with partially visible '250 GB' on Seagate drive",
+      "decision_reason": "Fourth drive is white and resembles a 250 GB Seagate model based on branding and size."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FMJWHVGG4USS5SPVYVIIDKYNVT\",\"object\":\"chat.completion\",\"created\":1796993718,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.49, 0.35, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' not fully legible but characteristic black color\\\",\\n            \\\"decision_reason\\\": \\\"Matches the black Seagate 2 TB drive (B) by color and general shape, despite some angle distortion.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.48, 0.45, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate branding visible on front, matching B's description\\\",\\n            \\\"decision_reason\\\": \\\"Second drive from the left clearly matches the black Seagate 2 TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.46, 0.63, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate branding and '500 GB' label on front\\\",\\n            \\\"decision_reason\\\": \\\"Third drive shows the white front typical of Seagate 500 GB drives and visible capacity labeling.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.48, 0.74, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White front label with partially visible '250 GB' on Seagate drive\\\",\\n            \\\"decision_reason\\\": \\\"Fourth drive is white and resembles a 250 GB Seagate model based on branding and size.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":408,\"total_tokens\":2223}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FMJWHVGG4USS5SPVYVIIDKYNVT",
+  "finished_utc": "2026-12-11T12:55:18.118708+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

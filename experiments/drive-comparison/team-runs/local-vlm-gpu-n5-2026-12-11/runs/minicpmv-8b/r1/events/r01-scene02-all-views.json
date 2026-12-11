@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T14:30:15.565509+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "d371a6825605903a81ebb1108256c87bc8fe3d7f2064272d860d7cca916daab4",
+  "input_image_count": 4,
+  "request_ms": 70406.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I2FY4TSKYZQKSHG7MTYJIU33K7\",\"object\":\"chat.completion\",\"created\":1796999485,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,282,535,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[553,232,857,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[554,232,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[241,311,540,511],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[552,229,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[233,311,542,511],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[550,231,856,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[552,229,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[240,312,542,512],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[550,231,856,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[552,229,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[240,312,542,512],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[550,231,856,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[552,229,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[240,312,542,512],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[550,231,856,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[552,229,858,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[240,312,542,512],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches with A in the provided catalog.\\\"},{\\\"box_2d\\\":[550,231,856,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches with B in the provided catalog.\\\"},{\\\"box_2d\\\":[229,282,534,509\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I2FY4TSKYZQKSHG7MTYJIU33K7",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T14:31:25.994783+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

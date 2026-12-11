@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:13:36.147328+00:00",
+  "request_file": "requests\\r01-t11-all-views.json",
+  "request_sha256": "d70f2e7713d3f50b984e690b157944bdbea8508ba91ea39b0db525a4a208ba3b",
+  "input_image_count": 4,
+  "request_ms": 29594.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 460,
+    "total_tokens": 3411
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        371,
+        130,
+        486
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and visible 'Seagate' label with '2 TB' capacity on the front",
+      "decision_reason": "This drive is black, matches the registered Seagate 2 TB drive (B) in color and labeling."
+    },
+    {
+      "alias": "D",
+      "box": [
+        134,
+        371,
+        216,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white/cream label with 'Seagate' and 'Desktop HDD' text on the front, 500 GB capacity inferred from typical placement and labeling",
+      "decision_reason": "Based on the front label with 'Seagate' and the size context, this matches the description of a Seagate 500 GB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        221,
+        371,
+        302,
+        486
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0 TB' visible on the front",
+      "decision_reason": "The blue label with 'WD' and '1 TB' capacity matches the registered Blue WD drive (A)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        317,
+        365,
+        389,
+        499
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and smaller size, inferred to be 250 GB based on context and relative size to others",
+      "decision_reason": "The size of the label relative to other drives suggests a Seagate 250 GB drive, which is consistent with the registered drive C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AALLXSAFET5RDULBZ35O5GBZR3\",\"object\":\"chat.completion\",\"created\":1796991245,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.1, 0.58, 0.27, 0.76],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and visible 'Seagate' label with '2 TB' capacity on the front\\\",\\n            \\\"decision_reason\\\": \\\"This drive is black, matches the registered Seagate 2 TB drive (B) in color and labeling.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.58, 0.45, 0.76],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white/cream label with 'Seagate' and 'Desktop HDD' text on the front, 500 GB capacity inferred from typical placement and labeling\\\",\\n            \\\"decision_reason\\\": \\\"Based on the front label with 'Seagate' and the size context, this matches the description of a Seagate 500 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.58, 0.63, 0.76],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' and '1.0 TB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The blue label with 'WD' and '1 TB' capacity matches the registered Blue WD drive (A).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.66, 0.57, 0.81, 0.78],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and smaller size, inferred to be 250 GB based on context and relative size to others\\\",\\n            \\\"decision_reason\\\": \\\"The size of the label relative to other drives suggests a Seagate 250 GB drive, which is consistent with the registered drive C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":460,\"total_tokens\":3411}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AALLXSAFET5RDULBZ35O5GBZR3",
+  "finished_utc": "2026-12-11T12:14:05.771900+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

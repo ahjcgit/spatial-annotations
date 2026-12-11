@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:27:19.685541+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "842be4a6c2085da7f337693a5b6b6c585d3d591b74aa3f8b1688d4d30d729c24",
+  "input_image_count": 2,
+  "request_ms": 18219.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 399,
+    "total_tokens": 1210
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        168,
+        269,
+        297,
+        490
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "the white Seagate 250 GB drive has a green power symbol",
+      "decision_reason": "the white Seagate 250 GB drive has a green power symbol which is visible on the right side of the drive in this image."
+    },
+    {
+      "alias": "B",
+      "box": [
+        282,
+        144,
+        393,
+        398
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the back of a Seagate 2 TB drive is visible with a black label and the Seagate logo is seen in white text on the label",
+      "decision_reason": "the back of a Seagate 2 TB drive is visible with a black label and the Seagate logo is seen in white text on the label."
+    },
+    {
+      "alias": "C",
+      "box": [
+        71,
+        154,
+        199,
+        346
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the back of a white Seagate 500 GB drive is visible with a green power symbol and the Seagate logo on a blue background in the top left corner of the drive's label",
+      "decision_reason": "the back of a white Seagate 500 GB drive is visible with a green power symbol and the Seagate logo on a blue background in the top left corner of the drive's label."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        156,
+        414,
+        346
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the back of a Seagate Desktop HDD drive is visible with the Seagate logo in white text on a black background in the top left corner of the label",
+      "decision_reason": "the back of a Seagate Desktop HDD drive is visible with the Seagate logo in white text on a black background in the top left corner of the label."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RTNGPUHVUL7VZ2KEGNJSPPJIQP\",\"object\":\"chat.completion\",\"created\":1797006457,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[351,421,619,766],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the white Seagate 250 GB drive has a green power symbol\\\",\\\"decision_reason\\\":\\\"the white Seagate 250 GB drive has a green power symbol which is visible on the right side of the drive in this image.\\\"},{\\\"box_2d\\\":[588,225,819,622],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"the back of a Seagate 2 TB drive is visible with a black label and the Seagate logo is seen in white text on the label\\\",\\\"decision_reason\\\":\\\"the back of a Seagate 2 TB drive is visible with a black label and the Seagate logo is seen in white text on the label.\\\"},{\\\"box_2d\\\":[148,240,415,540],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"the back of a white Seagate 500 GB drive is visible with a green power symbol and the Seagate logo on a blue background in the top left corner of the drive's label\\\",\\\"decision_reason\\\":\\\"the back of a white Seagate 500 GB drive is visible with a green power symbol and the Seagate logo on a blue background in the top left corner of the drive's label.\\\"},{\\\"box_2d\\\":[651,243,863,541],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"the back of a Seagate Desktop HDD drive is visible with the Seagate logo in white text on a black background in the top left corner of the label\\\",\\\"decision_reason\\\":\\\"the back of a Seagate Desktop HDD drive is visible with the Seagate logo in white text on a black background in the top left corner of the label.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":399,\"total_tokens\":1210}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RTNGPUHVUL7VZ2KEGNJSPPJIQP",
+  "finished_utc": "2026-12-11T16:27:37.920128+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

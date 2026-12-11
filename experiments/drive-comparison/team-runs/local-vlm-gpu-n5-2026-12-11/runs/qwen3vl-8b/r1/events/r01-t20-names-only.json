@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:27:50.725812+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "eff90bfdcff1a14ef92a0e4d8db34b410373e6de28fc49da6ef164e5c39d8098",
+  "input_image_count": 1,
+  "request_ms": 23891.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 369,
+    "total_tokens": 1694
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        69,
+        342,
+        165,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching the description for catalog key A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        162,
+        338,
+        246,
+        445
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate branding",
+      "decision_reason": "The drive casing is black with visible Seagate branding, matching catalog key B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        253,
+        337,
+        342,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching the description for catalog key A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        335,
+        334,
+        431,
+        438
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and 250 GB capacity visible",
+      "decision_reason": "The drive has a white label with 'Seagate' and text indicating 250 GB capacity, matching catalog key C."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CUHXKLNKN76J2IJ3NAWGYXMPMX\",\"object\":\"chat.completion\",\"created\":1796981294,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [144, 534, 344, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo, matching the description for catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [338, 528, 512, 695],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with visible Seagate branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive casing is black with visible Seagate branding, matching catalog key B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [527, 527, 712, 691],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo, matching the description for catalog key A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [698, 522, 898, 684],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and 250 GB capacity visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and text indicating 250 GB capacity, matching catalog key C.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":369,\"total_tokens\":1694}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CUHXKLNKN76J2IJ3NAWGYXMPMX",
+  "finished_utc": "2026-12-11T09:28:14.646909+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9504006104540251
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:56:37.682154+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "c582cde6a5a16d45357464f659c50bc0e07491c0e6620cd1fcdcc93e1c278fa1",
+  "input_image_count": 1,
+  "request_ms": 27297.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 451,
+    "total_tokens": 1698
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        58,
+        294,
+        144,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue 'WD' logo and 'WD20EARS' text visible on drive label",
+      "decision_reason": "The drive has a distinctive blue WD branding with the model number 'WD20EARS', matching the catalog entry for a Blue WD drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        154,
+        307,
+        206,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "partially visible white Seagate drive with 'ST325082' model text",
+      "decision_reason": "This drive appears to be a white Seagate model matching the 250 GB capacity (ST325082), consistent with catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        307,
+        259,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate drive with 'ST37506' model text and 500 GB label",
+      "decision_reason": "The white Seagate drive shows branding consistent with the 500 GB model (likely ST37506 or similar), matching catalog entry D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        254,
+        307,
+        302,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate drive with large 2 TB label",
+      "decision_reason": "The black Seagate drive explicitly states 'ST32000' and '2 TB', aligning with catalog entry B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-E2XN2YF4Z5LWTGINWSITNJUZSN\",\"object\":\"chat.completion\",\"created\":1796993825,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.46, 0.30, 0.64],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue 'WD' logo and 'WD20EARS' text visible on drive label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinctive blue WD branding with the model number 'WD20EARS', matching the catalog entry for a Blue WD drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.48, 0.43, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"partially visible white Seagate drive with 'ST325082' model text\\\",\\n            \\\"decision_reason\\\": \\\"This drive appears to be a white Seagate model matching the 250 GB capacity (ST325082), consistent with catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.48, 0.54, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate drive with 'ST37506' model text and 500 GB label\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate drive shows branding consistent with the 500 GB model (likely ST37506 or similar), matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.48, 0.63, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate drive with large 2 TB label\\\",\\n            \\\"decision_reason\\\": \\\"The black Seagate drive explicitly states 'ST32000' and '2 TB', aligning with catalog entry B.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":451,\"total_tokens\":1698}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-E2XN2YF4Z5LWTGINWSITNJUZSN",
+  "finished_utc": "2026-12-11T12:57:05.003734+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

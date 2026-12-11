@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:09:34.881515+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "97d3cb10b02c83386b13caff59fdb67bd8abbded68df5462a4ce560359416659",
+  "input_image_count": 2,
+  "request_ms": 20390.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 329,
+    "total_tokens": 2144
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        130,
+        326,
+        211,
+        390
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and 1.0TB capacity sticker visible",
+      "decision_reason": "Distinct blue color and 'WD' branding match catalog item A. Size and shape also align with the blue 1TB WD drive reference image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        206,
+        326,
+        293,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250GB' text partially visible",
+      "decision_reason": "Color and branding match the white Seagate 250GB drive in the catalog, despite partial obstruction."
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        307,
+        264,
+        365
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Desktop HDD' and '500GB' partially visible",
+      "decision_reason": "Size, white color, and partial visibility of 'Seagate Desktop HDD' align with the white 500GB Seagate drive reference image."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6IX6F4EK7Z52DJZOQQGK3ETL3S\",\"object\":\"chat.completion\",\"created\":1796998195,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.27, 0.51, 0.44, 0.61],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label and 1.0TB capacity sticker visible\\\",\\n            \\\"decision_reason\\\": \\\"Distinct blue color and 'WD' branding match catalog item A. Size and shape also align with the blue 1TB WD drive reference image.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.51, 0.61, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250GB' text partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Color and branding match the white Seagate 250GB drive in the catalog, despite partial obstruction.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.48, 0.55, 0.57],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Desktop HDD' and '500GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Size, white color, and partial visibility of 'Seagate Desktop HDD' align with the white 500GB Seagate drive reference image.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":329,\"total_tokens\":2144}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6IX6F4EK7Z52DJZOQQGK3ETL3S",
+  "finished_utc": "2026-12-11T14:09:55.339541+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.5571977534732486,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

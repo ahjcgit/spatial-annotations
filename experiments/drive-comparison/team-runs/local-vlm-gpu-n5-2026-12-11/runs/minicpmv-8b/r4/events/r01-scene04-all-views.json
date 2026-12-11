@@ -1,0 +1,259 @@
+{
+  "id": "r01-scene04-all-views",
+  "case": "scene04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:12:03.914632+00:00",
+  "request_file": "requests\\r01-scene04-all-views.json",
+  "request_sha256": "e07549f5a469bb465efda3039acd70dc5272cf51c29dfbf4bf5b38499af76612",
+  "input_image_count": 4,
+  "request_ms": 65125.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1427,
+    "total_tokens": 2902
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        51,
+        66,
+        217,
+        316
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front of the drive with the blue label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        65,
+        363,
+        315
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front of the drive with the black label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        319,
+        217,
+        547
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        217,
+        318,
+        363,
+        543
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        68,
+        216,
+        312
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Angled front of the drive with the blue label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        68,
+        361,
+        311
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Angled front of the drive with the black label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        317,
+        214,
+        541
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Angled front of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        217,
+        317,
+        360,
+        540
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Angled front of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        314,
+        214,
+        535
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Back of the drive with the blue label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        312,
+        360,
+        531
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Back of the drive with the black label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        315,
+        213,
+        531
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Back of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        217,
+        314,
+        360,
+        530
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Back of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 500 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        150,
+        314,
+        220,
+        402
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Top of the drive with the blue label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Blue WD."
+    },
+    {
+      "alias": "B",
+      "box": [
+        291,
+        311,
+        358,
+        398
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Top of the drive with the black label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        148,
+        391,
+        213,
+        476
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Top of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        291,
+        391,
+        355,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Top of the drive with the white label",
+      "decision_reason": "Visible detail of the label and branding indicates it's a White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3DLW7ZBWXYX2X4TYUICDUUOXRW\",\"object\":\"chat.completion\",\"created\":1797005589,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                106, 103, 452, 493\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Front of the drive with the blue label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Blue WD.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 102, 757, 492\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Front of the drive with the black label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 499, 452, 854\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Front of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 497, 757, 848\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Front of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                107, 106, 450, 488\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Angled front of the drive with the blue label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Blue WD.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 106, 753, 486\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Angled front of the drive with the black label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                107, 496, 446, 846\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Angled front of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 495, 751, 844\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Angled front of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 491, 446, 836\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Back of the drive with the blue label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Blue WD.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 488, 750, 829\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Back of the drive with the black label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 492, 444, 829\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Back of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                452, 490, 750, 828\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Back of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                312, 491, 458, 628\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Top of the drive with the blue label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Blue WD.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                606, 486, 745, 622\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Top of the drive with the black label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                308, 611, 443, 744\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Top of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                607, 611, 740, 740\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Top of the drive with the white label\\\",\\n            \\\"decision_reason\\\": \\\"Visible detail of the label and branding indicates it's a White Seagate 500 GB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1427,\"total_tokens\":2902}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3DLW7ZBWXYX2X4TYUICDUUOXRW",
+  "finished_utc": "2026-12-11T16:13:09.068439+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 16,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 16,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 16,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 16,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 16,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

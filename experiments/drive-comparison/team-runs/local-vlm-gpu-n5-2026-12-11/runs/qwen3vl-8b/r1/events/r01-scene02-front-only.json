@@ -1,0 +1,118 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:39:49.345173+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "6222e7010f34fa1ad236ec703ca50962f5352059bedc30b3252ea3de6e0aa518",
+  "input_image_count": 2,
+  "request_ms": 20593.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 293,
+    "total_tokens": 2705
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        140,
+        363,
+        228,
+        464
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate logo",
+      "decision_reason": "Matches the black Seagate 2 TB drive shown in the reference image labeled 'B / front'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        242,
+        348,
+        343,
+        446
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "Matches the blue WD 1.0TB drive shown in the reference image labeled 'A / front'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        200,
+        296,
+        271,
+        369
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches the white Seagate 250 GB drive shown in the reference image labeled 'C / front'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-V6HX4MSOAO4WGBBSUOBNN77K2I\",\"object\":\"chat.completion\",\"created\":1796982009,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [292, 567, 476, 725],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"Matches the black Seagate 2 TB drive shown in the reference image labeled 'B / front'.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [504, 543, 714, 697],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the blue WD 1.0TB drive shown in the reference image labeled 'A / front'.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [417, 463, 565, 577],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive shown in the reference image labeled 'C / front'.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":293,\"total_tokens\":2705}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-V6HX4MSOAO4WGBBSUOBNN77K2I",
+  "finished_utc": "2026-12-11T09:40:09.962067+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 3,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 3,
+    "correct_id_and_note": 3,
+    "labels_shown": 3,
+    "labels_on_correct_body": 3,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9391377852916315,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9342105263157895,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.906576296024913,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}
