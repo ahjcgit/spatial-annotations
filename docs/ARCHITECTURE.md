@@ -109,7 +109,8 @@ category/box → user selects detection → GET /vision/candidates?label=cup →
 registered instance → existing marker/object lookup → existing annotation permissions`.
 
 `backend/app/vision.py` isolates optional inference dependencies and serializes CPU model
-access. No image is stored. Owner-editable `spatial_metadata.detection_label` associates
+access. The model is preloaded at startup; overlapping requests queue briefly before 429
+([details](DETECTOR_QUEUEING.md)). No image is stored. Owner-editable `spatial_metadata.detection_label` associates
 public object records with categories; it is not an authorization grant. Native
 `FramePreview` draws normalized model boxes with the same FIT_CENTER layout. The model
 cannot infer unique identities for identical mugs. QR remains available. See

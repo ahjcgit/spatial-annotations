@@ -1,5 +1,19 @@
 # Test the Spatial Notes demo, step by step
 
+## Documentation
+
+Backend changes:
+
+- [Login rate limiting](docs/LOGIN_RATE_LIMIT_TESTS.md): per-IP and per-username limits
+  on `POST /auth/login`, their settings, and the tests. Deployment notes are in
+  [ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- [Detector preload and queueing](docs/DETECTOR_QUEUEING.md): the model loads at startup,
+  overlapping detect requests wait briefly before 429, and Android retries once.
+
+Other guides: [Architecture](docs/ARCHITECTURE.md) ·
+[Testing](docs/TESTING.md) · [Model detection](docs/MODEL_DETECTION.md) ·
+[Implementation status](docs/IMPLEMENTATION_STATUS.md) · [RayNeo setup](docs/RAYNEO_SETUP.md)
+
 This demo attaches persistent notes to registered physical objects and shows each user
 only the notes they are allowed to read. **Mug A and Mug B are separate records even if
 the mugs look identical.** Alice can read her public, private and group notes; Bob can
@@ -317,7 +331,8 @@ are separate test environments; do not describe one as proof of another.
 | Health check fails | Keep the setup terminal open; inspect its `backend.log`; verify LAN/firewall access. |
 | Login fails or notes/counts differ | Use the full generated username and the dataset file belonging to this backend/database. Restore Bob's membership. If you added notes, use a new output directory for strict automated demo checks. |
 | Model unavailable (503) | Install `backend/requirements-vision.txt`, run `setup_vision.py`, start with `--vision`. QR remains usable. |
-| Detector busy (429) | Another inference is running. Wait briefly and retry. |
+| Detector busy (429) | More than 3 detect requests overlapped, or one waited over 2 s. Android retries once; otherwise wait briefly and retry. See [DETECTOR_QUEUEING.md](docs/DETECTOR_QUEUEING.md). |
+| Login returns 429 | Too many attempts from this IP, or 5 failures for this username. Wait for `Retry-After`. See [LOGIN_RATE_LIMIT_TESTS.md](docs/LOGIN_RATE_LIMIT_TESTS.md). |
 | Cup detected but no candidates | Owner must set each object's Visual category to `cup`, or rerun the `--vision` setup for that dataset. |
 | Browser webcam unavailable | Use localhost on the backend computer or HTTPS; check OS/browser permission; use photo upload. |
 | No detection | Use a clearer, well-lit photo. The detector supports a fixed category list and is not universally reliable. |

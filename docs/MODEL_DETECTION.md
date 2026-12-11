@@ -66,8 +66,10 @@ category and explicitly confirm the physical object. Refresh/navigation work as 
 If the model is missing or a request fails, an error is shown; stop/retry or use QR.
 
 Images are processed in memory and not saved by the API. Requests require authentication,
-JPEG/PNG, at most 2 MiB and 4 million pixels. Concurrent inference returns 429 (retry).
-CPU inference runs off the HTTP event loop and camera conversion runs off Android's UI
+JPEG/PNG, at most 2 MiB and 4 million pixels. The model loads at backend startup.
+Concurrent requests wait up to 2 s for the detector, with at most 3 admitted at once;
+beyond that the API returns 429 with `Retry-After`, and Android retries once. See
+[detector preload and queueing](DETECTOR_QUEUEING.md). CPU inference runs off the HTTP event loop and camera conversion runs off Android's UI
 thread. Stop/rescan/account changes cancel requests and dismiss stale selection dialogs.
 
 ## Reproduce photo or webcam inference
@@ -117,8 +119,8 @@ OpenCV 5.0 output layout failed with the upstream wrapper. The dependency set is
 the ordinary QR backend remains usable without OpenCV.
 
 `inference_ms` measures only the model forward pass plus its output decoding/NMS using
-the backend monotonic clock. It excludes model loading, image upload/decode and user
-confirmation. `vision_probe.py` also reports actual HTTP round-trip duration. Android
+the backend monotonic clock. It excludes model loading, image upload/decode, time spent
+waiting for the detector (reported separately as `queue_ms`) and user confirmation. `vision_probe.py` also reports actual HTTP round-trip duration. Android
 `model_confirmed_lookup` telemetry starts after the user's selection and measures note
 retrieval/display; its QR recognition fields are null. Do not report these as automatic
 instance recognition times or as a population-level accuracy estimate.
