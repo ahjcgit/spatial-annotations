@@ -1,0 +1,38 @@
+{
+  "repeat": 14,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:41:46.869484+00:00",
+  "request_ms": 11166.246679,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26331-548c-76c1-a7ec-c7721a713712",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 351,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible white Seagate looks like C, leaving D under the cover by elimination. Its capacity is hard to read, so this is a guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 497, 280, 668],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the catalog's only black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [296, 491, 461, 667],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive.\",\n      \"decision_reason\": \"The label layout suggests the 250 GB model, though the capacity is too faint to confirm.\"\n    },\n    {\n      \"bbox_1000\": [468, 483, 646, 651],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue WD label on the third drive.\",\n      \"decision_reason\": \"The visible brand and color match A.\"\n    },\n    {\n      \"bbox_1000\": [617, 381, 915, 666],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover at the right end of the row.\",\n      \"decision_reason\": \"Assigning the visible drives B, C, and A leaves D, the white Seagate 500 GB.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.993006993006993,
+  "localized_correct_id": 0
+}

@@ -1,0 +1,38 @@
+{
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:39:38.255795+00:00",
+  "request_ms": 10021.924857,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632f-5e2f-72e1-a9f7-81c81164a53c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16027,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 342,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16027,
+    "completion_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The exposed drives appear to be B, C, and A from left to right, leaving D as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [91, 495, 291, 668],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label.\",\n      \"decision_reason\": \"Matches the catalog's black Seagate 2 TB drive.\"\n    },\n    {\n      \"bbox_1000\": [294, 491, 462, 665],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive from the left.\",\n      \"decision_reason\": \"Best guess is the 250 GB model, though the capacity is not clearly legible.\"\n    },\n    {\n      \"bbox_1000\": [466, 481, 647, 652],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label.\",\n      \"decision_reason\": \"Matches the catalog's Blue WD drive.\"\n    },\n    {\n      \"bbox_1000\": [620, 381, 913, 665],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with white shipping labels at the right end of the row.\",\n      \"decision_reason\": \"If the exposed white Seagate is C, D is the remaining catalog entry.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9859154929577465,
+  "localized_correct_id": 0
+}

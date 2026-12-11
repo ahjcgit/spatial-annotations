@@ -1,0 +1,38 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:50:35.545891+00:00",
+  "request_ms": 11829.836292,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26339-65bc-77f2-b568-5f505d1cf622",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17028,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 398,
+    "reasoning_output_tokens": 40
+  },
+  "usage": {
+    "prompt_tokens": 17028,
+    "completion_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives have one black Seagate label and two white Seagate labels, leaving the Blue WD as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 260, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [242, 450, 452, 650],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label immediately left of the cover.\",\n      \"decision_reason\": \"The capacity text is indistinct. The 500 GB assignment is a guess between the two white drives.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray rectangle between the two white-label drives.\",\n      \"decision_reason\": \"The exposed drives account for all three Seagate entries, leaving A.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 925, 639],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the rightmost drive.\",\n      \"decision_reason\": \"C is the remaining white-label entry after tentatively assigning D to the other white drive.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

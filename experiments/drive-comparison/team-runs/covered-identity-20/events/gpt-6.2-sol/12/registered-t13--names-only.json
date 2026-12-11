@@ -1,0 +1,38 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:35:38.015095+00:00",
+  "request_ms": 10353.980863,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-b3b4-7a33-bbe3-5e8e113b6178",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16021,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16021,
+    "completion_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"Best guess by elimination. The three exposed drives appear to be the black Seagate and the two white Seagates.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [151, 500, 301, 660],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the partially exposed drive at left.\",\n      \"decision_reason\": \"Tentatively assigned to the 250 GB Seagate. The capacity is not legible.\"\n    },\n    {\n      \"bbox_1000\": [274, 406, 513, 702],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque shipping carton between the left white-label drive and the black-label drive.\",\n      \"decision_reason\": \"Blue WD is the remaining catalog identity if the exposed drives are B, C, and D. The box outline marks the concealed drive.\"\n    },\n    {\n      \"bbox_1000\": [495, 495, 678, 657],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on the drive immediately right of the box.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [655, 503, 857, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label on the fully exposed drive at far right.\",\n      \"decision_reason\": \"Tentatively assigned to the 500 GB Seagate. The capacity is not legible.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9792746113989638,
+  "localized_correct_id": 1
+}

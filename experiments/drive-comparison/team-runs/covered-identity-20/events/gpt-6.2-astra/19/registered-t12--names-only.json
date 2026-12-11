@@ -1,0 +1,38 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t12",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:35:20.946882+00:00",
+  "request_ms": 14766.34306,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-718f-7ae0-9a60-a3a7d3b425ae",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 342,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The black Seagate and blue WD are visible. I guess the visible white Seagate is C, leaving D under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 497, 283, 669],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [294, 493, 461, 665],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive. Its capacity is unclear.\",\n      \"decision_reason\": \"I guess C for this drive. The visible label could also fit D.\"\n    },\n    {\n      \"bbox_1000\": [468, 482, 647, 651],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label on the third drive.\",\n      \"decision_reason\": \"The brand and label color identify A.\"\n    },\n    {\n      \"bbox_1000\": [619, 381, 915, 664],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque rectangular cover at the far right.\",\n      \"decision_reason\": \"Assigning C to the visible white Seagate leaves D as the concealed drive.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9806340057636888,
+  "localized_correct_id": 0
+}

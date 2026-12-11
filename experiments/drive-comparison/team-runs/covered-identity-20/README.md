@@ -1,0 +1,32 @@
+# Covered-drive identity with Astra 6.2 and Sol 6.2
+
+The model selects the most likely hidden physical drive from the same four-entry catalog on every request. Matching the operator-confirmed identity earns one point. A wrong answer, a withheld answer or an unusable response earns zero on that request. A transport failure does not supply a guess and the collector resumes missing requests. The secondary localization measure uses the predicted box with highest overlap with the operator’s original drive/cover region and requires the correct identity and intersection over union of at least 0.50. The primary identity score is independent of coordinates.
+
+[Report, photos, and original casing-only traces](public/index.html) · [Scores by condition](public/conditions.csv) · [Matched before-image effects](public/paired-comparisons.csv)
+
+All 1,440 fresh model replies contained a catalog guess. On real physical covers Astra was correct on 220/240 (91.7%) and Sol on 208/240 (86.7%). On matched digital targets, adding the before image improved Astra from 199/240 to 225/240 (+10.8 percentage points) and Sol from 180/240 to 202/240 (+9.2 points). Each comparison uses the same target, model, gallery and repeat. The two white Seagate photos account for 25 of Astra’s 26 net gains and all 22 of Sol’s. [Results by source photo](public/paired-by-photo.csv)
+
+| Study | Target photos | What each model sees | Fresh requests |
+|---|---:|---|---:|
+| Physical covers | Four held-out photos, one for each drive | Three reference conditions for each original covered scene | 4 × 3 × 20 × 2 models = 480 |
+| Matched digital covers | Four held-out label-facing photos, one for each drive | The same covered target with or without the original unobscured scene, under each reference condition | 4 × 2 × 3 × 20 × 2 models = 960 |
+
+The gallery conditions use the catalog alone, the catalog plus a front sheet, or the catalog plus front, angled and back sheets. The final image is always the target. No case ID, answer, operator order or ground-truth box is supplied to the model. The prompt explicitly says a drive is under the cover. These runs measure conditional identity guessing; the original full-scene experiment also required discovering and locating the covered drive. The two accuracies have different denominators and success criteria.
+
+## What the historical runs rewarded
+
+The [earliest Astra/Sol replay](../../artifacts/codex-replay-evidence.zip) explicitly allowed an unknown identity and a null display label. The later [20-pass recognition prompt](../../../access-controlled-drives/stress-20/manifest.json) required a best catalog key and assigned zero recognition credit to withholding on an occupied position. It asked for visible and partly covered drives. A separate archived display statistic, `conservative_focal`, credited a blank display when the operator marked an identity visually unsupported. The [updated historical report](../../../access-controlled-drives/stress-20/README.md) explains the two measures. The new forced-guess prompt explicitly tells the model a fully covered drive is present and grades its submitted key directly.
+
+The 52-photo stress study includes 19 photos with an unregistered HGST or 250 GB WD. Across those 19 photos, zero combine an unregistered drive with a deliberately covered drive or covered label. Both arms of this rerun use registered drives only. [Full stress manifest](../../../access-controlled-drives/stress-20/manifest.json) · [Unknown-drive capture records](../../../context-labels/viewpoint-study/2026-12-08-unregistered-drives/README.md)
+
+## Physical capture provenance
+
+The original four covered targets were t02 (B), t12 (C), t13 (A), and t18 (D). All have a null prior, a single recorded frame and a gap flag. The capture instructions call for independent restaging on each take. For example, t04 and t12 share the order BDAC but are separate takes. No other physical photo was passed off as an uninterrupted before frame. [Sealed observations](../../../context-labels/viewpoint-study/2026-12-03-four-drives/evaluation/observations.json) · [Operator staging](../../../context-labels/viewpoint-study/2026-12-03-four-drives/evaluation/operator.csv) · [Capture protocol](../../../context-labels/viewpoint-study/FOUR_DRIVES.md)
+
+For the separate matched test, t03 (D), t04 (A), t06 (B) and t09 (C) are the four label-facing held-out takes. A solid grey rectangle covers the archived drive box, expanded by six pixels on each edge and clipped to the picture. The target is saved losslessly and every pixel outside the mask is verified equal to the decoded before image. The same target bytes are sent to both arms. The before arm adds the real original JPEG immediately before the target and tells the model the drives stayed in place. This measures the benefit of providing a known-stable earlier view. The grey mask is a digital intervention. The physical covers have their original lighting, perspective and occluders. [Image hashes, mask coordinates, prompts and input order](paired/manifest-cloud.json)
+
+## Reproduction and evidence
+
+Use the project Python environment with Pillow and the original stress-run dependencies, plus the configured Codex CLI. From this directory, run `python collect.py cloud` and `python collect.py cloud --study paired`. Each uses isolated low-effort image calls, 12 worker slots and the provider’s default sampling settings. The schedule shuffles repeat, model, photo, gallery and, in the matched test, before-image condition. The collector resumes matching events. It never substitutes an earlier study’s prediction. Separate event directories retain raw replies, prompt and ordered image hashes, elapsed time, token counts, and provider request identifiers. The runner rejects unexpected tool-use events. The CLI reported that this version ignores the historical base-instructions override; the image task and JSON schema are in the user prompt.
+
+Run `python report.py` to verify the saved responses and rebuild the report, or `python report.py --watch` to update it during collection. For matched comparisons, reports pair by model, gallery, physical source and repeat. Per-condition SD uses sample standard deviation across complete four-photo passes. The 20 passes measure repeated decisions on these photos. Each study has four distinct source photos. The casing-only trace examples are from pass 1 of the older three-sheet run and show the annotated region beside both submitted explanations.

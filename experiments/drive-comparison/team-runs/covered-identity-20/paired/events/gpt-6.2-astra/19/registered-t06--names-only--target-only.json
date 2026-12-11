@@ -1,0 +1,38 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:44:44.679712+00:00",
+  "request_ms": 12234.392018,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-0bb2-77d3-88f1-9042429205a3",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17025,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17025,
+    "completion_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible row appears to contain two white-label Seagates and the blue WD, leaving B as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 472, 129, 689],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Partly cropped drive with a white label and two visible square codes.\",\n      \"decision_reason\": \"Tentative 500 GB assignment. The cropped label leaves the capacity unclear.\"\n    },\n    {\n      \"bbox_1000\": [138, 472, 355, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with a visible 1.0 TB marking.\",\n      \"decision_reason\": \"The WD branding and blue label identify A.\"\n    },\n    {\n      \"bbox_1000\": [375, 475, 552, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a square code near the lower left.\",\n      \"decision_reason\": \"Best guess for the 250 GB model. The brand is clearer than the capacity.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque gray rectangle at the right end of the drive row.\",\n      \"decision_reason\": \"Assuming each catalog drive appears once, B remains even if the two white Seagate assignments are swapped.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

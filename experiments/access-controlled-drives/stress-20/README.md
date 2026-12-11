@@ -35,7 +35,7 @@ Correct focal payloads out of 80 scheduled opportunities per cell (four photos Ã
 | Opaque cover over drive | 5/80 | 0/80 | 0/80 | 40/80 | 20/80 |
 | Empty position | 80/80 | 80/80 | 80/80 | 60/80 | 80/80 |
 
-For fully covered drives, an operator can know the staged identity even though it is hidden from the camera. Under a conservative display rule, withholding at that position is the desired behavior. Counts below use valid observations and show the opposite action to a correct forced identity.
+The recognition task requires a guess for every occupied position. A correct staged identity under an opaque cover earns credit, and withholding earns zero. The counts below describe how often the display was blank on a scorable cover. A blank on an occupied position is a missed identification.
 
 | Method | Opaque-cover positions with no overlay / scorable |
 |---|---:|

@@ -1,0 +1,38 @@
+{
+  "repeat": 17,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:33:32.208814+00:00",
+  "request_ms": 39910.824356,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-c86f-7bb2-9f63-f870d720e223",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 336,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The exposed drives appear to be B, A, and C from left to right, leaving D as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [73, 438, 323, 696],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with a white shipping label.\",\n      \"decision_reason\": \"D is the remaining catalog key if the exposed white-label drive is C.\"\n    },\n    {\n      \"bbox_1000\": [329, 514, 482, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Large black label on a silver drive.\",\n      \"decision_reason\": \"The black label matches the catalog\u2019s Black Seagate.\"\n    },\n    {\n      \"bbox_1000\": [498, 516, 647, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands above and below the white label.\",\n      \"decision_reason\": \"The blue label matches the catalog\u2019s Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [658, 522, 810, 677],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the rightmost drive.\",\n      \"decision_reason\": \"The capacity is unreadable, so C is a guess between the two white Seagates.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9603259288000776,
+  "localized_correct_id": 1
+}

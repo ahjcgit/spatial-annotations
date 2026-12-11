@@ -1,0 +1,38 @@
+{
+  "repeat": 14,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:46:57.302982+00:00",
+  "request_ms": 10735.723071,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-1138-7fd3-a176-f4ff95568e1b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16027,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16027,
+    "completion_tokens": 376,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The rightmost drive has a blue WD label, and the two drives on the left have white labels. That leaves B as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [211, 572, 344, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Leftmost silver drive with a white label.\",\n      \"decision_reason\": \"The white label fits C or D. The capacity is not reliably legible, so C is a guess.\"\n    },\n    {\n      \"bbox_1000\": [350, 568, 464, 677],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Second drive from the left, with a white label partly washed out by glare.\",\n      \"decision_reason\": \"The white label fits C or D. D is a tentative assignment after guessing C for the leftmost drive.\"\n    },\n    {\n      \"bbox_1000\": [471, 502, 615, 695],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque rectangular cover between the second and rightmost drives.\",\n      \"decision_reason\": \"The visible drives fit A and the two white-label entries, leaving B by elimination.\"\n    },\n    {\n      \"bbox_1000\": [604, 564, 737, 677],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Rightmost drive with a blue-and-white label.\",\n      \"decision_reason\": \"The blue label matches the Blue WD, the only blue-label entry.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9290986356519795,
+  "localized_correct_id": 1
+}

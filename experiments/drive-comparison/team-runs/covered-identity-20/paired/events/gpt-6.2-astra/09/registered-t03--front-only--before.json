@@ -1,0 +1,40 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:49:53.861429+00:00",
+  "request_ms": 18539.479478,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26338-c37d-7a80-9f26-93472fecb868",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18003,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 457,
+    "reasoning_output_tokens": 71
+  },
+  "usage": {
+    "prompt_tokens": 18003,
+    "completion_tokens": 457,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover hides the leftmost drive. In the unobscured photo, its white label and dark markings along the right side look closest to D.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The leftmost drive has a white label in the unobscured photo.\",\n      \"decision_reason\": \"The label layout favors D over C, though the capacity is unreadable. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [356, 534, 475, 644],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The second drive has a dark central label and a curved metal recess at the upper right.\",\n      \"decision_reason\": \"Both features match the black-label Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [483, 534, 610, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The third drive has a white label partly washed out by glare.\",\n      \"decision_reason\": \"C is the remaining white-label Seagate after assigning D to the leftmost drive. This identification is tentative.\"\n    },\n    {\n      \"bbox_1000\": [606, 528, 742, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue label bands and several dark circular features on its lid.\",\n      \"decision_reason\": \"The blue bands and the positions of the circles match the WD reference.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

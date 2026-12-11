@@ -1,0 +1,96 @@
+{
+  "repeat": 1,
+  "method": "gpt-6.2-sol",
+  "case": "registered-t08",
+  "arm": "all-views",
+  "prompt_sha256": "6396bab12fc4012796324ebc3dbc7e3daee77f33c1c60cdee7c149606369a786",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "f5f46fd8b31a05173ab4efcb503d778f8c4cda25e702b1a0b5463a51d32f07ae"
+  ],
+  "started_utc": "2026-12-10T22:04:15.455744+00:00",
+  "attempts": [],
+  "request_ms": 10122.714831,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a261fc-52ca-7a40-a85b-19119f319ceb",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17730,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 353,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17730,
+    "completion_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 460, 177, 677],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The cropped white label shows two stacked square codes and a horizontal row of certification marks.\",\n      \"decision_reason\": \"That label layout matches the white Seagate 500 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [196, 469, 415, 694],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Two dark circuit boards cover the label, but the curved upper-right recess in the metal cover is visible.\",\n      \"decision_reason\": \"The exposed cover matches the Seagate shape, and the other two Seagate drives are identifiable by their white labels.\"\n    },\n    {\n      \"bbox_1000\": [446, 482, 667, 702],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The white Seagate label has a square code near the middle-left and certification marks along the bottom.\",\n      \"decision_reason\": \"The code and certification-mark positions match the white Seagate 250 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [691, 463, 944, 680],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The blue-and-white WD label reads 1.0 TB, and the cover has four dark circular pads.\",\n      \"decision_reason\": \"The label and pad layout match the Blue WD reference.\"\n    }\n  ]\n}",
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        0,
+        294,
+        85,
+        433
+      ],
+      "label_key": "D",
+      "display_label": null,
+      "cue": "The cropped white label shows two stacked square codes and a horizontal row of certification marks.",
+      "decision_reason": "That label layout matches the white Seagate 500 GB reference.",
+      "overlay_key": "D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        94,
+        300,
+        199,
+        444
+      ],
+      "label_key": "B",
+      "display_label": null,
+      "cue": "Two dark circuit boards cover the label, but the curved upper-right recess in the metal cover is visible.",
+      "decision_reason": "The exposed cover matches the Seagate shape, and the other two Seagate drives are identifiable by their white labels.",
+      "overlay_key": "B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        214,
+        308,
+        320,
+        449
+      ],
+      "label_key": "C",
+      "display_label": null,
+      "cue": "The white Seagate label has a square code near the middle-left and certification marks along the bottom.",
+      "decision_reason": "The code and certification-mark positions match the white Seagate 250 GB reference.",
+      "overlay_key": "C"
+    },
+    {
+      "alias": "A",
+      "box": [
+        332,
+        296,
+        453,
+        435
+      ],
+      "label_key": "A",
+      "display_label": null,
+      "cue": "The blue-and-white WD label reads 1.0 TB, and the cover has four dark circular pads.",
+      "decision_reason": "The label and pad layout match the Blue WD reference.",
+      "overlay_key": "A"
+    }
+  ],
+  "status": "ok"
+}

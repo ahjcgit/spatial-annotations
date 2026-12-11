@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:41:05.995789+00:00",
+  "request_ms": 20561.160423,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-b4e5-71e0-84f5-de62f380658c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817903dff860c4-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 16028,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 403,
+    "reasoning_output_tokens": 28
+  },
+  "usage": {
+    "prompt_tokens": 16028,
+    "completion_tokens": 403,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives appear to be the black Seagate and the two white Seagates, leaving the Blue WD as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 260, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the far-left drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [246, 448, 452, 648],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive from the left.\",\n      \"decision_reason\": \"The label identifies it as one of the two white Seagates. The capacity is not clearly readable, so C is a guess.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray rectangle between the two white-label drives.\",\n      \"decision_reason\": \"The exposed drives appear to account for B, C, and D, leaving A by elimination.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 925, 638],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the far-right drive.\",\n      \"decision_reason\": \"D is the best guess after assigning C to the other white-label drive. The capacity is not clearly readable.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

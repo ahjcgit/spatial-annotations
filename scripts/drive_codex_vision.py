@@ -39,12 +39,12 @@ def infer(body, event, timeout):
             'web_search="disabled"',
         ]
         for i, item in enumerate(content[1:]):
-            path = root / f"image-{i + 1}.jpg"
-            path.write_bytes(
-                base64.b64decode(
-                    item["image_url"]["url"].split(",", 1)[1], validate=True
-                )
+            raw = base64.b64decode(
+                item["image_url"]["url"].split(",", 1)[1], validate=True
             )
+            suffix = "png" if raw.startswith(b"\x89PNG\r\n\x1a\n") else "jpg"
+            path = root / f"image-{i + 1}.{suffix}"
+            path.write_bytes(raw)
             cmd.extend(["-i", str(path)])
         cmd.extend(["--", "-"])
         start = time.monotonic_ns()

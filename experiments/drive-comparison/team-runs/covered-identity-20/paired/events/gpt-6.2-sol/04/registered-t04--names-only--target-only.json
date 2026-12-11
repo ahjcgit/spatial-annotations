@@ -1,0 +1,38 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:45:40.620493+00:00",
+  "request_ms": 10515.42484,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-e64f-7cb0-bd29-000dd3d8edf8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16031,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16031,
+    "completion_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three visible drives appear to match B, C, and D, leaving A as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [6, 456, 258, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [242, 450, 452, 651],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a compact block of text and symbols.\",\n      \"decision_reason\": \"Best guess for the 250 GB Seagate based on the label layout. The capacity is not clearly legible.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque cover conceals the entire drive.\",\n      \"decision_reason\": \"The visible drives appear to account for the black Seagate and both white Seagates, leaving the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 926, 638],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a different layout from the center-left drive.\",\n      \"decision_reason\": \"Best guess for the 500 GB Seagate after assigning C to the center-left drive. The capacity is not clearly legible.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

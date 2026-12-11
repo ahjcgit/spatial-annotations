@@ -1,0 +1,38 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:32:43.447663+00:00",
+  "request_ms": 30725.635712,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-0a7d-74d0-bfcf-a77f7ace9990",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17031,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 370,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17031,
+    "completion_tokens": 370,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The rightmost drive has a blue WD label, and both middle drives appear white-labeled. That leaves B as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque grey cover at the left end of the row.\",\n      \"decision_reason\": \"The three visible drives appear to account for A, C, and D.\"\n    },\n    {\n      \"bbox_1000\": [367, 536, 475, 645],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White-topped drive immediately beside the cover, with a grey central label area.\",\n      \"decision_reason\": \"Tentative 250 GB assignment. The capacity is unreadable, so C and D could be swapped.\"\n    },\n    {\n      \"bbox_1000\": [488, 538, 606, 643],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Bright white-topped drive between the other white drive and the blue WD.\",\n      \"decision_reason\": \"Tentative 500 GB assignment as the second white Seagate. Glare obscures the label.\"\n    },\n    {\n      \"bbox_1000\": [608, 529, 742, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label on the rightmost drive.\",\n      \"decision_reason\": \"The blue label matches the catalog's Blue WD.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 0
+}

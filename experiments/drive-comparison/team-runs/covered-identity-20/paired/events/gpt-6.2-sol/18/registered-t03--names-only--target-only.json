@@ -1,0 +1,38 @@
+{
+  "repeat": 18,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:33:28.396374+00:00",
+  "request_ms": 11850.123531,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-ba14-7671-834a-934fe085f345",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16022,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 356,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16022,
+    "completion_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"Best guess by elimination. The three exposed drives appear to be the blue WD and the two white Seagates.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque gray cover at the left end of the row.\",\n      \"decision_reason\": \"The black Seagate 2 TB is the remaining catalog entry if the three exposed drives are identified correctly.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a large gray text block.\",\n      \"decision_reason\": \"Tentatively assigned to the white Seagate 250 GB. The capacity is not legible.\"\n    },\n    {\n      \"bbox_1000\": [488, 534, 604, 640],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Mostly white label on the middle exposed drive.\",\n      \"decision_reason\": \"Tentatively assigned to the white Seagate 500 GB. The capacity is not legible.\"\n    },\n    {\n      \"bbox_1000\": [608, 526, 740, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue accents on the rightmost drive's label.\",\n      \"decision_reason\": \"The blue label accents best match the Blue WD catalog entry.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 0
+}

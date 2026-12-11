@@ -1,0 +1,40 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "6f6a86d4b11ff8b10106c2bb54ef52ba2aaf902bbdd607e99d9b27a8b033bd22",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:52:55.374478+00:00",
+  "request_ms": 13765.777594,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633b-87e4-7242-aaf0-9b2465aa4b00",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18003,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 18003,
+    "completion_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The unobscured photo shows A\u2019s blue WD 1.0 TB label in the third position, exactly where the target has the grey cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 260, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [242, 448, 456, 653],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a large square code at the upper right.\",\n      \"decision_reason\": \"The code position and label layout match D on the reference sheet.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The cover occupies the blue WD drive\u2019s position in the unobscured photo.\",\n      \"decision_reason\": \"The drives stayed in place, so the third drive is A. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [671, 441, 927, 639],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with two small symbols side by side near the upper right.\",\n      \"decision_reason\": \"The symbol placement and curved bottom edge of the label match C on the reference sheet.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,39 @@
+{
+  "repeat": 3,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:46:56.952794+00:00",
+  "request_ms": 10668.382916,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-0ffd-7470-9330-506c0d58e164",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16593,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 365,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16593,
+    "completion_tokens": 365,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives appear to match D, B, and C from left to right, leaving A as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [150, 502, 305, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with a row of circular marks near the middle and a square code lower down.\",\n      \"decision_reason\": \"The visible label layout better matches the 500 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [273, 406, 513, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque shipping box hides the drive. The box outline is used for the bounding box.\",\n      \"decision_reason\": \"A is the only catalog entry not matched to an exposed drive.\"\n    },\n    {\n      \"bbox_1000\": [498, 494, 675, 656],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on a silver drive casing.\",\n      \"decision_reason\": \"B is the only black-label drive in the reference sheet.\"\n    },\n    {\n      \"bbox_1000\": [658, 503, 858, 663],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a curved mark near the lower left and certification marks along the bottom.\",\n      \"decision_reason\": \"The bottom-of-label pattern better matches the 250 GB reference.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9811201730275312,
+  "localized_correct_id": 1
+}

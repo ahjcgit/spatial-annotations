@@ -1,0 +1,38 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:36:51.226367+00:00",
+  "request_ms": 10582.487833,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632c-d1af-7863-a282-c784c56dcfeb",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16031,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16031,
+    "completion_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"Best guess by elimination. The visible drives appear to account for the three Seagate entries, though the far-right label is out of frame.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 361, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Left drive has a white Seagate-style label.\",\n      \"decision_reason\": \"Guessed 250 GB from the label layout. The capacity is not clearly legible.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque gray cover hides the entire drive.\",\n      \"decision_reason\": \"Guessed Blue WD by elimination from the likely identities of the visible drives.\"\n    },\n    {\n      \"bbox_1000\": [654, 469, 955, 721],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Center-right drive has a black Seagate label.\",\n      \"decision_reason\": \"The black label and Seagate branding match the Black Seagate 2 TB catalog entry.\"\n    },\n    {\n      \"bbox_1000\": [949, 468, 1000, 611],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Only a narrow portion of the drive housing is visible at the far right.\",\n      \"decision_reason\": \"Guessed White Seagate 500 GB from its position and the remaining catalog entries. No label is visible.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

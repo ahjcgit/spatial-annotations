@@ -1,0 +1,38 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:49:26.894987+00:00",
+  "request_ms": 13279.324218,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26338-5a09-7013-b07f-2ffdda3e3cfa",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17025,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 446,
+    "reasoning_output_tokens": 51
+  },
+  "usage": {
+    "prompt_tokens": 17025,
+    "completion_tokens": 446,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"My best guess is the white Seagate 500 GB. The cover sits between a white-label Seagate on the left and the black-label Seagate on the right. The concealed label is unreadable.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 360, 684],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"I tentatively assign the 250 GB model here. The capacity text is too small to distinguish C from D confidently.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray rectangle in the second position from the left.\",\n      \"decision_reason\": \"Assigning C to the left drive, B to the black-label drive, and A to the right-edge drive leaves D for the cover.\"\n    },\n    {\n      \"bbox_1000\": [652, 466, 958, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Large black label with a visible Seagate logo.\",\n      \"decision_reason\": \"The brand and label color match the catalog\u2019s black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [954, 468, 1000, 642],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A fourth drive is partly visible at the far right edge.\",\n      \"decision_reason\": \"The crop shows too little label detail to confirm WD. A is a tentative assignment.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

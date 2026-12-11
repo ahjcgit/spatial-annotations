@@ -1,0 +1,38 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:40:24.006010+00:00",
+  "request_ms": 14005.513589,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-118b-70b1-b527-1a04eb5f9dee",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16025,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 396,
+    "reasoning_output_tokens": 27
+  },
+  "usage": {
+    "prompt_tokens": 16025,
+    "completion_tokens": 396,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Best guess. The cover is between a white-label drive and the black-label Seagate, but it hides all identifying details.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 360, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with Seagate branding.\",\n      \"decision_reason\": \"The label fits one of the two white Seagates. The capacity is not clear enough to distinguish them confidently.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray cover over the second drive position.\",\n      \"decision_reason\": \"The neighboring drives suggest a row with the two white Seagates together. D is the tentative assignment after guessing C for the visible white drive.\"\n    },\n    {\n      \"bbox_1000\": [652, 469, 956, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with visible Seagate branding.\",\n      \"decision_reason\": \"B is the catalog's only black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [941, 470, 1000, 601],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a narrow strip of the drive chassis is visible at the right edge.\",\n      \"decision_reason\": \"A is the remaining catalog entry. Its blue label is outside the visible crop.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

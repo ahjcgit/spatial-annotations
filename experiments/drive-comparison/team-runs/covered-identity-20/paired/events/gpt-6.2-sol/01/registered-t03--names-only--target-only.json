@@ -1,0 +1,38 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:38:40.093598+00:00",
+  "request_ms": 12751.020079,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632e-7af8-7ad3-a22e-e28c577be5fb",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16025,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 390,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16025,
+    "completion_tokens": 390,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"Best guess by elimination. The rightmost drive has a blue WD label, and the two visible middle drives look like the white Seagates.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque gray cover marks the leftmost drive position.\",\n      \"decision_reason\": \"No drive features are visible through the cover. B is the remaining catalog key after tentatively matching the visible drives.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 471, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The exposed drive immediately right of the cover has a pale label with a darker central block.\",\n      \"decision_reason\": \"It looks like one of the two white Seagates. The capacity is unreadable, so C is a tentative assignment.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 603, 644],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The next drive to the right has a mostly white face with glare.\",\n      \"decision_reason\": \"It looks like the other white Seagate. The capacity is unreadable, so D is a tentative assignment.\"\n    },\n    {\n      \"bbox_1000\": [608, 528, 740, 638],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has a blue-and-white label.\",\n      \"decision_reason\": \"The label color is the clearest visible match to the Blue WD.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 0
+}

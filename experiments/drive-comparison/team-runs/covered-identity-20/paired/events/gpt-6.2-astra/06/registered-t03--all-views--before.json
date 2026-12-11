@@ -1,0 +1,42 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "all-views--before",
+  "prompt_sha256": "4f9544dc16508bdc484d191235baa918b0d719b6bdfe53d0408bc6c9ddf06650",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:56:30.585752+00:00",
+  "request_ms": 17778.409154,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633e-d091-7ee3-be0f-4154de3406d6",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 19107,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 504,
+    "reasoning_output_tokens": 145
+  },
+  "usage": {
+    "prompt_tokens": 19107,
+    "completion_tokens": 504,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover matches the leftmost drive in the unobscured photo. Its white label and the spacing of its printed blocks look closest to D.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The cover occupies the leftmost drive position.\",\n      \"decision_reason\": \"The same-position drive in the unobscured photo appears to match D\u2019s white label layout. The capacity text is too small to confirm.\"\n    },\n    {\n      \"bbox_1000\": [358, 534, 477, 647],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label on a silver lid.\",\n      \"decision_reason\": \"B is the catalog drive with the dark Seagate label.\"\n    },\n    {\n      \"bbox_1000\": [487, 535, 606, 645],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label partly washed out by glare.\",\n      \"decision_reason\": \"With D assigned to the leftmost position, C is the remaining white-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [606, 528, 742, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label with black circular pads around it.\",\n      \"decision_reason\": \"Both features match the front reference for the blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

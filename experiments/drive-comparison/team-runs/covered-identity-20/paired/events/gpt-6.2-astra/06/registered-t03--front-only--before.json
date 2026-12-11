@@ -1,0 +1,40 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:55:52.308110+00:00",
+  "request_ms": 14250.440337,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633e-3b8b-7e42-af69-f19e598c9cd0",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18003,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 418,
+    "reasoning_output_tokens": 50
+  },
+  "usage": {
+    "prompt_tokens": 18003,
+    "completion_tokens": 418,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white Seagate at the covered leftmost position. Its horizontal row of dark marks around mid-label looks most like D.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The grey rectangle covers the leftmost drive.\",\n      \"decision_reason\": \"The outline follows the cover. The white label layout in the preceding photo favors D over C.\"\n    },\n    {\n      \"bbox_1000\": [360, 535, 473, 645],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label with a curved metal recess at its upper right.\",\n      \"decision_reason\": \"The label shape and surrounding metal match the black Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [485, 536, 608, 643],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with faint dark symbols along its bottom edge.\",\n      \"decision_reason\": \"Glare obscures the text, but the bottom-edge markings resemble C, and the other white drive more closely matches D.\"\n    },\n    {\n      \"bbox_1000\": [608, 529, 740, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and several dark circular features on the metal face.\",\n      \"decision_reason\": \"Both features match the blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

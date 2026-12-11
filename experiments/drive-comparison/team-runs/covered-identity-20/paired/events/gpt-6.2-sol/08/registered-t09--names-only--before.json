@@ -1,0 +1,39 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:48:22.381350+00:00",
+  "request_ms": 12635.597239,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26337-5e16-75a3-90ae-44cf37500b38",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16442,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 443,
+    "reasoning_output_tokens": 63
+  },
+  "usage": {
+    "prompt_tokens": 16442,
+    "completion_tokens": 443,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows an older-style white Seagate label at the covered position. My best guess is the 250 GB drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [141, 477, 369, 685],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with a square code near the upper right.\",\n      \"decision_reason\": \"The newer-looking white label is a better match for the 500 GB drive.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The same position in the unobscured photo shows a drive with an older-style white Seagate label.\",\n      \"decision_reason\": \"The label layout favors the 250 GB drive, though the capacity text is not clear enough to verify.\"\n    },\n    {\n      \"bbox_1000\": [656, 469, 960, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the drive immediately right of the cover.\",\n      \"decision_reason\": \"B is the only catalog drive with a black Seagate label.\"\n    },\n    {\n      \"bbox_1000\": [937, 466, 1000, 643],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A narrow portion of a fourth drive is visible at the far right.\",\n      \"decision_reason\": \"The label is out of frame, so this is a guess by elimination.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,38 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:38:25.150697+00:00",
+  "request_ms": 12243.086842,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632e-4144-7cb1-b91e-b7854ddb4990",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 356,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The rightmost drive looks like the 250 GB Seagate. By elimination, my guess for the covered drive is the 500 GB Seagate.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 437, 319, 696],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with a shipping label at the left end of the row.\",\n      \"decision_reason\": \"The three exposed drives appear to be B, A and C, leaving D.\"\n    },\n    {\n      \"bbox_1000\": [329, 516, 483, 663],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black central label with a Seagate swirl on the silver lid.\",\n      \"decision_reason\": \"The dark label matches the black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [498, 517, 650, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue bands above and below the white label.\",\n      \"decision_reason\": \"The blue label matches the WD Blue.\"\n    },\n    {\n      \"bbox_1000\": [658, 522, 810, 677],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on a contoured metal lid.\",\n      \"decision_reason\": \"The capacity text is indistinct. I tentatively identify this as the 250 GB model.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9523232127267436,
+  "localized_correct_id": 1
+}

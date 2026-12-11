@@ -1,0 +1,39 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "6f6a86d4b11ff8b10106c2bb54ef52ba2aaf902bbdd607e99d9b27a8b033bd22",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:32:43.421224+00:00",
+  "request_ms": 31074.921374,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-0a47-7413-86b9-8ad2356caf37",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 417,
+    "reasoning_output_tokens": 42
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 417,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The unobscured photo shows a blue-and-white WD label on the third drive from the left, exactly where the cover appears.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 258, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [244, 448, 454, 652],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the second drive. The capacity text is indistinct.\",\n      \"decision_reason\": \"My best guess for this white-label drive is the 250 GB model.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The cover occupies the blue WD drive\u2019s position in the unobscured photo.\",\n      \"decision_reason\": \"The drives stayed in place, so the third drive is A. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [677, 441, 927, 639],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the rightmost drive. The capacity text is indistinct.\",\n      \"decision_reason\": \"Given the tentative C assignment for the second drive, D is the remaining white Seagate.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

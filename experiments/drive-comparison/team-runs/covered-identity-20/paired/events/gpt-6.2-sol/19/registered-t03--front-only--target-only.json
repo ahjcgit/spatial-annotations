@@ -1,0 +1,39 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:45:51.511774+00:00",
+  "request_ms": 12577.451758,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26335-1030-7293-852c-85ae27e6a9c9",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16590,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 449,
+    "reasoning_output_tokens": 93
+  },
+  "usage": {
+    "prompt_tokens": 16590,
+    "completion_tokens": 449,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Best guess by elimination. A and B are recognizable, and the exposed white-label drive looks more like C, though glare makes that match uncertain.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque gray cover marks the concealed drive's position.\",\n      \"decision_reason\": \"D is the remaining catalog entry if the exposed white-label drive is C.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 471, 643],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label on a silver casing.\",\n      \"decision_reason\": \"B is the only reference with a black label.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 643],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on a silver Seagate-style casing, with strong glare.\",\n      \"decision_reason\": \"Tentatively matched to C by label appearance. The capacity is not legible, so D is also plausible.\"\n    },\n    {\n      \"bbox_1000\": [607, 528, 740, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular features on the cover.\",\n      \"decision_reason\": \"Both features match the WD drive in reference A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t02",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:39:16.574638+00:00",
+  "request_ms": 20367.874578,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632f-0a00-7152-9ed1-f9952c8e8915",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a681764b38244ea4-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17030,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 367,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17030,
+    "completion_tokens": 367,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The two drives on the left have white labels, and the drive on the right has a blue WD label. By elimination, the cover most likely conceals B.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 573, 343, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Leftmost drive with a white Seagate-style label.\",\n      \"decision_reason\": \"The capacity is unreadable. The 250 GB assignment is a guess between C and D.\"\n    },\n    {\n      \"bbox_1000\": [350, 567, 466, 677],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Second white-label drive, immediately left of the cover.\",\n      \"decision_reason\": \"Assuming the leftmost drive is C, this is the remaining white Seagate, D.\"\n    },\n    {\n      \"bbox_1000\": [475, 501, 619, 697],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque rectangular cover between the white-label drives and the blue WD.\",\n      \"decision_reason\": \"The visible drives account for A, C and D in either ordering of the white drives, leaving B.\"\n    },\n    {\n      \"bbox_1000\": [607, 565, 737, 676],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Rightmost drive with blue bands on its label.\",\n      \"decision_reason\": \"The blue WD label matches A.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9920634920634921,
+  "localized_correct_id": 1
+}

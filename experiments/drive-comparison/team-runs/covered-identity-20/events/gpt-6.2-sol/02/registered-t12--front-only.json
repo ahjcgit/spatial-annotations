@@ -1,0 +1,39 @@
+{
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t12",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "0d7a773dd13e86ece00fe07257624908336ba4c01593a8e3f6e2a36ed82efd6d"
+  ],
+  "started_utc": "2026-12-11T03:34:31.751583+00:00",
+  "request_ms": 11020.197577,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-b0dc-7e10-ae2c-b9bae39ef165",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16589,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 374,
+    "reasoning_output_tokens": 25
+  },
+  "usage": {
+    "prompt_tokens": 16589,
+    "completion_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The three exposed drives match B, D, and A from left to right, leaving C as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [92, 495, 285, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [296, 491, 463, 664],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with square codes at the upper right and lower left.\",\n      \"decision_reason\": \"The label layout most closely matches the 500 GB Seagate reference.\"\n    },\n    {\n      \"bbox_1000\": [467, 483, 644, 651],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue WD label marked 1.0 TB.\",\n      \"decision_reason\": \"The blue label and capacity match the WD reference.\"\n    },\n    {\n      \"bbox_1000\": [621, 382, 913, 666],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Opaque cover immediately to the right of the WD drive.\",\n      \"decision_reason\": \"The drive is not visible, so C is inferred by eliminating the three exposed matches.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9859154929577465,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,7 @@
+model,gallery,matched,target_only_correct,before_correct,gained,lost,net_pp
+gpt-6.2-astra,names-only,80,57,67,16,6,12.5
+gpt-6.2-astra,front-only,80,73,80,7,0,8.75
+gpt-6.2-astra,all-views,80,69,78,11,2,11.25
+gpt-6.2-sol,names-only,80,46,49,9,6,3.75
+gpt-6.2-sol,front-only,80,65,77,14,2,15.0
+gpt-6.2-sol,all-views,80,69,76,8,1,8.75

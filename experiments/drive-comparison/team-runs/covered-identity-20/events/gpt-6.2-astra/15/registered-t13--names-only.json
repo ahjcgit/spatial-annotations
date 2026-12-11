@@ -1,0 +1,39 @@
+{
+  "repeat": 15,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t13",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:41:15.707254+00:00",
+  "request_ms": 18363.95738,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-dadb-70f2-a18d-057d5aa0130d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817934d8f7c4d5-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 363,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The exposed drives have two white labels and one black label. By elimination, my guess for the covered drive is the Blue WD.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [152, 502, 303, 661],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Partly obscured white Seagate label at far left.\",\n      \"decision_reason\": \"I tentatively assign the 250 GB model here. The capacity text is too small to verify.\"\n    },\n    {\n      \"bbox_1000\": [275, 406, 513, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Tall opaque cover with barcode stickers, second from left.\",\n      \"decision_reason\": \"Blue WD is the remaining catalog identity after accounting for the three exposed labels.\"\n    },\n    {\n      \"bbox_1000\": [500, 495, 677, 661],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark central label on the exposed drive immediately right of the cover.\",\n      \"decision_reason\": \"The black label matches the catalog's Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [661, 505, 855, 664],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label on the far-right drive.\",\n      \"decision_reason\": \"I tentatively assign the 500 GB model here. The two white drives could be swapped.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9896373056994818,
+  "localized_correct_id": 1
+}

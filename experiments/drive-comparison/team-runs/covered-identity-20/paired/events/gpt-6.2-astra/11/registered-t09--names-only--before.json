@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:57:00.188291+00:00",
+  "request_ms": 11677.682674,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633f-442d-7da2-bb45-39a503aabd37",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 20
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate between the other two Seagates. My best guess is the 500 GB drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [144, 480, 368, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a narrow column of markings.\",\n      \"decision_reason\": \"I tentatively match the left drive to the 250 GB model. The capacity text is unclear.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The reference shows a white-label Seagate at the exact position of the gray cover.\",\n      \"decision_reason\": \"The center drive has a broader block of label text than the left drive. I tentatively match it to the 500 GB model.\"\n    },\n    {\n      \"bbox_1000\": [654, 467, 956, 720],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label with visible Seagate branding.\",\n      \"decision_reason\": \"The black Seagate label matches catalog entry B.\"\n    },\n    {\n      \"bbox_1000\": [948, 469, 1000, 630],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A fourth metal drive is partially visible at the far right edge.\",\n      \"decision_reason\": \"The other three positions account for the Seagates, leaving the Blue WD as the best match.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

@@ -1,0 +1,39 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--before",
+  "prompt_sha256": "5ab4c5c9b1ad5e511ab71ca9709885f54eb94c88b3cbb4a43ce5c82e978076ef",
+  "images_sha256": [
+    "9e8ee1a15a5905d36d4acc5178c9c80b048542108766467e38ab4af7cba831a7",
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:46:57.643763+00:00",
+  "request_ms": 10874.618878,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26336-12a1-7c83-9f36-fb5e7a8d85e8",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17441,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 357,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17441,
+    "completion_tokens": 357,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The unobscured photo shows a black-label Seagate in the exact position of the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 473, 129, 687],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label partly cropped by the left edge. Two square codes are visible.\",\n      \"decision_reason\": \"Best guess is the 500 GB Seagate by elimination. The capacity is unreadable.\"\n    },\n    {\n      \"bbox_1000\": [138, 472, 354, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label marked 1.0TB.\",\n      \"decision_reason\": \"The WD branding and blue label identify A.\"\n    },\n    {\n      \"bbox_1000\": [373, 475, 558, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label immediately to the left of the cover.\",\n      \"decision_reason\": \"The label layout suggests the 250 GB model, though the capacity text is indistinct.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The reference shows a black Seagate label at this position.\",\n      \"decision_reason\": \"The drives stayed in place, and B is the only black-label Seagate in the catalog.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

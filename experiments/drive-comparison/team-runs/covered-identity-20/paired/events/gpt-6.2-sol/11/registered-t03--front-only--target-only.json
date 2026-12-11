@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:35:14.164215+00:00",
+  "request_ms": 15226.911613,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-5688-7f10-a9d0-1341f625ec78",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16582,
+    "cached_input_tokens": 3968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 405,
+    "reasoning_output_tokens": 36
+  },
+  "usage": {
+    "prompt_tokens": 16582,
+    "completion_tokens": 405,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible drives appear to be B, C, and A from left to right, leaving D as the best guess. Glare makes the C/D distinction uncertain.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray cover.\",\n      \"decision_reason\": \"The concealed drive is not visible. D is the remaining catalog entry if the middle visible drive is C.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 642],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label on a silver housing.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the reference sheet.\"\n    },\n    {\n      \"bbox_1000\": [490, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Pale label on a silver housing with a curved stamped recess at the upper right.\",\n      \"decision_reason\": \"The shape fits the white-label Seagates. C is the tentative match because glare obscures the label details that distinguish it from D.\"\n    },\n    {\n      \"bbox_1000\": [606, 528, 740, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular pads.\",\n      \"decision_reason\": \"The label colors and pad layout match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

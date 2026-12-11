@@ -1,0 +1,38 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:58:05.977263+00:00",
+  "request_ms": 10910.13365,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26340-4530-7f63-a5f0-398dbc5787cf",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16028,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16028,
+    "completion_tokens": 376,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The cover hides all identifying details. My best guess is D by elimination: the rightmost drive looks like A, and the two middle drives look like B and C.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray cover at the left end of the drive row.\",\n      \"decision_reason\": \"D is the remaining catalog key after tentatively matching the visible drives.\"\n    },\n    {\n      \"bbox_1000\": [369, 535, 471, 642],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The first exposed drive has a dark label area within a silver casing.\",\n      \"decision_reason\": \"The darker label makes it the best visible match for the Black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [489, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The middle-right drive has a pale label, but the capacity is unreadable.\",\n      \"decision_reason\": \"It looks like a white Seagate. The 250 GB and 500 GB identities could be swapped.\"\n    },\n    {\n      \"bbox_1000\": [608, 528, 739, 639],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has a blue-and-white label.\",\n      \"decision_reason\": \"The blue label is the clearest match for the Blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

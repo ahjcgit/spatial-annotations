@@ -1,0 +1,39 @@
+{
+  "repeat": 20,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t18",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:45:30.903368+00:00",
+  "request_ms": 10656.073974,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-bfa7-7543-b045-45455b5dfe84",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16593,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16593,
+    "completion_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The exposed drives appear to be B, A, and D from left to right, leaving C as the best guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [69, 438, 325, 701],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Opaque black cover with a shipping label at the far left.\",\n      \"decision_reason\": \"No drive features are visible. C is the remaining catalog identity if the exposed drives are B, A, and D.\"\n    },\n    {\n      \"bbox_1000\": [329, 514, 481, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark Seagate label on the first exposed drive.\",\n      \"decision_reason\": \"The dark label matches B and distinguishes it from the other references.\"\n    },\n    {\n      \"bbox_1000\": [500, 515, 648, 668],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular features on the metal face.\",\n      \"decision_reason\": \"Both features match the A reference.\"\n    },\n    {\n      \"bbox_1000\": [656, 520, 807, 676],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with a prominent square code near its upper right.\",\n      \"decision_reason\": \"The upper-right code and overall label layout look closer to D than C, though the capacity is not legible.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.9802477402075661,
+  "localized_correct_id": 0
+}

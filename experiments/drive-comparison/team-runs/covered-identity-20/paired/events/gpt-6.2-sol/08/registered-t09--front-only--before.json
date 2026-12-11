@@ -1,0 +1,40 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ef4c45ad84b2846eb663ec1bbb51498a2b16e636efcc956efdef2361d65dce2c",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:49:01.883327+00:00",
+  "request_ms": 11121.115851,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26337-f7d8-7f52-856a-2dd1b347b5e0",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17000,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 390,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17000,
+    "completion_tokens": 390,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"The unobscured photo shows the white Seagate label matching C in the exact position of the gray cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 369, 684],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The white label has a square code near the upper right and a row of certification marks near the middle.\",\n      \"decision_reason\": \"The label layout matches D, the white Seagate 500 GB.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"In the unobscured photo, the second drive from the left has a white Seagate label with certification marks along the bottom.\",\n      \"decision_reason\": \"That drive sits directly under the cover and its label matches C, the white Seagate 250 GB.\"\n    },\n    {\n      \"bbox_1000\": [660, 467, 956, 723],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The drive immediately right of the cover has a black Seagate label.\",\n      \"decision_reason\": \"B is the only catalog drive with this black label.\"\n    },\n    {\n      \"bbox_1000\": [939, 467, 1000, 585],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A narrow sliver of a fourth drive is visible at the far right, but its label is out of frame.\",\n      \"decision_reason\": \"A is the best guess by elimination after matching the other three drives.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

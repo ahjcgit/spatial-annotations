@@ -1,0 +1,38 @@
+{
+  "repeat": 4,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:49:01.204918+00:00",
+  "request_ms": 11473.394432,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26337-f52a-7591-9620-8756a312e90b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17031,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 370,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17031,
+    "completion_tokens": 370,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible left drive appears to be C, and the black-label drive matches B. D is a layout-based guess for the covered drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [143, 478, 360, 685],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Silver housing with a narrow white Seagate label.\",\n      \"decision_reason\": \"The label style fits a white Seagate. The capacity is too small to read, so 250 GB is a guess.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque grey rectangle between the two fully visible drives.\",\n      \"decision_reason\": \"I infer the second white Seagate is beside the first. The cover hides all identifying features.\"\n    },\n    {\n      \"bbox_1000\": [654, 467, 956, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Large black label with a visible Seagate logo.\",\n      \"decision_reason\": \"B is the catalog\u2019s black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [948, 468, 1000, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A sliver of silver housing and a dark sidewall at the right edge.\",\n      \"decision_reason\": \"The label is outside the frame. A is the remaining catalog key under the assumed layout.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

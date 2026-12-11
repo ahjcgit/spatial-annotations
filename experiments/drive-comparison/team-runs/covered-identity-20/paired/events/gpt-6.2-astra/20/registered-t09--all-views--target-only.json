@@ -1,0 +1,42 @@
+{
+  "repeat": 20,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t09",
+  "arm": "all-views--target-only",
+  "prompt_sha256": "4d8370a9d0f3b4575812f1575967afc6d1d384668c76eafe31f120895da73a85",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:43:14.095445+00:00",
+  "request_ms": 19152.817734,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26332-a9c5-79d3-b1d7-b73d98675ff4",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817c199b141ddd-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 18698,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 371,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 18698,
+    "completion_tokens": 371,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"C\",\n  \"cue\": \"Left to right, D is visible, the cover hides the next drive, and B is visible. I guess C under the cover and A at the far right, which would give D\u2013C\u2013B\u2013A.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [144, 477, 360, 683],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a green P and a square code at upper right.\",\n      \"decision_reason\": \"The code position and certification row match D\u2019s front reference.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Opaque grey cover between D and B.\",\n      \"decision_reason\": \"C fits the inferred reverse catalog order. Its identity is a layout-based guess.\"\n    },\n    {\n      \"bbox_1000\": [654, 467, 958, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label and curved stamping at upper right.\",\n      \"decision_reason\": \"Both features match B\u2019s front reference.\"\n    },\n    {\n      \"bbox_1000\": [945, 467, 1000, 684],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"A narrow strip of metal casing and dark sidewall is visible at the right edge.\",\n      \"decision_reason\": \"The label is outside the frame. A is the inferred last drive in the row.\"\n    }\n  ]\n}",
+  "guess": "C",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,38 @@
+{
+  "repeat": 13,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:46:46.577221+00:00",
+  "request_ms": 11819.889972,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26335-e7ef-7c22-90d7-e83b1606d68d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16024,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 420,
+    "reasoning_output_tokens": 40
+  },
+  "usage": {
+    "prompt_tokens": 16024,
+    "completion_tokens": 420,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The cover hides the drive label. The three exposed drives appear to match B, C, and D, leaving A as the best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [150, 499, 306, 660],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label visible on the far-left drive.\",\n      \"decision_reason\": \"It appears to be one of the two white Seagates. The capacity is not legible, so the 250 GB assignment is a guess.\"\n    },\n    {\n      \"bbox_1000\": [273, 406, 512, 704],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Opaque shipping cover between the far-left and black-label drives.\",\n      \"decision_reason\": \"No drive label is visible beneath the cover. A is inferred by elimination.\"\n    },\n    {\n      \"bbox_1000\": [500, 495, 676, 655],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on the drive immediately right of the cover.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [659, 504, 859, 663],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label visible on the far-right drive.\",\n      \"decision_reason\": \"It appears to be one of the two white Seagates. The capacity is not legible, so the 500 GB assignment is a guess.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9811201730275312,
+  "localized_correct_id": 1
+}

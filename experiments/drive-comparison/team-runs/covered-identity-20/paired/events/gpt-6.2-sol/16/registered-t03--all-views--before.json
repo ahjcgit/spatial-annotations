@@ -1,0 +1,42 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "all-views--before",
+  "prompt_sha256": "4f9544dc16508bdc484d191235baa918b0d719b6bdfe53d0408bc6c9ddf06650",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:54:27.638929+00:00",
+  "request_ms": 14066.357338,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633c-f059-7e73-9f8d-16d6b0b3959c",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18104,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 511,
+    "reasoning_output_tokens": 133
+  },
+  "usage": {
+    "prompt_tokens": 18104,
+    "completion_tokens": 511,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The unobscured photo shows a white-label Seagate in the covered slot. Its label layout looks closer to D than C, though the capacity is not legible.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label in the leftmost slot of the unobscured photo.\",\n      \"decision_reason\": \"The label has a relatively sparse lower edge, which looks more like D than C. The box follows the opaque cover.\"\n    },\n    {\n      \"bbox_1000\": [358, 536, 471, 642],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label on the second drive from the left.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Glare washes out the pale label on the third drive from the left.\",\n      \"decision_reason\": \"C is the remaining white-label Seagate after the tentative identification of the covered drive as D.\"\n    },\n    {\n      \"bbox_1000\": [610, 528, 740, 631],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and dark circular features on the rightmost drive.\",\n      \"decision_reason\": \"The label colors and circular lid features match A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

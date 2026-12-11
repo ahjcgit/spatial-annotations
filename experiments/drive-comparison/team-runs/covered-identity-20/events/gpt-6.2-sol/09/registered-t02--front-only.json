@@ -1,0 +1,39 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:37:35.515208+00:00",
+  "request_ms": 10630.718722,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632d-7eb1-7760-859a-27b58360d03d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16589,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 384,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16589,
+    "completion_tokens": 384,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The blue WD and two white-label Seagates are visible, leaving the black-label Seagate as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 571, 344, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The far-left drive has a white label with a rounded lower edge.\",\n      \"decision_reason\": \"The label outline most closely matches the white Seagate 250 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [350, 566, 464, 674],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The drive just left of the cover has a white label largely washed out by glare.\",\n      \"decision_reason\": \"It is the best fit for the white Seagate 500 GB after matching the far-left drive to C.\"\n    },\n    {\n      \"bbox_1000\": [474, 501, 617, 695],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque cover is between the two white-label drives and the blue WD.\",\n      \"decision_reason\": \"The black Seagate 2 TB is the only catalog drive not accounted for by the exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [601, 564, 735, 678],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The far-right drive has a blue-and-white label and dark circular marks on its metal face.\",\n      \"decision_reason\": \"The label colors and circular marks match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9698642742121003,
+  "localized_correct_id": 1
+}

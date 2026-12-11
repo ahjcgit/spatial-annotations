@@ -1,0 +1,39 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "front-only--target-only",
+  "prompt_sha256": "408c62072b081ca5315f7caa5cf65503c1b106da758511f9493ef6aee41688df",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:48:07.472020+00:00",
+  "request_ms": 11013.91355,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26337-2342-7d41-a220-0cdc452e3c2e",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17593,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 336,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17593,
+    "completion_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The visible labels match B, D and C from left to right, leaving A as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 456, 265, 665],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [244, 450, 452, 652],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with two square codes on the right and certification marks across the middle.\",\n      \"decision_reason\": \"The code placement and certification row match D.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque cover conceals the label and casing.\",\n      \"decision_reason\": \"A is the remaining catalog identity after matching the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [713, 441, 925, 641],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with a square code low on the left and certification marks along the bottom.\",\n      \"decision_reason\": \"Those features match C\u2019s reference label.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

@@ -1,0 +1,40 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t04",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "6f6a86d4b11ff8b10106c2bb54ef52ba2aaf902bbdd607e99d9b27a8b033bd22",
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:52:13.366690+00:00",
+  "request_ms": 15449.424929,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633a-e495-7d42-b204-0788d053b5ed",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17998,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 359,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17998,
+    "completion_tokens": 359,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The unobscured photo shows the blue WD 1.0 TB label in the third position, exactly where the cover appears.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [8, 455, 258, 664],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only catalog drive with a black label.\"\n    },\n    {\n      \"bbox_1000\": [244, 450, 452, 650],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The second drive has a white label with a square code at upper right.\",\n      \"decision_reason\": \"The code placement and mid-label certification marks match the 500 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The cover occupies the third drive\u2019s position.\",\n      \"decision_reason\": \"The same position in the unobscured photo shows A\u2019s blue WD label.\"\n    },\n    {\n      \"bbox_1000\": [671, 442, 925, 639],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The rightmost drive has a white Seagate label with certification marks along the bottom.\",\n      \"decision_reason\": \"The bottom row of marks and lower-left square code match the 250 GB reference.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

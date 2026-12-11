@@ -1,0 +1,38 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t04",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "0bdea85bad12920ed0586d13adb1ce3be8422cbc2f8210b5507e5fca4636d5f0"
+  ],
+  "started_utc": "2026-12-11T03:36:39.219678+00:00",
+  "request_ms": 12004.62803,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632c-a2c6-74c1-a22d-31a864ef3191",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16025,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 405,
+    "reasoning_output_tokens": 40
+  },
+  "usage": {
+    "prompt_tokens": 16025,
+    "completion_tokens": 405,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three visible drives appear to be the black Seagate and both white Seagates, leaving the Blue WD as the best guess for the covered drive.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [6, 456, 260, 666],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on the leftmost drive.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [242, 445, 452, 652],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a narrow, vertically arranged layout.\",\n      \"decision_reason\": \"Tentatively assigned to the 250 GB model from the label layout. The capacity is not legible.\"\n    },\n    {\n      \"bbox_1000\": [452, 430, 713, 659],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque cover hides the drive completely.\",\n      \"decision_reason\": \"The Blue WD is the remaining catalog entry after matching the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [713, 440, 927, 640],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White Seagate label with a different layout from the center-left drive.\",\n      \"decision_reason\": \"Tentatively assigned to the 500 GB model. The capacity is not legible.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.830204081632653,
+  "localized_correct_id": 1
+}

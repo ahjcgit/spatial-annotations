@@ -1,0 +1,39 @@
+{
+  "repeat": 11,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:35:07.468559+00:00",
+  "request_ms": 18855.684407,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632b-3c61-7f42-ba30-47ebf999e650",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a681703799538901-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17031,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 354,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17031,
+    "completion_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"B is the best guess by elimination. The exposed drives appear to be two white Seagates and one blue WD.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Solid gray cover at the left end of the row.\",\n      \"decision_reason\": \"The black Seagate is the only catalog identity without a likely visible match.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 645],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White drive immediately beside the cover, with a gray central label area.\",\n      \"decision_reason\": \"Tentative 250 GB assignment. The capacity text is unreadable, so C and D could be reversed.\"\n    },\n    {\n      \"bbox_1000\": [490, 536, 606, 644],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Bright white drive between the gray-label drive and the blue WD.\",\n      \"decision_reason\": \"Tentative 500 GB assignment as the second white Seagate.\"\n    },\n    {\n      \"bbox_1000\": [608, 530, 740, 638],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-bordered label on the rightmost drive.\",\n      \"decision_reason\": \"The blue label matches the catalog\u2019s Blue WD.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 0
+}

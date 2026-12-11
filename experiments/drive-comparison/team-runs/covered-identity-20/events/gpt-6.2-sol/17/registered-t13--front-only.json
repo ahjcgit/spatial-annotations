@@ -1,0 +1,39 @@
+{
+  "repeat": 17,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t13",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:45:54.210815+00:00",
+  "request_ms": 10303.862105,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26335-1abf-7d13-a840-f01edf542d0f",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16593,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 360,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16593,
+    "completion_tokens": 360,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The three exposed drives match D, B, and C from left to right, leaving A as the best guess under the opaque cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [151, 500, 312, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with a row of certification symbols near the middle and a square code lower down.\",\n      \"decision_reason\": \"The label layout matches the white Seagate 500 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [273, 406, 511, 700],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque shipping cover hides the drive label and casing.\",\n      \"decision_reason\": \"A is the only catalog drive not matched to an exposed drive.\"\n    },\n    {\n      \"bbox_1000\": [493, 495, 677, 654],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black label on a silver drive immediately right of the cover.\",\n      \"decision_reason\": \"B is the only black-label drive in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [655, 504, 856, 661],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label with the Seagate logo at upper left and prominent certification marks along the bottom.\",\n      \"decision_reason\": \"The bottom placement of the certification marks matches C more closely than D.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9573681838666066,
+  "localized_correct_id": 1
+}

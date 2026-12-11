@@ -1,0 +1,39 @@
+{
+  "repeat": 9,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:45:19.368544+00:00",
+  "request_ms": 18055.997062,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26334-92a2-7211-88a2-7fb4934bb912",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a6817f26be4655f7-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 340,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The black Seagate and blue WD are visible. The rightmost white Seagate looks like C, leaving D under the cover by elimination. Its capacity is uncertain.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [73, 438, 323, 694],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque shipping box at far left.\",\n      \"decision_reason\": \"D is the remaining catalog entry if the rightmost drive is C.\"\n    },\n    {\n      \"bbox_1000\": [329, 514, 486, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black Seagate label on a silver drive.\",\n      \"decision_reason\": \"B is the catalog's black-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [498, 517, 650, 669],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label.\",\n      \"decision_reason\": \"The blue branding matches A.\"\n    },\n    {\n      \"bbox_1000\": [656, 524, 808, 678],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label on the rightmost drive.\",\n      \"decision_reason\": \"The label narrows it to C or D. The capacity is indistinct, so C is a guess.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9545057716558347,
+  "localized_correct_id": 1
+}

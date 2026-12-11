@@ -1,0 +1,38 @@
+{
+  "repeat": 6,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t09",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "6bc3f011ec52a642913f727e174fc8127307ed15b0148857c76c3b72d413e8ec"
+  ],
+  "started_utc": "2026-12-11T03:42:42.263222+00:00",
+  "request_ms": 13619.140183,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26332-2dc6-7de3-9a1d-81f77d6a0028",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16028,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 464,
+    "reasoning_output_tokens": 89
+  },
+  "usage": {
+    "prompt_tokens": 16028,
+    "completion_tokens": 464,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Layout-based guess. The cover sits between a white-label Seagate and the black-label Seagate. No identifying detail is visible under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [142, 478, 359, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Silver drive with a white label and a visible Seagate mark.\",\n      \"decision_reason\": \"The label matches the white Seagate family. The 250 GB capacity is a guess.\"\n    },\n    {\n      \"bbox_1000\": [360, 461, 619, 706],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray rectangle in the second position from the left.\",\n      \"decision_reason\": \"Guessed the 500 GB white Seagate based on its position beside the likely 250 GB white Seagate. The box follows the cover outline.\"\n    },\n    {\n      \"bbox_1000\": [652, 467, 956, 722],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Prominent black label with Seagate branding.\",\n      \"decision_reason\": \"B is the only black-label Seagate in the catalog.\"\n    },\n    {\n      \"bbox_1000\": [937, 470, 1000, 640],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Only a narrow portion of the metal casing is visible at the right edge.\",\n      \"decision_reason\": \"Assigned the Blue WD by elimination. No label is visible.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 0,
+  "valid_detections": true,
+  "best_iou": 0.8341894390795151,
+  "localized_correct_id": 0
+}

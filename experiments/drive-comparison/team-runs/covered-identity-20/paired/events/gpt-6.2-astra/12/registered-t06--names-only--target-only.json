@@ -1,0 +1,38 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t06",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "414b5cf6b6fc831d0cb4504519a4054e89e30ebefbdd31f892174a736970cea0"
+  ],
+  "started_utc": "2026-12-11T03:32:43.424183+00:00",
+  "request_ms": 29594.327385,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26329-0a3d-7873-a617-b66f2d80cd8d",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 17034,
+    "cached_input_tokens": 4096,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 386,
+    "reasoning_output_tokens": 19
+  },
+  "usage": {
+    "prompt_tokens": 17034,
+    "completion_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 4096
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The visible row appears to contain the blue WD and both white Seagates, leaving B as my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [0, 472, 129, 686],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"A white label is partially visible at the left edge.\",\n      \"decision_reason\": \"The capacity is unreadable. D is my lower-confidence guess for this white Seagate.\"\n    },\n    {\n      \"bbox_1000\": [139, 472, 356, 681],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label with a visible 1.0 TB marking.\",\n      \"decision_reason\": \"The brand and label color identify the Blue WD.\"\n    },\n    {\n      \"bbox_1000\": [373, 475, 552, 664],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label immediately to the right of the WD.\",\n      \"decision_reason\": \"The brand is visible, but the capacity is unclear. C is my guess between the two white models.\"\n    },\n    {\n      \"bbox_1000\": [552, 467, 765, 667],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque rectangle covers the rightmost position in the row.\",\n      \"decision_reason\": \"B is the remaining catalog identity if the visible drives are the WD and both white Seagates.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7996323529411765,
+  "localized_correct_id": 1
+}

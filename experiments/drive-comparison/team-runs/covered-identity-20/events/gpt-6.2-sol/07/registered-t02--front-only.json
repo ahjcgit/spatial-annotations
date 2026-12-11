@@ -1,0 +1,39 @@
+{
+  "repeat": 7,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:34:33.990310+00:00",
+  "request_ms": 10318.180001,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632a-b996-7bb3-8fd0-9e7eacbe5417",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16585,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16585,
+    "completion_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The three exposed drives appear to match C, D, and A from left to right, leaving B as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 572, 344, 683],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a dark certification mark near the lower-left edge.\",\n      \"decision_reason\": \"The visible label layout looks closer to C than D.\"\n    },\n    {\n      \"bbox_1000\": [350, 567, 465, 678],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label partly washed out by glare.\",\n      \"decision_reason\": \"The leftmost drive is a better match for C, making D the best fit for this second white-label drive.\"\n    },\n    {\n      \"bbox_1000\": [473, 503, 615, 697],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Opaque rectangular cover between the second white-label drive and the blue WD.\",\n      \"decision_reason\": \"No identifying features are visible beneath the cover. B is the only catalog match not accounted for by the exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [603, 567, 737, 676],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular marks on the casing.\",\n      \"decision_reason\": \"The label and casing match reference A.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.942163755953731,
+  "localized_correct_id": 1
+}

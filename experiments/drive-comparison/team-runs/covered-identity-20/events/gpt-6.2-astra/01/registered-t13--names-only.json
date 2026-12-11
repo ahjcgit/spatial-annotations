@@ -1,0 +1,39 @@
+{
+  "repeat": 1,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t13",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7db0110a39914b7aeb632bb17be1118b40e9116d8fc3862d36e44bbfbfbf2b5a"
+  ],
+  "started_utc": "2026-12-11T03:40:01.175211+00:00",
+  "request_ms": 26858.830163,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632f-b7ba-7001-8904-5b2b290f516b",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a68177843b3bf3ec-LAX"
+  ],
+  "cli_usage": {
+    "input_tokens": 17027,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 402,
+    "reasoning_output_tokens": 37
+  },
+  "usage": {
+    "prompt_tokens": 17027,
+    "completion_tokens": 402,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"A\",\n  \"cue\": \"The two outer drives have white labels, and the visible drive beside the cover has a dark label. A is my guess by elimination.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [152, 502, 304, 662],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White label on the partly visible leftmost drive.\",\n      \"decision_reason\": \"The capacity is unreadable. C is my guess between the two white Seagates.\"\n    },\n    {\n      \"bbox_1000\": [275, 406, 512, 703],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The opaque rectangular cover is second from the left.\",\n      \"decision_reason\": \"Assigning the visible drives to B, C, and D leaves A under the cover.\"\n    },\n    {\n      \"bbox_1000\": [500, 495, 677, 659],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark label on the exposed drive immediately right of the cover.\",\n      \"decision_reason\": \"The label appears black, making the black Seagate the closest catalog match.\"\n    },\n    {\n      \"bbox_1000\": [658, 505, 856, 665],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label on the rightmost drive.\",\n      \"decision_reason\": \"D is the remaining white Seagate after the tentative C assignment on the left. The capacity is unreadable.\"\n    }\n  ]\n}",
+  "guess": "A",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9844559585492227,
+  "localized_correct_id": 1
+}

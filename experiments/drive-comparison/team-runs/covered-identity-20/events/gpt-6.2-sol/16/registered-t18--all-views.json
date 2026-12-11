@@ -1,0 +1,41 @@
+{
+  "repeat": 16,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t18",
+  "arm": "all-views",
+  "prompt_sha256": "4732a2f47b296ce03914e94908be867a1bad1b583a3b3d265ce37ac764b2afc6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:40:40.912923+00:00",
+  "request_ms": 15840.788921,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26330-52eb-7d41-a3b4-ccf80f498341",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 39713,
+    "cached_input_tokens": 31488,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 537,
+    "reasoning_output_tokens": 123
+  },
+  "usage": {
+    "prompt_tokens": 39713,
+    "completion_tokens": 537,
+    "prompt_tokens_details": {
+      "cached_tokens": 31488
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Best guess by elimination. The rightmost white label has markings near its bottom edge that look more like C than D.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [71, 438, 325, 695],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black cover with shipping labels at the far left.\",\n      \"decision_reason\": \"The visible drives match B, A, and most likely C, leaving D as the best guess.\"\n    },\n    {\n      \"bbox_1000\": [329, 514, 481, 662],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Black front label and curved recess in the upper-right casing.\",\n      \"decision_reason\": \"B is the only catalog drive with a black front label.\"\n    },\n    {\n      \"bbox_1000\": [498, 517, 650, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white label and round black casing features.\",\n      \"decision_reason\": \"The label colors and casing features match the WD reference.\"\n    },\n    {\n      \"bbox_1000\": [658, 520, 810, 677],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with dark markings near its bottom edge.\",\n      \"decision_reason\": \"The placement of those markings looks closer to C's bottom-edge logo row than to D's higher row.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9763313609467456,
+  "localized_correct_id": 1
+}

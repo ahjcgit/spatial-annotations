@@ -1,0 +1,41 @@
+{
+  "repeat": 19,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "all-views--target-only",
+  "prompt_sha256": "4d8370a9d0f3b4575812f1575967afc6d1d384668c76eafe31f120895da73a85",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "ce8e0f53050bafb501c085364f4447a02d4af5ad0507bf18b37f71d0cbd1243d",
+    "0027515fd44a3c56dcd8d952fedf865b61ec04822359e1f44d0712190fa2903d",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:36:24.110134+00:00",
+  "request_ms": 15075.013254,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632c-6862-75c3-aae5-dc4c99320714",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18710,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 422,
+    "reasoning_output_tokens": 59
+  },
+  "usage": {
+    "prompt_tokens": 18710,
+    "completion_tokens": 422,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible drives look like B, C and A from left to right. The white-label drive is the uncertain match, leaving D as my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The opaque gray rectangle marks the leftmost drive.\",\n      \"decision_reason\": \"D remains after assigning the three visible drives.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 642],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"A tall dark label sits on a silver lid immediately right of the cover.\",\n      \"decision_reason\": \"B is the only catalog drive with this dark Seagate label.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The white label has a faint dark mark near its lower-left edge.\",\n      \"decision_reason\": \"The mark looks like the lower-left Seagate logo on C. Glare makes the capacity unreadable.\"\n    },\n    {\n      \"bbox_1000\": [608, 530, 742, 636],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue label bands and several dark circular pads.\",\n      \"decision_reason\": \"Both features match the front reference for the blue WD.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

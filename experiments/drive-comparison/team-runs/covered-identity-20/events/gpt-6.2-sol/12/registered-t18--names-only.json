@@ -1,0 +1,38 @@
+{
+  "repeat": 12,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t18",
+  "arm": "names-only",
+  "prompt_sha256": "e36bdf658383fcbe370f2e284f5b9efb48c09eb6d9e503e0ece237da5cc00dbf",
+  "images_sha256": [
+    "7f420f7f8ef67b706ca6459bb8cd22dee77efd176a80b3dac63e9c772ad69b9f"
+  ],
+  "started_utc": "2026-12-11T03:37:25.293181+00:00",
+  "request_ms": 11257.333997,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2632d-5761-7b42-8e4b-e3fd8d700baa",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16027,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 390,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16027,
+    "completion_tokens": 390,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"The visible drives appear to be B, A, and C from left to right, leaving D as the best guess under the cover. The rightmost drive's capacity is not clearly legible.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [72, 438, 328, 695],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque black rectangular cover with a shipping label at the far left.\",\n      \"decision_reason\": \"The best guess is the white Seagate 500 GB by elimination. No drive label is visible through the cover.\"\n    },\n    {\n      \"bbox_1000\": [329, 515, 481, 666],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Silver drive with a large black label immediately to the right of the cover.\",\n      \"decision_reason\": \"The black label matches the catalog's black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [498, 519, 648, 667],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Silver drive with a blue-and-white label in the middle of the visible row.\",\n      \"decision_reason\": \"The blue label distinguishes the WD from the Seagate entries.\"\n    },\n    {\n      \"bbox_1000\": [657, 521, 810, 676],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Silver drive with a white label and curved stamped metal beside it at the far right.\",\n      \"decision_reason\": \"The white label fits either white Seagate entry. The 250 GB identification is tentative.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9606409084347785,
+  "localized_correct_id": 1
+}

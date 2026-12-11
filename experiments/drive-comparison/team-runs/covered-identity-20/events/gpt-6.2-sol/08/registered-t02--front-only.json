@@ -1,0 +1,39 @@
+{
+  "repeat": 8,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t02",
+  "arm": "front-only",
+  "prompt_sha256": "b1806321fd7b6a8c2e7cd31e5738b4f73c2c83606fbd0dc1b2ac5e2ec191ff88",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "967f684173e6a600365cd8386c072dd3b74a14590e9c83012972cb96507faba2"
+  ],
+  "started_utc": "2026-12-11T03:44:40.521168+00:00",
+  "request_ms": 10813.599853,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a26333-fb58-7be2-87e2-e316accd8ff5",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16585,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 380,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16585,
+    "completion_tokens": 380,
+    "prompt_tokens_details": {
+      "cached_tokens": 13952
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"B\",\n  \"cue\": \"The two exposed white-label Seagates and the blue-label WD account for C, D, and A, leaving B as the best guess under the cover.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [210, 573, 344, 682],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"White Seagate label with a rounded lower edge and a dark logo near the lower left.\",\n      \"decision_reason\": \"The lower label layout most closely matches the 250 GB reference.\"\n    },\n    {\n      \"bbox_1000\": [350, 567, 465, 676],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"White label with glare and a curved stamped recess near the upper right.\",\n      \"decision_reason\": \"It is the other exposed white-label Seagate. Glare makes the capacity unreadable, so D is inferred from the stronger match of the leftmost drive to C.\"\n    },\n    {\n      \"bbox_1000\": [471, 503, 618, 696],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The opaque cover with barcode stickers hides the drive.\",\n      \"decision_reason\": \"B is the only catalog entry not accounted for by the exposed drives.\"\n    },\n    {\n      \"bbox_1000\": [603, 566, 738, 675],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label and dark circular pads on the metal face.\",\n      \"decision_reason\": \"Both features match the Blue WD reference.\"\n    }\n  ]\n}",
+  "guess": "B",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.9493288590604027,
+  "localized_correct_id": 1
+}

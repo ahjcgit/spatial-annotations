@@ -1,0 +1,40 @@
+{
+  "repeat": 18,
+  "model": "gpt-6.2-astra",
+  "case": "registered-t03",
+  "arm": "front-only--before",
+  "prompt_sha256": "d32c52613da6e36c3a004bf8d2c89b20384c3151731f9c6a7f62cbe40b0d9fa6",
+  "images_sha256": [
+    "8f66b513528518e8700ab72527af0cdc6b5953074aafa213c41044aec2c6f009",
+    "13665ac0df3d1a858364ea3b69afe03ba691408be28d2afe96d200a04d6edca2",
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:54:27.715260+00:00",
+  "request_ms": 14603.443006,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633c-f0a0-7210-aac0-7ffaa676b4b9",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 18008,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 450,
+    "reasoning_output_tokens": 69
+  },
+  "usage": {
+    "prompt_tokens": 18008,
+    "completion_tokens": 450,
+    "prompt_tokens_details": {
+      "cached_tokens": 14976
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"In the unobscured photo, the leftmost drive appears to have D\u2019s dark square near the upper right of its white label. This is my best guess.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"The gray rectangle covers the leftmost drive\u2019s position.\",\n      \"decision_reason\": \"The white label visible at this position in the preceding photo looks closer to D\u2019s layout than C\u2019s.\"\n    },\n    {\n      \"bbox_1000\": [358, 536, 473, 645],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"The second drive has a dark central label and a curved recess at the upper right.\",\n      \"decision_reason\": \"Both features match the black-label Seagate in reference B.\"\n    },\n    {\n      \"bbox_1000\": [485, 536, 606, 644],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"The third drive has a white label, though glare obscures the print.\",\n      \"decision_reason\": \"With D tentatively assigned to the leftmost position, C is the remaining white-label Seagate.\"\n    },\n    {\n      \"bbox_1000\": [608, 528, 742, 634],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"The rightmost drive has blue label bands and several black circular pads.\",\n      \"decision_reason\": \"The bands and pad positions match the Blue WD in reference A.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}

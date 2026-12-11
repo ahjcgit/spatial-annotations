@@ -1,0 +1,38 @@
+{
+  "repeat": 5,
+  "model": "gpt-6.2-sol",
+  "case": "registered-t03",
+  "arm": "names-only--target-only",
+  "prompt_sha256": "7cb2743315e802e9420e4ac45c285aadee9aa7b9d31d99a40401725c43f87bb8",
+  "images_sha256": [
+    "3c4e86af3fc7aba733eaec8678667c6dd99562abf860188b786709cd555342b7"
+  ],
+  "started_utc": "2026-12-11T03:55:23.938966+00:00",
+  "request_ms": 11748.439459,
+  "cli_exit_code": 0,
+  "provider_request_id": "01a2633d-cc40-7213-bf1d-1fa2964bd310",
+  "cli_notices": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored.",
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `base_instructions` is ignored."
+  ],
+  "cli_usage": {
+    "input_tokens": 16022,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 388,
+    "reasoning_output_tokens": 0
+  },
+  "usage": {
+    "prompt_tokens": 16022,
+    "completion_tokens": 388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "response_body": "{\n  \"covered_drive\": \"D\",\n  \"cue\": \"Best guess by elimination. The rightmost drive has a blue WD label, the first exposed drive has a dark label, and the middle exposed drive appears to be the white 250 GB Seagate, though its capacity is not legible.\",\n  \"detections\": [\n    {\n      \"bbox_1000\": [215, 534, 369, 661],\n      \"alias\": \"D\",\n      \"label_key\": \"D\",\n      \"cue\": \"Opaque gray cover at the left end of the drive row.\",\n      \"decision_reason\": \"The white 500 GB Seagate is the remaining catalog entry if the exposed white drive is the 250 GB model.\"\n    },\n    {\n      \"bbox_1000\": [369, 536, 473, 643],\n      \"alias\": \"B\",\n      \"label_key\": \"B\",\n      \"cue\": \"Dark rectangular label on the first exposed drive.\",\n      \"decision_reason\": \"The dark label best matches the black Seagate 2 TB.\"\n    },\n    {\n      \"bbox_1000\": [488, 536, 604, 642],\n      \"alias\": \"C\",\n      \"label_key\": \"C\",\n      \"cue\": \"Predominantly white face with glare obscuring the print.\",\n      \"decision_reason\": \"Guessed to be the white 250 GB Seagate. The image does not clearly distinguish it from the 500 GB model.\"\n    },\n    {\n      \"bbox_1000\": [606, 526, 739, 635],\n      \"alias\": \"A\",\n      \"label_key\": \"A\",\n      \"cue\": \"Blue-and-white WD label on the rightmost drive.\",\n      \"decision_reason\": \"The visible blue WD branding matches the catalog entry.\"\n    }\n  ]\n}",
+  "guess": "D",
+  "correct_guess": 1,
+  "valid_detections": true,
+  "best_iou": 0.7137137137137137,
+  "localized_correct_id": 1
+}
