@@ -96,11 +96,4 @@ expiry is checked without waiting.
 It also creates a window with `max_keys=2` and records keys `a`, `b`, `c`. Only `b` and
 `c` remain, confirming the oldest key is evicted so memory stays bounded.
 
-## Not covered
 
-- Real client IPs behind Caddy. The HTTPS Compose override sets `FORWARDED_ALLOW_IPS`
-  so Uvicorn uses `X-Forwarded-For`; check this in a deployed environment.
-- Multiple Uvicorn workers or replicas. Counts are per process and reset on restart.
-- `POST /auth/register`, which is not rate limited.
-- Concurrent requests. Parallel failures from one IP can briefly exceed the failure
-  limit; the per-IP attempt limit still bounds them.

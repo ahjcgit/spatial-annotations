@@ -6,18 +6,24 @@
 
 ## Documentation
 
-Backend changes:
+### Backend changes (`backend-tweaks`)
 
-- [Login rate limiting](docs/LOGIN_RATE_LIMIT_TESTS.md): per-IP and per-username limits
-  on `POST /auth/login`, including the drive study sign-in, their settings, and the tests.
-  Deployment notes are in [ARCHITECTURE.md](docs/ARCHITECTURE.md).
-- [Detector preload and queueing](docs/DETECTOR_QUEUEING.md): overlapping requests to the
-  drive recognition endpoint and `/vision/detect` wait briefly before 429, and the
-  glasses app and web study retry once. The NanoDet model also loads at startup.
+- **Login rate limiting:** [docs/LOGIN_RATE_LIMIT_TESTS.md](docs/LOGIN_RATE_LIMIT_TESTS.md).
+  Limits on `POST /auth/login`, including the drive study sign-in, with their settings
+  and tests. Deployment notes are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- **Recognition request queueing:** [docs/DETECTOR_QUEUEING.md](docs/DETECTOR_QUEUEING.md).
+  Overlapping requests to the drive recognition endpoint and `/vision/detect` wait
+  briefly before 429, and the glasses app and drive web study retry once. Also covers
+  NanoDet startup preload and the tests.
 
-Other guides: [Architecture](docs/ARCHITECTURE.md) ·
-[Testing](docs/TESTING.md) · [Model detection](docs/MODEL_DETECTION.md) ·
-[Implementation status](docs/IMPLEMENTATION_STATUS.md) · [RayNeo setup](docs/RAYNEO_SETUP.md)
+### Other guides
+
+- Experiments: [Alice/Bob drive study](experiments/access-controlled-drives/README.md) ·
+  [Experiment inventory](experiments/README.md)
+- System: [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md) ·
+  [Model detection](docs/MODEL_DETECTION.md) ·
+  [Implementation status](docs/IMPLEMENTATION_STATUS.md) ·
+  [RayNeo setup](docs/RAYNEO_SETUP.md)
 
 ## Test the Spatial Notes demo, step by step
 

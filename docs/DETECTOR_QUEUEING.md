@@ -98,9 +98,4 @@ OpenCV nor the weights. `test_real_model_photo_blank_exif_and_validation` is ski
 unless the real model is installed. When it runs, it also checks that a blocked request
 times out with `429`.
 
-## Not covered
 
-- The Android and web retries have no automated test. Check them on a device by
-  sending overlapping captures.
-- Multiple Uvicorn workers each keep their own queue and, for NanoDet, their own model.
-- The 2 s wait and slot count were not tuned against measured RayNeo or emulator load.
