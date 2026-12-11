@@ -21,6 +21,8 @@ import qrcode
 import uvicorn
 from fastapi import Depends, HTTPException, Request
 from fastapi.testclient import TestClient
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from PIL import Image
 from starlette.concurrency import run_in_threadpool
 from run import CATALOG, ROOT, create_app, enroll
@@ -73,7 +75,7 @@ def provision(directory):
 def live_app(directory):
     markers = provision(directory)
     known = set(markers.values())
-    api = create_app(f"sqlite:///{directory}/study.db")
+    api = create_app(f"sqlite:///{directory}/study.db", home_path="/study/")
     cv2.setNumThreads(2)
     gallery = []
     for key in CATALOG:
@@ -82,6 +84,7 @@ def live_app(directory):
                 gallery.append((key, np.asarray(img.convert("RGB"))))
     features = DriveFeatures(gallery)
     detector = cv2.QRCodeDetector()
+    printed_detector = cv2.QRCodeDetectorAruco()
     gate = threading.Lock()
 
     def infer(raw, mode):
@@ -97,6 +100,9 @@ def live_app(directory):
             else:
                 gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
                 ok, values, quads, _ = detector.detectAndDecodeMulti(gray)
+                if not any(values):
+                    # Clean printed markers can lack the perspective cues of a camera frame.
+                    ok, values, quads, _ = printed_detector.detectAndDecodeMulti(gray)
                 if not any(values):
                     # The camera/display orientation can change corner detection on the same QR.
                     ok, values, rotated, _ = detector.detectAndDecodeMulti(
@@ -143,6 +149,35 @@ def live_app(directory):
         except (OSError, ValueError, Image.DecompressionBombError):
             raise HTTPException(422, "Invalid camera JPEG")
 
+    @api.get("/experiment/drives/sample/{mode}")
+    def sample(mode: str, user=Depends(require_user)):
+        if mode == "marker":
+            return FileResponse(directory / "markers/A.png")
+        if mode == "appearance":
+            return FileResponse(
+                ROOT
+                / "experiments/context-labels/viewpoint-study/2026-12-08-unregistered-drives/raw/t01-D6vkd0/source.jpg"
+            )
+        raise HTTPException(404)
+
+    @api.get("/study/results/{asset}")
+    def result_file(asset: str):
+        if asset not in result_assets:
+            raise HTTPException(404)
+        return FileResponse(HERE / "stress-20" / asset)
+
+    @api.get("/study/results/")
+    def results():
+        return FileResponse(HERE / "stress-20/index.html")
+
+    # Publish the frozen dashboard and its indexed evidence, excluding working directories.
+    result_assets = {
+        line.split("  ", 1)[1]
+        for line in (HERE / "stress-20/SHA256SUMS").read_text().splitlines()
+    }
+    api.mount(
+        "/study", StaticFiles(directory=HERE / "web", html=True), name="drive-study"
+    )
     return api
 
 
@@ -229,6 +264,7 @@ def main():
             install(args.device, args.apk, args.port)
         print(
             f"Accounts: {directory}/accounts.json\nPrintable drive markers: {directory}/markers\n"
+            f"Browser study: http://localhost:{args.port}/study/ (use the computer’s LAN address from another device)\n"
             f"Glasses over USB: http://127.0.0.1:{args.port}",
             flush=True,
         )

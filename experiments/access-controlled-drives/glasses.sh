@@ -3,19 +3,24 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 source scripts/dev_env.sh
-command -v adb >/dev/null || { echo 'Install Android platform-tools (adb), or set ANDROID_HOME.' >&2; exit 1; }
 study=experiments/access-controlled-drives
-(cd "$study" && sha256sum -c drive-labels-lab.apk.sha256)
-serial=${1:-auto}
-if [[ $# -gt 0 ]]; then shift; fi
+if [[ ${1:-} == --web ]]; then
+  shift
+else
+  command -v adb >/dev/null || { echo 'Install Android platform-tools (adb), or run with --web.' >&2; exit 1; }
+  (cd "$study" && sha256sum -c drive-labels-lab.apk.sha256)
+  serial=${1:-auto}
+  if [[ $# -gt 0 ]]; then shift; fi
+  set -- --device "$serial" "$@"
+fi
 if [[ -x .venv/bin/python ]] && .venv/bin/python -c 'import cv2, PIL, fastapi, httpx, sqlalchemy, uvicorn, argon2, qrcode' 2>/dev/null; then
-  exec .venv/bin/python "$study/live.py" --device "$serial" "$@"
+  exec .venv/bin/python "$study/live.py" "$@"
 fi
 if command -v uv >/dev/null; then
   exec uv run --no-project --python 3.11 --with-requirements backend/requirements-dev.txt \
-    --with-requirements backend/requirements-vision.txt python "$study/live.py" --device "$serial" "$@"
+    --with-requirements backend/requirements-vision.txt python "$study/live.py" "$@"
 fi
 runtime=artifacts/drive-runtime
 [[ -x "$runtime/bin/python" ]] || python3 -m venv "$runtime"
 "$runtime/bin/python" -m pip install -r backend/requirements-dev.txt -r backend/requirements-vision.txt
-exec "$runtime/bin/python" "$study/live.py" --device "$serial" "$@"
+exec "$runtime/bin/python" "$study/live.py" "$@"

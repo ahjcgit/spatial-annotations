@@ -6,7 +6,7 @@ from uuid import UUID
 import qrcode
 from fastapi import FastAPI, Depends, HTTPException, Query, Request, Response
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select, or_, and_, text, delete
 from sqlalchemy.exc import IntegrityError
@@ -17,7 +17,7 @@ from .schemas import (Credentials, UserOut, TokenOut, GroupCreate, GroupOut, Mem
 from .security import db_session, require_user, optional_user, bearer, digest, hasher, check_password, issue_token, DUMMY_HASH
 
 
-def create_app(database_url=None):
+def create_app(database_url=None, *, home_path=None):
     engine, factory = configure_database(database_url)
 
     @asynccontextmanager
@@ -250,6 +250,8 @@ def create_app(database_url=None):
 
     @app.get("/", include_in_schema=False)
     def companion():
+        if home_path:
+            return RedirectResponse(home_path)
         return FileResponse(static / "index.html")
 
     return app

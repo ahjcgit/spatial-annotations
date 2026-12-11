@@ -1,0 +1,148 @@
+:root {
+  color-scheme: dark;
+  --text: #edf4f3;
+  --muted: #afbfbd;
+  --line: #40504f;
+  --accent: #94dfce;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: #10181a;
+  color: var(--text);
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 830px;
+  margin: auto;
+  padding: clamp(18px, 5vw, 48px);
+}
+header,
+.row,
+.actions,
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+h1 {
+  font-size: clamp(1.65rem, 4vw, 2.1rem);
+  line-height: 1.15;
+}
+h1,
+h2 {
+  margin: 0;
+}
+h2 {
+  font-size: 1.23rem;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+p,
+small {
+  max-width: 70ch;
+}
+form,
+section {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+form {
+  max-width: 480px;
+}
+label {
+  display: grid;
+  gap: 4px;
+}
+select,
+input,
+button,
+.upload {
+  font: inherit;
+  min-height: 44px;
+  border: 1px solid #687e7b;
+  border-radius: 4px;
+  background: #1b282a;
+  color: var(--text);
+  padding: 8px 12px;
+}
+button,
+.upload {
+  cursor: pointer;
+}
+.upload {
+  position: relative;
+}
+.upload input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.upload:focus-within,
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.actions {
+  justify-content: flex-start;
+}
+button:disabled {
+  opacity: 0.65;
+}
+small,
+#method {
+  color: var(--muted);
+}
+#method {
+  margin: 0;
+}
+#message {
+  font-weight: 550;
+}
+button[type="submit"],
+form button,
+#sample {
+  background: #b7e9dd;
+  color: #112826;
+  border-color: #b7e9dd;
+}
+.row button {
+  margin-left: auto;
+}
+figure {
+  margin: 0;
+}
+canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 58vh;
+  background: #050909;
+  margin-bottom: 10px;
+}
+ul {
+  margin: 0.25em 0;
+  padding-left: 1.5em;
+}
+code {
+  overflow-wrap: anywhere;
+}

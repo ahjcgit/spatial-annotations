@@ -1,5 +1,7 @@
 # Do the glasses show the right drive information to the current wearer?
 
+[Launch the interactive browser experiment](WEB.md) · [Install the glasses app](GLASSES.md) · [Browse experiment data](stress-20/README.md)
+
 **Primary deliverable:** on the same captured scene, Alice sees every registered drive’s name and private status on the correct drive. Bob sees the same names in the same places. An unfamiliar drive receives no saved label. Switching from Alice to Bob must clear Alice’s previous labels before handoff.
 
 **Software pilot:** 24/24 scheduled viewer–scene trials passed. Alice received the correct name and status on 40/40 registered appearances. Bob received the correct name alone on 40/40, with private content in 0/12 Bob API-response and display-payload pairs. The unfamiliar drive received no overlay on 4/4 appearances. There are six distinct photos. Physical display and readback are pending (0/24 wearer trials collected). [Counts and denominators](pilot/summary.json) · [Pilot evidence, one JSON record per view](pilot/trials.jsonl)
