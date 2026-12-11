@@ -3,7 +3,7 @@
 import hashlib
 import zipfile
 
-from study import HERE, ROOT, prepare, sha
+from study import EXPECTED_CALLS, EXPECTED_PAIRS, HERE, ROOT, prepare, sha
 
 
 def pack():
@@ -26,7 +26,7 @@ def pack():
         )
         for f in sorted(refs.glob("*.jpg")):
             z.write(f, "enrollment/" + f.name)
-    for folder, expected in [("events", 8240), ("views", 9280)]:
+    for folder, expected in [("events", EXPECTED_CALLS), ("views", EXPECTED_PAIRS)]:
         files = sorted((HERE / folder).glob("*/*/*.json"))
         assert len(files) == expected
         with zipfile.ZipFile(

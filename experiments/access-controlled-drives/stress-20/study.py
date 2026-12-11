@@ -16,6 +16,12 @@ sys.path.insert(
 import repeat as prior
 
 
+CPU_METHODS = ("sift", "nanodet-squeezenet", "yolox-s-squeezenet")
+# 20 passes, with 129 calls for each VLM and 77 for each CPU method per pass.
+EXPECTED_CALLS = 20 * (2 * 129 + len(CPU_METHODS) * 77)
+EXPECTED_PAIRS = EXPECTED_CALLS + 20 * 52
+
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 

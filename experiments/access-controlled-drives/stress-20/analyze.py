@@ -5,7 +5,17 @@ import json
 import math
 import statistics
 from collections import Counter, defaultdict
-from study import HERE, ROOT, prepare, prior, proposals, sha
+from study import (
+    CPU_METHODS,
+    EXPECTED_CALLS,
+    EXPECTED_PAIRS,
+    HERE,
+    ROOT,
+    prepare,
+    prior,
+    proposals,
+    sha,
+)
 from collect_access import acl, fixed, refs_for
 from collect_vlm import MODELS
 from drive_vlm_common import pair, intersect_over_union
@@ -130,10 +140,14 @@ def make_rows():
     cases, inputs = prepare()
     calls, views, observations, native = [], [], [], []
     ids = set()
+    galleries = json.loads((HERE / "classical-settings.json").read_text())["galleries"]
+    assert (
+        json.loads((HERE / "yolox-settings.json").read_text())["galleries"] == galleries
+    )
     all_jobs = [(method, key, arm) for method in MODELS for key, arm in inputs]
     all_jobs += [
         (m, key, arm)
-        for m in ("sift", "nanodet-squeezenet")
+        for m in CPU_METHODS
         for key, c in cases.items()
         for arm in (
             ("front-only", "all-views") if c["task"] == "registered" else ("all-views",)
@@ -187,6 +201,7 @@ def make_rows():
                             assert inference_status == "ok" and preds == rescored
                 else:
                     assert e["photo_sha256"] == case["photo_sha256"]
+                    assert e["gallery_sha256"] == galleries[arm]
                 native.append(
                     dict(
                         **common,
@@ -249,7 +264,7 @@ def make_rows():
                         lookup_ms=view["lookup_ms"],
                     )
                 views.append(record)
-    assert len(calls) == 8240 and len(views) == 18560
+    assert len(calls) == EXPECTED_CALLS and len(views) == 2 * EXPECTED_PAIRS
     csvout("recognition-scores.csv", native)
     return calls, views, observations
 

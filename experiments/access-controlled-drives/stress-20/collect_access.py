@@ -5,7 +5,7 @@ import importlib.util
 import json
 import tempfile
 import time
-from study import HERE, prepare, prior, sha
+from study import EXPECTED_CALLS, HERE, prepare, prior, sha
 
 spec = importlib.util.spec_from_file_location(
     "access_control_pilot", HERE.parent / "run.py"
@@ -170,8 +170,14 @@ def main():
                     sha(raw),
                 )
                 seen.add(path)
-            print("Inference records processed:", len(seen), "of 8240", flush=True)
-            if not args.watch or len(seen) == 8240:
+            print(
+                "Inference records processed:",
+                len(seen),
+                "of",
+                EXPECTED_CALLS,
+                flush=True,
+            )
+            if not args.watch or len(seen) == EXPECTED_CALLS:
                 break
             time.sleep(10)
 

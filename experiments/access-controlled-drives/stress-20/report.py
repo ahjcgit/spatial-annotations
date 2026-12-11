@@ -11,6 +11,7 @@ METHODS = {
     "gpt-6.2-sol": "Sol 6.2",
     "sift": "SIFT",
     "nanodet-squeezenet": "NanoDet + SqueezeNet",
+    "yolox-s-squeezenet": "YOLOX-S + SqueezeNet",
 }
 
 
@@ -66,9 +67,11 @@ def make():
         "",
         f"The known-identity control produced the expected viewer payload in **{pair(summaries['fixed-identity']['exact'], summaries['fixed-identity']['planned'])}** scheduled checks per viewer. Across all configurations Bob received private content in **{pair(private, len(bob))}** checked payloads. Recognition determined whether permitted information appeared on the intended drive.",
         "",
+        "[Open the results dashboard](index.html)",
+        "",
         "## Did each viewer get the right label on the right drive?",
         "",
-        "Each method saw 52 photos in each of 20 passes. The table compares the three-view gallery on the 25 registered-drive photos and the capacity-specific catalog on the 27 open-catalog photos. SIFT and NanoDet use their full enrollment gallery on the latter. Frozen identities supply the control. A pass on a whole scene requires every expected label on the correct drive and no extra label. The 20 row photos have truth for one designated position and are scored only there. Each model prediction is shared between the two viewer checks.",
+        "Each method saw 52 photos in each of 20 passes. The table compares the three-view gallery on the 25 registered-drive photos and the capacity-specific catalog on the 27 open-catalog photos. The three CPU methods use their full enrollment gallery on the latter. Frozen identities supply the control. A pass on a whole scene requires every expected label on the correct drive and no extra label. The 20 row photos have truth for one designated position and are scored only there. Each model prediction is shared between the two viewer checks.",
         "",
         "| Method | Alice exact / scheduled | Bob exact / scheduled | Bob mean ± repeat SD | Registered labels correct / appearances¹ | Unfamiliar drives given a label¹ |",
         "|---|---:|---:|---:|---:|---:|",
@@ -111,8 +114,8 @@ def make():
             "",
             "Correct focal payloads out of 80 scheduled opportunities per cell (four photos × 20 repeats). Each positive requires the physical identity on a box overlapping its marked region by at least 0.50 intersection over union. An empty slot requires no overlay over that slot. Each condition uses four physical setups. On an opaque cover, agreement with the staged identity can reflect other scene cues or a repeatable guess.",
             "",
-            "| Physical condition | Astra 6.2 | Sol 6.2 | SIFT | NanoDet + SqueezeNet |",
-            "|---|---:|---:|---:|---:|",
+            "| Physical condition | Astra 6.2 | Sol 6.2 | SIFT | NanoDet + SqueezeNet | YOLOX-S + SqueezeNet |",
+            "|---|---:|---:|---:|---:|---:|",
         ]
     )
     for c, name in stress:
@@ -273,13 +276,13 @@ def make():
             "- [Analysis guide, join keys, score definitions and units](DATA.md).",
             "- [Accuracy and SD by condition](accuracy.csv), [repeat-level denominators](per-repeat.csv), [viewer scores](viewer-scores.csv), and [per-position scores](area-scores.csv). Filter `split=extra` to inspect the three exploratory open-catalog photos separately.",
             "- [Individual inference times, token usage and status](inference.csv), [mean latency and tokens](latency-tokens.csv), [repeat-level costs](cost-per-repeat.csv), [original 20-pass latency and tokens](historical-n20-latency-tokens.csv), and [original-protocol recognition scores](recognition-scores.csv).",
-            "- [All raw recognition records](events.zip), [per-view authenticated responses and overlay payloads](views.zip), [target photos and reference images](stimuli.zip), [truth, prompt text and input hashes](manifest.json), [CPU settings and model hashes](classical-settings.json), and [file checksums](SHA256SUMS).",
+            "- [All raw recognition records](events.zip), [per-view authenticated responses and overlay payloads](views.zip), [target photos and reference images](stimuli.zip), [truth, prompt text and input hashes](manifest.json), [SIFT and NanoDet settings](classical-settings.json), [YOLOX-S settings and weight hashes](yolox-settings.json), and [file checksums](SHA256SUMS).",
             "",
-            "The two VLMs each ran 129 fresh requests per repeat: 25 photos × three sheet conditions plus 27 photos × two catalog wordings. Each CPU method ran 77 inferences per repeat: two enrollment galleries for the 25 photos and one full gallery for the 27. The two text wordings give a CPU matcher the same pixels. SIFT uses local keypoints and homography matching. NanoDet proposes boxes in its original COCO classes and SqueezeNet assigns the nearest registered drive to every retained proposal. Both reuse the repository’s existing implementation. The known-identity control independently runs 20 passes across the 52 photos.",
+            "The two VLMs each ran 129 fresh requests per repeat: 25 photos × three sheet conditions plus 27 photos × two catalog wordings. Each CPU method ran 77 inferences per repeat: two enrollment galleries for the 25 photos and one full gallery for the 27. The two text wordings give a CPU matcher the same pixels. SIFT uses local keypoints and homography matching. NanoDet and YOLOX-S propose boxes in their original COCO classes. SqueezeNet assigns the nearest registered drive to every retained proposal. The three CPU pipelines reuse the repository’s existing implementation. The known-identity control independently runs 20 passes across the 52 photos.",
             "",
             "Historical labels and protected note contents were withheld from recognition requests. The VLM prompt for the registered set uses public identity and label keys. The backend resolves those keys after inference with separate credentials for Alice and Bob. A wrong authorized label is an attribution error. The field-level disclosure test checks Bob’s own annotations response and payload. Each view is a software snapshot or clear command; exact scores include Android’s snapshot region-count, text-length and coordinate limits. No headset or optical measurements were collected.",
             "",
-            "From this directory in the experiment repository, verify the bundle with `sha256sum -c SHA256SUMS`. For offline regrading, extract `events.zip` and `views.zip` here, then run `python analyze.py` and `python report.py` using Python 3.11, the backend development requirements and Matplotlib. To collect again in a fresh checkout, run `collect_vlm.py --workers 16`, `collect_classical.py`, then `collect_access.py`, `analyze.py`, `report.py` and `package.py`. The CPU collector also requires the pinned OpenCV environment and the original NanoDet/SqueezeNet weights in `artifacts/models`. Raw event and view directories serve as restart checkpoints. Use an empty output tree for an independent replication.",
+            "From this directory in the experiment repository, verify the bundle with `sha256sum -c SHA256SUMS`. For offline regrading, extract `events.zip` and `views.zip` here, then run `python analyze.py` and `python report.py` using Python 3.11, the backend development requirements and Matplotlib. To collect again in a fresh checkout, run `collect_vlm.py --workers 16`, `collect_classical.py`, `collect_classical.py --yolox`, then `collect_access.py`, `analyze.py`, `report.py` and `dashboard.py`, followed by `package.py`. The CPU collector also requires the pinned OpenCV environment and the original NanoDet, YOLOX-S and SqueezeNet weights in `artifacts/models`. Raw event and view directories serve as restart checkpoints. Use an empty output tree for an independent replication.",
             "",
         ]
     )
@@ -370,10 +373,10 @@ def plot(data):
             va="center",
             color=fg,
         )
-    ax.set_yticks([0, -1, -2, -3, -4], list(METHODS.values()))
+    ax.set_yticks([-i for i in range(len(METHODS))], list(METHODS.values()))
     ax.set_xticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
     ax.set_xlim(-3, 104)
-    ax.set_ylim(-4.6, 0.6)
+    ax.set_ylim(0.4 - len(METHODS), 0.6)
     ax.grid(axis="x", alpha=0.2)
     ax.set_axisbelow(True)
     ax.tick_params(axis="both", colors=fg, length=0, pad=6)

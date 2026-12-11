@@ -1,5 +1,6 @@
 """Measure warmed CPU localization plus identity assignment on every planned photo."""
 
+import argparse
 import json
 import platform
 import time
@@ -26,11 +27,17 @@ METHODS = ("sift", "nanodet-squeezenet")
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--yolox", action="store_true", help="Run the matched YOLOX-S extension only"
+    )
+    args = parser.parse_args()
+    methods = ("yolox-s-squeezenet",) if args.yolox else METHODS
     cases, inputs = prepare()
     cv2.setNumThreads(2)
     assert sha(WEIGHT.read_bytes()) == SHA
     net = cv2.dnn.readNetFromONNX(str(WEIGHT))
-    detector = EvaluationModel("nanodet")
+    detector = EvaluationModel("yolox_s" if args.yolox else "nanodet")
     refs = FIELD / "evaluation/refs"
     configurations = {}
     for arm, views in [("front-only", [1]), ("all-views", [1, 2, 3])]:
@@ -43,20 +50,28 @@ def main():
             }
         }
         configurations[arm] = (
-            DriveFeatures(images),
+            None if args.yolox else DriveFeatures(images),
             gallery,
             [sha(p.read_bytes()) for _, p in paths],
         )
     warm = next((FIELD / "development/images").glob("*.jpg")).read_bytes()
     for sift, gallery, _ in configurations.values():
-        for d in (sift, detector):
+        for d in (detector,) if args.yolox else (sift, detector):
             snapshot(d, warm, net, gallery)
     prior.save(
-        HERE / "classical-settings.json",
+        HERE / ("yolox-settings.json" if args.yolox else "classical-settings.json"),
         dict(
-            nanodet=detector.metadata,
+            **{detector.name: detector.metadata},
             squeezenet_sha256=SHA,
-            sift=dict(max_features=1500, ratio=0.75, ransac_px=3, min_inliers=6),
+            **(
+                {}
+                if args.yolox
+                else {
+                    "sift": dict(
+                        max_features=1500, ratio=0.75, ransac_px=3, min_inliers=6
+                    )
+                }
+            ),
             python=platform.python_version(),
             opencv=cv2.__version__,
             threads=2,
@@ -71,7 +86,7 @@ def main():
         )
     ]
     photos = {k: imgs[-1] for (k, _), (_, imgs) in inputs.items()}
-    for repeat, method, key, arm in schedule(jobs, METHODS):
+    for repeat, method, key, arm in schedule(jobs, methods):
         path = event_path(repeat, method, key, arm)
         sift, gallery, refs = configurations[arm]
         if path.exists():
@@ -110,7 +125,7 @@ def main():
                 status="ok",
             ),
         )
-    print("Finished 20 passes for each CPU method.", flush=True)
+    print("Finished 20 passes for", ", ".join(methods), flush=True)
 
 
 if __name__ == "__main__":
