@@ -71,7 +71,7 @@ def test_real_model_photo_blank_exif_and_validation():
     raw=io.BytesIO();Image.new('L',(2100,2000)).save(raw,format='PNG')
     with pytest.raises(HTTPException) as e: detector.detect(raw.getvalue())
     assert e.value.status_code==422
-    detector.wait_s=0.05
+    detector.queue.wait_s=0.05
     raw=io.BytesIO();Image.new('RGB',(320,240),'white').save(raw,format='PNG')
     detector.lock.acquire()
     try:

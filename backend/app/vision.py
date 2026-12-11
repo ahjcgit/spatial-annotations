@@ -4,6 +4,7 @@ import logging
 import os
 import threading
 import time
+from contextlib import contextmanager
 from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException, Request
 from starlette.concurrency import run_in_threadpool
@@ -18,18 +19,42 @@ MISSING_DEPENDENCIES = 'Install backend/requirements-vision.txt to enable detect
 log = logging.getLogger(__name__)
 
 
-def busy():
-    return HTTPException(429, 'Detector busy. Try again.', headers={'Retry-After': '1'})
+class InferenceQueue:
+    """Runs one job at a time. Up to `max_pending` callers are admitted, counting the running
+    one, and each waits at most `wait_s`. Waiting holds a threadpool thread, so it is capped."""
+
+    def __init__(self, wait_s=2.0, max_pending=3, busy_message='Detector busy. Try again.'):
+        self.wait_s = wait_s
+        self.busy_message = busy_message
+        self.lock = threading.Lock()
+        self.slots = threading.BoundedSemaphore(max_pending)
+
+    def busy(self):
+        return HTTPException(429, self.busy_message, headers={'Retry-After': '1'})
+
+    @contextmanager
+    def turn(self):
+        """Yields the milliseconds spent waiting. Raises 429 when full or after `wait_s`."""
+        if not self.slots.acquire(blocking=False):
+            raise self.busy()
+        try:
+            queued = time.monotonic_ns()
+            if not self.lock.acquire(timeout=self.wait_s):
+                raise self.busy()
+            try:
+                yield (time.monotonic_ns()-queued)/1e6
+            finally:
+                self.lock.release()
+        finally:
+            self.slots.release()
 
 
 class Detector:
-    # One request runs while the rest wait; waiting holds a threadpool thread, so it is capped.
     def __init__(self, path, wait_s=2.0, max_pending=3):
         self.path = path
         self.model = None
-        self.lock = threading.Lock()
-        self.wait_s = wait_s
-        self.slots = threading.BoundedSemaphore(max_pending)
+        self.queue = InferenceQueue(wait_s, max_pending)
+        self.lock = self.queue.lock
 
     @property
     def configured(self):
@@ -90,25 +115,14 @@ class Detector:
             padded, w, h, (left, top, rw, rh) = self._prepare(raw)
         except ImportError:
             raise HTTPException(503, MISSING_DEPENDENCIES)
-        if not self.slots.acquire(blocking=False):
-            raise busy()
-        try:
-            queued = time.monotonic_ns()
-            if not self.lock.acquire(timeout=self.wait_s):
-                raise busy()
+        with self.queue.turn() as queue_ms:
             try:
-                queue_ms = (time.monotonic_ns()-queued)/1e6
-                try:
-                    self._load_locked()
-                except ImportError:
-                    raise HTTPException(503, MISSING_DEPENDENCIES)
-                start = time.monotonic_ns()
-                predictions = self.model.infer(padded)
-                elapsed = (time.monotonic_ns()-start)/1e6
-            finally:
-                self.lock.release()
-        finally:
-            self.slots.release()
+                self._load_locked()
+            except ImportError:
+                raise HTTPException(503, MISSING_DEPENDENCIES)
+            start = time.monotonic_ns()
+            predictions = self.model.infer(padded)
+            elapsed = (time.monotonic_ns()-start)/1e6
         detections = []
         for x1,y1,x2,y2,score,category in predictions:
             box = [max(0.,min(1.,float((x1-left)/rw))), max(0.,min(1.,float((y1-top)/rh))),

@@ -17,6 +17,25 @@ with a `Retry-After` header in whole seconds. A successful login clears the fail
 count for that IP and username. Failures are keyed by IP and username together, so a
 remote attacker cannot lock a user out from another network.
 
+## Drive study
+
+The Alice/Bob drive study app (`experiments/access-controlled-drives/live.py`) is built
+on the same `create_app`, so its sign-in is limited the same way. Over USB, the glasses
+reach the backend through `adb reverse`, so every wearer on one headset shares the
+client IP `127.0.0.1`. Twenty sign-ins per minute is well above what a study session
+needs, and failures still count per username, so a mistyped password for Bob never
+locks out Alice. The study's provisioning and stress scripts sign in only a few times
+per run.
+
+On a lockout the glasses app shows "Too many sign-in attempts. Try again in N s." The
+drive web study shows the same message. Previously both showed a generic busy or HTTP
+error.
+
+`test_login_limiter_protects_study_accounts` in
+[`scripts/tests/test_drive_live.py`](../scripts/tests/test_drive_live.py) runs against
+the real study app. After five wrong passwords for `bob`, his correct password returns
+`429` with a `Retry-After` of 1–900 s, while `alice` can still sign in.
+
 ## Running
 
 From the repository root:

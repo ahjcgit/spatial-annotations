@@ -43,10 +43,18 @@ async function api(path, signal, options = {}) {
   if (!res.ok) {
     if (res.status === 401 && session && !signal.aborted)
       handoff("Session expired. Sign in again.");
-    throw new Error(
-      res.status === 401
-        ? "Check the wearer and password."
-        : "Request failed (HTTP " + res.status + ").",
+    const retryAfter = Number(res.headers.get("Retry-After")) || 1;
+    throw Object.assign(
+      new Error(
+        res.status === 401
+          ? "Check the wearer and password."
+          : res.status === 429 && path === "/auth/login"
+            ? "Too many sign-in attempts. Try again in " + retryAfter + " s."
+            : res.status === 429
+              ? "Server busy. Try again in a moment."
+              : "Request failed (HTTP " + res.status + ").",
+      ),
+      { status: res.status, retryAfter },
     );
   }
   return res;
@@ -153,13 +161,24 @@ async function analyze(file) {
     frame.height = Math.max(1, Math.round(bitmap.height * scale));
     frame.getContext("2d").drawImage(bitmap, 0, 0, frame.width, frame.height);
     const body = await jpeg(frame);
-    const answer = await (
-      await api("/experiment/drives/" + mode, task.signal, {
+    const recognize = () =>
+      api("/experiment/drives/" + mode, task.signal, {
         method: "POST",
         headers: { "Content-Type": "image/jpeg" },
         body,
-      })
-    ).json();
+      });
+    let response;
+    try {
+      response = await recognize();
+    } catch (err) {
+      if (err.status !== 429 || pending !== task) throw err;
+      el("message").textContent = "Recognition busy · retrying…";
+      const wait = Math.min(5, Math.max(1, err.retryAfter));
+      await new Promise((resolve) => setTimeout(resolve, wait * 1000));
+      if (pending !== task) return;
+      response = await recognize();
+    }
+    const answer = await response.json();
     const tags = await Promise.all(
       answer.regions.map(async (r) => {
         const obj = await (

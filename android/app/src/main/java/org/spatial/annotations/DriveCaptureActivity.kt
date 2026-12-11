@@ -179,7 +179,12 @@ class DriveCaptureActivity : AppCompatActivity() {
                                 val jpeg = withContext(Dispatchers.Default) {
                                     ByteArrayOutputStream().use { check(photo.compress(Bitmap.CompressFormat.JPEG, 90, it)); it.toByteArray() }
                                 }
-                                val answer = client.driveRegions(jpeg, mode)
+                                val answer = try { client.driveRegions(jpeg, mode) } catch (e: ApiException) {
+                                    if (e.code != 429) throw e
+                                    status.forEach { it.text = "Recognition busy · retrying…" }
+                                    delay((e.retryAfterSeconds ?: 1).coerceIn(1, 5) * 1000L)
+                                    client.driveRegions(jpeg, mode)
+                                }
                                 val digest = MessageDigest.getInstance("SHA-256").digest(jpeg).joinToString("") { "%02x".format(it) }
                                 check(digest == answer.sha256) { "Image and result did not match. Capture again." }
                                 val labels = answer.regions.map { r ->

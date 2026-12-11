@@ -4,21 +4,22 @@
 
 **Recognition extension:** compare VLM identification when a drive is unfamiliar, resembles another registered drive, or has obscured identifying text. [Results and condition coverage](experiments/drive-comparison/team-runs/astra-sol-15/n20/README.md)
 
-## Test the Spatial Notes demo, step by step
-
 ## Documentation
 
 Backend changes:
 
 - [Login rate limiting](docs/LOGIN_RATE_LIMIT_TESTS.md): per-IP and per-username limits
-  on `POST /auth/login`, their settings, and the tests. Deployment notes are in
-  [ARCHITECTURE.md](docs/ARCHITECTURE.md).
-- [Detector preload and queueing](docs/DETECTOR_QUEUEING.md): the model loads at startup,
-  overlapping detect requests wait briefly before 429, and Android retries once.
+  on `POST /auth/login`, including the drive study sign-in, their settings, and the tests.
+  Deployment notes are in [ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- [Detector preload and queueing](docs/DETECTOR_QUEUEING.md): overlapping requests to the
+  drive recognition endpoint and `/vision/detect` wait briefly before 429, and the
+  glasses app and web study retry once. The NanoDet model also loads at startup.
 
 Other guides: [Architecture](docs/ARCHITECTURE.md) ·
 [Testing](docs/TESTING.md) · [Model detection](docs/MODEL_DETECTION.md) ·
 [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [RayNeo setup](docs/RAYNEO_SETUP.md)
+
+## Test the Spatial Notes demo, step by step
 
 This demo attaches persistent notes to registered physical objects and shows each user
 only the notes they are allowed to read. **Mug A and Mug B are separate records even if

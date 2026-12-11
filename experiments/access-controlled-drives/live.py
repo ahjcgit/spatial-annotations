@@ -13,7 +13,6 @@ import socket
 import subprocess
 import sys
 import tempfile
-import threading
 
 import cv2
 import numpy as np
@@ -27,7 +26,7 @@ from PIL import Image
 from starlette.concurrency import run_in_threadpool
 from run import CATALOG, ROOT, create_app, enroll
 from app.security import require_user
-from app.vision import MAX_BYTES
+from app.vision import MAX_BYTES, InferenceQueue
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from drive_features import DriveFeatures
@@ -85,7 +84,9 @@ def live_app(directory):
     features = DriveFeatures(gallery)
     detector = cv2.QRCodeDetector()
     printed_detector = cv2.QRCodeDetectorAruco()
-    gate = threading.Lock()
+    api.state.drive_queue = queue = InferenceQueue(
+        busy_message="Drive recognition busy. Try again."
+    )
 
     def infer(raw, mode):
         with Image.open(io.BytesIO(raw)) as img:
@@ -94,7 +95,7 @@ def live_app(directory):
             w, h = img.size
             img.load()
             rgb = np.asarray(img.convert("RGB"))
-        with gate:
+        with queue.turn() as queue_ms:
             if mode == "appearance":
                 found = [(markers[p["alias"]], p["box"]) for p in features.infer(raw)]
             else:
@@ -127,7 +128,9 @@ def live_app(directory):
             ]
             if coords[0] < coords[2] and coords[1] < coords[3]:
                 regions.append(dict(marker=marker, box=coords))
-        return dict(sha256=hashlib.sha256(raw).hexdigest(), regions=regions)
+        return dict(
+            sha256=hashlib.sha256(raw).hexdigest(), regions=regions, queue_ms=queue_ms
+        )
 
     @api.get("/experiment/drives/status")
     def status():

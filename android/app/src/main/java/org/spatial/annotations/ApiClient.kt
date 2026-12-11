@@ -56,7 +56,10 @@ class ApiClient(val baseUrl: String, private val auth: AuthState,
                         val result: T = response.use {
                             if (response.code == 401) auth.clearIfToken(requestToken)
                             if (!response.isSuccessful) {
-                                val message = when (response.code) {
+                                val retryAfter = response.header("Retry-After")?.trim()?.toIntOrNull()
+                                val message = if (response.code == 429 && path == "/auth/login")
+                                    "Too many sign-in attempts. Try again in ${retryAfter ?: 60} s."
+                                else when (response.code) {
                                     401 -> "Session expired or invalid credentials. Sign in again."
                                     403 -> "You do not have permission for this action."
                                     404 -> "Not found or not visible to this user."
@@ -66,7 +69,7 @@ class ApiClient(val baseUrl: String, private val auth: AuthState,
                                     503 -> "Service unavailable. Try again in a moment."
                                     else -> "Server request failed (${response.code})."
                                 }
-                                throw ApiException(response.code, message, response.header("Retry-After")?.trim()?.toIntOrNull())
+                                throw ApiException(response.code, message, retryAfter)
                             }
                             if (type == Unit::class.java) @Suppress("UNCHECKED_CAST") (Unit as T)
                             else gson.fromJson<T>(response.body?.string() ?: throw IOException("Empty server response"), type)
