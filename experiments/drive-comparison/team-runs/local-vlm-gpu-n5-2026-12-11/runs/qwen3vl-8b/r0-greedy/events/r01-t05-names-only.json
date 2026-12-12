@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:24:31.290563+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "1a4e43fbc1710b2105f794bf3ef8209bf6d16a505c0d3b30793b68eddc3b2bc7",
+  "input_image_count": 1,
+  "request_ms": 23578.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 310,
+    "total_tokens": 1635
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        55,
+        276,
+        148,
+        370
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label on the drive",
+      "decision_reason": "The drive has a blue label, which matches the WD brand in catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        276,
+        222,
+        370
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo",
+      "decision_reason": "The drive has a white label with the Seagate logo and appears to be a 250 GB model, matching catalog C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        260,
+        284,
+        373
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate branding",
+      "decision_reason": "The drive has a black casing and Seagate branding, matching catalog B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        295,
+        276,
+        388,
+        373
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The drive has a white casing and Seagate logo, matching catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I5V636NGJ4SZUYUNEUVK3T7HRU\",\"object\":\"chat.completion\",\"created\":1796909094,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [115, 432, 308, 578], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label on the drive\\\", \\\"decision_reason\\\": \\\"The drive has a blue label, which matches the WD brand in catalog A.\\\"}, {\\\"bbox_1000\\\": [292, 432, 462, 578], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a white label with the Seagate logo and appears to be a 250 GB model, matching catalog C.\\\"}, {\\\"bbox_1000\\\": [475, 407, 592, 583], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate branding\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and Seagate branding, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [615, 432, 808, 583], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and Seagate logo, matching catalog D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":310,\"total_tokens\":1635}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I5V636NGJ4SZUYUNEUVK3T7HRU",
+  "finished_utc": "2026-12-10T13:24:55.074879+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.948721827257601
+    }
+  ]
+}

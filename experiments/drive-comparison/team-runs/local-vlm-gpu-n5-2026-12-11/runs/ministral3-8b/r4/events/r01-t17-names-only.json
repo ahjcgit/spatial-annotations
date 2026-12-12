@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:49:16.800076+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "43395edbea211254abd17fc9cdaae51fc92380194c797a4492469628b92aaae6",
+  "input_image_count": 1,
+  "request_ms": 27250.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 451,
+    "total_tokens": 1698
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        352,
+        125,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color with 'Seagate' and '2 TB' label visible on the front",
+      "decision_reason": "The drive is black with clear branding and capacity labels matching catalog entry B (Black Seagate 2 TB)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        346,
+        187,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color with partial 'Seagate' and smaller capacity labeling",
+      "decision_reason": "The drive is white with Seagate branding and a smaller capacity sticker, aligning with catalog entry C (White Seagate 250 GB)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        192,
+        339,
+        250,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color with 'Seagate' and larger capacity label likely 500 GB",
+      "decision_reason": "The drive is white and appears to have a larger capacity label (likely 500 GB) compared to entry C, matching catalog entry D (White Seagate 500 GB)"
+    },
+    {
+      "alias": "B",
+      "box": [
+        254,
+        339,
+        307,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color with 'Seagate' and '2 TB' visible, similar to the first drive",
+      "decision_reason": "The drive matches the color and branding of a 2 TB Seagate drive, consistent with catalog entry B (Black Seagate 2 TB)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ME4VRG43Q2FKILI2WZMSNULJ3R\",\"object\":\"chat.completion\",\"created\":1796996984,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.14, 0.55, 0.26, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color with 'Seagate' and '2 TB' label visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with clear branding and capacity labels matching catalog entry B (Black Seagate 2 TB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.54, 0.39, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color with partial 'Seagate' and smaller capacity labeling\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and a smaller capacity sticker, aligning with catalog entry C (White Seagate 250 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.40, 0.53, 0.52, 0.68],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color with 'Seagate' and larger capacity label likely 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and appears to have a larger capacity label (likely 500 GB) compared to entry C, matching catalog entry D (White Seagate 500 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.53, 0.64, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color with 'Seagate' and '2 TB' visible, similar to the first drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive matches the color and branding of a 2 TB Seagate drive, consistent with catalog entry B (Black Seagate 2 TB)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":451,\"total_tokens\":1698}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ME4VRG43Q2FKILI2WZMSNULJ3R",
+  "finished_utc": "2026-12-11T13:49:44.106099+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

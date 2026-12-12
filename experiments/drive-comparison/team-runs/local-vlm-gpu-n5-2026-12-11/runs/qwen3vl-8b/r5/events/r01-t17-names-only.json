@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:39:22.959708+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "268b7a20a4ea257787162e4201141c3551318907da1a7c22836a14b517f815e4",
+  "input_image_count": 1,
+  "request_ms": 27782.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 344,
+    "total_tokens": 1669
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        47,
+        337,
+        143,
+        447
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing",
+      "decision_reason": "The drive on the far left has a blue casing, which matches the description of the Blue WD drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        143,
+        332,
+        228,
+        436
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The second drive from the left has a white casing and is visibly a Seagate drive, matching the White Seagate 250 GB catalog item."
+    },
+    {
+      "alias": "D",
+      "box": [
+        237,
+        333,
+        319,
+        438
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The third drive from the left has a white casing and is visibly a Seagate drive, matching the White Seagate 500 GB catalog item."
+    },
+    {
+      "alias": "B",
+      "box": [
+        324,
+        335,
+        418,
+        444
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with exposed internal components",
+      "decision_reason": "The drive on the far right has a black casing and its internal components are exposed, matching the Black Seagate 2 TB catalog item."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WLV22ON2R5Q3MIV72W3XA2HC4R\",\"object\":\"chat.completion\",\"created\":1796989190,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [98, 526, 298, 698], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue casing\\\", \\\"decision_reason\\\": \\\"The drive on the far left has a blue casing, which matches the description of the Blue WD drive.\\\"}, {\\\"bbox_1000\\\": [298, 518, 475, 682], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The second drive from the left has a white casing and is visibly a Seagate drive, matching the White Seagate 250 GB catalog item.\\\"}, {\\\"bbox_1000\\\": [494, 521, 665, 684], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The third drive from the left has a white casing and is visibly a Seagate drive, matching the White Seagate 500 GB catalog item.\\\"}, {\\\"bbox_1000\\\": [675, 523, 871, 694], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with exposed internal components\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a black casing and its internal components are exposed, matching the Black Seagate 2 TB catalog item.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":344,\"total_tokens\":1669}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WLV22ON2R5Q3MIV72W3XA2HC4R",
+  "finished_utc": "2026-12-11T11:39:50.810012+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.9414194517461509
+    }
+  ]
+}

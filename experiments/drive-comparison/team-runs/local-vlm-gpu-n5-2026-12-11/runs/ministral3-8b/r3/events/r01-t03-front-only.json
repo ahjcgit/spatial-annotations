@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:51:03.304705+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "753b5f04789f4c8e42cddc48d4d1581411e297763db9d444d79a0dab9f9fb59f",
+  "input_image_count": 2,
+  "request_ms": 25484.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 412,
+    "total_tokens": 2227
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        110,
+        339,
+        173,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible",
+      "decision_reason": "The drive has a black casing and matches the reference image for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        339,
+        245,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' text visible on the front",
+      "decision_reason": "The label and color match the reference image for 'White Seagate 500 GB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        250,
+        339,
+        322,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "smaller white Seagate label with '250 GB' text partially visible",
+      "decision_reason": "The size and Seagate logo are consistent with 'White Seagate 250 GB', no blue casing or 1TB label."
+    },
+    {
+      "alias": "A",
+      "box": [
+        317,
+        346,
+        394,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue and white Western Digital (WD) label with a 1TB sticker visible",
+      "decision_reason": "The blue casing and 1TB text clearly match the reference image for 'Blue WD'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WKGNRXUC3ZJQWIS5UGZRWCUPMC\",\"object\":\"chat.completion\",\"created\":1796993488,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.53, 0.36, 0.64],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black casing and matches the reference image for 'Black Seagate 2 TB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.53, 0.51, 0.66],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' text visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The label and color match the reference image for 'White Seagate 500 GB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.53, 0.67, 0.66],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"smaller white Seagate label with '250 GB' text partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The size and Seagate logo are consistent with 'White Seagate 250 GB', no blue casing or 1TB label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.66, 0.54, 0.82, 0.68],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue and white Western Digital (WD) label with a 1TB sticker visible\\\",\\n            \\\"decision_reason\\\": \\\"The blue casing and 1TB text clearly match the reference image for 'Blue WD'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":412,\"total_tokens\":2227}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WKGNRXUC3ZJQWIS5UGZRWCUPMC",
+  "finished_utc": "2026-12-11T12:51:28.823915+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.7611189374119541
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "failed",
+  "started_utc": "2026-12-11T13:21:13.042080+00:00",
+  "request_file": "requests\\r01-t12-names-only.json",
+  "request_sha256": "d7b16ef611f3b6565af45514c5e139be5ccc47d82ef1669cf56ff99897d02237",
+  "input_image_count": 1,
+  "request_ms": 33844.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 583,
+    "total_tokens": 1830
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7SC33ESBJGOIBFKNQXVYYW2OMO\",\"object\":\"chat.completion\",\"created\":1796995306,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.11, 0.44, 0.22, 0.57],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior with 'Seagate' branding and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and has visible Seagate branding, matching the description of the Black Seagate 2 TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.25, 0.44, 0.39, 0.58],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior with small 'Seagate' branding and '250 GB' partially visible on front label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with the 'Seagate' label and smaller capacity, consistent with the White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.44, 0.49, 0.58],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' branding and '500 GB' partially visible on front label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with the 'Seagate' label and larger capacity, consistent with the White Seagate 500 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.41, 0.63, 0.62],\\n            \\\"alias\\\": \\\"E\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black box with 'Seagate' and barcode sticker, resembling a 2 TB hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The black packaging and barcode sticker closely resemble the Black Seagate 2 TB drive, though it is not the actual drive itself but its packaging.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.34, 0.7, 0.5],\\n            \\\"alias\\\": \\\"F\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"No clear drive, but similar shape to the catalogued drives; no definitive visual evidence, so this may be an error (only visible is the packaging of the previous drive).\\\",\\n            \\\"decision_reason\\\": \\\"Correction: The previous entry (E) is the only recognizable object. This bounding box does not correspond to a drive. Removing this entry. No fourth drive visible.\\\"\\n        }\\n    ]\\n\\t\\t}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":583,\"total_tokens\":1830}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7SC33ESBJGOIBFKNQXVYYW2OMO",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T13:21:46.976398+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

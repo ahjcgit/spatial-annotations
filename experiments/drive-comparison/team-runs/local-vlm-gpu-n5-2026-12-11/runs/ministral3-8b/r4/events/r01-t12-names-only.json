@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:53:06.875848+00:00",
+  "request_file": "requests\\r01-t12-names-only.json",
+  "request_sha256": "2921efd58ee38f0e9beeb2369ca54fe9ccdc7d6da98a5f2fd3758584032d7825",
+  "input_image_count": 1,
+  "request_ms": 25907.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 428,
+    "total_tokens": 1675
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        307,
+        130,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and partially visible 'Seagate' branding",
+      "decision_reason": "The drive is black and resembles the registered 'Black Seagate 2 TB' drive based on color and branding."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        314,
+        197,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color with 'Seagate' branding and smaller size label (250 GB)",
+      "decision_reason": "The drive is white with 'Seagate' branding and appears to be smaller than the others, matching the 'White Seagate 250 GB' description."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        307,
+        269,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color with 'Seagate' branding and larger size label (500 GB)",
+      "decision_reason": "The drive is white with 'Seagate' branding and appears larger than the 250 GB drive, matching the 'White Seagate 500 GB' description."
+    },
+    {
+      "alias": "A",
+      "box": [
+        283,
+        294,
+        336,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue top portion and 'WD' branding",
+      "decision_reason": "The drive has a distinct blue top portion with 'WD' branding, matching the 'Blue WD' drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LOY6XW54XYHPLSGSNFEVIPSC76\",\"object\":\"chat.completion\",\"created\":1796997212,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.17, 0.48, 0.27, 0.6],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color and partially visible 'Seagate' branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and resembles the registered 'Black Seagate 2 TB' drive based on color and branding.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.49, 0.41, 0.62],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White color with 'Seagate' branding and smaller size label (250 GB)\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and appears to be smaller than the others, matching the 'White Seagate 250 GB' description.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.48, 0.56, 0.61],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White color with 'Seagate' branding and larger size label (500 GB)\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and appears larger than the 250 GB drive, matching the 'White Seagate 500 GB' description.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.59, 0.46, 0.7, 0.67],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue top portion and 'WD' branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue top portion with 'WD' branding, matching the 'Blue WD' drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":428,\"total_tokens\":1675}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LOY6XW54XYHPLSGSNFEVIPSC76",
+  "finished_utc": "2026-12-11T13:53:32.808174+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

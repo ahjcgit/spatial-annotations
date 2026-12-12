@@ -1,0 +1,50 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:14:31.468350+00:00",
+  "request_file": "requests\\r01-t11-all-views.json",
+  "request_sha256": "8722b6f40efa16c19c24c9b9861f004c3c89ab2f46fdc12bc3e817bed00edbb3",
+  "input_image_count": 4,
+  "request_ms": 69984.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1525,
+    "total_tokens": 3000
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TDXDMN6KFESUK2L5W3A6DNP2LD\",\"object\":\"chat.completion\",\"created\":1797002141,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,345,675,675],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD 1.0TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[535,345,865,675],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[235,345,565,675],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[735,345,1065,675],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[195,195,425,525],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD 1.0TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[385,195,715,525],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[235,195,565,525],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[735,195,1065,525],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[195,595,425,925],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD 1.0TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[385,595,715,925],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[235,595,565,925],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[735,595,1065,925],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[195,955,425,1000],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD 1.0TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[385,955,715,1000],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[235,955,565,1000],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[735,955,1065,1000],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB'\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[230,425,415,595],\\\"alias\\\":\\\"B\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[490,425,675,595],\\\"alias\\\":\\\"C\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[735,425,920,595],\\\"alias\\\":\\\"D\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[310,1035,445,1205],\\\"alias\\\":\\\"A\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD 1.0TB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[590,1035,725,1205],\\\"alias\\\":\\\"B\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate 2 TB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[415,1035,550,1205],\\\"alias\\\":\\\"C\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"},{\\\"box_2d\\\":[725,1035,860,1205],\\\"alias\\\":\\\"D\\\",\\\"back\\\":true,\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500 GB' on the back of the drive\\\",\\\"decision_reason\\\":\\\"Drive has visible label with the name and size of the drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1525,\"total_tokens\":3000}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TDXDMN6KFESUK2L5W3A6DNP2LD",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T15:15:41.471029+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

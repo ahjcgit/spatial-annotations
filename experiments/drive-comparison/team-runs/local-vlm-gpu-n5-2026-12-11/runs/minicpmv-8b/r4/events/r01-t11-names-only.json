@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:07:16.337187+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "cec178221a3eb23ded55df1b9d634176859c5ee81cc7b9b41a7188c1a4e6c62b",
+  "input_image_count": 1,
+  "request_ms": 10140.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 224,
+    "total_tokens": 703
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        192,
+        207,
+        449
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with black label and white text in the middle of the three on the left."
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        192,
+        237,
+        449
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label and black text on the right of the three on the left."
+    },
+    {
+      "alias": "C",
+      "box": [
+        202,
+        194,
+        295,
+        446
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label on the right of the two on the left."
+    },
+    {
+      "alias": "D",
+      "box": [
+        257,
+        192,
+        319,
+        444
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with white label on the right of the two on the right."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CRDPYHZHRDUE5UDOJIUZG64YBB\",\"object\":\"chat.completion\",\"created\":1797005246,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[231,300,431,701],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with black label and white text in the middle of the three on the left.\\\"},{\\\"box_2d\\\":[321,300,494,702],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label and black text on the right of the three on the left.\\\"},{\\\"box_2d\\\":[421,303,614,697],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label on the right of the two on the left.\\\"},{\\\"box_2d\\\":[536,300,664,694],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with white label on the right of the two on the right.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":224,\"total_tokens\":703}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CRDPYHZHRDUE5UDOJIUZG64YBB",
+  "finished_utc": "2026-12-11T16:07:26.506612+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

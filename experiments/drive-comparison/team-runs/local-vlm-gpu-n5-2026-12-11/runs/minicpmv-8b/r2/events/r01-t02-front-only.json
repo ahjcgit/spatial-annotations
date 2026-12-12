@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:03:25.168045+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "6dc0f3f20f36a29faf3a6cdca22ef1e1a8860996cbcf888c8fbc21faa64ca317",
+  "input_image_count": 2,
+  "request_ms": 12687.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 261,
+    "total_tokens": 1072
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        68,
+        273,
+        227,
+        438
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'WD Western Digital 1.0TB'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        282,
+        182,
+        423,
+        346
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with label that says 'Seagate Barracuda 2TB'",
+      "decision_reason": "Drive with label that says 'Seagate Barracuda 2TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        101,
+        310,
+        261,
+        476
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with label that says 'Seagate Barracuda 250GB'",
+      "decision_reason": "Drive with label that says 'Seagate Barracuda 250GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        306,
+        269,
+        465,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with label that says 'Seagate Desktop HDD'",
+      "decision_reason": "Drive with label that says 'Seagate Desktop HDD'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XWLYBEH7JYOPUISBTZEDGJ6HD6\",\"object\":\"chat.completion\",\"created\":1797001417,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[141,426,473,684],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'WD Western Digital 1.0TB'.\\\"},{\\\"box_2d\\\":[588,284,881,540],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"drive with label that says 'Seagate Barracuda 2TB'\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Barracuda 2TB'.\\\"},{\\\"box_2d\\\":[210,484,544,744],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"drive with label that says 'Seagate Barracuda 250GB'\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Barracuda 250GB'.\\\"},{\\\"box_2d\\\":[638,421,968,679],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"drive with label that says 'Seagate Desktop HDD'\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Desktop HDD'.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":261,\"total_tokens\":1072}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XWLYBEH7JYOPUISBTZEDGJ6HD6",
+  "finished_utc": "2026-12-11T15:03:37.884906+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

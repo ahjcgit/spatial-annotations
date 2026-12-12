@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:38:05.537379+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "bc7217cc3302aeb5c957dbfcbbc4f609c0cbc55850d6a8f15bbe5209e077c67f",
+  "input_image_count": 1,
+  "request_ms": 18907.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 281,
+    "total_tokens": 1606
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        277,
+        148,
+        370
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The blue label and WD branding match catalog key A"
+    },
+    {
+      "alias": "C",
+      "box": [
+        141,
+        278,
+        222,
+        371
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo",
+      "decision_reason": "The white label and visible Seagate branding match catalog key C"
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        262,
+        285,
+        374
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The black casing and Seagate branding match catalog key B"
+    },
+    {
+      "alias": "D",
+      "box": [
+        289,
+        272,
+        390,
+        372
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The white casing and Seagate branding match catalog key D"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CH7VR4VLIZ2HUWWEOFYAWGIZ5H\",\"object\":\"chat.completion\",\"created\":1796985504,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [117, 433, 308, 578], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"The blue label and WD branding match catalog key A\\\"}, {\\\"bbox_1000\\\": [293, 434, 463, 580], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with Seagate logo\\\", \\\"decision_reason\\\": \\\"The white label and visible Seagate branding match catalog key C\\\"}, {\\\"bbox_1000\\\": [474, 410, 594, 584], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The black casing and Seagate branding match catalog key B\\\"}, {\\\"bbox_1000\\\": [602, 425, 812, 582], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The white casing and Seagate branding match catalog key D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":281,\"total_tokens\":1606}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CH7VR4VLIZ2HUWWEOFYAWGIZ5H",
+  "finished_utc": "2026-12-11T10:38:24.490908+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9739130434782609
+    }
+  ]
+}

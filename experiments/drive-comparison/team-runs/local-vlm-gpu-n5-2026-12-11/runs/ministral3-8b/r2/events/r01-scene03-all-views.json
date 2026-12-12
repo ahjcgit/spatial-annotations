@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:31:21.468582+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "90c79fc7134ab623339ab72072f2485b6bd68021a99311ba785961d1edd82eaa",
+  "input_image_count": 4,
+  "request_ms": 30344.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 473,
+    "total_tokens": 3424
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        19,
+        256,
+        158,
+        474
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD logo and '1.0TB' label visible",
+      "decision_reason": "The front label clearly shows 'WD' in blue and the capacity marked as '1.0TB'. This matches the catalog entry for A: Blue WD drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        262,
+        278,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front label with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive is white with 'Seagate' branding, and the capacity '250 GB' is legible, matching the catalog entry for C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        256,
+        413,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front label with 'Seagate' and '500 GB' visible on the white drive",
+      "decision_reason": "The front label shows the 'Seagate' logo and capacity of '500 GB', matching the catalog entry for D: White Seagate 500 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        245,
+        243,
+        360,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with '2 TB' visible on the partially covered drive",
+      "decision_reason": "The partially visible Seagate black drive has 'ST32000' and a capacity that aligns with 2 TB, matching catalog entry for B: Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3FYA26ZSRLTNAPO3PPKPURECVI\",\"object\":\"chat.completion\",\"created\":1796992311,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.04, 0.4, 0.33, 0.74],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD logo and '1.0TB' label visible\\\",\\n      \\\"decision_reason\\\": \\\"The front label clearly shows 'WD' in blue and the capacity marked as '1.0TB'. This matches the catalog entry for A: Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.34, 0.41, 0.58, 0.74],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Front label with 'Seagate' and '250 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding, and the capacity '250 GB' is legible, matching the catalog entry for C: White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.62, 0.4, 0.86, 0.76],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Front label with 'Seagate' and '500 GB' visible on the white drive\\\",\\n      \\\"decision_reason\\\": \\\"The front label shows the 'Seagate' logo and capacity of '500 GB', matching the catalog entry for D: White Seagate 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.51, 0.38, 0.75, 0.72],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label with '2 TB' visible on the partially covered drive\\\",\\n      \\\"decision_reason\\\": \\\"The partially visible Seagate black drive has 'ST32000' and a capacity that aligns with 2 TB, matching catalog entry for B: Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":473,\"total_tokens\":3424}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3FYA26ZSRLTNAPO3PPKPURECVI",
+  "finished_utc": "2026-12-11T12:31:51.838915+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5803776248455973,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

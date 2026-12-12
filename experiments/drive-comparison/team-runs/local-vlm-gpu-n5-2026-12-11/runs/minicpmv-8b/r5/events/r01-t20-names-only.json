@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:25:58.785242+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "86628ec65e7ca2d4c0f250039e4a803f566146b2edd32a3bef2b9da8ff7828c5",
+  "input_image_count": 1,
+  "request_ms": 10687.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 237,
+    "total_tokens": 716
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        173,
+        179,
+        259,
+        304
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Drive with black circuit board and gold accents",
+      "decision_reason": "Drive with black circuit board and gold accents is identifiable as drive A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        122,
+        179,
+        216,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with black casing and silver writing,",
+      "decision_reason": "Drive with black casing and silver writing is identifiable as drive B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        72,
+        179,
+        168,
+        301
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with silver casing and blue writing,",
+      "decision_reason": "Drive with silver casing and blue writing is identifiable as drive C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        262,
+        179,
+        355,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with blue and white label,",
+      "decision_reason": "Drive with blue and white label is identifiable as drive D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-63EG4DOD6P5OESWGBHRNXIMUZA\",\"object\":\"chat.completion\",\"created\":1797006369,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[360,280,540,475],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Drive with black circuit board and gold accents\\\",\\\"decision_reason\\\":\\\"Drive with black circuit board and gold accents is identifiable as drive A.\\\"},{\\\"box_2d\\\":[255,280,450,480],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Drive with black casing and silver writing,\\\",\\\"decision_reason\\\":\\\"Drive with black casing and silver writing is identifiable as drive B.\\\"},{\\\"box_2d\\\":[150,280,350,470],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Drive with silver casing and blue writing,\\\",\\\"decision_reason\\\":\\\"Drive with silver casing and blue writing is identifiable as drive C.\\\"},{\\\"box_2d\\\":[545,280,740,470],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Drive with blue and white label,\\\",\\\"decision_reason\\\":\\\"Drive with blue and white label is identifiable as drive D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":237,\"total_tokens\":716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-63EG4DOD6P5OESWGBHRNXIMUZA",
+  "finished_utc": "2026-12-11T16:26:09.500853+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:53:38.890950+00:00",
+  "request_file": "requests\\r01-t16-all-views.json",
+  "request_sha256": "6ae748352e69973f0c675e59a63f3312d68d0549bb94d8c6ee520732e268ffb2",
+  "input_image_count": 4,
+  "request_ms": 22610.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 258,
+    "total_tokens": 4844
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        144,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label visible",
+      "decision_reason": "The drive on the left has a black label with Seagate branding, matching the description for B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        310,
+        250,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB text",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250 GB' visible, matching C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        310,
+        350,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 500 GB text",
+      "decision_reason": "The rightmost drive has a white label with 'Seagate' and '500 GB' visible, matching D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3JXBLBAMAHRAJSMBTKSXZL6HOZ\",\"object\":\"chat.completion\",\"created\":1796982841,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [100, 500, 300, 680], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label visible\\\", \\\"decision_reason\\\": \\\"The drive on the left has a black label with Seagate branding, matching the description for B.\\\"}, {\\\"bbox_1000\\\": [330, 485, 520, 660], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB text\\\", \\\"decision_reason\\\": \\\"The middle drive has a white label with 'Seagate' and '250 GB' visible, matching C.\\\"}, {\\\"bbox_1000\\\": [550, 485, 730, 660], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with 500 GB text\\\", \\\"decision_reason\\\": \\\"The rightmost drive has a white label with 'Seagate' and '500 GB' visible, matching D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":258,\"total_tokens\":4844}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3JXBLBAMAHRAJSMBTKSXZL6HOZ",
+  "finished_utc": "2026-12-11T09:54:01.519246+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

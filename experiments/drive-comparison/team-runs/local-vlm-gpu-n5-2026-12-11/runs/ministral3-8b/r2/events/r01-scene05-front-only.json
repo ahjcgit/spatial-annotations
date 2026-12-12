@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:30:31.334456+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "a5eebe97600938dfde8ab8fcea53ef4ef86fda9479bd54969ba98bd09effedc4",
+  "input_image_count": 2,
+  "request_ms": 26641.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 434,
+    "total_tokens": 2249
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        333,
+        168,
+        378
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2TB' visible",
+      "decision_reason": "The drive is black and has a clear label showing '2TB', matching the 'Black Seagate 2TB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        197,
+        320,
+        264,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' logo and 'Desktop HDD' text",
+      "decision_reason": "The label shows the Seagate logo and mentions 'Desktop HDD', consistent with the 'White Seagate 500 GB' drive in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        365,
+        288,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' branding and partially visible",
+      "decision_reason": "The drive is black and has the Seagate branding; the visible text and color match the 'Black Seagate 2TB' type, though the capacity is not fully readable."
+    },
+    {
+      "alias": "C",
+      "box": [
+        298,
+        352,
+        360,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' logo and smaller size",
+      "decision_reason": "The white label with 'Seagate' branding and approximate size aligns with the 'White Seagate 250 GB' drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YYK22JWJF6EPVBN6LIMVMXSNDF\",\"object\":\"chat.completion\",\"created\":1796992257,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.20, 0.52, 0.35, 0.59],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and '2TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and has a clear label showing '2TB', matching the 'Black Seagate 2TB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.41, 0.50, 0.55, 0.60],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' logo and 'Desktop HDD' text\\\",\\n      \\\"decision_reason\\\": \\\"The label shows the Seagate logo and mentions 'Desktop HDD', consistent with the 'White Seagate 500 GB' drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.57, 0.60, 0.67],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color with 'Seagate' branding and partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and has the Seagate branding; the visible text and color match the 'Black Seagate 2TB' type, though the capacity is not fully readable.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.62, 0.55, 0.75, 0.63],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' logo and smaller size\\\",\\n      \\\"decision_reason\\\": \\\"The white label with 'Seagate' branding and approximate size aligns with the 'White Seagate 250 GB' drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":434,\"total_tokens\":2249}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YYK22JWJF6EPVBN6LIMVMXSNDF",
+  "finished_utc": "2026-12-11T12:30:57.982606+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:03:37.897272+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "cabd24891c3be71a08fee0ca8883eec765f51952bf78b366652ed571a6ab6b95",
+  "input_image_count": 1,
+  "request_ms": 15234.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 339,
+    "total_tokens": 818
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        160,
+        193,
+        272
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label",
+      "decision_reason": "Drive has visible label indicating it is a WD Blue 2 TB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        150,
+        150,
+        239,
+        262
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label",
+      "decision_reason": "Drive has visible label indicating it is a Seagate 2 TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        107,
+        102,
+        193,
+        192
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label",
+      "decision_reason": "Drive has visible label indicating it is a Seagate 250 GB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        238,
+        147,
+        325,
+        259
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label",
+      "decision_reason": "Drive has visible label indicating it is a Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DJN3AKUASQW35DM427RMI3OFWN\",\"object\":\"chat.completion\",\"created\":1797001433,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                225,\\n                250,\\n                403,\\n                425\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive has visible label indicating it is a WD Blue 2 TB\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                313,\\n                235,\\n                498,\\n                410\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive has visible label indicating it is a Seagate 2 TB\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                223,\\n                160,\\n                402,\\n                300\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive has visible label indicating it is a Seagate 250 GB\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                495,\\n                230,\\n                677,\\n                405\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive has visible label indicating it is a Seagate 500 GB\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":339,\"total_tokens\":818}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DJN3AKUASQW35DM427RMI3OFWN",
+  "finished_utc": "2026-12-11T15:03:53.153059+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

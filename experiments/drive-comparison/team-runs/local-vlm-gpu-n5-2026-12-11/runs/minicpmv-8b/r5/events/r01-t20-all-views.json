@@ -1,0 +1,50 @@
+{
+  "id": "r01-t20-all-views",
+  "case": "t20",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:35:02.746504+00:00",
+  "request_file": "requests\\r01-t20-all-views.json",
+  "request_sha256": "db90548574ec059fb17488a5f4577700ce0381b8d6b08249bfb993f089963755",
+  "input_image_count": 4,
+  "request_ms": 70984.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QOHDUI7OW5LLPZ37G7VFOI5U46\",\"object\":\"chat.completion\",\"created\":1797006973,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        665,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        210,\\n        665,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        350,\\n        665,\\n        620\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        495,\\n        665,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        65,\\n        885,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '2 TB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        210,\\n        885,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '2 TB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        350,\\n        885,\\n        620\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '2 TB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        495,\\n        885,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '2 TB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        130,\\n        65,\\n        385,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '250 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        130,\\n        210,\\n        385,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '250 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        130,\\n        350,\\n        385,\\n        620\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '250 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        130,\\n        495,\\n        385,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '250 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        65,\\n        885,\\n        335\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '500 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        210,\\n        885,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '500 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        350,\\n        885,\\n        620\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '500 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        495,\\n        885,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '500 GB' label and 'Seagate' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        135,\\n        665,\\n        305\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        630,\\n        135,\\n        885,\\n        305\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QOHDUI7OW5LLPZ37G7VFOI5U46",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T16:36:13.751296+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

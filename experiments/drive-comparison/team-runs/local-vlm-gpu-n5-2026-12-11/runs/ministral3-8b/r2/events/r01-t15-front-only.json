@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-front-only",
+  "case": "t15",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:36:47.558025+00:00",
+  "request_file": "requests\\r01-t15-front-only.json",
+  "request_sha256": "7cac2d2bba5d301e3f2f785733ecaba2bc1b6589fd708a00af3f2351c3577531",
+  "input_image_count": 2,
+  "request_ms": 28406.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 461,
+    "total_tokens": 2276
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        120,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with Seagate logo, 2 TB capacity visible",
+      "decision_reason": "The drive on the far left has a black exterior, and the front label reads '2 TB', matching the catalog description for a Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        125,
+        333,
+        192,
+        454
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label, partially visible Seagate logo",
+      "decision_reason": "The second drive from the left is black with a visible Seagate label, but the capacity cannot be fully confirmed. Given the context and visible features, it is consistent with the Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        206,
+        320,
+        288,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1 TB' visible",
+      "decision_reason": "The third drive from the left has a blue label on top with 'WD' and '1.0 TB' visible, matching the catalog description for a Blue WD drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        314,
+        360,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate front label with '500 GB' partially visible",
+      "decision_reason": "The drive on the far right has a white exterior and a partial label indicating it is a Seagate drive, with a capacity consistent with the 500 GB option in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VQDIRW3OWX6OILLECPTEGCUENN\",\"object\":\"chat.completion\",\"created\":1796992636,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.10, 0.50, 0.25, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front label with Seagate logo, 2 TB capacity visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a black exterior, and the front label reads '2 TB', matching the catalog description for a Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.26, 0.52, 0.40, 0.71],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front label, partially visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left is black with a visible Seagate label, but the capacity cannot be fully confirmed. Given the context and visible features, it is consistent with the Black Seagate 2 TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.50, 0.60, 0.70],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with 'WD' and '1 TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left has a blue label on top with 'WD' and '1.0 TB' visible, matching the catalog description for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.49, 0.75, 0.71],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate front label with '500 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a white exterior and a partial label indicating it is a Seagate drive, with a capacity consistent with the 500 GB option in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":461,\"total_tokens\":2276}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VQDIRW3OWX6OILLECPTEGCUENN",
+  "finished_utc": "2026-12-11T12:37:16.008905+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:59:47.007864+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "9571ab9ee4df312fc7a0b45fc1d6a77ab513ec71be9b988d6f3719c2e2027768",
+  "input_image_count": 2,
+  "request_ms": 15063.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 311,
+    "total_tokens": 1122
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        78,
+        79,
+        226,
+        316
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label that says 'WD Western Digital 1.0TB' with blue label on a white background."
+    },
+    {
+      "alias": "B",
+      "box": [
+        268,
+        79,
+        416,
+        316
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with white label on a silver background",
+      "decision_reason": "Drive with label that says 'Seagate Barracuda 3TB' with black label on a silver background."
+    },
+    {
+      "alias": "C",
+      "box": [
+        75,
+        286,
+        228,
+        488
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background",
+      "decision_reason": "Drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background."
+    },
+    {
+      "alias": "D",
+      "box": [
+        316,
+        286,
+        469,
+        488
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background",
+      "decision_reason": "Drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AOKPZZOOEVURZSJ465RCLB5G25\",\"object\":\"chat.completion\",\"created\":1797001202,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[163,124,471,493],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'WD Western Digital 1.0TB' with blue label on a white background.\\\"},{\\\"box_2d\\\":[558,124,866,493],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive with white label on a silver background\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Barracuda 3TB' with black label on a silver background.\\\"},{\\\"box_2d\\\":[157,447,476,762],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background.\\\"},{\\\"box_2d\\\":[658,447,977,762],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background\\\",\\\"decision_reason\\\":\\\"Drive with label that says 'Seagate Barracuda 500GB' with green label on a silver background.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":311,\"total_tokens\":1122}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AOKPZZOOEVURZSJ465RCLB5G25",
+  "finished_utc": "2026-12-11T15:00:02.093366+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

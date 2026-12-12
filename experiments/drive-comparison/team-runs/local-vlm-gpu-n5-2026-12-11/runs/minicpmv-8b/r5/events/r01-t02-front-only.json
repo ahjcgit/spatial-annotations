@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:31:11.588642+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "54ca100db33b8bae99c424db0de5b63d2b08bdac78357f86f87a20ade8283556",
+  "input_image_count": 2,
+  "request_ms": 10578.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 228,
+    "total_tokens": 1039
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        168,
+        269,
+        297,
+        488
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "A's label with a blue background and white text",
+      "decision_reason": "A is visible in the target scene."
+    },
+    {
+      "alias": "B",
+      "box": [
+        304,
+        258,
+        425,
+        460
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "B's label with a black background and white text",
+      "decision_reason": "B is visible in the target scene."
+    },
+    {
+      "alias": "C",
+      "box": [
+        199,
+        259,
+        294,
+        476
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "C's label with a green P icon and white text",
+      "decision_reason": "C is visible in the target scene."
+    },
+    {
+      "alias": "D",
+      "box": [
+        297,
+        259,
+        430,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "D's label with a green P icon and white text",
+      "decision_reason": "D is visible in the target scene."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BWO3J35IKWDVGMZ7OSG73ZHCTW\",\"object\":\"chat.completion\",\"created\":1797006682,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[351,421,619,763],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"A's label with a blue background and white text\\\",\\\"decision_reason\\\":\\\"A is visible in the target scene.\\\"},{\\\"box_2d\\\":[633,403,885,719],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"B's label with a black background and white text\\\",\\\"decision_reason\\\":\\\"B is visible in the target scene.\\\"},{\\\"box_2d\\\":[414,405,612,743],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"C's label with a green P icon and white text\\\",\\\"decision_reason\\\":\\\"C is visible in the target scene.\\\"},{\\\"box_2d\\\":[619,405,895,729],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"D's label with a green P icon and white text\\\",\\\"decision_reason\\\":\\\"D is visible in the target scene.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":228,\"total_tokens\":1039}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BWO3J35IKWDVGMZ7OSG73ZHCTW",
+  "finished_utc": "2026-12-11T16:31:22.195079+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

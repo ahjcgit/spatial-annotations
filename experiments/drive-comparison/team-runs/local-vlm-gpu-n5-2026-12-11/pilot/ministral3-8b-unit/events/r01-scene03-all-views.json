@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:04:10.167370+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "554ff5e07eebab3fede382261500f08d1f844a96a75043cf27a546d3d1158153",
+  "input_image_count": 4,
+  "request_ms": 29312.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 460,
+    "total_tokens": 3411
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        34,
+        288,
+        154,
+        480
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' text and WD logo",
+      "decision_reason": "The drive has a distinct blue label with '1.0TB' and the WD logo, matching the catalog entry for A (Blue WD)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        182,
+        269,
+        302,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and Seagate branding with '2TB' partially visible on the label",
+      "decision_reason": "The drive is black with Seagate branding and the label suggests a 2TB capacity, matching the catalog entry for B (Black Seagate 2TB)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        326,
+        288,
+        442,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text",
+      "decision_reason": "The drive has a white label with 'Seagate' and '250 GB' text, matching the catalog entry for C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        374,
+        269,
+        470,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' text",
+      "decision_reason": "The drive has a white label with 'Seagate' and '500 GB' text, matching the catalog entry for D (White Seagate 500 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PLDEC5ODLYY54N4L2YAFNK4BPJ\",\"object\":\"chat.completion\",\"created\":1796979879,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.45, 0.32, 0.75],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1.0TB' text and WD logo\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with '1.0TB' and the WD logo, matching the catalog entry for A (Blue WD).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.42, 0.63, 0.72],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and Seagate branding with '2TB' partially visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with Seagate branding and the label suggests a 2TB capacity, matching the catalog entry for B (Black Seagate 2TB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.68, 0.45, 0.92, 0.75],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and '250 GB' text, matching the catalog entry for C (White Seagate 250 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.78, 0.42, 0.98, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' and '500 GB' text, matching the catalog entry for D (White Seagate 500 GB).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":460,\"total_tokens\":3411}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PLDEC5ODLYY54N4L2YAFNK4BPJ",
+  "finished_utc": "2026-12-11T09:04:39.504149+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

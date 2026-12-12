@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:04:07.348257+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "1d2a7368bb1e254963f04a9b6e929bb39483acb5efe7108a09140de529d9bcab",
+  "input_image_count": 1,
+  "request_ms": 26515.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 440,
+    "total_tokens": 1687
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        82,
+        230,
+        182,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue and white packaging label with 'WD' visible",
+      "decision_reason": "This drive is in its original packaging with a prominent 'WD' logo and blue color, matching catalog entry A (Blue WD)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        314,
+        221,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "250 GB label on the front",
+      "decision_reason": "The second drive from the left has 'ST250' visible, which corresponds to the 250 GB Seagate model in the catalog (C: White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        301,
+        288,
+        378
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "500 GB label and white color",
+      "decision_reason": "The third drive from the left shows 'ST500' markings, matching the 500 GB Seagate model (D: White Seagate 500 GB)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        298,
+        301,
+        360,
+        378
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2 TB' partially visible on the label",
+      "decision_reason": "The fourth drive is black with 'ST2000' and '2 TB' visible, matching catalog entry B (Black Seagate 2 TB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MRD4RFJIW6VVBMGRNW4AWICO4D\",\"object\":\"chat.completion\",\"created\":1796994273,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.36, 0.38, 0.64],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue and white packaging label with 'WD' visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive is in its original packaging with a prominent 'WD' logo and blue color, matching catalog entry A (Blue WD).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.49, 0.46, 0.59],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"250 GB label on the front\\\",\\n            \\\"decision_reason\\\": \\\"The second drive from the left has 'ST250' visible, which corresponds to the 250 GB Seagate model in the catalog (C: White Seagate 250 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.47, 0.60, 0.59],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"500 GB label and white color\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left shows 'ST500' markings, matching the 500 GB Seagate model (D: White Seagate 500 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.62, 0.47, 0.75, 0.59],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and '2 TB' partially visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The fourth drive is black with 'ST2000' and '2 TB' visible, matching catalog entry B (Black Seagate 2 TB).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":440,\"total_tokens\":1687}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MRD4RFJIW6VVBMGRNW4AWICO4D",
+  "finished_utc": "2026-12-11T13:04:33.902517+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

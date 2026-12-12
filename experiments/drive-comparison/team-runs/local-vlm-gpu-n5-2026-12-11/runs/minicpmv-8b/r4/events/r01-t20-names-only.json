@@ -1,0 +1,63 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:50:51.125023+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "91f573bfb44f52bbeb3f232e6c1dd34adfcf48200eceeac2ad465f034af1c4ee",
+  "input_image_count": 1,
+  "request_ms": 3344.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 70,
+    "total_tokens": 549
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        232,
+        227,
+        398
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue hard drive with a WD logo on it",
+      "decision_reason": "the leftmost drive has the WD logo and is the only one with a blue color"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VXRQHZVXIYPONAZ2ERTUWF5RAY\",\"object\":\"chat.completion\",\"created\":1797004254,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,363,473,622],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a blue hard drive with a WD logo on it\\\",\\\"decision_reason\\\":\\\"the leftmost drive has the WD logo and is the only one with a blue color\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":70,\"total_tokens\":549}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VXRQHZVXIYPONAZ2ERTUWF5RAY",
+  "finished_utc": "2026-12-11T15:50:54.486166+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:47:41.007933+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "916c17359324789a1b4a551a55352ac677d668b3007b5b6e632d6107a3663aa4",
+  "input_image_count": 4,
+  "request_ms": 54000.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1176,
+    "total_tokens": 2651
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-J6UJS5GJ3U3TQPWEOLVXAPI3TM\",\"object\":\"chat.completion\",\"created\":1797004115,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[201,176,494,489],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[500,175,788,497],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[202,431,490,762],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[500,429,792,764],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[201,661,492,969],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[501,663,791,970],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[201,905,490,1207],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[500,901,786,1210],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[201,130,492,431],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[501,128,789,433],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[202,532,489,833],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[501,530,789,835],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[202,773,490,1075],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[501,771,790,1076],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[202,1015,489,1317],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[501,1013,791,1317],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the front of the drive.\\\"},{\\\"box_2d\\\":[202,141,489,443],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[501,140,789,444],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[202,473,489,775],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[501,471,789,777],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[202,713,489,1015],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[501,710,791,1016],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[202,952,490,1254],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"},{\\\"box_2d\\\":[501,949,786,1255],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible details such as brand and model information on the back of the drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1176,\"total_tokens\":2651}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-J6UJS5GJ3U3TQPWEOLVXAPI3TM",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T15:48:35.024066+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

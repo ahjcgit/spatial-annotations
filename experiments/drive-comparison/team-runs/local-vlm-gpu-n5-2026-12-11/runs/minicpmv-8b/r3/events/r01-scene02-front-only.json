@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:34:16.892825+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "f0ac347d04fecc31ee8983b22658363b6d0331d4e3e53c9bb23beb133f4166c9",
+  "input_image_count": 2,
+  "request_ms": 11125.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 219,
+    "total_tokens": 1030
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        96,
+        175,
+        223,
+        351
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white label with blue text and numbers",
+      "decision_reason": "visible label on drive with blue text and numbers"
+    },
+    {
+      "alias": "B",
+      "box": [
+        261,
+        145,
+        400,
+        350
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with white text and logo",
+      "decision_reason": "black label with white text and logo on drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        96,
+        291,
+        223,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with green power symbol",
+      "decision_reason": "white label with green power symbol on drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        261,
+        275,
+        400,
+        467
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with green power symbol and ",
+      "decision_reason": "white label with green power symbol and "
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4EDPTFE6BG6X36JJAIENFVS2MC\",\"object\":\"chat.completion\",\"created\":1797003268,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[201,274,464,548],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white label with blue text and numbers\\\",\\\"decision_reason\\\":\\\"visible label on drive with blue text and numbers\\\"},{\\\"box_2d\\\":[544,226,833,547],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label with white text and logo\\\",\\\"decision_reason\\\":\\\"black label with white text and logo on drive\\\"},{\\\"box_2d\\\":[201,454,465,729],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with green power symbol\\\",\\\"decision_reason\\\":\\\"white label with green power symbol on drive\\\"},{\\\"box_2d\\\":[544,429,834,729],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with green power symbol and \\\",\\\"decision_reason\\\":\\\"white label with green power symbol and \\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":219,\"total_tokens\":1030}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4EDPTFE6BG6X36JJAIENFVS2MC",
+  "finished_utc": "2026-12-11T15:34:28.030687+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

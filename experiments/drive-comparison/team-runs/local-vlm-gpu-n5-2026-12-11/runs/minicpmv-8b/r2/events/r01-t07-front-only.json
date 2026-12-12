@@ -1,0 +1,63 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:14:13.054379+00:00",
+  "request_file": "requests\\r01-t07-front-only.json",
+  "request_sha256": "f9383200e0136d0c87c47ca755d983623e224a70383b76a064fe171ad5fb5f13",
+  "input_image_count": 2,
+  "request_ms": 4250.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 86,
+    "total_tokens": 897
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        166,
+        270,
+        329,
+        478
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 TB",
+      "decision_reason": "front of a seagate hard drive with black casing, a label with '2TB' and 'Black' printed on it, and an arrow pointing to the capacity in the label."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-E5B2H73EWQPVTV4ON2S4N4SJWI\",\"object\":\"chat.completion\",\"created\":1797002057,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,422,685,747],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black seagate 2 TB\\\",\\\"decision_reason\\\":\\\"front of a seagate hard drive with black casing, a label with '2TB' and 'Black' printed on it, and an arrow pointing to the capacity in the label.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":86,\"total_tokens\":897}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-E5B2H73EWQPVTV4ON2S4N4SJWI",
+  "finished_utc": "2026-12-11T15:14:17.315290+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

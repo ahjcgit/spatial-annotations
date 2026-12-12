@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene01-all-views",
+  "case": "scene01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:32:47.296514+00:00",
+  "request_file": "requests\\r01-scene01-all-views.json",
+  "request_sha256": "cb26dc17c7afc0a7b4dd99f2a4ce048d2063a35612422ac9c05343d5a6941412",
+  "input_image_count": 4,
+  "request_ms": 30890.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 479,
+    "total_tokens": 3430
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        43,
+        333,
+        120,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with '1.0TB' text and WD logo",
+      "decision_reason": "The drive on the leftmost side has the characteristic blue label and '1.0TB' marking, matching the catalog entry for a Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        130,
+        314,
+        211,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black label with 'Seagate' and 'ST320LM00' visible",
+      "decision_reason": "The drive in the center front has a black label with 'Seagate' branding and the '2TB' capacity is implied by the model name and context, matching the catalog entry for a Black Seagate 2TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        226,
+        307,
+        312,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and partially visible 'ST3250312AS'",
+      "decision_reason": "The drive on the rightmost side has a white label with the 'ST3250312AS' model, which matches a Seagate 250GB drive from the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        67,
+        307,
+        130,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate label without the blue strip, model similar to C in the catalog",
+      "decision_reason": "The drive second from the left has a white label and resembles a smaller capacity Seagate drive, most likely 250GB given the limited options in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GORQZI2BH63IZPTBI6IKNZQO5C\",\"object\":\"chat.completion\",\"created\":1796995998,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.52, 0.25, 0.7],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with '1.0TB' text and WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the leftmost side has the characteristic blue label and '1.0TB' marking, matching the catalog entry for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.27, 0.49, 0.44, 0.69],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black label with 'Seagate' and 'ST320LM00' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive in the center front has a black label with 'Seagate' branding and the '2TB' capacity is implied by the model name and context, matching the catalog entry for a Black Seagate 2TB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.47, 0.48, 0.65, 0.7],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White label with 'Seagate' and partially visible 'ST3250312AS'\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the rightmost side has a white label with the 'ST3250312AS' model, which matches a Seagate 250GB drive from the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.14, 0.48, 0.27, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate label without the blue strip, model similar to C in the catalog\\\",\\n      \\\"decision_reason\\\": \\\"The drive second from the left has a white label and resembles a smaller capacity Seagate drive, most likely 250GB given the limited options in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":479,\"total_tokens\":3430}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GORQZI2BH63IZPTBI6IKNZQO5C",
+  "finished_utc": "2026-12-11T13:33:18.286544+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

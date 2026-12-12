@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-front-only",
+  "case": "t10",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T15:03:02.566744+00:00",
+  "request_file": "requests\\r01-t10-front-only.json",
+  "request_sha256": "99286d0368d6683a5bb63c652379ba83556383aea1ac8f9a458b585c83152916",
+  "input_image_count": 2,
+  "request_ms": 18047.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 375,
+    "total_tokens": 1189
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible detail on label",
+      "decision_reason": "Drive A is a Western Digital 1TB hard drive with a blue label and white text."
+    },
+    {
+      "alias": "B",
+      "box": [
+        192,
+        128,
+        288,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible detail on label",
+      "decision_reason": "Drive B is a Seagate 2TB hard drive with a black label and white text."
+    },
+    {
+      "alias": "C",
+      "box": [
+        192,
+        320,
+        288,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible detail on label",
+      "decision_reason": "Drive C is a Seagate 250GB hard drive with a white label and green text."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        320,
+        384,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible detail on label",
+      "decision_reason": "Drive D is a Seagate 500GB hard drive with a white label and green text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PFNTGB7LJJVAYBPYHRABR2MRGP\",\"object\":\"chat.completion\",\"created\":1796915000,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible detail on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive A is a Western Digital 1TB hard drive with a blue label and white text.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        400,\\n        200,\\n        600,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible detail on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive B is a Seagate 2TB hard drive with a black label and white text.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        400,\\n        500,\\n        600,\\n        700\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible detail on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive C is a Seagate 250GB hard drive with a white label and green text.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        600,\\n        500,\\n        800,\\n        700\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible detail on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive D is a Seagate 500GB hard drive with a white label and green text.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":375,\"total_tokens\":1189}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PFNTGB7LJJVAYBPYHRABR2MRGP",
+  "finished_utc": "2026-12-10T15:03:20.629676+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

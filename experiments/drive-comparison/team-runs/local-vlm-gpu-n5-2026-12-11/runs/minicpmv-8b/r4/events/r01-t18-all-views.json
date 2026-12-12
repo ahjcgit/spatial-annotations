@@ -1,0 +1,258 @@
+{
+  "id": "r01-t18-all-views",
+  "case": "t18",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:16:10.762491+00:00",
+  "request_file": "requests\\r01-t18-all-views.json",
+  "request_sha256": "5bddc4ff836586826e94bcafbd267a8a608084e24b967bc6d13542434911fdf4",
+  "input_image_count": 4,
+  "request_ms": 56360.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1235,
+    "total_tokens": 2710
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        51,
+        65,
+        218,
+        316
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front view of a blue WD hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "B",
+      "box": [
+        218,
+        65,
+        384,
+        316
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front view of a black Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "C",
+      "box": [
+        146,
+        65,
+        307,
+        314
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        65,
+        473,
+        314
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "A",
+      "box": [
+        50,
+        319,
+        215,
+        491
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Angled view of a blue WD hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "B",
+      "box": [
+        218,
+        319,
+        384,
+        490
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Angled view of a black Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "C",
+      "box": [
+        146,
+        319,
+        308,
+        491
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Angled view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        319,
+        473,
+        490
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Angled view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        494,
+        218,
+        622
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Back view of a blue WD hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "B",
+      "box": [
+        218,
+        494,
+        384,
+        622
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Back view of a black Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "C",
+      "box": [
+        146,
+        494,
+        307,
+        621
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Back view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        494,
+        473,
+        621
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Back view of a white Seagate hard drive",
+      "decision_reason": "Visible model label and brand"
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        623,
+        218,
+        640
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Partial view of a blue WD hard drive",
+      "decision_reason": "Visible brand"
+    },
+    {
+      "alias": "B",
+      "box": [
+        218,
+        623,
+        384,
+        640
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Partial view of a black Seagate hard drive",
+      "decision_reason": "Visible brand"
+    },
+    {
+      "alias": "C",
+      "box": [
+        146,
+        623,
+        307,
+        640
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Partial view of a white Seagate hard drive",
+      "decision_reason": "Visible brand"
+    },
+    {
+      "alias": "D",
+      "box": [
+        308,
+        623,
+        473,
+        640
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Partial view of a white Seagate hard drive",
+      "decision_reason": "Visible brand"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CMPH4Y5JHPGC6P5DAOAST4TQFL\",\"object\":\"chat.completion\",\"created\":1797005827,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                106, 102, 454, 493\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Front view of a blue WD hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                455, 102, 800, 493\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Front view of a black Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                305, 102, 640, 490\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Front view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                641, 102, 986, 490\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Front view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                105, 499, 448, 767\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Angled view of a blue WD hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                454, 499, 801, 765\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Angled view of a black Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                304, 499, 641, 767\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Angled view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                641, 499, 986, 765\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Angled view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 772, 454, 972\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Back view of a blue WD hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                455, 772, 800, 972\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Back view of a black Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                305, 772, 640, 970\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Back view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                641, 772, 986, 970\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Back view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible model label and brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 973, 454, 1000\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Partial view of a blue WD hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                455, 973, 800, 1000\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Partial view of a black Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                305, 973, 640, 1000\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Partial view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                641, 973, 986, 1000\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Partial view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"Visible brand\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1235,\"total_tokens\":2710}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CMPH4Y5JHPGC6P5DAOAST4TQFL",
+  "finished_utc": "2026-12-11T16:17:07.143363+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

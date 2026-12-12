@@ -1,0 +1,50 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "failed",
+  "started_utc": "2026-12-11T12:03:47.719882+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "56388e29a2f275df2afd2d58d9a57dd23d3684543bf922bd7cad524816a7472a",
+  "input_image_count": 1,
+  "request_ms": 22593.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 355,
+    "total_tokens": 1602
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NKCTGHEZS2WMWSKLQY4ZVSRATD\",\"object\":\"chat.completion\",\"created\":1796990650,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.33, 0.59, 0.48, 0.67, \\\"Visible black label with 'Seagate' and '2 TB' text\\\"],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color and Seagate 2TB label\\\",\\\"decision_reason\\\":\\\"The drive has a black exterior with clear Seagate branding and capacity label matching catalog entry B (Black Seagate 2 TB).\\\"},\\n    {\\\"bbox\\\":[0.48, 0.58, 0.61, 0.67, \\\"White color with black label and partial capacity label\\\"],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white exterior with visible capacity indication near 'Seagate' logo\\\",\\\"decision_reason\\\":\\\"The drive is white with a black label containing the Seagate logo and smaller capacity text consistent with catalog entry C (White Seagate 250 GB).\\\"},\\n    {\\\"bbox\\\":[0.61, 0.59, 0.74, 0.67, \\\"Blue label with Seagate branding and '250' visible\\\"],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"blue label with 'Seagate' and '500' visible on the packaging behind it\\\",\\\"decision_reason\\\":\\\"The packaging indicates a white Seagate drive with a blue label (most likely the 500 GB model, catalog entry D), and the physical drive matches the white coloration of D. The visible label on the drive itself is partially obscured but consistent with D\u2019s expected labeling.\\\"}\\n    ]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":355,\"total_tokens\":1602}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NKCTGHEZS2WMWSKLQY4ZVSRATD",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T12:04:10.333254+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

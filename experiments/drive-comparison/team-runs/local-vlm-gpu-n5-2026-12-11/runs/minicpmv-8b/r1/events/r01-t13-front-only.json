@@ -1,0 +1,111 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:31:26.010383+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "6d70bd39b5aed463a59499cab9470e0c8586916f967afa67ca3842c88c7d6759",
+  "input_image_count": 2,
+  "request_ms": 12813.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 258,
+    "total_tokens": 1069
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        122,
+        250,
+        256,
+        407
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label showing it is a Western Digital model with a capacity of 1TB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        219,
+        251,
+        352,
+        404
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label showing it is a Seagate model with a capacity of 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        117,
+        251,
+        245,
+        406
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label showing it is a Seagate model with a capacity of 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        219,
+        249,
+        351,
+        404
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Drive has a visible label showing it is a Seagate model with a capacity of 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5DF6EKZOMBPCZJKWRUW4NKHIBO\",\"object\":\"chat.completion\",\"created\":1796999498,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[255,391,533,636],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label showing it is a Western Digital model with a capacity of 1TB.\\\"},{\\\"box_2d\\\":[456,392,734,632],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label showing it is a Seagate model with a capacity of 2 TB.\\\"},{\\\"box_2d\\\":[244,392,511,635],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label showing it is a Seagate model with a capacity of 250 GB.\\\"},{\\\"box_2d\\\":[457,389,731,631],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Drive has a visible label showing it is a Seagate model with a capacity of 500 GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":258,\"total_tokens\":1069}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5DF6EKZOMBPCZJKWRUW4NKHIBO",
+  "finished_utc": "2026-12-11T14:31:38.850361+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.6583567833221038
+    },
+    {
+      "pred": 0,
+      "iou": 0.6447569550596148
+    }
+  ]
+}

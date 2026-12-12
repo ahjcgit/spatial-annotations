@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:33:25.420875+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "0a7ac16e428a8520b5e9c50cc6cf3bf3a143ff91f9e40ef19afbe193884d1e5d",
+  "input_image_count": 1,
+  "request_ms": 19343.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 288,
+    "total_tokens": 1613
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        23,
+        313,
+        121,
+        433
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, label partially visible",
+      "decision_reason": "The drive on the left has a black casing and a label that matches the Seagate 2 TB drive description, despite partial visibility."
+    },
+    {
+      "alias": "A",
+      "box": [
+        121,
+        312,
+        215,
+        431
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The central drive clearly shows a blue label with the 'WD' logo, matching the 'Blue WD' catalog key."
+    },
+    {
+      "alias": "C",
+      "box": [
+        318,
+        305,
+        416,
+        418
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, label visible",
+      "decision_reason": "The drive on the right has a white casing and a visible label, matching the 'White Seagate 250 GB' catalog key."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I7YYJVRGV3EPY2AKRJFDQQ2K47\",\"object\":\"chat.completion\",\"created\":1796981624,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [47, 489, 252, 676],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing, label partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a black casing and a label that matches the Seagate 2 TB drive description, despite partial visibility.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [252, 487, 447, 674],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The central drive clearly shows a blue label with the 'WD' logo, matching the 'Blue WD' catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [663, 476, 866, 653],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right has a white casing and a visible label, matching the 'White Seagate 250 GB' catalog key.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":288,\"total_tokens\":1613}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I7YYJVRGV3EPY2AKRJFDQQ2K47",
+  "finished_utc": "2026-12-11T09:33:44.778449+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

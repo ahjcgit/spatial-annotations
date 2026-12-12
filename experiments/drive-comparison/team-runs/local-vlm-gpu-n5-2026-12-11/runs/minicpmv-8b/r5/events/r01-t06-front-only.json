@@ -1,0 +1,50 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:50:14.182163+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "ed84246f5d66c9b84427540873ed2759b694b8949bf13f7c40516a707f7458b3",
+  "input_image_count": 2,
+  "request_ms": 14516.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 313,
+    "total_tokens": 1124
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-X5ANXV3W5BDPASBKDNXHSHGFK2\",\"object\":\"chat.completion\",\"created\":1797007828,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[353,421,619,708],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"The white Seagate 250 GB drive has a label with a P on it, indicating it's a Seagate P series drive, which is a registered drive. The label is visible, and the shape and color make it identifiable.\\\"},{\\\"box_2d\\\":[245,301,424,520],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"The Seagate 2 TB drive has a label with a black background and Seagate branding, which is visible. It is a registered drive.\\\"},{\\\"box_2d\\\":[465,321,644,572],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"The Seagate 500 GB drive has a label with a green P on it, indicating it's a Seagate P series drive, which is a registered drive. The label is visible, and the shape and color make it identifiable.\\\"},{\\\"box_2d\\\":[125,347,302,608],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"The Seagate 250 GB drive has a label with a P on it, indicating it's a Seagate P series drive, which is a registered drive. The label is visible, and the shape and color make it identifiable.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":313,\"total_tokens\":1124}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-X5ANXV3W5BDPASBKDNXHSHGFK2",
+  "error": "Missing decision_reason",
+  "finished_utc": "2026-12-11T16:50:28.713101+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

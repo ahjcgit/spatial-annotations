@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-front-only",
+  "case": "t17",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:08:12.825352+00:00",
+  "request_file": "requests\\r01-t17-front-only.json",
+  "request_sha256": "2138fd43d92e80d0db40d8588bc7381781f9605c4ca251bce5283fa47bcb46e0",
+  "input_image_count": 2,
+  "request_ms": 24796.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 376,
+    "total_tokens": 2788
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        46,
+        339,
+        138,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches catalog C: White Seagate 250 GB based on label text and color."
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        333,
+        231,
+        433
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' visible",
+      "decision_reason": "Matches catalog B: Black Seagate 2 TB based on label color and brand."
+    },
+    {
+      "alias": "D",
+      "box": [
+        236,
+        334,
+        324,
+        433
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "Matches catalog D: White Seagate 500 GB based on label text and color."
+    },
+    {
+      "alias": "A",
+      "box": [
+        329,
+        337,
+        418,
+        438
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "metallic casing with internal components exposed",
+      "decision_reason": "Matches catalog A: Blue WD as it is the only drive with visible internal components, consistent with the WD brand's common design."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JTU5RGVWGOOW3UJHLNYJCNX7Z3\",\"object\":\"chat.completion\",\"created\":1796983717,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [95, 530, 288, 690],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches catalog C: White Seagate 250 GB based on label text and color.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [298, 520, 482, 677],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black label with 'Seagate' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches catalog B: Black Seagate 2 TB based on label color and brand.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [492, 522, 676, 677],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches catalog D: White Seagate 500 GB based on label text and color.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [685, 526, 870, 684],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"metallic casing with internal components exposed\\\",\\n      \\\"decision_reason\\\": \\\"Matches catalog A: Blue WD as it is the only drive with visible internal components, consistent with the WD brand's common design.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":376,\"total_tokens\":2788}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JTU5RGVWGOOW3UJHLNYJCNX7Z3",
+  "finished_utc": "2026-12-11T10:08:37.659923+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.8261564497931553
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene01-all-views",
+  "case": "scene01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:56:50.657796+00:00",
+  "request_file": "requests\\r01-scene01-all-views.json",
+  "request_sha256": "98a4049d48441b21964545bceec16a5e567d578c5880a7e97e442cca2808d952",
+  "input_image_count": 4,
+  "request_ms": 28469.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 444,
+    "total_tokens": 3395
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        43,
+        294,
+        168,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and partially visible 'Seagate' label",
+      "decision_reason": "The drive on the left in the scene is black, matching the catalog description for B (Black Seagate 2 TB). The label is partially visible and consistent with the catalog image."
+    },
+    {
+      "alias": "A",
+      "box": [
+        130,
+        307,
+        226,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue sticker with '1.0TB' and WD branding",
+      "decision_reason": "The drive with the blue sticker and '1.0TB' matches the catalog image for A (Blue WD). The visible branding and text are consistent."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        294,
+        312,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' text (partially visible)",
+      "decision_reason": "The white Seagate drive is likely a 250 GB model based on the visible 'Seagate' label and size, matching catalog image for C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        307,
+        320,
+        394,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500 GB' text (partially visible) and larger size",
+      "decision_reason": "The largest white Seagate drive, consistent with the catalog image of the 500 GB model and larger casing size."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3KUNBPTEFG5GOLUIHT2MTHJZFD\",\"object\":\"chat.completion\",\"created\":1796990239,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.09, 0.46, 0.35, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and partially visible 'Seagate' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left in the scene is black, matching the catalog description for B (Black Seagate 2 TB). The label is partially visible and consistent with the catalog image.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.48, 0.47, 0.7],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue sticker with '1.0TB' and WD branding\\\",\\n            \\\"decision_reason\\\": \\\"The drive with the blue sticker and '1.0TB' matches the catalog image for A (Blue WD). The visible branding and text are consistent.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.46, 0.65, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' text (partially visible)\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate drive is likely a 250 GB model based on the visible 'Seagate' label and size, matching catalog image for C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.64, 0.5, 0.82, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500 GB' text (partially visible) and larger size\\\",\\n            \\\"decision_reason\\\": \\\"The largest white Seagate drive, consistent with the catalog image of the 500 GB model and larger casing size.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":444,\"total_tokens\":3395}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3KUNBPTEFG5GOLUIHT2MTHJZFD",
+  "finished_utc": "2026-12-11T11:57:19.175672+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5851008794619762,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

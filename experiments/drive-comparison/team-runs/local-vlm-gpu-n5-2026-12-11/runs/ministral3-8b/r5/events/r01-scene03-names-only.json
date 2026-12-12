@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:57:09.196949+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "19c973b6ffa1e5486cb6f40572049e54f17e316397da54a9ed3a1fc2347fbb0e",
+  "input_image_count": 1,
+  "request_ms": 29328.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 494,
+    "total_tokens": 1741
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        256,
+        192,
+        384
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' text and '1TB' capacity",
+      "decision_reason": "The top-left drive has a distinct blue label with 'WD' branding, matching the catalog description of 'Blue WD'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        192,
+        224,
+        288,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate', smaller capacity (250 GB inferred from typical arrangement and size)",
+      "decision_reason": "The drive in the center-top is white with a Seagate label, and its relative size suggests it is likely the 250 GB model given the positioning and ordering (left-to-right: larger to smaller)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        205,
+        346,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate', larger than the 250 GB but smaller than the 2TB (likely 500 GB)",
+      "decision_reason": "The drive to the top-right is white with a Seagate label, and it appears between the 1TB and 250 GB drives in size, aligning with the expected 500 GB model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        352,
+        360,
+        512
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black top cover and 'Seagate' branding on the front, size consistent with a 2TB drive",
+      "decision_reason": "The drive at the bottom-center has a black top and is the largest among the white Seagate drives, matching the catalog description of a 'Black Seagate 2 TB'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LHPDMCS3REZ3CNLMC3YEVUNSVA\",\"object\":\"chat.completion\",\"created\":1796997458,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.40, 0.40, 0.60],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' text and '1TB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"The top-left drive has a distinct blue label with 'WD' branding, matching the catalog description of 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.40, 0.35, 0.60, 0.55],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate', smaller capacity (250 GB inferred from typical arrangement and size)\\\",\\n            \\\"decision_reason\\\": \\\"The drive in the center-top is white with a Seagate label, and its relative size suggests it is likely the 250 GB model given the positioning and ordering (left-to-right: larger to smaller).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.32, 0.72, 0.50],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate', larger than the 250 GB but smaller than the 2TB (likely 500 GB)\\\",\\n            \\\"decision_reason\\\": \\\"The drive to the top-right is white with a Seagate label, and it appears between the 1TB and 250 GB drives in size, aligning with the expected 500 GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.55, 0.75, 0.80],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black top cover and 'Seagate' branding on the front, size consistent with a 2TB drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive at the bottom-center has a black top and is the largest among the white Seagate drives, matching the catalog description of a 'Black Seagate 2 TB'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":494,\"total_tokens\":1741}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LHPDMCS3REZ3CNLMC3YEVUNSVA",
+  "finished_utc": "2026-12-11T13:57:38.597516+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:55:10.202739+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "f065f126f2c95b5a5141bf5d2dba6842af3f50541a2374ce3e548c09922481af",
+  "input_image_count": 1,
+  "request_ms": 24672.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 409,
+    "total_tokens": 1656
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        24,
+        403,
+        115,
+        544
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front panel with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive is white and has a partial label indicating Seagate with a capacity consistent with the 250 GB model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        125,
+        403,
+        206,
+        544
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel with 'Seagate' and '2 TB' partially visible",
+      "decision_reason": "The drive is black and has a label indicating 'Seagate' and a capacity consistent with 2 TB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        397,
+        307,
+        550
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front panel with 'Seagate' and '500 GB' visible",
+      "decision_reason": "The drive is white and the label clearly shows '500 GB' alongside the Seagate branding."
+    },
+    {
+      "alias": "A",
+      "box": [
+        302,
+        410,
+        394,
+        557
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue front label with 'WD' visible",
+      "decision_reason": "The drive has a distinct blue label indicating it is a Western Digital (WD) drive, matching the catalog description."
+    }
+  ],
+  "client_process_cpu_ms": 31.25,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7K72S57GE3YW57MVSOPQMPMXCK\",\"object\":\"chat.completion\",\"created\":1796990134,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.05, 0.63, 0.24, 0.85],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and has a partial label indicating Seagate with a capacity consistent with the 250 GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.26, 0.63, 0.43, 0.85],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front panel with 'Seagate' and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and has a label indicating 'Seagate' and a capacity consistent with 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.62, 0.64, 0.86],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label clearly shows '500 GB' alongside the Seagate branding.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.63, 0.64, 0.82, 0.87],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue front label with 'WD' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label indicating it is a Western Digital (WD) drive, matching the catalog description.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":409,\"total_tokens\":1656}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7K72S57GE3YW57MVSOPQMPMXCK",
+  "finished_utc": "2026-12-11T11:55:34.897418+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

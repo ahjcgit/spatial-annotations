@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:27:30.448310+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "dadae6f98b2dcc72b246ece3cb70ffbdc95633eebab8ce2902c0f820141bfe0e",
+  "input_image_count": 2,
+  "request_ms": 11234.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 226,
+    "total_tokens": 1037
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        303,
+        260,
+        457
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive, confirming it as a registered model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        268,
+        299,
+        370,
+        453
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive, confirming it as a registered model."
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        189,
+        260,
+        344
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive, confirming it as a registered model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        268,
+        189,
+        370,
+        344
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive, confirming it as a registered model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FRSCNQBFAKRR4UINJ5XRNYTLEW\",\"object\":\"chat.completion\",\"created\":1796999261,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[330,473,541,714],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive, confirming it as a registered model.\\\"},{\\\"box_2d\\\":[559,467,770,708],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive, confirming it as a registered model.\\\"},{\\\"box_2d\\\":[330,296,541,537],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive, confirming it as a registered model.\\\"},{\\\"box_2d\\\":[559,296,770,537],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive, confirming it as a registered model.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":226,\"total_tokens\":1037}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FRSCNQBFAKRR4UINJ5XRNYTLEW",
+  "finished_utc": "2026-12-11T14:27:41.707288+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:58:37.473457+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "f703b91a8b14637fb322a863d7607a67ff9865984d560ec7bbdaef0504b21b3c",
+  "input_image_count": 2,
+  "request_ms": 27688.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 450,
+    "total_tokens": 2265
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        269,
+        144,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate front label with '2TB' partially visible on right side of drive",
+      "decision_reason": "The drive has a black front label, matches the catalog reference for B (Black Seagate 2TB). The size label and color align with the B example."
+    },
+    {
+      "alias": "D",
+      "box": [
+        110,
+        269,
+        182,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500GB' visible on the front",
+      "decision_reason": "The front label is white with 'Desktop HDD' and '500 GB' clearly visible, matching catalog entry D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        269,
+        230,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate front label with '250' clearly visible near the top-right corner of the label",
+      "decision_reason": "The front label is white with smaller capacity text indicating '250 GB' for a Seagate drive, matching catalog entry C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        269,
+        278,
+        429
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with '2TB' partially visible, consistent with B's catalog image",
+      "decision_reason": "The drive has a black front label, matching the B entry (Seagate 2TB). The second drive from the left matches the label style and capacity."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SPU6C5I5YABKQPI6CHW53FABZU\",\"object\":\"chat.completion\",\"created\":1796993945,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.42, 0.30, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate front label with '2TB' partially visible on right side of drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front label, matches the catalog reference for B (Black Seagate 2TB). The size label and color align with the B example.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.23, 0.42, 0.38, 0.68],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500GB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The front label is white with 'Desktop HDD' and '500 GB' clearly visible, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.42, 0.48, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate front label with '250' clearly visible near the top-right corner of the label\\\",\\n            \\\"decision_reason\\\": \\\"The front label is white with smaller capacity text indicating '250 GB' for a Seagate drive, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.42, 0.58, 0.67],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with '2TB' partially visible, consistent with B's catalog image\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front label, matching the B entry (Seagate 2TB). The second drive from the left matches the label style and capacity.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":450,\"total_tokens\":2265}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SPU6C5I5YABKQPI6CHW53FABZU",
+  "finished_utc": "2026-12-11T12:59:05.199638+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

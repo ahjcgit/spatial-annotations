@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-all-views",
+  "case": "t02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:23:53.928864+00:00",
+  "request_file": "requests\\r01-t02-all-views.json",
+  "request_sha256": "44901fa876a4ae2d58d8bbe54af4e52f7987d95f1e0173fa9db2b45011718255",
+  "input_image_count": 4,
+  "request_ms": 20766.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 319,
+    "total_tokens": 3270
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        72,
+        358,
+        182,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "QR code and 'Seagate Backup' label on front",
+      "decision_reason": "Matches the catalog item D (White Seagate 500 GB) with visible Seagate branding and capacity indications."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        358,
+        250,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and Seagate branding on the front",
+      "decision_reason": "Matches the catalog item B (Black Seagate 2 TB) based on the black color and visible 'Seagate' logo."
+    },
+    {
+      "alias": "C",
+      "box": [
+        254,
+        365,
+        336,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label and no visible capacity indication higher than 250 GB on the front",
+      "decision_reason": "Matches the catalog item C (White Seagate 250 GB) based on the white color and typical 250 GB branding."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WTGZB5DPBWQTRUFJ7ESZ5YHHAG\",\"object\":\"chat.completion\",\"created\":1796999054,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.56, 0.38, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"QR code and 'Seagate Backup' label on front\\\",\\n            \\\"decision_reason\\\": \\\"Matches the catalog item D (White Seagate 500 GB) with visible Seagate branding and capacity indications.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.56, 0.52, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and Seagate branding on the front\\\",\\n            \\\"decision_reason\\\": \\\"Matches the catalog item B (Black Seagate 2 TB) based on the black color and visible 'Seagate' logo.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.57, 0.7, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label and no visible capacity indication higher than 250 GB on the front\\\",\\n            \\\"decision_reason\\\": \\\"Matches the catalog item C (White Seagate 250 GB) based on the white color and typical 250 GB branding.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":319,\"total_tokens\":3270}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WTGZB5DPBWQTRUFJ7ESZ5YHHAG",
+  "finished_utc": "2026-12-11T14:24:14.723205+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

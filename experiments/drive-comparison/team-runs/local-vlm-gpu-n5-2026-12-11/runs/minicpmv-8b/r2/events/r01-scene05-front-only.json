@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-front-only",
+  "case": "scene05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:07:52.855071+00:00",
+  "request_file": "requests\\r01-scene05-front-only.json",
+  "request_sha256": "1721f39a7390bde9d4b1cb75a748d56edbff12acbcc0b8b3fe411c70883db722",
+  "input_image_count": 2,
+  "request_ms": 12016.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 244,
+    "total_tokens": 1055
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        207,
+        202,
+        296,
+        334
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label '1.0TB Western Digital' is drive A due to visible label and size characteristics."
+    },
+    {
+      "alias": "B",
+      "box": [
+        271,
+        163,
+        405,
+        357
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label 'Seagate Barracuda' is drive B due to visible label and size characteristics."
+    },
+    {
+      "alias": "C",
+      "box": [
+        147,
+        269,
+        248,
+        445
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label 'Seagate Barracuda' is drive C due to visible label and size characteristics."
+    },
+    {
+      "alias": "D",
+      "box": [
+        318,
+        264,
+        441,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with label 'Seagate' is drive D due to visible label and size characteristics."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LZCHDVWK5PIGEE4JKVHLU624L4\",\"object\":\"chat.completion\",\"created\":1797001684,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[432,316,616,522],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label '1.0TB Western Digital' is drive A due to visible label and size characteristics.\\\"},{\\\"box_2d\\\":[564,254,844,558],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label 'Seagate Barracuda' is drive B due to visible label and size characteristics.\\\"},{\\\"box_2d\\\":[306,421,516,695],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label 'Seagate Barracuda' is drive C due to visible label and size characteristics.\\\"},{\\\"box_2d\\\":[662,413,918,690],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with label 'Seagate' is drive D due to visible label and size characteristics.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":244,\"total_tokens\":1055}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LZCHDVWK5PIGEE4JKVHLU624L4",
+  "finished_utc": "2026-12-11T15:08:04.888411+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

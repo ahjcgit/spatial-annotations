@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T09:06:11.895986+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "47362ec220a36d2a2846df8c971a1a3b96ff7cc10507f547010c2cb26f870a18",
+  "input_image_count": 4,
+  "request_ms": 55500.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 1097,
+    "total_tokens": 2572
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ERLCYTRXPO6KFL2S4HOD6EZYFC\",\"object\":\"chat.completion\",\"created\":1796980027,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [211, 211, 421, 421],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the A drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 211, 641, 421],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the B drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [211, 431, 421, 641],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the C drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 431, 641, 641],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the front, which matches the D drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [211, 651, 421, 861],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the A drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 651, 641, 861],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the B drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [211, 871, 421, 1081],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the C drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 871, 641, 1081],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the angled front of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the angled front, which matches the D drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [211, 1091, 421, 1291],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the A drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 1091, 641, 1291],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the B drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [211, 1311, 421, 1511],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the C drive in the catalog.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 1311, 641, 1511],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on the back of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a visible label and branding on the back, which matches the D drive in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":1097,\"total_tokens\":2572}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ERLCYTRXPO6KFL2S4HOD6EZYFC",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T09:07:07.419890+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "r01-t10-all-views",
+  "case": "t10",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:38:46.591983+00:00",
+  "request_file": "requests\\r01-t10-all-views.json",
+  "request_sha256": "8345c2e2c23420703558562f95d27701be092b0f980cbb38339e90084bb7042d",
+  "input_image_count": 4,
+  "request_ms": 34171.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 733,
+    "total_tokens": 2208
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HPF3R472CLSDAAK2JPFBLDMU4E\",\"object\":\"chat.completion\",\"created\":1796999960,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,282,533,535],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches the front view of Drive A.\\\"},{\\\"box_2d\\\":[544,262,843,512],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches the front view of Drive B.\\\"},{\\\"box_2d\\\":[544,287,843,537],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 500GB drive. This matches the front view of Drive D.\\\"},{\\\"box_2d\\\":[232,533,533,777],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches the angled front view of Drive A.\\\"},{\\\"box_2d\\\":[544,532,843,772],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches the angled front view of Drive B.\\\"},{\\\"box_2d\\\":[232,775,533,992],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 250GB drive. This matches the angled front view of Drive C.\\\"},{\\\"box_2d\\\":[544,772,843,993],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 500GB drive. This matches the angled front view of Drive D.\\\"},{\\\"box_2d\\\":[232,995,533,1238],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Western Digital 1TB drive. This matches the angled back view of Drive A.\\\"},{\\\"box_2d\\\":[544,995,843,1235],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 2TB drive. This matches the angled back view of Drive B.\\\"},{\\\"box_2d\\\":[232,1237,533,1480],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 250GB drive. This matches the angled back view of Drive C.\\\"},{\\\"box_2d\\\":[544,1237,843,1480],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on drive,\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate 500GB drive. This matches the angled back view of Drive D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":733,\"total_tokens\":2208}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HPF3R472CLSDAAK2JPFBLDMU4E",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T14:39:20.790112+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:39:07.497219+00:00",
+  "request_file": "requests\\r01-t16-names-only.json",
+  "request_sha256": "df95320e1b7db72c08f228e04ac2eb8dede23a7b325f00682e5937be42701b9f",
+  "input_image_count": 1,
+  "request_ms": 18453.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 273,
+    "total_tokens": 1598
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        317,
+        144,
+        438
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The leftmost drive has a black casing and Seagate branding, matching the description for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        310,
+        245,
+        426
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 250 GB capacity",
+      "decision_reason": "The middle drive has a white label with a visible 250 GB capacity marking, matching C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        259,
+        307,
+        350,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 500 GB capacity",
+      "decision_reason": "The rightmost drive has a white label with a visible 500 GB capacity marking, matching D: White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-F46GET7PKI7ZF5BBRWFLZQWHLJ\",\"object\":\"chat.completion\",\"created\":1796985565,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [100, 495, 300, 685], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The leftmost drive has a black casing and Seagate branding, matching the description for B: Black Seagate 2 TB.\\\"}, {\\\"bbox_1000\\\": [330, 485, 510, 665], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 250 GB capacity\\\", \\\"decision_reason\\\": \\\"The middle drive has a white label with a visible 250 GB capacity marking, matching C: White Seagate 250 GB.\\\"}, {\\\"bbox_1000\\\": [540, 480, 730, 660], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white label with 500 GB capacity\\\", \\\"decision_reason\\\": \\\"The rightmost drive has a white label with a visible 500 GB capacity marking, matching D: White Seagate 500 GB.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":273,\"total_tokens\":1598}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-F46GET7PKI7ZF5BBRWFLZQWHLJ",
+  "finished_utc": "2026-12-11T10:39:26.001722+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,115 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:54:34.925447+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "d46f34165fe617e7d997a473fc7fcfdc63b9d1a728f0e960b31efcf2501d1cd4",
+  "input_image_count": 2,
+  "request_ms": 35235.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 576,
+    "total_tokens": 2391
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        34,
+        275,
+        96,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate branding, 2 TB label visible (partially obscured)",
+      "decision_reason": "The drive is black with Seagate text and resembles the catalog reference for a 2 TB Seagate hard drive (B). The label is partially visible but distinct enough to confirm the model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        106,
+        288,
+        168,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color, Seagate branding, similar positioning to catalog reference",
+      "decision_reason": "This drive is black and aligns with the 2 TB Seagate hard drive (B) in the catalog based on color and shape."
+    },
+    {
+      "alias": "D",
+      "box": [
+        192,
+        282,
+        254,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding, white front, 500 GB likely due to standard size and labeling convention",
+      "decision_reason": "The drive is white with Seagate branding and resembles the 500 GB Seagate (D) catalog entry based on size and typical color scheme."
+    },
+    {
+      "alias": "C",
+      "box": [
+        269,
+        275,
+        336,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate branding, smaller size, white front, likely 250 GB based on standard 2.5-inch drives",
+      "decision_reason": "Seagate branding combined with typical 2.5-inch drive size and positioning suggests a 250 GB drive (C), which fits the white front label from the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        326,
+        275,
+        389,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding, white front, similar size to 500 GB reference",
+      "decision_reason": "This drive visually matches the white Seagate 500 GB drive (D) by color, branding, and size."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5BBRKQGQMG45GW2TPN5AKDUO73\",\"object\":\"chat.completion\",\"created\":1796990110,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.43, 0.20, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color, Seagate branding, 2 TB label visible (partially obscured)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with Seagate text and resembles the catalog reference for a 2 TB Seagate hard drive (B). The label is partially visible but distinct enough to confirm the model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.22, 0.45, 0.35, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color, Seagate branding, similar positioning to catalog reference\\\",\\n            \\\"decision_reason\\\": \\\"This drive is black and aligns with the 2 TB Seagate hard drive (B) in the catalog based on color and shape.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.40, 0.44, 0.53, 0.64],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate branding, white front, 500 GB likely due to standard size and labeling convention\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and resembles the 500 GB Seagate (D) catalog entry based on size and typical color scheme.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.56, 0.43, 0.70, 0.61],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate branding, smaller size, white front, likely 250 GB based on standard 2.5-inch drives\\\",\\n            \\\"decision_reason\\\": \\\"Seagate branding combined with typical 2.5-inch drive size and positioning suggests a 250 GB drive (C), which fits the white front label from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.68, 0.43, 0.81, 0.61],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate branding, white front, similar size to 500 GB reference\\\",\\n            \\\"decision_reason\\\": \\\"This drive visually matches the white Seagate 500 GB drive (D) by color, branding, and size.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":576,\"total_tokens\":2391}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5BBRKQGQMG45GW2TPN5AKDUO73",
+  "finished_utc": "2026-12-11T11:55:10.184050+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

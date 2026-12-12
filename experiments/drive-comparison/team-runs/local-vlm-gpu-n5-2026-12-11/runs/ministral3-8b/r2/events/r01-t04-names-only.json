@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:39:46.169566+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "491cebbf1f1639386c94d76918fbb0d261644c7204f158d7d4c46ee8fde40193",
+  "input_image_count": 1,
+  "request_ms": 26610.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 442,
+    "total_tokens": 1689
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        24,
+        256,
+        110,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label visible on front",
+      "decision_reason": "The drive is black and clearly has the Seagate brand along with '2TB' label, matching catalog entry B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        110,
+        269,
+        182,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' + '250' GB label",
+      "decision_reason": "The second drive from the left is white, with 'Seagate' branding and '250 GB' visible, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        250,
+        264,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' + '500' GB label visible",
+      "decision_reason": "The third drive from the left is white with 'Seagate' branding and '500 GB' label, matching catalog entry D"
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        243,
+        360,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' branding (partial '500' visible)",
+      "decision_reason": "The fourth drive is white with 'Seagate' branding and a faint '500' visible, consistent with catalog entry D (500 GB). '2TB' is not visible"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EKOD66CRZKSKR6I5UJ7BCQ3ULY\",\"object\":\"chat.completion\",\"created\":1796992812,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.05, 0.4, 0.23, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and 'Seagate' label visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and clearly has the Seagate brand along with '2TB' label, matching catalog entry B\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.23, 0.42, 0.38, 0.65],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color and 'Seagate' + '250' GB label\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left is white, with 'Seagate' branding and '250 GB' visible, matching catalog entry C\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.39, 0.55, 0.63],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color and 'Seagate' + '500' GB label visible\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left is white with 'Seagate' branding and '500 GB' label, matching catalog entry D\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.56, 0.38, 0.75, 0.61],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color and 'Seagate' branding (partial '500' visible)\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive is white with 'Seagate' branding and a faint '500' visible, consistent with catalog entry D (500 GB). '2TB' is not visible\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":442,\"total_tokens\":1689}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EKOD66CRZKSKR6I5UJ7BCQ3ULY",
+  "finished_utc": "2026-12-11T12:40:12.821448+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

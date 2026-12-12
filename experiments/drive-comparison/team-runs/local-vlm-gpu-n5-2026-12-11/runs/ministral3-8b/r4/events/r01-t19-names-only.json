@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-names-only",
+  "case": "t19",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:35:05.360798+00:00",
+  "request_file": "requests\\r01-t19-names-only.json",
+  "request_sha256": "a82bb1a6acd29c7f5925ef76e35aa9396c5a7f833dfb24ad77ac21370bcda0f6",
+  "input_image_count": 1,
+  "request_ms": 26610.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 446,
+    "total_tokens": 1693
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        86,
+        288,
+        139,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' label and '2TB' partially visible",
+      "decision_reason": "The drive has a black color and the partially visible label '2TB' matches the catalog description for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        149,
+        282,
+        192,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and small size with 'Seagate' sticker",
+      "decision_reason": "The drive is small, white, and the partial label matches 'Seagate 250 GB' in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        269,
+        259,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color with 'Seagate 500 GB' label clearly visible",
+      "decision_reason": "The white drive has a clear label showing '500 GB', matching the 'White Seagate 500 GB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        269,
+        302,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, partially obscured but matching others in catalog",
+      "decision_reason": "The drive appears to be white, similar to the 'White Seagate 500 GB' and 'White Seagate 250 GB'. Due to partial obstruction, the closest match is 'D' based on catalog options."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DKJM4Z2MYLHRKHS2HPT4WFYEV3\",\"object\":\"chat.completion\",\"created\":1796996131,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.18, 0.45, 0.29, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color with 'Seagate' label and '2TB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black color and the partially visible label '2TB' matches the catalog description for 'Black Seagate 2 TB'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.31, 0.44, 0.4, 0.66],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color and small size with 'Seagate' sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive is small, white, and the partial label matches 'Seagate 250 GB' in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.42, 0.54, 0.67],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color with 'Seagate 500 GB' label clearly visible\\\",\\n      \\\"decision_reason\\\": \\\"The white drive has a clear label showing '500 GB', matching the 'White Seagate 500 GB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.42, 0.63, 0.66],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color, partially obscured but matching others in catalog\\\",\\n      \\\"decision_reason\\\": \\\"The drive appears to be white, similar to the 'White Seagate 500 GB' and 'White Seagate 250 GB'. Due to partial obstruction, the closest match is 'D' based on catalog options.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":446,\"total_tokens\":1693}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DKJM4Z2MYLHRKHS2HPT4WFYEV3",
+  "finished_utc": "2026-12-11T13:35:31.992717+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

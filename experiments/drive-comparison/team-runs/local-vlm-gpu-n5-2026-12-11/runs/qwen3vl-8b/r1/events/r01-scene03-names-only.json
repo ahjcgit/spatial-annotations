@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:29:04.642423+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "660b7f7c73ab135ea441ab5c8855fd392dc617637282f7459d256f48d609c02a",
+  "input_image_count": 1,
+  "request_ms": 25719.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 407,
+    "total_tokens": 1732
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        132,
+        283,
+        209,
+        400
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "The blue label and 'WD' branding match catalog A, and the '1.0TB' capacity is consistent with the WD drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        151,
+        256,
+        276,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "The blue label and 'WD' branding match catalog A, and the '1.0TB' capacity is consistent with the WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        229,
+        183,
+        329,
+        293
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "silver casing with black label and 'Seagate' text",
+      "decision_reason": "The black label and 'Seagate' branding match catalog B, and the overall appearance is consistent with a Seagate drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        262,
+        291,
+        354,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "silver casing with black label and 'Seagate' text",
+      "decision_reason": "The black label and 'Seagate' branding match catalog B, and the overall appearance is consistent with a Seagate drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Z5DT2LTKHED64QJG2RLFDQPGBA\",\"object\":\"chat.completion\",\"created\":1796981370,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [275, 442, 435, 625],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 'WD' branding match catalog A, and the '1.0TB' capacity is consistent with the WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [315, 400, 575, 630],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and 'WD' branding match catalog A, and the '1.0TB' capacity is consistent with the WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [477, 286, 685, 458],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"silver casing with black label and 'Seagate' text\\\",\\n      \\\"decision_reason\\\": \\\"The black label and 'Seagate' branding match catalog B, and the overall appearance is consistent with a Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [545, 455, 738, 640],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"silver casing with black label and 'Seagate' text\\\",\\n      \\\"decision_reason\\\": \\\"The black label and 'Seagate' branding match catalog B, and the overall appearance is consistent with a Seagate drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":407,\"total_tokens\":1732}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Z5DT2LTKHED64QJG2RLFDQPGBA",
+  "finished_utc": "2026-12-11T09:29:30.393209+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 4,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 0,
+      "iou": 0.9528759528759528,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 1,
+      "iou": 0.9271680216802168,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.9007352941176471,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 3,
+      "iou": 0.8448049512378094,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

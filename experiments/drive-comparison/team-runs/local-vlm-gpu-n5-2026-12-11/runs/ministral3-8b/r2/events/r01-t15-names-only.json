@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:47:27.333921+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "ad23d8bf66a7bac1837f09c888ea1d5215641815cc20c1dc9c5298bc49ac043f",
+  "input_image_count": 1,
+  "request_ms": 29031.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 481,
+    "total_tokens": 1728
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        82,
+        307,
+        149,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'ST3250312AS' text visible",
+      "decision_reason": "The drive has a white label with Seagate branding and 'ST3250312AS,' which corresponds to a 250 GB model."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        307,
+        230,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'ST32000542AS' text visible",
+      "decision_reason": "The drive has a black label with Seagate branding and 'ST32000542AS,' indicating a 2 TB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        226,
+        307,
+        288,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'ST3500433AS' text partially visible, standard Seagate 500 GB form factor",
+      "decision_reason": "While the label is partially obscured, the size and common Seagate model 'ST3500433AS' correspond to a 500 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        301,
+        365,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with partially visible 'WD' branding obscured but standard size and placement matching the 500 GB drive (likely misplaced or confusion with other drives)",
+      "decision_reason": "Upon closer inspection, this drive has labeling consistent with common Seagate or WD 500 GB drives. The visible label is unclear but matches the expected size and placement. Given the context, this is most likely a Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YCT2D4GDUB7H3IB2RXW5X45UKA\",\"object\":\"chat.completion\",\"created\":1796993276,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\n        \\\"bbox\\\":[0.17, 0.48, 0.31, 0.68],\\n        \\\"alias\\\":\\\"C\\\",\\n        \\\"label_key\\\":\\\"C\\\",\\n        \\\"cue\\\":\\\"white label with 'ST3250312AS' text visible\\\",\\n        \\\"decision_reason\\\":\\\"The drive has a white label with Seagate branding and 'ST3250312AS,' which corresponds to a 250 GB model.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.35, 0.48, 0.48, 0.68],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black label with 'ST32000542AS' text visible\\\",\\n        \\\"decision_reason\\\":\\\"The drive has a black label with Seagate branding and 'ST32000542AS,' indicating a 2 TB model.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.47, 0.48, 0.6, 0.68],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"white label with 'ST3500433AS' text partially visible, standard Seagate 500 GB form factor\\\",\\n        \\\"decision_reason\\\":\\\"While the label is partially obscured, the size and common Seagate model 'ST3500433AS' correspond to a 500 GB drive.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.6, 0.47, 0.76, 0.69],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"white label with partially visible 'WD' branding obscured but standard size and placement matching the 500 GB drive (likely misplaced or confusion with other drives)\\\",\\n        \\\"decision_reason\\\":\\\"Upon closer inspection, this drive has labeling consistent with common Seagate or WD 500 GB drives. The visible label is unclear but matches the expected size and placement. Given the context, this is most likely a Seagate 500 GB drive.\\\"\\n    }\\n]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":481,\"total_tokens\":1728}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YCT2D4GDUB7H3IB2RXW5X45UKA",
+  "finished_utc": "2026-12-11T12:47:56.386977+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:20:23.531626+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "dfcd1a25bfbe29888b431d61254980ee1ae59601eba6efa2e617581eeb5c1f3c",
+  "input_image_count": 1,
+  "request_ms": 17593.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 233,
+    "total_tokens": 1558
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        158,
+        330,
+        232,
+        424
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate logo",
+      "decision_reason": "The drive has a black casing and the Seagate logo is visible, matching catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        239,
+        332,
+        313,
+        426
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        315,
+        335,
+        389,
+        432
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible Seagate branding",
+      "decision_reason": "The drive has a white casing and visible Seagate branding, matching catalog C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7JGCCTIGBZMVXIJQJAIN7G3EPB\",\"object\":\"chat.completion\",\"created\":1796908841,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [330, 515, 484, 662], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with visible Seagate logo\\\", \\\"decision_reason\\\": \\\"The drive has a black casing and the Seagate logo is visible, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [498, 518, 652, 665], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' logo\\\", \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo, matching catalog A.\\\"}, {\\\"bbox_1000\\\": [656, 523, 810, 675], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with visible Seagate branding\\\", \\\"decision_reason\\\": \\\"The drive has a white casing and visible Seagate branding, matching catalog C.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":233,\"total_tokens\":1558}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7JGCCTIGBZMVXIJQJAIN7G3EPB",
+  "finished_utc": "2026-12-10T13:20:41.162881+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

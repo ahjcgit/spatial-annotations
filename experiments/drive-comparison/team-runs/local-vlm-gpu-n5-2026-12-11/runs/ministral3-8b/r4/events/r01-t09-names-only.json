@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:46:45.490859+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "473f037abafc59bb00915a6fbbe878e8842cb54cbecf826f6fc93ecdd982c960",
+  "input_image_count": 1,
+  "request_ms": 20765.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 341,
+    "total_tokens": 1588
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        77,
+        371,
+        178,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate logo and 250 GB label on the front side",
+      "decision_reason": "The drive has the white color and the label indicates 250 GB capacity, matching catalog entry C: White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        365,
+        254,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate logo with 500 GB label visible on the front side",
+      "decision_reason": "The drive shows the white color and the label indicates 500 GB capacity, matching catalog entry D: White Seagate 500 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        254,
+        358,
+        341,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 2 TB label partially visible at the bottom edge of the drive",
+      "decision_reason": "The drive is black and the visible label suggests it is a Seagate 2 TB drive, matching catalog entry B: Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MPOLELAF6BBBD7EROVB65WZLHS\",\"object\":\"chat.completion\",\"created\":1796996826,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.58, 0.37, 0.72],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate logo and 250 GB label on the front side\\\",\\n      \\\"decision_reason\\\": \\\"The drive has the white color and the label indicates 250 GB capacity, matching catalog entry C: White Seagate 250 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.35, 0.57, 0.53, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate logo with 500 GB label visible on the front side\\\",\\n      \\\"decision_reason\\\": \\\"The drive shows the white color and the label indicates 500 GB capacity, matching catalog entry D: White Seagate 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.53, 0.56, 0.71, 0.73],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black color and 2 TB label partially visible at the bottom edge of the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black and the visible label suggests it is a Seagate 2 TB drive, matching catalog entry B: Black Seagate 2 TB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":341,\"total_tokens\":1588}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MPOLELAF6BBBD7EROVB65WZLHS",
+  "finished_utc": "2026-12-11T13:47:06.282113+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

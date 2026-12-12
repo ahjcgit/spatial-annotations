@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-front-only",
+  "case": "t15",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:13:30.237930+00:00",
+  "request_file": "requests\\r01-t15-front-only.json",
+  "request_sha256": "52bfa7965bf4972a3caad4c6994304adee89f6ad51b10777a74c6f60f1794b37",
+  "input_image_count": 2,
+  "request_ms": 27125.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 438,
+    "total_tokens": 2253
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        86,
+        294,
+        173,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and '1.0TB' text on sticker",
+      "decision_reason": "Clearly matches the blue WD drive from the catalog reference image (top-left). The '1.0TB' label aligns with the 1TB model from the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        182,
+        294,
+        269,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate sticker with '2TB' capacity",
+      "decision_reason": "Matches the black Seagate 2TB drive from the catalog reference (top-right). The sticker text '2TB' confirms identity."
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        301,
+        365,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Seagate branding and black color, partially obscured but matching the 2TB reference",
+      "decision_reason": "Partial view of Seagate branding and black color, aligned with the black Seagate 2TB drive (catalog B). The shape and sticker placement are consistent."
+    },
+    {
+      "alias": "C",
+      "box": [
+        360,
+        301,
+        432,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate sticker with '250 GB' and white label",
+      "decision_reason": "The label matches the white Seagate 250GB drive (catalog C) in color and capacity text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6AFY33E53V25LMJKSNOYIOWBVO\",\"object\":\"chat.completion\",\"created\":1796998437,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.46, 0.36, 0.63],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label and '1.0TB' text on sticker\\\",\\n            \\\"decision_reason\\\": \\\"Clearly matches the blue WD drive from the catalog reference image (top-left). The '1.0TB' label aligns with the 1TB model from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.46, 0.56, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate sticker with '2TB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"Matches the black Seagate 2TB drive from the catalog reference (top-right). The sticker text '2TB' confirms identity.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.47, 0.76, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Seagate branding and black color, partially obscured but matching the 2TB reference\\\",\\n            \\\"decision_reason\\\": \\\"Partial view of Seagate branding and black color, aligned with the black Seagate 2TB drive (catalog B). The shape and sticker placement are consistent.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.75, 0.47, 0.90, 0.64],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate sticker with '250 GB' and white label\\\",\\n            \\\"decision_reason\\\": \\\"The label matches the white Seagate 250GB drive (catalog C) in color and capacity text.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":438,\"total_tokens\":2253}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6AFY33E53V25LMJKSNOYIOWBVO",
+  "finished_utc": "2026-12-11T14:13:57.412784+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

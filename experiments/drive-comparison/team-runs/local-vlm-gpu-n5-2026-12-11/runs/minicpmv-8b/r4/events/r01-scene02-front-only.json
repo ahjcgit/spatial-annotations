@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:05:29.628423+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "8de99dfd41265f4c1db3ed04c76d66488c484058bd803ab4f5ba8027c1630dac",
+  "input_image_count": 2,
+  "request_ms": 14000.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 304,
+    "total_tokens": 1115
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        106,
+        199,
+        335
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue wd",
+      "decision_reason": "visible details on label and casing"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        106,
+        330,
+        336
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate",
+      "decision_reason": "visible label and casing"
+    },
+    {
+      "alias": "C",
+      "box": [
+        126,
+        336,
+        222,
+        541
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white seagate",
+      "decision_reason": "visible label and casing"
+    },
+    {
+      "alias": "D",
+      "box": [
+        299,
+        106,
+        407,
+        340
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white seagate",
+      "decision_reason": "visible label and casing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UOUXQVEYTCIAB34YWBTSMYMGD6\",\"object\":\"chat.completion\",\"created\":1797005143,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        116,\\n        165,\\n        414,\\n        523\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue wd\\\",\\n      \\\"decision_reason\\\": \\\"visible details on label and casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        451,\\n        165,\\n        688,\\n        525\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black seagate\\\",\\n      \\\"decision_reason\\\": \\\"visible label and casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        263,\\n        525,\\n        463,\\n        845\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white seagate\\\",\\n      \\\"decision_reason\\\": \\\"visible label and casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        622,\\n        165,\\n        848,\\n        531\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white seagate\\\",\\n      \\\"decision_reason\\\": \\\"visible label and casing\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":304,\"total_tokens\":1115}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UOUXQVEYTCIAB34YWBTSMYMGD6",
+  "finished_utc": "2026-12-11T16:05:43.665955+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

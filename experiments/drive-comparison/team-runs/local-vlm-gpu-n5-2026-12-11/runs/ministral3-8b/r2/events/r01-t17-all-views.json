@@ -1,0 +1,50 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T12:23:33.720270+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "b27614faaa7e61a9bcbdeb8baeb0e9428f7f37ef4b5d42c4c73b8db619b9cdf8",
+  "input_image_count": 4,
+  "request_ms": 32031.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 502,
+    "total_tokens": 3453
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-DMXM4LKAR3BI6R4YCVXFWKNORM\",\"object\":\"chat.completion\",\"created\":1796991845,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.57, 0.27, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate sticker with '250 GB' text visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a white label with 'Seagate' and '250 GB' clearly visible, matching the description of a 'White Seagate 250 GB' drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.22, 0.58, 0.37, 0.7],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with 'Desktop HDD' and capacity not explicitly visible but typical size placement\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a white Seagate label, similar to '250 GB,' but the capacity is not clearly visible. Given the available catalog and typical drive sizes, this is most likely a 'White Seagate 500 GB' drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.36, 0.58, 0.51, 0.7],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate label with '2 TB' capacity visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The third drive has a black Seagate label with '2 TB' capacity visible, matching the description of a 'Black Seagate 2 TB' drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.5, 0.59, 0.63, 0.71],\\n      \\\"alias\\\": \\\"E\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"partially visible black exterior, no other visible drives match other labels\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive only partially shows a black exterior, no visible white label, and it closely matches the black Seagate 2 TB drive's size. Given the lack of distinct visible features, it is assigned to B as the most likely match.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":502,\"total_tokens\":3453}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-DMXM4LKAR3BI6R4YCVXFWKNORM",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T12:24:05.790124+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

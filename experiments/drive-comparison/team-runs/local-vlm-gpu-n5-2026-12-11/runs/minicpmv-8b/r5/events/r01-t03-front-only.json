@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:25:47.987885+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "54b14dd0e108b99c188c290e16e28a5389b44e128398411173e3991e382a2463",
+  "input_image_count": 2,
+  "request_ms": 10750.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 233,
+    "total_tokens": 1044
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        222,
+        263,
+        352,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front view of drive with black label and Seagate logo",
+      "decision_reason": "Black Seagate 2 TB (B)"
+    },
+    {
+      "alias": "A",
+      "box": [
+        49,
+        148,
+        236,
+        314
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front view of drive with blue label and WD logo",
+      "decision_reason": "Blue WD (A)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        269,
+        264,
+        351,
+        438
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front view of drive with black label and Seagate logo",
+      "decision_reason": "White Seagate 500 GB (D)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        49,
+        264,
+        236,
+        437
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front view of drive with white label and Seagate logo",
+      "decision_reason": "White Seagate 250 GB (C)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-F74VYZ35PH7WMMBSOU4TCEFQIK\",\"object\":\"chat.completion\",\"created\":1797006358,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[462,411,733,687],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Front view of drive with black label and Seagate logo\\\",\\\"decision_reason\\\":\\\"Black Seagate 2 TB (B)\\\"},{\\\"box_2d\\\":[103,231,492,491],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Front view of drive with blue label and WD logo\\\",\\\"decision_reason\\\":\\\"Blue WD (A)\\\"},{\\\"box_2d\\\":[561,413,732,685],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Front view of drive with black label and Seagate logo\\\",\\\"decision_reason\\\":\\\"White Seagate 500 GB (D)\\\"},{\\\"box_2d\\\":[103,412,492,683],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Front view of drive with white label and Seagate logo\\\",\\\"decision_reason\\\":\\\"White Seagate 250 GB (C)\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":233,\"total_tokens\":1044}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-F74VYZ35PH7WMMBSOU4TCEFQIK",
+  "finished_utc": "2026-12-11T16:25:58.773216+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

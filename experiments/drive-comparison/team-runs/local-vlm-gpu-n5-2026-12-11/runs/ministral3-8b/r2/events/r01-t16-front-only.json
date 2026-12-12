@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:27:51.413086+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "549e18f9deb66cbe731ba955cb16cee614dad469916179b53f943434489b91a5",
+  "input_image_count": 2,
+  "request_ms": 22297.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 358,
+    "total_tokens": 2173
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        307,
+        168,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate front label with 2TB text on sticker",
+      "decision_reason": "The drive matches the black Seagate hard drive (B) from the catalog, evidenced by the black color and the visible '2TB' capacity text."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        314,
+        250,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate front label with 'Desktop HDD' text and '500GB' on the sticker",
+      "decision_reason": "The drive resembles the white Seagate 500GB (D) due to the white color and visible 'Desktop HDD' along with the large capacity sticker."
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        320,
+        346,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate front label with 'Barracuda' branding and '250GB' on the sticker",
+      "decision_reason": "The drive matches the white Seagate 250GB (C) based on the white color, Seagate branding, and smaller capacity sticker."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SIBRMH7P5ZY33RM2PZRUUDWMAQ\",\"object\":\"chat.completion\",\"created\":1796992093,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.10, 0.48, 0.35, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate front label with 2TB text on sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the black Seagate hard drive (B) from the catalog, evidenced by the black color and the visible '2TB' capacity text.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.35, 0.49, 0.52, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate front label with 'Desktop HDD' text and '500GB' on the sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive resembles the white Seagate 500GB (D) due to the white color and visible 'Desktop HDD' along with the large capacity sticker.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.55, 0.50, 0.72, 0.70],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate front label with 'Barracuda' branding and '250GB' on the sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the white Seagate 250GB (C) based on the white color, Seagate branding, and smaller capacity sticker.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":358,\"total_tokens\":2173}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SIBRMH7P5ZY33RM2PZRUUDWMAQ",
+  "finished_utc": "2026-12-11T12:28:13.734053+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

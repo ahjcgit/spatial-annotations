@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:49:21.785242+00:00",
+  "request_file": "requests\\r01-t16-all-views.json",
+  "request_sha256": "99066862121d0d6b58b790b930539c3129cc731461d263daba61c925fbc4040d",
+  "input_image_count": 4,
+  "request_ms": 23063.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 353,
+    "total_tokens": 3304
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        29,
+        294,
+        125,
+        474
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible",
+      "decision_reason": "The drive is black, and the visible front label clearly shows 'ST2000DM001' and '2TB' capacity, matching the catalog entry for B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        301,
+        226,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate front label with '250' near capacity text",
+      "decision_reason": "The drive is white and the label shows 'ST250' and '250' GB capacity, matching the catalog entry for C (Seagate 250 GB)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        226,
+        294,
+        346,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate front label with '500' near capacity text",
+      "decision_reason": "The drive is white and the label shows 'ST500' and '500' GB capacity, matching the catalog entry for D (Seagate 500 GB)"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GEVG44VKDQIR37CRINZMSRCLIF\",\"object\":\"chat.completion\",\"created\":1796993384,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.06, 0.46, 0.26, 0.74],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, and the visible front label clearly shows 'ST2000DM001' and '2TB' capacity, matching the catalog entry for B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.25, 0.47, 0.47, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate front label with '250' near capacity text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label shows 'ST250' and '250' GB capacity, matching the catalog entry for C (Seagate 250 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.47, 0.46, 0.72, 0.75],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate front label with '500' near capacity text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label shows 'ST500' and '500' GB capacity, matching the catalog entry for D (Seagate 500 GB)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":353,\"total_tokens\":3304}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GEVG44VKDQIR37CRINZMSRCLIF",
+  "finished_utc": "2026-12-11T12:49:44.856520+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

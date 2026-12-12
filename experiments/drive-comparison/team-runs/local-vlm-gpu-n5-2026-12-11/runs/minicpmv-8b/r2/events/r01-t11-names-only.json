@@ -1,0 +1,120 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:09:34.111190+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "bf64439fc0ca5e0eecc888a03856afbd7c086e50b6a48f07959b03ec828396d6",
+  "input_image_count": 1,
+  "request_ms": 19875.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 447,
+    "total_tokens": 926
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        232,
+        172,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB drive with black label and white writing",
+      "decision_reason": "drive with black label and white writing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        157,
+        217,
+        221,
+        351
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "White Seagate 500 GB drive with white label and black writing",
+      "decision_reason": "drive with white label and black writing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        205,
+        233,
+        270,
+        365
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "White Seagate 500 GB drive with white label and black writing",
+      "decision_reason": "drive with white label and black writing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        250,
+        218,
+        314,
+        352
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "White Seagate 250 GB drive with white label and black writing",
+      "decision_reason": "drive with white label and black writing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        299,
+        233,
+        363,
+        364
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Black Seagate 2 TB drive with white label and black writing",
+      "decision_reason": "drive with white label and black writing"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CCCRK53DANDODPQT3KMBRSWSOA\",\"object\":\"chat.completion\",\"created\":1797001794,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                225,\\n                362,\\n                359,\\n                571\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB drive with black label and white writing\\\",\\n            \\\"decision_reason\\\": \\\"drive with black label and white writing\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                327,\\n                339,\\n                461,\\n                548\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"White Seagate 500 GB drive with white label and black writing\\\",\\n            \\\"decision_reason\\\": \\\"drive with white label and black writing\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                428,\\n                364,\\n                562,\\n                571\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"White Seagate 500 GB drive with white label and black writing\\\",\\n            \\\"decision_reason\\\": \\\"drive with white label and black writing\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                520,\\n                341,\\n                654,\\n                550\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"White Seagate 250 GB drive with white label and black writing\\\",\\n            \\\"decision_reason\\\": \\\"drive with white label and black writing\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                622,\\n                364,\\n                756,\\n                569\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB drive with white label and black writing\\\",\\n            \\\"decision_reason\\\": \\\"drive with white label and black writing\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":447,\"total_tokens\":926}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CCCRK53DANDODPQT3KMBRSWSOA",
+  "finished_utc": "2026-12-11T15:09:54.006630+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 4,
+      "iou": 0.5321419045078688
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+--- kit/drive_vlm_matrix.py	2026-12-05 05:26:20.000000000 +0000
++++ kit-n5/drive_vlm_matrix.py	2026-12-11 08:42:21.070028500 +0000
+@@ -33,6 +33,54 @@
+ VERSION = "drive-label-attribution-v4"
+ SCORING = "closed-set-id-and-note-v2"
+ 
++# n=5 extension: sampling settings and alternative box formats. Boxes in every
++# format are converted to the kit's 0-1000 bbox_1000 before the unchanged scorer runs.
++BOX_FORMAT = "orig"
++ORIG_FORMAT = 'Return JSON only, with this structure: {"detections":[{"bbox_1000":[100,200,400,500],"alias":"A","label_key":"A","cue":"visible detail","decision_reason":"reason for this choice"}]}. The example illustrates format. Use the actual keys and boxes from the target. Coordinates are left, top, right, bottom on a 0 to 1000 scale for each axis.'
++FORMATS = {
++    "box2d": ('Return JSON only, with this structure: {"detections":[{"box_2d":[x_min,y_min,x_max,y_max],"alias":"A","label_key":"A","cue":"visible detail","decision_reason":"reason for this choice"}]}. '
++              'Replace x_min, y_min, x_max, y_max with integers: the drive\'s left, top, right and bottom edges in the target image, normalized between 0 and 1000 on each axis.'),
++    "pixel": ('Return JSON only, with this structure: {"detections":[{"bbox_px":[x_min,y_min,x_max,y_max],"alias":"A","label_key":"A","cue":"visible detail","decision_reason":"reason for this choice"}]}. '
++              'The target image is {w} pixels wide and {h} pixels tall. Replace x_min, y_min, x_max, y_max with integer pixel coordinates of the drive\'s left, top, right and bottom edges in the target image.'),
++    "unit": ('Return JSON only, with this structure: {"detections":[{"bbox":[x_min,y_min,x_max,y_max],"alias":"A","label_key":"A","cue":"visible detail","decision_reason":"reason for this choice"}]}. '
++             'Replace x_min, y_min, x_max, y_max with decimals between 0 and 1: the drive\'s left, top, right and bottom edges as fractions of the target image width and height.'),
++}
++KEYS = {"box2d": "box_2d", "pixel": "bbox_px", "unit": "bbox"}
++
++
++def prompt_text(text, size):
++    if BOX_FORMAT == "orig":
++        return text
++    if text.count(ORIG_FORMAT) != 1:
++        raise ValueError("Prompt does not contain the expected format sentence")
++    return text.replace(ORIG_FORMAT, FORMATS[BOX_FORMAT].replace("{w}", str(size[0])).replace("{h}", str(size[1])))
++
++
++def to_bbox_1000(content, size):
++    """Rewrite boxes from the requested format into bbox_1000 (clamped to the image)."""
++    if BOX_FORMAT == "orig":
++        return content
++    obj = json.loads(content)
++    if not isinstance(obj, dict) or not isinstance(obj.get("detections"), list):
++        return content
++    key = KEYS[BOX_FORMAT]
++    for item in obj["detections"]:
++        if not isinstance(item, dict):
++            continue
++        box = item.pop(key, None)
++        if box is None and "bbox_1000" in item:
++            box = item.pop("bbox_1000")
++        if isinstance(box, list) and len(box) == 4 and all(type(v) in (int, float) for v in box):
++            if BOX_FORMAT == "pixel":
++                scale = [1000 / size[0], 1000 / size[1]] * 2
++            elif BOX_FORMAT == "unit":
++                scale = [1000] * 4
++            else:
++                scale = [1] * 4
++            box = [min(1000, max(0, round(v * f, 1))) for v, f in zip(box, scale)]
++        item["bbox_1000"] = box
++    return json.dumps(obj)
++
+ 
+ def sha(path):
+     return digest(path.read_bytes())
+@@ -219,9 +267,9 @@
+     return {"type": "image_url", "image_url": {"url": url}}
+ 
+ 
+-def request_body(folder, job, model, settings):
++def request_body(folder, job, model, settings, size=None):
+     views = {"all-views": VIEWS, "front-only": VIEWS[:1], "names-only": ()}[job["arm"]]
+-    content = [{"type": "text", "text": (folder / "prompt.txt").read_text()}]
++    content = [{"type": "text", "text": prompt_text((folder / "prompt.txt").read_text(), size)}]
+     content.extend(image_item(folder / f"{v}.jpg") for v in views)
+     content.append(image_item(folder / "targets" / (job["case"] + ".jpg")))
+     return {
+@@ -237,6 +285,8 @@
+         answer.get("refusal") or answer.get("abstain") or answer.get("abstained")
+     ):
+         raise ValueError("Model declined the request")
++    content = to_bbox_1000(content, size)
++    answer = json.loads(content)
+     boxes = detections(content, tuple(size))
+     for pred, d in zip(boxes, answer["detections"], strict=True):
+         key = d["label_key"]
+@@ -529,6 +579,8 @@
+ 
+ 
+ def benchmark(a):
++    global BOX_FORMAT
++    BOX_FORMAT = a.box_format
+     agent = getattr(a, "agent_command", None)
+     if agent == []:
+         raise ValueError("--agent-command requires an executable")
+@@ -568,8 +620,8 @@
+         {}
+         if a.minimal_request or codex or agent
+         else {
+-            "temperature": 0,
+-            "seed": 42,
++            "temperature": a.temperature,
++            "seed": a.sample_seed,
+             "max_tokens": 1536,
+             "response_format": {"type": "json_object"},
+             "stream": False,
+@@ -596,6 +648,7 @@
+         "endpoint": a.endpoint,
+         "inference_server_operator_reported": setup,
+         "decoding": settings,
++        "box_format": a.box_format,
+         "timeout_s": a.timeout,
+         "client": {
+             "platform": platform.platform(),
+@@ -664,7 +717,7 @@
+                         status="interrupted", error="Previous request outcome unknown"
+                     )
+                 else:
+-                    body = request_body(a.plan, job, a.model, settings)
++                    body = request_body(a.plan, job, a.model, settings, c["size"])
+                     request = a.out / "requests" / path.name
+                     save(request, body)
+                     event = {
+@@ -823,6 +876,9 @@
+     p.add_argument("--timeout", type=float, default=120)
+     p.add_argument("--minimal-request", action="store_true")
+     p.add_argument("--resume", action="store_true")
++    p.add_argument("--temperature", type=float, default=0)
++    p.add_argument("--sample-seed", type=int, default=42)
++    p.add_argument("--box-format", choices=("orig", "box2d", "pixel", "unit"), default="orig")
+     p.set_defaults(matrix_action=benchmark)
+     p = sub.add_parser(
+         "matrix-rescore",

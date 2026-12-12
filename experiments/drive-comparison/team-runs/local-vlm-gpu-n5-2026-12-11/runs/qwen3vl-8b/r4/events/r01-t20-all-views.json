@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-all-views",
+  "case": "t20",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:57:57.780417+00:00",
+  "request_file": "requests\\r01-t20-all-views.json",
+  "request_sha256": "3e06fdeab586d2457995498f95dbdde843dd8cd63ee739a1b2af0404b579bd2c",
+  "input_image_count": 4,
+  "request_ms": 23250.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 313,
+    "total_tokens": 4899
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        69,
+        347,
+        164,
+        451
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo and label",
+      "decision_reason": "matches B / front and B / angled views, black Seagate casing"
+    },
+    {
+      "alias": "A",
+      "box": [
+        162,
+        344,
+        248,
+        449
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB capacity",
+      "decision_reason": "matches A / front and A / angled views, blue WD label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        252,
+        344,
+        337,
+        449
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB capacity",
+      "decision_reason": "matches A / front and A / angled views, blue WD label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        335,
+        342,
+        430,
+        449
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB",
+      "decision_reason": "matches C / front and C / angled views, white Seagate label with 250 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B3Z7RMVSKLWPQUJROI2POB4OZH\",\"object\":\"chat.completion\",\"created\":1796986701,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [144, 542, 342, 704], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, visible Seagate logo and label\\\", \\\"decision_reason\\\": \\\"matches B / front and B / angled views, black Seagate casing\\\"}, {\\\"bbox_1000\\\": [337, 538, 516, 702], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label with 1.0TB capacity\\\", \\\"decision_reason\\\": \\\"matches A / front and A / angled views, blue WD label\\\"}, {\\\"bbox_1000\\\": [525, 538, 702, 702], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label with 1.0TB capacity\\\", \\\"decision_reason\\\": \\\"matches A / front and A / angled views, blue WD label\\\"}, {\\\"bbox_1000\\\": [697, 534, 896, 702], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB\\\", \\\"decision_reason\\\": \\\"matches C / front and C / angled views, white Seagate label with 250 GB\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":313,\"total_tokens\":4899}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B3Z7RMVSKLWPQUJROI2POB4OZH",
+  "finished_utc": "2026-12-11T10:58:21.069532+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8893680855053441
+    }
+  ]
+}

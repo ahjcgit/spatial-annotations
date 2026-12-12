@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:44:55.362183+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "60f07d502dd79b4afd3fd4c18a0b9c31b62bdf5a24a0b5e2fbd83912d168620b",
+  "input_image_count": 2,
+  "request_ms": 27375.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 446,
+    "total_tokens": 2261
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        29,
+        333,
+        134,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'Seagate' and '2TB' partially visible behind the transparent plastic",
+      "decision_reason": "The drive matches the black Seagate 2TB model (B) based on the black front and partial label visibility, despite being covered by plastic"
+    },
+    {
+      "alias": "A",
+      "box": [
+        120,
+        333,
+        206,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo and '1TB' text visible",
+      "decision_reason": "The blue label on the front, along with the 'WD' branding, confirms it is the Blue WD drive (A)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        333,
+        307,
+        422
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' text and barcode on the side",
+      "decision_reason": "The 'Seagate' branding and '500 GB' capacity clearly identify this as the White Seagate 500 GB drive (D)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        322,
+        326,
+        432,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' partially visible",
+      "decision_reason": "The white front with 'Seagate' branding and smaller capacity ('250 GB') on the label matches the White Seagate 250 GB drive (C)"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MTYCLLYV4QWWGMDS2ELGAEWAS6\",\"object\":\"chat.completion\",\"created\":1796996722,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.06, 0.52, 0.28, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front with 'Seagate' and '2TB' partially visible behind the transparent plastic\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the black Seagate 2TB model (B) based on the black front and partial label visibility, despite being covered by plastic\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.25, 0.52, 0.43, 0.66],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo and '1TB' text visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue label on the front, along with the 'WD' branding, confirms it is the Blue WD drive (A)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.52, 0.64, 0.66],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500 GB' text and barcode on the side\\\",\\n      \\\"decision_reason\\\": \\\"The 'Seagate' branding and '500 GB' capacity clearly identify this as the White Seagate 500 GB drive (D)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.67, 0.51, 0.9, 0.66],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '250 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The white front with 'Seagate' branding and smaller capacity ('250 GB') on the label matches the White Seagate 250 GB drive (C)\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":446,\"total_tokens\":2261}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MTYCLLYV4QWWGMDS2ELGAEWAS6",
+  "finished_utc": "2026-12-11T13:45:22.762458+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

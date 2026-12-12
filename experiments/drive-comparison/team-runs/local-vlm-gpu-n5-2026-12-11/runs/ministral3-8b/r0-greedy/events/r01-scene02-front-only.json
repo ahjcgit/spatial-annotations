@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:13:48.097079+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "a6b3dff8ca5ef64da12d2b3ee8310d9d41d1d7bc5296d469d660219a4d055b25",
+  "input_image_count": 2,
+  "request_ms": 21704.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 349,
+    "total_tokens": 2173
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        256,
+        182,
+        333
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and '1.0TB' text visible",
+      "decision_reason": "The drive has a blue label with 'WD' and '1.0TB' clearly visible, matching the catalog entry for A: Blue WD."
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        256,
+        240,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Desktop HDD' and '500 GB' partially visible",
+      "decision_reason": "The drive has a white Seagate label with 'Desktop HDD' and '500 GB' visible, matching the catalog entry for D: White Seagate 500 GB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        307,
+        192,
+        371
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible",
+      "decision_reason": "The drive has a white Seagate label with '250 GB' visible, matching the catalog entry for C: White Seagate 250 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6227STQ2BYOFN3ZGETLONWF2S4\",\"object\":\"chat.completion\",\"created\":1796912049,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [250, 400, 380, 520],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label and '1.0TB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1.0TB' clearly visible, matching the catalog entry for A: Blue WD.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [380, 400, 500, 520],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Desktop HDD' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label with 'Desktop HDD' and '500 GB' visible, matching the catalog entry for D: White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [280, 480, 400, 580],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label with '250 GB' visible, matching the catalog entry for C: White Seagate 250 GB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":349,\"total_tokens\":2173}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6227STQ2BYOFN3ZGETLONWF2S4",
+  "finished_utc": "2026-12-10T14:14:09.871580+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

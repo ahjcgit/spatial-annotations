@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T13:28:59.414843+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "235673f27d5e409f51fb9714392f95fc6d416a6d457c9c464d7357da6e411abe",
+  "input_image_count": 2,
+  "request_ms": 19547.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 259,
+    "total_tokens": 2671
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        262,
+        269,
+        400
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "The blue label and '1.0TB' text match the registered drive A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        184,
+        329,
+        292
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label",
+      "decision_reason": "The black label and Seagate branding match the registered drive B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        259,
+        292,
+        353,
+        408
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB",
+      "decision_reason": "The white label and '250 GB' text match the registered drive C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        132,
+        283,
+        204,
+        400
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 500 GB",
+      "decision_reason": "The white label and '500GB' text match the registered drive D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3MHD3Z6NRZX237XNCP2OJDW674\",\"object\":\"chat.completion\",\"created\":1796909359,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[300,410,560,625],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue WD label with 1.0TB\\\",\\\"decision_reason\\\":\\\"The blue label and '1.0TB' text match the registered drive A.\\\"},{\\\"bbox_1000\\\":[475,288,685,456],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black Seagate label\\\",\\\"decision_reason\\\":\\\"The black label and Seagate branding match the registered drive B.\\\"},{\\\"bbox_1000\\\":[540,456,735,638],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white Seagate label with 250 GB\\\",\\\"decision_reason\\\":\\\"The white label and '250 GB' text match the registered drive C.\\\"},{\\\"bbox_1000\\\":[275,442,425,625],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white Seagate label with 500 GB\\\",\\\"decision_reason\\\":\\\"The white label and '500GB' text match the registered drive D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":259,\"total_tokens\":2671}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3MHD3Z6NRZX237XNCP2OJDW674",
+  "finished_utc": "2026-12-10T13:29:19.061087+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 4,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9449064449064449,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.9234417344173442,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 2,
+      "iou": 0.8455882352941176,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.7899474868717179,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "D",
+      "display_matches_body": false
+    }
+  ]
+}

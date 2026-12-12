@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T11:35:19.362847+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "87289165e53dd55b4c06932a0f1ab4399112ed0887477636c4d7f498937e209f",
+  "input_image_count": 1,
+  "request_ms": 24718.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 297,
+    "total_tokens": 1622
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        342,
+        246,
+        413
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue casing",
+      "decision_reason": "the drive has a distinct blue casing, matching the 'Blue WD' catalog entry"
+    },
+    {
+      "alias": "B",
+      "box": [
+        217,
+        293,
+        279,
+        328
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing",
+      "decision_reason": "the drive has a black casing, matching the 'Black Seagate 2 TB' catalog entry"
+    },
+    {
+      "alias": "B",
+      "box": [
+        239,
+        387,
+        305,
+        469
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing",
+      "decision_reason": "the drive has a black casing, matching the 'Black Seagate 2 TB' catalog entry"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        423,
+        260,
+        534
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing",
+      "decision_reason": "the drive has a white casing, matching the 'White Seagate 250 GB' catalog entry"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-H2JBNQAPQ2N5D37SFWNBYPLHB5\",\"object\":\"chat.completion\",\"created\":1796988944,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [330, 534, 513, 645], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue casing\\\", \\\"decision_reason\\\": \\\"the drive has a distinct blue casing, matching the 'Blue WD' catalog entry\\\"}, {\\\"bbox_1000\\\": [452, 458, 582, 513], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing\\\", \\\"decision_reason\\\": \\\"the drive has a black casing, matching the 'Black Seagate 2 TB' catalog entry\\\"}, {\\\"bbox_1000\\\": [497, 605, 635, 733], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing\\\", \\\"decision_reason\\\": \\\"the drive has a black casing, matching the 'Black Seagate 2 TB' catalog entry\\\"}, {\\\"bbox_1000\\\": [330, 661, 542, 835], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing\\\", \\\"decision_reason\\\": \\\"the drive has a white casing, matching the 'White Seagate 250 GB' catalog entry\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":297,\"total_tokens\":1622}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-H2JBNQAPQ2N5D37SFWNBYPLHB5",
+  "finished_utc": "2026-12-11T11:35:44.161610+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 4,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 3,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.9273504273504274,
+      "id_correct": false,
+      "confirmed_key": "D",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9250535331905781,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9216117216117216,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "C",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 1,
+      "iou": 0.9033665835411472,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    }
+  ]
+}

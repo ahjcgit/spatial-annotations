@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:03:26.134399+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "c7de1702ac2f7f78f9f4b5113a8b11c0b57108c283c021563b50f7399ee5e758",
+  "input_image_count": 2,
+  "request_ms": 21547.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 346,
+    "total_tokens": 2161
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        125,
+        358,
+        221,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' label and 2TB reference on sticker",
+      "decision_reason": "The drive is black with the Seagate logo and partially visible text indicating 2TB capacity, matching catalog entry B"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        358,
+        278,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver drive with 'Seagate Desktop HDD' and 500GB label",
+      "decision_reason": "The silver drive shows the 'Seagate Desktop HDD' logo and the 500GB capacity sticker, matching catalog entry D"
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        358,
+        206,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "silver drive with 'Seagate' label and 250GB reference on sticker",
+      "decision_reason": "The drive is silver, partially covered, but the visible 'Seagate' branding and smaller size relative to D align with the 250GB Seagate drive (catalog entry C)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VHNL2ABGLAGW3XHMTD3THQE532\",\"object\":\"chat.completion\",\"created\":1796990627,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.26, 0.56, 0.46, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color with 'Seagate' label and 2TB reference on sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the Seagate logo and partially visible text indicating 2TB capacity, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.56, 0.58, 0.63],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"silver drive with 'Seagate Desktop HDD' and 500GB label\\\",\\n            \\\"decision_reason\\\": \\\"The silver drive shows the 'Seagate Desktop HDD' logo and the 500GB capacity sticker, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.56, 0.43, 0.61],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"silver drive with 'Seagate' label and 250GB reference on sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive is silver, partially covered, but the visible 'Seagate' branding and smaller size relative to D align with the 250GB Seagate drive (catalog entry C)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":346,\"total_tokens\":2161}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VHNL2ABGLAGW3XHMTD3THQE532",
+  "finished_utc": "2026-12-11T12:03:47.711000+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

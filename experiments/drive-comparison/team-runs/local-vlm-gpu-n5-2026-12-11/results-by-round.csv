@@ -1,0 +1,19 @@
+model,round,temperature,seed,box_format,scene_correct_names-only_of18,scene_correct_front-only_of18,scene_correct_all-views_of18,scene_correct_total_of54,occupied_correct_names-only_of16,occupied_correct_front-only_of16,occupied_correct_all-views_of16,empty_clear_names-only_of4,empty_clear_front-only_of4,empty_clear_all-views_of4,scene_boxes_iou50_of54,scene_median_best_iou,valid_of75,invalid_reasons,median_request_s
+Qwen3-VL 8B Instruct,r0-greedy,0,42,orig,5,8,15,28,5,9,8,4,4,4,51,0.909,74,Invalid normalized bounding box x1,22.5
+Qwen3-VL 8B Instruct,r1,0.7,1,orig,5,12,12,29,5,9,8,4,4,4,54,0.909,75,,22.4
+Qwen3-VL 8B Instruct,r2,0.7,2,orig,5,15,11,31,6,10,8,4,4,4,51,0.921,75,,22.7
+Qwen3-VL 8B Instruct,r3,0.7,3,orig,5,10,13,28,4,7,8,4,4,4,52,0.916,74,Invalid normalized bounding box x1,20.6
+Qwen3-VL 8B Instruct,r4,0.7,4,orig,6,5,12,23,7,9,8,4,4,4,43,0.922,72,Invalid normalized bounding box x3,20.6
+Qwen3-VL 8B Instruct,r5,0.7,5,orig,4,10,12,26,5,9,8,4,4,4,52,0.909,75,,24.3
+Ministral 3 8B,r0-greedy,0,42,orig,0,0,0,0,0,0,0,4,4,4,0,0.042,75,,26.2
+Ministral 3 8B,r1,0.7,1,unit,1,2,1,4,0,2,1,3,2,4,9,0.238,69,Invalid alias x2; Invalid normalized bounding box x4,26.0
+Ministral 3 8B,r2,0.7,2,unit,0,2,1,3,1,0,0,4,4,4,8,0.262,74,Invalid alias x1,26.4
+Ministral 3 8B,r3,0.7,3,unit,0,0,0,0,0,1,0,3,3,2,2,0.179,72,Invalid alias x2; Invalid normalized bounding box x1,26.1
+Ministral 3 8B,r4,0.7,4,unit,2,1,1,4,0,0,0,4,4,4,9,0.289,72,Invalid alias x3,25.6
+Ministral 3 8B,r5,0.7,5,unit,1,1,0,2,0,1,0,4,4,4,8,0.249,74,Invalid alias x1,26.2
+MiniCPM-V 8B,r0-greedy,0,42,orig,0,0,0,0,0,0,0,3,4,4,2,0.055,72,Invalid alias x2; Invalid normalized bounding box x1,17.9
+MiniCPM-V 8B,r1,0.7,1,box2d,0,0,0,0,0,0,0,4,3,3,2,0.144,60,Incomplete completion x11; Invalid normalized bounding box x1; Missing decision_reason x3,13.6
+MiniCPM-V 8B,r2,0.7,2,box2d,0,0,0,0,0,0,0,4,4,3,0,0.087,64,Incomplete completion x4; Invalid normalized bounding box x2; Missing decision_reason x5,11.2
+MiniCPM-V 8B,r3,0.7,3,box2d,1,1,0,2,0,0,0,4,4,1,3,0.094,63,Incomplete completion x9; Invalid normalized bounding box x2; Missing decision_reason x1,10.2
+MiniCPM-V 8B,r4,0.7,4,box2d,0,0,0,0,1,0,0,4,4,1,3,0.086,56,Incomplete completion x16; Invalid alias x2; Invalid normalized bounding box x1,14.0
+MiniCPM-V 8B,r5,0.7,5,box2d,0,0,0,0,0,0,0,4,4,2,2,0.079,61,Incomplete completion x12; Missing decision_reason x2,10.6

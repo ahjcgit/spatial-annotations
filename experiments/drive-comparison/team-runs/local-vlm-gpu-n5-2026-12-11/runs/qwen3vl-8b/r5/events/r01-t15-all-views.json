@@ -1,0 +1,94 @@
+{
+  "id": "r01-t15-all-views",
+  "case": "t15",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:21:38.330516+00:00",
+  "request_file": "requests\\r01-t15-all-views.json",
+  "request_sha256": "ea7c70deded49b6d344293f0cdebb4aca0b2df66ce68fdfa5bda529007f7221c",
+  "input_image_count": 4,
+  "request_ms": 18812.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 234,
+    "total_tokens": 4820
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        46,
+        334,
+        141,
+        449
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches the front view of drive C in the catalog images."
+    },
+    {
+      "alias": "B",
+      "box": [
+        141,
+        328,
+        235,
+        444
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' visible",
+      "decision_reason": "Matches the front view of drive B in the catalog images."
+    },
+    {
+      "alias": "A",
+      "box": [
+        242,
+        328,
+        334,
+        440
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "Matches the front view of drive A in the catalog images."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GYVDC2DQ7RA3UQ4WOJS4JUZ6DO\",\"object\":\"chat.completion\",\"created\":1796988117,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [95, 522, 294, 702], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\", \\\"decision_reason\\\": \\\"Matches the front view of drive C in the catalog images.\\\"}, {\\\"bbox_1000\\\": [294, 512, 489, 693], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black label with 'Seagate' visible\\\", \\\"decision_reason\\\": \\\"Matches the front view of drive B in the catalog images.\\\"}, {\\\"bbox_1000\\\": [504, 512, 695, 688], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\", \\\"decision_reason\\\": \\\"Matches the front view of drive A in the catalog images.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":234,\"total_tokens\":4820}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GYVDC2DQ7RA3UQ4WOJS4JUZ6DO",
+  "finished_utc": "2026-12-11T11:21:57.182126+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.8986567855488652
+    }
+  ]
+}

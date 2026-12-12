@@ -1,0 +1,50 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:02:40.283168+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "8ac1b1834f5e2028a05da28b001fe8276cd0a4476d8cc74f23fdb78ec02317eb",
+  "input_image_count": 4,
+  "request_ms": 11797.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 234,
+    "total_tokens": 1709
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YSA3P3SBT7MOXKTUTVIETS6JO2\",\"object\":\"chat.completion\",\"created\":1797001372,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,345,685,685],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Visible label with 1.0TB, WD, and Western Digital markings, indicating it's a registered drive of that make and model\\\"},{\\\"box_2d\\\":[605,345,875,685],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with Seagate and 2 TB marking, indicating it's a registered drive of that make and model\\\"},{\\\"box_2d\\\":[115,345,345,685],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with Seagate and P marking, indicating it's a registered drive of that make and model\\\"},{\\\"box_2d\\\":[490,345,720,685],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with Seagate and Desktop HDD marking, indicating it's a registered drive of that make and model\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":234,\"total_tokens\":1709}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YSA3P3SBT7MOXKTUTVIETS6JO2",
+  "error": "Missing decision_reason",
+  "finished_utc": "2026-12-11T15:02:52.089366+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-names-only",
+  "case": "t02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:30:12.222424+00:00",
+  "request_file": "requests\\r01-t02-names-only.json",
+  "request_sha256": "c102131df3eae1b60a00d9289270d737a2636e526a818eefd326edf552d9d1fd",
+  "input_image_count": 1,
+  "request_ms": 18781.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 271,
+    "total_tokens": 1596
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        100,
+        364,
+        164,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, 250 GB label",
+      "decision_reason": "The drive has a white casing and the visible label indicates 250 GB, matching catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        362,
+        226,
+        432
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing, 500 GB label",
+      "decision_reason": "The drive has a white casing and the visible label indicates 500 GB, matching catalog D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        291,
+        362,
+        356,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD logo and casing",
+      "decision_reason": "The drive has a distinct blue WD logo and casing, matching catalog A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MIA36FBCE6V7T4LWNFE2W65UIB\",\"object\":\"chat.completion\",\"created\":1796988631,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [208, 568, 341, 680],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing, 250 GB label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white casing and the visible label indicates 250 GB, matching catalog C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [350, 565, 471, 675],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white casing, 500 GB label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white casing and the visible label indicates 500 GB, matching catalog D.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [606, 565, 741, 675],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD logo and casing\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue WD logo and casing, matching catalog A.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":271,\"total_tokens\":1596}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MIA36FBCE6V7T4LWNFE2W65UIB",
+  "finished_utc": "2026-12-11T11:30:31.059470+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

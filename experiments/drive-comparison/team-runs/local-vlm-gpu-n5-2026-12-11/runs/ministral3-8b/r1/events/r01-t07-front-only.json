@@ -1,0 +1,94 @@
+{
+  "id": "r01-t07-front-only",
+  "case": "t07",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:12:47.609884+00:00",
+  "request_file": "requests\\r01-t07-front-only.json",
+  "request_sha256": "ad476e8ec2996e8b56a04730aa904cae270334a222fa7dcf499d0669395c8d11",
+  "input_image_count": 2,
+  "request_ms": 20562.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 323,
+    "total_tokens": 2138
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        134,
+        314,
+        221,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label and 2TB capacity indication",
+      "decision_reason": "The drive is black, has a clear Seagate branding, and has a 2TB capacity label visible on the front, matching catalog entry B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        211,
+        333,
+        302,
+        493
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label and 1TB capacity indication",
+      "decision_reason": "The drive has a blue label with 1TB capacity, matching the WD Blue catalog entry (A). The sticker confirms the model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        293,
+        333,
+        379,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding with 'Desktop HDD' and 500GB capacity label",
+      "decision_reason": "The drive has a Seagate label and the front clearly shows 'Desktop HDD' along with '500 GB' capacity, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RBT3ZZYJ3NBXHQXFPEV3H5H6SG\",\"object\":\"chat.completion\",\"created\":1796991188,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.28, 0.49, 0.46, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate label and 2TB capacity indication\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, has a clear Seagate branding, and has a 2TB capacity label visible on the front, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.52, 0.63, 0.77],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label and 1TB capacity indication\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 1TB capacity, matching the WD Blue catalog entry (A). The sticker confirms the model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.61, 0.52, 0.79, 0.8],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate branding with 'Desktop HDD' and 500GB capacity label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a Seagate label and the front clearly shows 'Desktop HDD' along with '500 GB' capacity, matching catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":323,\"total_tokens\":2138}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RBT3ZZYJ3NBXHQXFPEV3H5H6SG",
+  "finished_utc": "2026-12-11T12:13:08.210047+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 1,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 1,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5191650853889943
+    }
+  ]
+}

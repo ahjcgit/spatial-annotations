@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T12:50:04.723950+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "e8a4e241b11c46b74a05dadaa5ffd2cb9625827b16c8e7e3106e38c1acd47922",
+  "input_image_count": 1,
+  "request_ms": 29969.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 499,
+    "total_tokens": 1746
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7JKRD7OVYTRLDULTNZ65GKXVCN\",\"object\":\"chat.completion\",\"created\":1796993434,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.28, 0.51, 0.43, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '250 GB' partially visible on the right side of the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white casing with a white Seagate label that aligns with the 250 GB model in the catalog. This matches catalog key 'C' (White Seagate 250 GB) best.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.48, 0.56, 0.68],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' partially visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white casing with a larger white Seagate label that is consistent with the 500 GB model in the catalog. This matches catalog key 'D' (White Seagate 500 GB) best.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.42, 0.51, 0.55],\\n            \\\"alias\\\": \\\"E\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate label visible near the middle left of the drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black casing with a black Seagate label, which matches the description of a Black Seagate 2 TB drive in the catalog. This matches catalog key 'B' best.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.47, 0.67, 0.64],\\n            \\\"alias\\\": \\\"F\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black casing, partially visible black Seagate logo and label\\\",\\n            \\\"decision_reason\\\": \\\"The drive appears to have a black casing with a partially visible black Seagate label, which matches the Black Seagate 2 TB description from the catalog. This matches catalog key 'B' best.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":499,\"total_tokens\":1746}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7JKRD7OVYTRLDULTNZ65GKXVCN",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T12:50:34.730525+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

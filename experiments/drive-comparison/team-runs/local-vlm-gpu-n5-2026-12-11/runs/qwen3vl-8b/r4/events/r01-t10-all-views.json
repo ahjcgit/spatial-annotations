@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-all-views",
+  "case": "t10",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:59:55.837986+00:00",
+  "request_file": "requests\\r01-t10-all-views.json",
+  "request_sha256": "b224a0c304512d613eb6f2a007ce291d9932f499ce01047d5cb67bf15f9ebaab",
+  "input_image_count": 4,
+  "request_ms": 24437.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 307,
+    "total_tokens": 4893
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        84,
+        312,
+        156,
+        417
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, Seagate logo visible",
+      "decision_reason": "Matches the black Seagate 2 TB drive from the catalog images"
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        312,
+        228,
+        395
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "Matches the blue WD 1.0TB drive from the catalog images"
+    },
+    {
+      "alias": "C",
+      "box": [
+        228,
+        306,
+        300,
+        395
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB",
+      "decision_reason": "Matches the white Seagate 250 GB drive from the catalog images"
+    },
+    {
+      "alias": "D",
+      "box": [
+        300,
+        310,
+        372,
+        395
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 500 GB",
+      "decision_reason": "Matches the white Seagate 500 GB drive from the catalog images"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7LF7WB7C47ZVBCWMHRMNWBGAUW\",\"object\":\"chat.completion\",\"created\":1796986820,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [175, 488, 325, 651], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, Seagate logo visible\\\", \\\"decision_reason\\\": \\\"Matches the black Seagate 2 TB drive from the catalog images\\\"}, {\\\"bbox_1000\\\": [325, 488, 475, 617], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label with 1.0TB\\\", \\\"decision_reason\\\": \\\"Matches the blue WD 1.0TB drive from the catalog images\\\"}, {\\\"bbox_1000\\\": [475, 478, 625, 617], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB\\\", \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive from the catalog images\\\"}, {\\\"bbox_1000\\\": [625, 485, 775, 617], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with 500 GB\\\", \\\"decision_reason\\\": \\\"Matches the white Seagate 500 GB drive from the catalog images\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":307,\"total_tokens\":4893}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7LF7WB7C47ZVBCWMHRMNWBGAUW",
+  "finished_utc": "2026-12-11T11:00:20.298749+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8144946808510638
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:42:45.008818+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "4030ba067f73af0bff6ed770baa0c61680215d65e7ab640d30d6e26e08d66902",
+  "input_image_count": 2,
+  "request_ms": 11844.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 240,
+    "total_tokens": 1051
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        97,
+        125,
+        203,
+        303
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white label with blue accents on a silver drive case",
+      "decision_reason": "visible details match A in the catalog"
+    },
+    {
+      "alias": "B",
+      "box": [
+        243,
+        116,
+        394,
+        280
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label on a silver drive case with a green label on the bottom right",
+      "decision_reason": "visible details match B in the catalog"
+    },
+    {
+      "alias": "C",
+      "box": [
+        197,
+        118,
+        262,
+        292
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label on a silver drive case with a green label on the bottom right",
+      "decision_reason": "visible details match C in the catalog"
+    },
+    {
+      "alias": "D",
+      "box": [
+        289,
+        115,
+        426,
+        295
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "black label on a silver drive case with a green label on the bottom right",
+      "decision_reason": "visible details match D in the catalog"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4WSHT3R4FKMCDCO24SQNVGVHOA\",\"object\":\"chat.completion\",\"created\":1797003776,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[202,195,423,474],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white label with blue accents on a silver drive case\\\",\\\"decision_reason\\\":\\\"visible details match A in the catalog\\\"},{\\\"box_2d\\\":[507,181,820,437],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black label on a silver drive case with a green label on the bottom right\\\",\\\"decision_reason\\\":\\\"visible details match B in the catalog\\\"},{\\\"box_2d\\\":[410,184,545,456],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label on a silver drive case with a green label on the bottom right\\\",\\\"decision_reason\\\":\\\"visible details match C in the catalog\\\"},{\\\"box_2d\\\":[602,180,888,461],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"black label on a silver drive case with a green label on the bottom right\\\",\\\"decision_reason\\\":\\\"visible details match D in the catalog\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":240,\"total_tokens\":1051}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4WSHT3R4FKMCDCO24SQNVGVHOA",
+  "finished_utc": "2026-12-11T15:42:56.884146+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

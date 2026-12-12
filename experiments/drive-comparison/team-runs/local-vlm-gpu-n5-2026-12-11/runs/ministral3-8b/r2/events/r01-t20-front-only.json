@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:40:44.638856+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "a645bd50c23e512e6502a12a74690aecad3516f120b2cfb3aa9061c4ef697e40",
+  "input_image_count": 2,
+  "request_ms": 29016.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 474,
+    "total_tokens": 2289
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "D",
+      "box": [
+        48,
+        333,
+        144,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold metal casing with 'Seagate Backup HDD' label",
+      "decision_reason": "The front label shows the 'Seagate' logo with 'Backup HDD' and a 500 GB sticker (inferred from catalog comparison, similar model to the catalog example)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        339,
+        230,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "gold metal casing with 'Seagate' and capacity label indicating 250 GB",
+      "decision_reason": "The drive\u2019s size and label text ('ST3250312AS') match the 250 GB Seagate model shown in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        333,
+        312,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' capacity sticker",
+      "decision_reason": "The visible blue 'WD' sticker and 1TB label align with the catalog\u2019s blue WD drive (though the catalog shows 1TB, the presence of blue and capacity text suggest matching key 'A')."
+    },
+    {
+      "alias": "B",
+      "box": [
+        307,
+        333,
+        408,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with 'ST32000542AS' and black Seagate label indicating 2TB",
+      "decision_reason": "The black casing and the 2TB capacity label (partially visible) align with the catalog\u2019s black Seagate 2TB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-73PBOVDBEIBGSS5HQFC2SHQ3OT\",\"object\":\"chat.completion\",\"created\":1796992873,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.52, 0.3, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"gold metal casing with 'Seagate Backup HDD' label\\\",\\n      \\\"decision_reason\\\": \\\"The front label shows the 'Seagate' logo with 'Backup HDD' and a 500 GB sticker (inferred from catalog comparison, similar model to the catalog example).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.53, 0.48, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"gold metal casing with 'Seagate' and capacity label indicating 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"The drive\u2019s size and label text ('ST3250312AS') match the 250 GB Seagate model shown in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.52, 0.65, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' capacity sticker\\\",\\n      \\\"decision_reason\\\": \\\"The visible blue 'WD' sticker and 1TB label align with the catalog\u2019s blue WD drive (though the catalog shows 1TB, the presence of blue and capacity text suggest matching key 'A').\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.64, 0.52, 0.85, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with 'ST32000542AS' and black Seagate label indicating 2TB\\\",\\n      \\\"decision_reason\\\": \\\"The black casing and the 2TB capacity label (partially visible) align with the catalog\u2019s black Seagate 2TB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":474,\"total_tokens\":2289}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-73PBOVDBEIBGSS5HQFC2SHQ3OT",
+  "finished_utc": "2026-12-11T12:41:13.686187+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.511412429378531
+    }
+  ]
+}

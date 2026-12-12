@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:01:00.020595+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "785e801b6b2b65e7c0427efebbb60ffd61128088edee7b3e9d70b769225759b8",
+  "input_image_count": 1,
+  "request_ms": 28344.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 471,
+    "total_tokens": 1718
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        86,
+        269,
+        158,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' branding and '1TB' capacity visible",
+      "decision_reason": "Drive has a blue color and WD branding, matching the 'Blue WD' catalog entry. Capacity label ('1TB') is not part of the catalog, but color and brand are definitive identifiers."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        282,
+        230,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with partial 'Seagate' branding and '250' visible near capacity label",
+      "decision_reason": "Drive is white with a partial 'Seagate' label, and '250' matches the 'Seagate 250 GB' catalog entry. Capacity label confirms the selection despite size mismatch concerns."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        275,
+        312,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' branding and '500' visible near capacity label",
+      "decision_reason": "Drive is white with Seagate branding and '500' matches the 'Seagate 500 GB' entry. Capacity label aligns with catalog specifications."
+    },
+    {
+      "alias": "B",
+      "box": [
+        322,
+        269,
+        384,
+        378
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'Seagate' branding and '2TB' visible near capacity label",
+      "decision_reason": "Drive is black with Seagate branding and '2TB' capacity matches the 'Black Seagate 2TB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SQE2XJ62MDMSST33EYFVRWLKCW\",\"object\":\"chat.completion\",\"created\":1796997688,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.42, 0.33, 0.63],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' branding and '1TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive has a blue color and WD branding, matching the 'Blue WD' catalog entry. Capacity label ('1TB') is not part of the catalog, but color and brand are definitive identifiers.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.44, 0.48, 0.6],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior with partial 'Seagate' branding and '250' visible near capacity label\\\",\\n            \\\"decision_reason\\\": \\\"Drive is white with a partial 'Seagate' label, and '250' matches the 'Seagate 250 GB' catalog entry. Capacity label confirms the selection despite size mismatch concerns.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.43, 0.65, 0.6],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' branding and '500' visible near capacity label\\\",\\n            \\\"decision_reason\\\": \\\"Drive is white with Seagate branding and '500' matches the 'Seagate 500 GB' entry. Capacity label aligns with catalog specifications.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.67, 0.42, 0.8, 0.59],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior with 'Seagate' branding and '2TB' visible near capacity label\\\",\\n            \\\"decision_reason\\\": \\\"Drive is black with Seagate branding and '2TB' capacity matches the 'Black Seagate 2TB' catalog entry.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":471,\"total_tokens\":1718}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SQE2XJ62MDMSST33EYFVRWLKCW",
+  "finished_utc": "2026-12-11T14:01:28.428491+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

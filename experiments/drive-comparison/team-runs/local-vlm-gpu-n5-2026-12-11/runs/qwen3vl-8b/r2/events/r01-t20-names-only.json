@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:55:33.792127+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "6219b39f5f4109a224f4d102f61cf6bf04290c38c3cf1811fcb95765dcc0563b",
+  "input_image_count": 1,
+  "request_ms": 22875.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 357,
+    "total_tokens": 1682
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        69,
+        341,
+        163,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive on the far left has a blue label, which matches the WD brand in catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        161,
+        339,
+        243,
+        445
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with white text",
+      "decision_reason": "The second drive from the left has a black casing with white text, matching the Seagate 2 TB in catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        252,
+        337,
+        340,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The third drive from the left has a blue label, which matches the WD brand in catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        333,
+        334,
+        429,
+        438
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing and label",
+      "decision_reason": "The fourth drive from the left has a white casing and label, matching the Seagate 250 GB in catalog C."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-O444AMUJXNXMXA45OZPP6R5ACS\",\"object\":\"chat.completion\",\"created\":1796982956,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [144, 533, 340, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has a blue label, which matches the WD brand in catalog A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [336, 529, 507, 695],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with white text\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a black casing with white text, matching the Seagate 2 TB in catalog B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [526, 526, 708, 690],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left has a blue label, which matches the WD brand in catalog A.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [694, 522, 894, 685],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white casing and label\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left has a white casing and label, matching the Seagate 250 GB in catalog C.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":357,\"total_tokens\":1682}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-O444AMUJXNXMXA45OZPP6R5ACS",
+  "finished_utc": "2026-12-11T09:55:56.719896+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9219134051805634
+    }
+  ]
+}

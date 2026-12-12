@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:38:55.414258+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "c1fa668f3da409a248e627d103a4b8c9b740c6b3d25c74a5df54bcd4ecad0e25",
+  "input_image_count": 1,
+  "request_ms": 10187.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 225,
+    "total_tokens": 704
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        130,
+        202,
+        209,
+        369
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "left-most drive with packaging",
+      "decision_reason": "left-most drive has packaging with readable label key A on it"
+    },
+    {
+      "alias": "B",
+      "box": [
+        180,
+        195,
+        260,
+        352
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with black label",
+      "decision_reason": "black drive has a label with readable label key B on it"
+    },
+    {
+      "alias": "C",
+      "box": [
+        289,
+        199,
+        369,
+        361
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with white label",
+      "decision_reason": "white drive has a label with readable label key C on it"
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        195,
+        392,
+        356
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white drive with white label",
+      "decision_reason": "white drive has a label with readable label key D on it"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KOWEMQYN2G3JNSC2FGUMXRHULZ\",\"object\":\"chat.completion\",\"created\":1797007145,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[271,315,436,577],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"left-most drive with packaging\\\",\\\"decision_reason\\\":\\\"left-most drive has packaging with readable label key A on it\\\"},{\\\"box_2d\\\":[376,304,541,550],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive with black label\\\",\\\"decision_reason\\\":\\\"black drive has a label with readable label key B on it\\\"},{\\\"box_2d\\\":[603,311,768,564],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white drive with white label\\\",\\\"decision_reason\\\":\\\"white drive has a label with readable label key C on it\\\"},{\\\"box_2d\\\":[651,304,816,557],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white drive with white label\\\",\\\"decision_reason\\\":\\\"white drive has a label with readable label key D on it\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":225,\"total_tokens\":704}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KOWEMQYN2G3JNSC2FGUMXRHULZ",
+  "finished_utc": "2026-12-11T16:39:05.626933+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

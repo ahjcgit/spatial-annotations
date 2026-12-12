@@ -1,0 +1,107 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:19:46.957124+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "07e2d73c92c469877b5be52e64f8999ad3de8df1cb1c12c7ebd884e279e34142",
+  "input_image_count": 2,
+  "request_ms": 25500.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 378,
+    "total_tokens": 2790
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        36,
+        285,
+        127,
+        379
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo visible",
+      "decision_reason": "Matches the black Seagate 2 TB drive shown in the catalog image B / front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        284,
+        199,
+        379
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text",
+      "decision_reason": "Matches the white Seagate 250 GB drive shown in the catalog image C / front"
+    },
+    {
+      "alias": "A",
+      "box": [
+        199,
+        282,
+        286,
+        376
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "Matches the blue WD 1.0TB drive shown in the catalog image A / front"
+    },
+    {
+      "alias": "D",
+      "box": [
+        286,
+        272,
+        401,
+        379
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' text",
+      "decision_reason": "Matches the white Seagate 500 GB drive shown in the catalog image D / front"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QWV5NSVS4ZY4GGSDOFSVE773JS\",\"object\":\"chat.completion\",\"created\":1796988012,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [75, 446, 265, 592],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with Seagate logo visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the black Seagate 2 TB drive shown in the catalog image B / front\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [250, 444, 415, 592],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 250 GB drive shown in the catalog image C / front\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [415, 440, 595, 588],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the blue WD 1.0TB drive shown in the catalog image A / front\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [595, 425, 835, 592],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' text\\\",\\n      \\\"decision_reason\\\": \\\"Matches the white Seagate 500 GB drive shown in the catalog image D / front\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":378,\"total_tokens\":2790}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QWV5NSVS4ZY4GGSDOFSVE773JS",
+  "finished_utc": "2026-12-11T11:20:12.486436+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.6245296060210429
+    }
+  ]
+}

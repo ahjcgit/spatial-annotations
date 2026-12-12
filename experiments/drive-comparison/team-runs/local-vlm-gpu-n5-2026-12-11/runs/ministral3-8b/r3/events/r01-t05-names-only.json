@@ -1,0 +1,115 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:09:00.668722+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "53b1e78c7b259e2c502a487e8812964cea8cad2d9393ff84a19f199d10b52791",
+  "input_image_count": 1,
+  "request_ms": 32406.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 538,
+    "total_tokens": 1785
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        101,
+        358,
+        158,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'Seagate' and '2 TB' label",
+      "decision_reason": "The drive is black with clear Seagate branding and a label indicating 2 TB capacity, matching the catalog entry for B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        358,
+        221,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with 'Seagate' and smaller capacity label (250 GB)",
+      "decision_reason": "The drive is white with Seagate branding and the label suggests a 250 GB capacity, closely matching the catalog entry for C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        226,
+        358,
+        283,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' and larger capacity label (500 GB)",
+      "decision_reason": "The drive is white with Seagate branding and the label suggests a 500 GB capacity, matching the catalog entry for D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        352,
+        350,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "The drive is white with Seagate branding and the label partially visible, indicating 500 GB capacity, matching catalog entry D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        245,
+        307,
+        298,
+        358
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with partially visible 'Seagate' label underneath",
+      "decision_reason": "While the exact details are partially obscured, the drive appears black with a visible Seagate label, and is situated similarly to the known black 2 TB model."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HNV3WA3IYXJS2HZQ7GVIUOGOG3\",\"object\":\"chat.completion\",\"created\":1796994573,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.21, 0.56, 0.33, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior with 'Seagate' and '2 TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with clear Seagate branding and a label indicating 2 TB capacity, matching the catalog entry for B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.56, 0.46, 0.70],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' and smaller capacity label (250 GB)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and the label suggests a 250 GB capacity, closely matching the catalog entry for C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.47, 0.56, 0.59, 0.70],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' and larger capacity label (500 GB)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and the label suggests a 500 GB capacity, matching the catalog entry for D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.55, 0.73, 0.71],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and the label partially visible, indicating 500 GB capacity, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.51, 0.48, 0.62, 0.56],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black drive with partially visible 'Seagate' label underneath\\\",\\n            \\\"decision_reason\\\": \\\"While the exact details are partially obscured, the drive appears black with a visible Seagate label, and is situated similarly to the known black 2 TB model.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":538,\"total_tokens\":1785}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HNV3WA3IYXJS2HZQ7GVIUOGOG3",
+  "finished_utc": "2026-12-11T13:09:33.164212+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

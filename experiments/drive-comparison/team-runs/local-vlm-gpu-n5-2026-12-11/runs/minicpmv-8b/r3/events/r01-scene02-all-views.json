@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T15:23:18.546210+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "d627000fad0c0c6a3deb72d3bfe7b2dfcc61ee772ea72f6d2dda0136034178cd",
+  "input_image_count": 4,
+  "request_ms": 46343.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 990,
+    "total_tokens": 2465
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WBP4QTJJ64NZATDAP3O72CNG7W\",\"object\":\"chat.completion\",\"created\":1797002644,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        245,\\n        505,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        242,\\n        640,\\n        514\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        525,\\n        490,\\n        797\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        527,\\n        620,\\n        799\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        37,\\n        245,\\n        155,\\n        512\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        368,\\n        245,\\n        610,\\n        512\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        530,\\n        480,\\n        790\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        530,\\n        620,\\n        795\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        805,\\n        465,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible back of drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible back of drive with internal components exposed\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        805,\\n        610,\\n        990\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible back of drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible back of drive with internal components exposed\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        1090,\\n        465,\\n        1275\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible back of drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible back of drive with internal components exposed\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        1090,\\n        610,\\n        1275\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible back of drive\\\",\\n      \\\"decision_reason\\\": \\\"Visible back of drive with internal components exposed\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":990,\"total_tokens\":2465}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WBP4QTJJ64NZATDAP3O72CNG7W",
+  "error": "Invalid normalized bounding box",
+  "finished_utc": "2026-12-11T15:24:04.902346+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

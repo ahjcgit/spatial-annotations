@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:53:17.785593+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "c822a027057b0f46907a5180b2b8a7b639f73fd03268e3ec14b512de05c9830a",
+  "input_image_count": 2,
+  "request_ms": 27515.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 444,
+    "total_tokens": 2259
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        91,
+        384,
+        149,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label, 'Seagate' branding, partially visible '2TB' sticker",
+      "decision_reason": "Black color and visible branding match the 'Black Seagate 2 TB' (B) catalog entry, despite partial obscuration."
+    },
+    {
+      "alias": "D",
+      "box": [
+        158,
+        384,
+        221,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "golden front, 'Seagate', 'Desktop HDD', '500 GB' visible on label",
+      "decision_reason": "Label clearly reads '500 GB', matching the 'White Seagate 500 GB' (D) despite the box being open and gold-colored."
+    },
+    {
+      "alias": "C",
+      "box": [
+        235,
+        384,
+        298,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "golden front, 'Seagate', '250 GB' visible on label",
+      "decision_reason": "Label clearly states '250 GB', matching the 'White Seagate 250 GB' (C), despite the open box."
+    },
+    {
+      "alias": "A",
+      "box": [
+        269,
+        365,
+        365,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker with 'WD' and '1 TB' text, partially visible",
+      "decision_reason": "Blue sticker and visible 'WD' branding match the 'Blue WD' (A), despite the box not being completely open."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ACYZFN36JZMYWQXFXQQEQVYSFC\",\"object\":\"chat.completion\",\"created\":1796990025,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.19, 0.6, 0.31, 0.69],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label, 'Seagate' branding, partially visible '2TB' sticker\\\",\\n            \\\"decision_reason\\\": \\\"Black color and visible branding match the 'Black Seagate 2 TB' (B) catalog entry, despite partial obscuration.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.6, 0.46, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"golden front, 'Seagate', 'Desktop HDD', '500 GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"Label clearly reads '500 GB', matching the 'White Seagate 500 GB' (D) despite the box being open and gold-colored.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.6, 0.62, 0.7],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"golden front, 'Seagate', '250 GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"Label clearly states '250 GB', matching the 'White Seagate 250 GB' (C), despite the open box.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.56, 0.57, 0.76, 0.71],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue sticker with 'WD' and '1 TB' text, partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Blue sticker and visible 'WD' branding match the 'Blue WD' (A), despite the box not being completely open.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":444,\"total_tokens\":2259}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ACYZFN36JZMYWQXFXQQEQVYSFC",
+  "finished_utc": "2026-12-11T11:53:45.337454+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

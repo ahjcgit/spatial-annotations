@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:25:52.042967+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "116f80a68815649b5470c98eec4fd41583cbf2d1916feba5385cd875893ba6d8",
+  "input_image_count": 2,
+  "request_ms": 27094.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 441,
+    "total_tokens": 2256
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        96,
+        307,
+        202,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label, 250 GB text visible on sticker",
+      "decision_reason": "This drive is white and has 'Seagate' branding, matching catalog entry C. The '250 GB' sticker confirms the 250 GB variant."
+    },
+    {
+      "alias": "B",
+      "box": [
+        187,
+        301,
+        283,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel, 'Seagate' branding with '2 TB' partially visible",
+      "decision_reason": "Black color and branding align with catalog entry B, and '2 TB' capacity is consistent with the 2 TB Seagate model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        301,
+        350,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue sticker on top-left corner with '1 TB' text visible",
+      "decision_reason": "The blue color of the sticker and '1 TB' text suggest it is a Western Digital drive from the catalog, matching entry A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        346,
+        294,
+        437,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "golden metallic front with 'Seagate' branding and '500 GB' text visible on sticker",
+      "decision_reason": "The golden color, 'Seagate' branding, and visible '500 GB' text match catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ICX7RDPNXV6XMWH4FRDJKRCQJR\",\"object\":\"chat.completion\",\"created\":1796995579,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.2, 0.48, 0.42, 0.75],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label, 250 GB text visible on sticker\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white and has 'Seagate' branding, matching catalog entry C. The '250 GB' sticker confirms the 250 GB variant.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.47, 0.59, 0.7],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front panel, 'Seagate' branding with '2 TB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"Black color and branding align with catalog entry B, and '2 TB' capacity is consistent with the 2 TB Seagate model.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.53, 0.47, 0.73, 0.69],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue sticker on top-left corner with '1 TB' text visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue color of the sticker and '1 TB' text suggest it is a Western Digital drive from the catalog, matching entry A.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.72, 0.46, 0.91, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"golden metallic front with 'Seagate' branding and '500 GB' text visible on sticker\\\",\\n      \\\"decision_reason\\\": \\\"The golden color, 'Seagate' branding, and visible '500 GB' text match catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":441,\"total_tokens\":2256}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ICX7RDPNXV6XMWH4FRDJKRCQJR",
+  "finished_utc": "2026-12-11T13:26:19.169913+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

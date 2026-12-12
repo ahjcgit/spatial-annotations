@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:10:21.204956+00:00",
+  "request_file": "requests\\r01-t07-all-views.json",
+  "request_sha256": "828990665e430d0c320bbee6e338dbc1b789065aeaa567b57f2b7eeca68eac1c",
+  "input_image_count": 4,
+  "request_ms": 20328.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 312,
+    "total_tokens": 3263
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        38,
+        435,
+        149,
+        531
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label, '2 TB' partially visible",
+      "decision_reason": "The drive matches the black Seagate 2 TB model from the catalog; the front label and partial text are identifiable."
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        435,
+        250,
+        525
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding, 'Desktop HDD', 500 GB visible near QR code",
+      "decision_reason": "The label on the front matches the Seagate 500 GB model, including the QR code and 'Desktop HDD' text."
+    },
+    {
+      "alias": "A",
+      "box": [
+        226,
+        442,
+        341,
+        531
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label and '1TB' clearly visible",
+      "decision_reason": "The blue WD label and '1TB' text are distinctive features of the Blue WD drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HVNNBTLNPKQGPQTMG4BH7SKJEO\",\"object\":\"chat.completion\",\"created\":1796998241,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.08, 0.68, 0.31, 0.83],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate label, '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive matches the black Seagate 2 TB model from the catalog; the front label and partial text are identifiable.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.68, 0.52, 0.82],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate branding, 'Desktop HDD', 500 GB visible near QR code\\\",\\n            \\\"decision_reason\\\": \\\"The label on the front matches the Seagate 500 GB model, including the QR code and 'Desktop HDD' text.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.47, 0.69, 0.71, 0.83],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue WD label and '1TB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The blue WD label and '1TB' text are distinctive features of the Blue WD drive in the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":312,\"total_tokens\":3263}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HVNNBTLNPKQGPQTMG4BH7SKJEO",
+  "finished_utc": "2026-12-11T14:10:41.569068+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

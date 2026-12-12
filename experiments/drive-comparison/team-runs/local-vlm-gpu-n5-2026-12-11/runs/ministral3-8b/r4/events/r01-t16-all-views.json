@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:21:48.223700+00:00",
+  "request_file": "requests\\r01-t16-all-views.json",
+  "request_sha256": "fb469d14cd3c5e2c388a19ce39c3599967c4bfbe6faadc5722133b7994bc3377",
+  "input_image_count": 4,
+  "request_ms": 22062.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 333,
+    "total_tokens": 3284
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        24,
+        333,
+        149,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate logo with '2TB' not fully visible",
+      "decision_reason": "Matches the catalog image for a black Seagate 2 TB drive, identifiable by the black casing and partial Seagate branding."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        346,
+        235,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color, smaller size, Seagate logo with 250GB label partially visible",
+      "decision_reason": "Fits the description of a white Seagate 250 GB drive based on the size and visible Seagate branding."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        339,
+        302,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color, Seagate branding and '500GB' not clearly legible, larger size than 250GB",
+      "decision_reason": "Matches the size and white casing of the catalog image for a white Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JEZTA35KAZHUWIY7D5QQDQ443V\",\"object\":\"chat.completion\",\"created\":1796995330,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.05, 0.52, 0.31, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate logo with '2TB' not fully visible\\\",\\n      \\\"decision_reason\\\": \\\"Matches the catalog image for a black Seagate 2 TB drive, identifiable by the black casing and partial Seagate branding.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.28, 0.54, 0.49, 0.75],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color, smaller size, Seagate logo with 250GB label partially visible\\\",\\n      \\\"decision_reason\\\": \\\"Fits the description of a white Seagate 250 GB drive based on the size and visible Seagate branding.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.53, 0.63, 0.75],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color, Seagate branding and '500GB' not clearly legible, larger size than 250GB\\\",\\n      \\\"decision_reason\\\": \\\"Matches the size and white casing of the catalog image for a white Seagate 500 GB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":333,\"total_tokens\":3284}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JEZTA35KAZHUWIY7D5QQDQ443V",
+  "finished_utc": "2026-12-11T13:22:10.300832+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:11:19.451226+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "28a3259cf5cf98fe241c1f796275a3e49e7bd7b2d9ae4b905b5d415757d142b3",
+  "input_image_count": 1,
+  "request_ms": 14297.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 319,
+    "total_tokens": 798
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        60,
+        155,
+        159,
+        348
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible blue WD brand",
+      "decision_reason": "Drive has blue label and branding"
+    },
+    {
+      "alias": "B",
+      "box": [
+        162,
+        155,
+        260,
+        348
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible Seagate brand",
+      "decision_reason": "Drive has black Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        263,
+        154,
+        357,
+        349
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible Seagate brand",
+      "decision_reason": "Drive has white label and Seagate branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        362,
+        154,
+        455,
+        349
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible Seagate brand",
+      "decision_reason": "Drive has white label and Seagate branding"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XBBLYUDQWDAL6FNRASZ5ST4KQ7\",\"object\":\"chat.completion\",\"created\":1797001893,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                125,\\n                242,\\n                331,\\n                544\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible blue WD brand\\\",\\n            \\\"decision_reason\\\": \\\"Drive has blue label and branding\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                338,\\n                242,\\n                541,\\n                544\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible Seagate brand\\\",\\n            \\\"decision_reason\\\": \\\"Drive has black Seagate label\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                548,\\n                241,\\n                744,\\n                546\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible Seagate brand\\\",\\n            \\\"decision_reason\\\": \\\"Drive has white label and Seagate branding\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                754,\\n                241,\\n                947,\\n                546\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible Seagate brand\\\",\\n            \\\"decision_reason\\\": \\\"Drive has white label and Seagate branding\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":319,\"total_tokens\":798}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XBBLYUDQWDAL6FNRASZ5ST4KQ7",
+  "finished_utc": "2026-12-11T15:11:33.766225+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

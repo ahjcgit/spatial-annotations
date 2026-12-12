@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:12:28.210716+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "ce5a79cfd125896d72d88a694d73cc79a9db882a598fabecd366c74b27dc2fec",
+  "input_image_count": 1,
+  "request_ms": 11140.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 246,
+    "total_tokens": 725
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        68,
+        246,
+        149,
+        417
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Visible label and design match"
+    },
+    {
+      "alias": "A",
+      "box": [
+        126,
+        246,
+        224,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB",
+      "decision_reason": "Visible label and design match"
+    },
+    {
+      "alias": "A",
+      "box": [
+        230,
+        247,
+        327,
+        417
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Visible label and design match"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ZS43KLHSJUXNW5LF62Q4XDNTYT\",\"object\":\"chat.completion\",\"created\":1797001959,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                142,\\n                384,\\n                310,\\n                652\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n            \\\"decision_reason\\\": \\\"Visible label and design match\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                263,\\n                384,\\n                467,\\n                649\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate 250 GB\\\",\\n            \\\"decision_reason\\\": \\\"Visible label and design match\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                480,\\n                386,\\n                681,\\n                651\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n            \\\"decision_reason\\\": \\\"Visible label and design match\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":246,\"total_tokens\":725}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ZS43KLHSJUXNW5LF62Q4XDNTYT",
+  "finished_utc": "2026-12-11T15:12:39.381748+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

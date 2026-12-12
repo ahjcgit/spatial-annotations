@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:52:04.935136+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "c71f1b526c2e7f63225057cdd53a9b70e85161d27c7074053d8cf95276829859",
+  "input_image_count": 4,
+  "request_ms": 35422.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 556,
+    "total_tokens": 3507
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        333,
+        130,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate logo with '2TB' not clearly visible, but typical Seagate 2TB front design",
+      "decision_reason": "The leftmost drive is black and matches the Seagate 2TB model (B) based on color and overall shape. The label is partially obscured, but the visual cues are consistent with the catalog reference for a Black Seagate 2TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        130,
+        326,
+        206,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver/golden color, Seagate logo with 'Desktop HDD' and QR code visible on the label",
+      "decision_reason": "The second drive from the left has a silver/golden front label with 'Seagate Desktop HDD' and a QR code, matching the reference image for a White Seagate 500 GB (D)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        197,
+        333,
+        278,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "silver/golden color, 'Seagate' logo with no explicit size, similar to Seagate 250 GB reference image",
+      "decision_reason": "The third drive has a silver/golden color and is similar in size and labeling to the reference image for a White Seagate 250 GB (C). The label lacks explicit size info, but the style matches the 250 GB model due to its smaller appearance compared to the 500 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        259,
+        333,
+        350,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label, consistent with 'Black Seagate 2TB' reference image",
+      "decision_reason": "The fourth drive from the left is black with a Seagate logo, consistent with the catalog image for a Black Seagate 2TB (B)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QUBSBL4LED5F2O5ZPYYDZ2GYLZ\",\"object\":\"chat.completion\",\"created\":1796997160,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.10, 0.52, 0.27, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate logo with '2TB' not clearly visible, but typical Seagate 2TB front design\\\",\\n      \\\"decision_reason\\\": \\\"The leftmost drive is black and matches the Seagate 2TB model (B) based on color and overall shape. The label is partially obscured, but the visual cues are consistent with the catalog reference for a Black Seagate 2TB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.27, 0.51, 0.43, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"silver/golden color, Seagate logo with 'Desktop HDD' and QR code visible on the label\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a silver/golden front label with 'Seagate Desktop HDD' and a QR code, matching the reference image for a White Seagate 500 GB (D).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.41, 0.52, 0.58, 0.70],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"silver/golden color, 'Seagate' logo with no explicit size, similar to Seagate 250 GB reference image\\\",\\n      \\\"decision_reason\\\": \\\"The third drive has a silver/golden color and is similar in size and labeling to the reference image for a White Seagate 250 GB (C). The label lacks explicit size info, but the style matches the 250 GB model due to its smaller appearance compared to the 500 GB.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.54, 0.52, 0.73, 0.70],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate front label, consistent with 'Black Seagate 2TB' reference image\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left is black with a Seagate logo, consistent with the catalog image for a Black Seagate 2TB (B).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":556,\"total_tokens\":3507}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QUBSBL4LED5F2O5ZPYYDZ2GYLZ",
+  "finished_utc": "2026-12-11T13:52:40.378497+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:24:32.347710+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "5042966bf45c1afcb7357e013e9a39ab486e6165245a2d86e3451e687b44841a",
+  "input_image_count": 1,
+  "request_ms": 25891.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 428,
+    "total_tokens": 1675
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        288,
+        187,
+        365
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD branding and white 'WD' label on black exterior",
+      "decision_reason": "The first drive from the left has distinct blue 'WD' text and a recognizable WD logo, matching the catalog entry for the Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        178,
+        288,
+        235,
+        371
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate drive with '2 TB' partially visible on the left side",
+      "decision_reason": "The second drive has a black exterior and visible 'ST2000DM001' and 'Seagate' text consistent with a 2 TB Seagate drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        245,
+        288,
+        302,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and capacity markings near the center",
+      "decision_reason": "The third drive has a white label with 'Seagate' branding and a smaller capacity (likely 250 GB based on typical labeling patterns)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        312,
+        282,
+        365,
+        371
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and capacity markings, slightly larger than the 250 GB drive",
+      "decision_reason": "The fourth drive has a white label with 'Seagate' and a larger capacity (consistent with 500 GB based on size and positioning)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BIZAYAFAUDWMJBU52SPSASM4ZM\",\"object\":\"chat.completion\",\"created\":1796991898,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\n        \\\"bbox\\\":[0.25, 0.45, 0.39, 0.57],\\n        \\\"alias\\\":\\\"A\\\",\\n        \\\"label_key\\\":\\\"A\\\",\\n        \\\"cue\\\":\\\"Blue WD branding and white 'WD' label on black exterior\\\",\\n        \\\"decision_reason\\\":\\\"The first drive from the left has distinct blue 'WD' text and a recognizable WD logo, matching the catalog entry for the Blue WD drive.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.37, 0.45, 0.49, 0.58],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"Black Seagate drive with '2 TB' partially visible on the left side\\\",\\n        \\\"decision_reason\\\":\\\"The second drive has a black exterior and visible 'ST2000DM001' and 'Seagate' text consistent with a 2 TB Seagate drive.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.51, 0.45, 0.63, 0.59],\\n        \\\"alias\\\":\\\"C\\\",\\n        \\\"label_key\\\":\\\"C\\\",\\n        \\\"cue\\\":\\\"White label with 'Seagate' and capacity markings near the center\\\",\\n        \\\"decision_reason\\\":\\\"The third drive has a white label with 'Seagate' branding and a smaller capacity (likely 250 GB based on typical labeling patterns).\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.65, 0.44, 0.76, 0.58],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"White label with 'Seagate' and capacity markings, slightly larger than the 250 GB drive\\\",\\n        \\\"decision_reason\\\":\\\"The fourth drive has a white label with 'Seagate' and a larger capacity (consistent with 500 GB based on size and positioning).\\\"\\n    }\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":428,\"total_tokens\":1675}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BIZAYAFAUDWMJBU52SPSASM4ZM",
+  "finished_utc": "2026-12-11T12:24:58.277052+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

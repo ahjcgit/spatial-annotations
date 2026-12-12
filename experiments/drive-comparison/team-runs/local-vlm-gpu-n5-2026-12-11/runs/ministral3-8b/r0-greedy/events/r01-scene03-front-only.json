@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:23:11.117663+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "d753bcf16795204a9546a3282fbd2baae2ebfafb102e2cc1ee449688d7986755",
+  "input_image_count": 2,
+  "request_ms": 19500.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 312,
+    "total_tokens": 2136
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        144,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label and '1TB' text visible",
+      "decision_reason": "The drive has the blue label with 'WD' and '1TB' clearly visible, matching catalog entry A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        288,
+        128,
+        360,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' partially visible",
+      "decision_reason": "The drive is white with a Seagate label and the capacity '250 GB' is partially visible, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        192,
+        192,
+        288,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with '500 GB' visible",
+      "decision_reason": "The drive is white with a Seagate label and the capacity '500 GB' visible, matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B7C4XVRF4UKVT3VM26XFU3NMZE\",\"object\":\"chat.completion\",\"created\":1796912610,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 200, 300, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label and '1TB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has the blue label with 'WD' and '1TB' clearly visible, matching catalog entry A.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [600, 200, 750, 400],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label and the capacity '250 GB' is partially visible, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [400, 300, 600, 500],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label and the capacity '500 GB' visible, matching catalog entry D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":312,\"total_tokens\":2136}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B7C4XVRF4UKVT3VM26XFU3NMZE",
+  "finished_utc": "2026-12-10T14:23:30.683303+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

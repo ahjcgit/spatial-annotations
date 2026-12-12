@@ -1,0 +1,107 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:51:51.155081+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "17b79dea93681d3226ce1507247c5c44bc61c04dac1bc2e7aa97e959a21c1818",
+  "input_image_count": 1,
+  "request_ms": 17625.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 256,
+    "total_tokens": 1581
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        84,
+        312,
+        158,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and WD branding are visible, matching catalog A."
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        310,
+        228,
+        396
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The blue label and WD branding are visible, matching catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        226,
+        301,
+        297,
+        393
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and white label",
+      "decision_reason": "The drive has a black casing and white label, consistent with catalog B (Black Seagate 2 TB)."
+    },
+    {
+      "alias": "B",
+      "box": [
+        297,
+        312,
+        372,
+        396
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and white label",
+      "decision_reason": "The drive has a black casing and white label, consistent with catalog B (Black Seagate 2 TB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RUBQOAUMKVYD55LA2PVE5PHIE2\",\"object\":\"chat.completion\",\"created\":1796986328,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[175,487,330,656],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and WD branding are visible, matching catalog A.\\\"},{\\\"bbox_1000\\\":[325,485,475,619],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' logo\\\",\\\"decision_reason\\\":\\\"The blue label and WD branding are visible, matching catalog A.\\\"},{\\\"bbox_1000\\\":[471,471,619,614],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing and white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and white label, consistent with catalog B (Black Seagate 2 TB).\\\"},{\\\"bbox_1000\\\":[619,487,775,619],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing and white label\\\",\\\"decision_reason\\\":\\\"The drive has a black casing and white label, consistent with catalog B (Black Seagate 2 TB).\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":256,\"total_tokens\":1581}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RUBQOAUMKVYD55LA2PVE5PHIE2",
+  "finished_utc": "2026-12-11T10:52:08.825067+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.8611295681063122
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:14:30.152525+00:00",
+  "request_file": "requests\\r01-t01-names-only.json",
+  "request_sha256": "6d198406e7e5d32a7a258baf08c443e5e5149a55c6b68172478df3afc28fd722",
+  "input_image_count": 1,
+  "request_ms": 16453.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 267,
+    "total_tokens": 1514
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        197,
+        346,
+        230,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label on drive",
+      "decision_reason": "The drive on the far left is white with a 'Seagate' label and appears to be the 250 GB model based on its size and color."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        339,
+        274,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with larger capacity",
+      "decision_reason": "The middle drive is also white with a 'Seagate' label, likely the 500 GB model due to its slightly larger appearance and common capacity progression."
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        346,
+        317,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive with '2TB' label and black color",
+      "decision_reason": "The drive on the right is black with a visible '2TB' label, matching the Black Seagate 2 TB model."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VTYWD3F2OXWTO2KWQZBPO5SJPQ\",\"object\":\"chat.completion\",\"created\":1796991286,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.41, 0.54, 0.48, 0.59],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white Seagate label on drive\\\",\\\"decision_reason\\\":\\\"The drive on the far left is white with a 'Seagate' label and appears to be the 250 GB model based on its size and color.\\\"},\\n    {\\\"bbox\\\":[0.49, 0.53, 0.57, 0.60],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white Seagate label with larger capacity\\\",\\\"decision_reason\\\":\\\"The middle drive is also white with a 'Seagate' label, likely the 500 GB model due to its slightly larger appearance and common capacity progression.\\\"},\\n    {\\\"bbox\\\":[0.58, 0.54, 0.66, 0.61],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black drive with '2TB' label and black color\\\",\\\"decision_reason\\\":\\\"The drive on the right is black with a visible '2TB' label, matching the Black Seagate 2 TB model.\\\"}\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":267,\"total_tokens\":1514}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VTYWD3F2OXWTO2KWQZBPO5SJPQ",
+  "finished_utc": "2026-12-11T12:14:46.637682+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

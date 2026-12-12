@@ -1,0 +1,115 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:07:30.250619+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "e38982a86924526b5cbbeb75295eaf7a1e23fd9791fa16bfe6ce639a800dc3b0",
+  "input_image_count": 1,
+  "request_ms": 17937.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 399,
+    "total_tokens": 878
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        150,
+        194,
+        255,
+        293
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with blue and silver casing and white label",
+      "decision_reason": "Visible label and casing match"
+    },
+    {
+      "alias": "A",
+      "box": [
+        180,
+        195,
+        299,
+        292
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with white casing and silver label",
+      "decision_reason": "Visible label and casing match"
+    },
+    {
+      "alias": "A",
+      "box": [
+        149,
+        266,
+        257,
+        364
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Drive with white casing",
+      "decision_reason": "Visible casing color matches"
+    },
+    {
+      "alias": "A",
+      "box": [
+        226,
+        193,
+        327,
+        291
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with black casing and white label",
+      "decision_reason": "Visible label and casing match"
+    },
+    {
+      "alias": "A",
+      "box": [
+        223,
+        262,
+        324,
+        359
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with black casing and white label",
+      "decision_reason": "Visible label and casing match"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SRHSISCQOWWW27ECW2M5UZQ2YL\",\"object\":\"chat.completion\",\"created\":1797001668,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        312,\\n        303,\\n        531,\\n        458\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive with blue and silver casing and white label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and casing match\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        375,\\n        305,\\n        622,\\n        457\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Drive with white casing and silver label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and casing match\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        311,\\n        415,\\n        536,\\n        568\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Drive with white casing\\\",\\n      \\\"decision_reason\\\": \\\"Visible casing color matches\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        471,\\n        302,\\n        682,\\n        455\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive with black casing and white label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and casing match\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        464,\\n        409,\\n        675,\\n        561\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Drive with black casing and white label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and casing match\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":399,\"total_tokens\":878}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SRHSISCQOWWW27ECW2M5UZQ2YL",
+  "finished_utc": "2026-12-11T15:07:48.199100+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

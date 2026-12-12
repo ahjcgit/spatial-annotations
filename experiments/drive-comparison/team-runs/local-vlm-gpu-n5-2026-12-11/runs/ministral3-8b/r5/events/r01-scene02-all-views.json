@@ -1,0 +1,87 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:58:57.382325+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "f26128fc1d6b0a9701d1284786a909563b70ae6947d0d036e3367206cee1dc5d",
+  "input_image_count": 4,
+  "request_ms": 16172.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 241,
+    "total_tokens": 3192
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        134,
+        294,
+        240,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2TB' partially visible on sticker",
+      "decision_reason": "The drive on the left is black with Seagate branding and has a partially readable '2TB' sticker, matching the catalog for Black Seagate 2TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        326,
+        336,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "small white drive with 'Seagate' branding and '250 GB' sticker",
+      "decision_reason": "The smaller drive on the right has a white exterior and the visible 'Seagate' branding along with a recognizable capacity sticker for 250 GB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SQ7CZD4C7OGSFVCHG5VUFSJAKI\",\"object\":\"chat.completion\",\"created\":1796997553,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.28, 0.46, 0.50, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2TB' partially visible on sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left is black with Seagate branding and has a partially readable '2TB' sticker, matching the catalog for Black Seagate 2TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.51, 0.70, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"small white drive with 'Seagate' branding and '250 GB' sticker\\\",\\n            \\\"decision_reason\\\": \\\"The smaller drive on the right has a white exterior and the visible 'Seagate' branding along with a recognizable capacity sticker for 250 GB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":241,\"total_tokens\":3192}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SQ7CZD4C7OGSFVCHG5VUFSJAKI",
+  "finished_utc": "2026-12-11T13:59:13.594173+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 2,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 1,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 2,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 1,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5502815768302494,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "r01-scene02-all-views",
+  "case": "scene02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T08:50:33.961814+00:00",
+  "request_file": "requests\\r01-scene02-all-views.json",
+  "request_sha256": "4a10172b0aaa361e2501f6bb47b71c767b9abd7b0eab675228aa532d4412a1ec",
+  "input_image_count": 4,
+  "request_ms": 16453.0,
+  "usage": {
+    "prompt_tokens": 2961,
+    "prompt_tokens_details": {
+      "cached_tokens": 2545
+    },
+    "completion_tokens": 241,
+    "total_tokens": 3202
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        280,
+        380,
+        360,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2 TB' partially visible",
+      "decision_reason": "The drive on the left side of the table has a black exterior with a visible 'Seagate' logo and '2 TB' capacity label, matching the catalog entry for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        360,
+        370,
+        440,
+        470
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The drive on the right side of the table has a blue label with 'WD' and '1.0TB' visible, matching the catalog entry for A: Blue WD."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EPXZPR3KKOZY3KTEUSBJUBAUF5\",\"object\":\"chat.completion\",\"created\":1796979050,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [280, 380, 360, 480],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left side of the table has a black exterior with a visible 'Seagate' logo and '2 TB' capacity label, matching the catalog entry for B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [360, 370, 440, 470],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right side of the table has a blue label with 'WD' and '1.0TB' visible, matching the catalog entry for A: Blue WD.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2961,\"prompt_tokens_details\":{\"cached_tokens\":2545},\"completion_tokens\":241,\"total_tokens\":3202}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EPXZPR3KKOZY3KTEUSBJUBAUF5",
+  "finished_utc": "2026-12-11T08:50:50.440600+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 2,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 2,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

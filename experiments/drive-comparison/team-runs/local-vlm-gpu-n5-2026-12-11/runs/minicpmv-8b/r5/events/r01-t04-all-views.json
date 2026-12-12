@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-all-views",
+  "case": "t04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:25:29.078891+00:00",
+  "request_file": "requests\\r01-t04-all-views.json",
+  "request_sha256": "c97ba15631e5f38b9a33c37028f0201749666958bbba68b3aaa8b6da42b956b6",
+  "input_image_count": 4,
+  "request_ms": 18875.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 362,
+    "total_tokens": 1837
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        14,
+        37,
+        180,
+        382
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details like brand and model on the drive's label",
+      "decision_reason": "Visible brand label and model on the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        107,
+        28,
+        255,
+        319
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible Seagate label and model number on the drive's label",
+      "decision_reason": "Visible Seagate label and model number on the drive's label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        108,
+        159,
+        241,
+        444
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible Seagate label and model number on the drive's label",
+      "decision_reason": "Visible Seagate label and model number on the drive's label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        107,
+        26,
+        253,
+        316
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible Seagate label and model number on the drive's label",
+      "decision_reason": "Visible Seagate label and model number on the drive's label"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JUF2CBJO662LD6L7XQPWHILYUW\",\"object\":\"chat.completion\",\"created\":1797006347,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        30,\\n        58,\\n        374,\\n        597\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible details like brand and model on the drive's label\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand label and model on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        223,\\n        43,\\n        531,\\n        499\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible Seagate label and model number on the drive's label\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate label and model number on the drive's label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        248,\\n        503,\\n        693\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible Seagate label and model number on the drive's label\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate label and model number on the drive's label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        223,\\n        41,\\n        528,\\n        494\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible Seagate label and model number on the drive's label\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate label and model number on the drive's label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":362,\"total_tokens\":1837}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JUF2CBJO662LD6L7XQPWHILYUW",
+  "finished_utc": "2026-12-11T16:25:47.975340+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

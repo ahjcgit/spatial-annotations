@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:36:23.381255+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "1f840996191e5bde2c8b6d02540e8505aeba3d493bf1dd15ee7c559e8858f370",
+  "input_image_count": 1,
+  "request_ms": 24000.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 396,
+    "total_tokens": 1643
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        77,
+        243,
+        192,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label on the box",
+      "decision_reason": "The package is distinctly marked with a blue color scheme typical of WD branding, matching catalog entry A"
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        275,
+        302,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Black Seagate 500 GB label with blue accents",
+      "decision_reason": "The drive shows 'Seagate' branding along with '500 GB' label, matching catalog entry D's 500 GB designation"
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        275,
+        355,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB label with white accents",
+      "decision_reason": "The drive clearly shows 'Seagate' and '2 TB' capacity label, matching catalog entry B for 2 TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        336,
+        275,
+        413,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB label",
+      "decision_reason": "The drive shows 'Seagate' branding and '250 GB' capacity label, matching catalog entry C"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NH43E2KXBWOV74V77YVMBTMAX5\",\"object\":\"chat.completion\",\"created\":1796996207,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.38, 0.40, 0.65],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label on the box\\\",\\n      \\\"decision_reason\\\": \\\"The package is distinctly marked with a blue color scheme typical of WD branding, matching catalog entry A\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.44, 0.43, 0.63, 0.62],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Black Seagate 500 GB label with blue accents\\\",\\n      \\\"decision_reason\\\": \\\"The drive shows 'Seagate' branding along with '500 GB' label, matching catalog entry D's 500 GB designation\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.43, 0.74, 0.62],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB label with white accents\\\",\\n      \\\"decision_reason\\\": \\\"The drive clearly shows 'Seagate' and '2 TB' capacity label, matching catalog entry B for 2 TB\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.70, 0.43, 0.86, 0.62],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB label\\\",\\n      \\\"decision_reason\\\": \\\"The drive shows 'Seagate' branding and '250 GB' capacity label, matching catalog entry C\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":396,\"total_tokens\":1643}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NH43E2KXBWOV74V77YVMBTMAX5",
+  "finished_utc": "2026-12-11T13:36:47.424921+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

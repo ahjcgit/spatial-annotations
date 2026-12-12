@@ -1,0 +1,128 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:45:44.391737+00:00",
+  "request_file": "requests\\r01-t11-all-views.json",
+  "request_sha256": "18e9595bb6c87950537d3e716338fa69b623cc44881ca43c75cf1abf4fcb7c95",
+  "input_image_count": 4,
+  "request_ms": 27141.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 485,
+    "total_tokens": 1960
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        106,
+        157,
+        242,
+        326
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        247,
+        157,
+        374,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        330,
+        242,
+        509
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        247,
+        330,
+        374,
+        509
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        509,
+        242,
+        621
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        247,
+        509,
+        374,
+        621
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and model number",
+      "decision_reason": "Visible label and model number on the drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SLKNS4TNAZIDYGOUK3ACCAMO7O\",\"object\":\"chat.completion\",\"created\":1797003971,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        245,\\n        505,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        245,\\n        780,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        515,\\n        505,\\n        795\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        515,\\n        780,\\n        795\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        795,\\n        505,\\n        970\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        795,\\n        780,\\n        970\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and model number\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model number on the drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":485,\"total_tokens\":1960}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SLKNS4TNAZIDYGOUK3ACCAMO7O",
+  "finished_utc": "2026-12-11T15:46:11.552746+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

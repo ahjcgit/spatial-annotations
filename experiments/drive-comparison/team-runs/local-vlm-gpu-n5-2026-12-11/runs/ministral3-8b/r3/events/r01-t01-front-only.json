@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:07:31.528530+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "b054e2d2056059800aa70413f779510cd00df41bd379af70615b0403f5a289da",
+  "input_image_count": 2,
+  "request_ms": 22125.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 361,
+    "total_tokens": 2176
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        178,
+        358,
+        254,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate logo and '250 GB' label",
+      "decision_reason": "The drive is white with a Seagate label indicating 250 GB, matching catalog entry C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        352,
+        312,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate logo and '500 GB' label",
+      "decision_reason": "The drive is white with a Seagate label showing '500 GB' capacity, consistent with catalog entry D (White Seagate 500 GB). The partially visible black label and QR code do not conflict with this identification."
+    },
+    {
+      "alias": "B",
+      "box": [
+        283,
+        346,
+        365,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, partially visible 'Seagate' and '2 TB' label",
+      "decision_reason": "The drive is black with a partial label indicating '2 TB' and the Seagate branding, matching catalog entry B (Black Seagate 2 TB). The slight obstruction does not prevent identification."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MFFAWKCX7SAQN6I53KVPA7XVEZ\",\"object\":\"chat.completion\",\"created\":1796994473,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.37, 0.56, 0.53, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate logo and '250 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label indicating 250 GB, matching catalog entry C (White Seagate 250 GB).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.55, 0.65, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate logo and '500 GB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label showing '500 GB' capacity, consistent with catalog entry D (White Seagate 500 GB). The partially visible black label and QR code do not conflict with this identification.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.59, 0.54, 0.76, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, partially visible 'Seagate' and '2 TB' label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a partial label indicating '2 TB' and the Seagate branding, matching catalog entry B (Black Seagate 2 TB). The slight obstruction does not prevent identification.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":361,\"total_tokens\":2176}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MFFAWKCX7SAQN6I53KVPA7XVEZ",
+  "finished_utc": "2026-12-11T13:07:53.686704+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

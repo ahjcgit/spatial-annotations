@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-front-only",
+  "case": "t17",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:10:41.580073+00:00",
+  "request_file": "requests\\r01-t17-front-only.json",
+  "request_sha256": "f7ffd5912ffa330505bde9351bd5d7bfb697da8d38f0bdfdd90e93f41bc83bd6",
+  "input_image_count": 2,
+  "request_ms": 25156.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 411,
+    "total_tokens": 2226
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        346,
+        158,
+        454
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with '2 TB' partially visible on sticker",
+      "decision_reason": "Matches Seagate 2 TB model (catalog B) by color, size, and visible '2 TB' text on the label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        339,
+        226,
+        454
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate logo with '250' visible near the capacity sticker",
+      "decision_reason": "Smaller than the 2 TB drive, white label, and capacity sticker indicates 250 GB (catalog C)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        197,
+        339,
+        283,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate logo and '500' visible on capacity sticker",
+      "decision_reason": "White label with '500' on capacity sticker corresponds to the 500 GB Seagate (catalog D)"
+    },
+    {
+      "alias": "A",
+      "box": [
+        254,
+        346,
+        360,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1 TB' and WD branding",
+      "decision_reason": "Blue label with '1 TB' and WD branding matches the Blue WD drive (catalog A)"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IJ4NMCJWFERMYOYTUECLYGRCDX\",\"object\":\"chat.completion\",\"created\":1796998266,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.54, 0.33, 0.71],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with '2 TB' partially visible on sticker\\\",\\n            \\\"decision_reason\\\": \\\"Matches Seagate 2 TB model (catalog B) by color, size, and visible '2 TB' text on the label\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.53, 0.47, 0.71],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate logo with '250' visible near the capacity sticker\\\",\\n            \\\"decision_reason\\\": \\\"Smaller than the 2 TB drive, white label, and capacity sticker indicates 250 GB (catalog C)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.53, 0.59, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate logo and '500' visible on capacity sticker\\\",\\n            \\\"decision_reason\\\": \\\"White label with '500' on capacity sticker corresponds to the 500 GB Seagate (catalog D)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.54, 0.75, 0.69],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with '1 TB' and WD branding\\\",\\n            \\\"decision_reason\\\": \\\"Blue label with '1 TB' and WD branding matches the Blue WD drive (catalog A)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":411,\"total_tokens\":2226}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IJ4NMCJWFERMYOYTUECLYGRCDX",
+  "finished_utc": "2026-12-11T14:11:06.751357+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

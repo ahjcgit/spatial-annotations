@@ -1,0 +1,107 @@
+{
+  "id": "r01-t17-front-only",
+  "case": "t17",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:21:59.035939+00:00",
+  "request_file": "requests\\r01-t17-front-only.json",
+  "request_sha256": "5653dd402ea7b1d904c7d6b82bf31bd6df4d21b3fa54a10cdfcacb7d9b9fda2f",
+  "input_image_count": 2,
+  "request_ms": 22062.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 304,
+    "total_tokens": 2716
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        46,
+        339,
+        138,
+        444
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "Matches catalog C: White Seagate 250 GB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        142,
+        333,
+        229,
+        437
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' visible",
+      "decision_reason": "Matches catalog B: Black Seagate 2 TB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        234,
+        335,
+        322,
+        437
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "Matches catalog D: White Seagate 500 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        327,
+        335,
+        415,
+        437
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "label with 'WD' and '1.0TB' visible",
+      "decision_reason": "Matches catalog A: Blue WD"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RGO755ZIJCXPCFL4NKTHO7VGIO\",\"object\":\"chat.completion\",\"created\":1796908941,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [95, 530, 288, 694], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\", \\\"decision_reason\\\": \\\"Matches catalog C: White Seagate 250 GB\\\"}, {\\\"bbox_1000\\\": [295, 520, 478, 683], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black label with 'Seagate' visible\\\", \\\"decision_reason\\\": \\\"Matches catalog B: Black Seagate 2 TB\\\"}, {\\\"bbox_1000\\\": [488, 523, 671, 683], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white label with 'Seagate' and '500 GB' visible\\\", \\\"decision_reason\\\": \\\"Matches catalog D: White Seagate 500 GB\\\"}, {\\\"bbox_1000\\\": [681, 523, 864, 683], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"label with 'WD' and '1.0TB' visible\\\", \\\"decision_reason\\\": \\\"Matches catalog A: Blue WD\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":304,\"total_tokens\":2716}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RGO755ZIJCXPCFL4NKTHO7VGIO",
+  "finished_utc": "2026-12-10T13:22:21.166094+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.8602645198389879
+    }
+  ]
+}

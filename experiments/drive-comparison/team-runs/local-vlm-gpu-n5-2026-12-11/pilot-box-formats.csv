@@ -1,0 +1,9 @@
+run,box_format,valid_of10,boxes_iou50_of36,median_best_iou
+pilot/minicpmv-8b-box2d,box2d,8,2,0.118
+pilot/minicpmv-8b-pixel,pixel,6,0,0.0
+pilot/minicpmv-8b-unit,unit,3,1,0.0
+pilot/ministral3-8b-box2d,box2d,10,2,0.091
+pilot/ministral3-8b-pixel,pixel,10,1,0.142
+pilot/ministral3-8b-unit,unit,10,5,0.206
+runs/ministral3-8b/r0-greedy,orig,10,0,0.019
+runs/minicpmv-8b/r0-greedy,orig,10,1,0.027

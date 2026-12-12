@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-all-views",
+  "case": "t01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:57:05.032309+00:00",
+  "request_file": "requests\\r01-t01-all-views.json",
+  "request_sha256": "baba1d5f8d5bf37fb8b2438648a843fe337725e79e144bbf3ce5d063354e83bd",
+  "input_image_count": 4,
+  "request_ms": 20828.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 321,
+    "total_tokens": 3272
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        110,
+        352,
+        202,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' text on front",
+      "decision_reason": "The drive is white and the label shows a 250 GB capacity, matching the catalog description for C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        358,
+        288,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate Desktop HDD' and '500 GB' text on front",
+      "decision_reason": "The drive is white and the label shows a 500 GB capacity, matching catalog description for D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        158,
+        358,
+        216,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and partially visible 2 TB text, and black color",
+      "decision_reason": "The drive is black and the label matches the expected Seagate 2 TB model in the catalog description for B"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CXB5JQXQ5ZKGIDVLOJUNACT3ZC\",\"object\":\"chat.completion\",\"created\":1796993845,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.55, 0.42, 0.70],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' text on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label shows a 250 GB capacity, matching the catalog description for C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.42, 0.56, 0.6, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate Desktop HDD' and '500 GB' text on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the label shows a 500 GB capacity, matching catalog description for D\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.56, 0.45, 0.69],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with 'Seagate' and partially visible 2 TB text, and black color\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and the label matches the expected Seagate 2 TB model in the catalog description for B\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":321,\"total_tokens\":3272}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CXB5JQXQ5ZKGIDVLOJUNACT3ZC",
+  "finished_utc": "2026-12-11T12:57:25.906427+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

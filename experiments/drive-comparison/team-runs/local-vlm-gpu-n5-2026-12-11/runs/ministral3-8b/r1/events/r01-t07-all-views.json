@@ -1,0 +1,89 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:01:49.939563+00:00",
+  "request_file": "requests\\r01-t07-all-views.json",
+  "request_sha256": "5bf567e8accd82cd323ba6cb69dc6931c94b39a41d2a53eaab30dcbee928c73c",
+  "input_image_count": 4,
+  "request_ms": 20703.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 318,
+    "total_tokens": 3269
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        416,
+        192,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label and 2TB capacity",
+      "decision_reason": "Drive on the left has a black color with 'Seagate' branding and '2TB' capacity label visible, matching catalog item B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        416,
+        288,
+        525
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 'Desktop HDD' and 500GB capacity",
+      "decision_reason": "The middle drive has a white Seagate label with 'Desktop HDD' and partially visible '500 GB' capacity, matching catalog item D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        278,
+        403,
+        374,
+        512
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label and 1TB capacity",
+      "decision_reason": "The drive on the right has a blue 'WD' label and a '1TB' sticker, matching catalog item A."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QBZIYLSW23APTSEB3ARKALWOKU\",\"object\":\"chat.completion\",\"created\":1796990530,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.20, 0.65, 0.40, 0.82],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate label and 2TB capacity\\\",\\n            \\\"decision_reason\\\": \\\"Drive on the left has a black color with 'Seagate' branding and '2TB' capacity label visible, matching catalog item B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.65, 0.60, 0.82],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with 'Desktop HDD' and 500GB capacity\\\",\\n            \\\"decision_reason\\\": \\\"The middle drive has a white Seagate label with 'Desktop HDD' and partially visible '500 GB' capacity, matching catalog item D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.58, 0.63, 0.78, 0.80],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue WD label and 1TB capacity\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right has a blue 'WD' label and a '1TB' sticker, matching catalog item A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":318,\"total_tokens\":3269}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QBZIYLSW23APTSEB3ARKALWOKU",
+  "finished_utc": "2026-12-11T12:02:10.669559+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

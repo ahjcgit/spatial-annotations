@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-all-views",
+  "case": "t09",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:25:31.349485+00:00",
+  "request_file": "requests\\r01-t09-all-views.json",
+  "request_sha256": "22d49ac2e891529c5bcbcd3975078045800a16f209c5934f3955bca7e2936264",
+  "input_image_count": 4,
+  "request_ms": 20640.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 318,
+    "total_tokens": 3269
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        320,
+        216,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with '2TB' text partially visible on front",
+      "decision_reason": "The drive on the far left has the black Seagate label with the '2TB' capacity clearly visible, matching catalog entry B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        352,
+        230,
+        499
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250' GB text visible on the front",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250' GB visible, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        192,
+        352,
+        312,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' text on front",
+      "decision_reason": "The rightmost drive has the white Seagate label with the '500 GB' capacity visible, matching catalog entry D"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IBCB2JXGVNUNJI4UHPFCAFXMKJ\",\"object\":\"chat.completion\",\"created\":1796995552,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.5, 0.45, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black label with '2TB' text partially visible on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left has the black Seagate label with the '2TB' capacity clearly visible, matching catalog entry B\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.25, 0.55, 0.48, 0.78],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '250' GB text visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white label with 'Seagate' and '250' GB visible, matching catalog entry C\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.4, 0.55, 0.65, 0.77],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500 GB' text on front\\\",\\n      \\\"decision_reason\\\": \\\"The rightmost drive has the white Seagate label with the '500 GB' capacity visible, matching catalog entry D\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":318,\"total_tokens\":3269}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IBCB2JXGVNUNJI4UHPFCAFXMKJ",
+  "finished_utc": "2026-12-11T13:25:52.028841+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

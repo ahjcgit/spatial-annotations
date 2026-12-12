@@ -1,0 +1,102 @@
+{
+  "id": "r01-t20-front-only",
+  "case": "t20",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:41:31.776808+00:00",
+  "request_file": "requests\\r01-t20-front-only.json",
+  "request_sha256": "f3bf1a4cabcaf3e86eda27e447efb6bc5202f79071c773f5b7bb9e89112aa3ae",
+  "input_image_count": 2,
+  "request_ms": 10250.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 202,
+    "total_tokens": 1013
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        107,
+        241,
+        205,
+        389
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front of drive with blue label",
+      "decision_reason": "Visible label and brand name"
+    },
+    {
+      "alias": "B",
+      "box": [
+        271,
+        155,
+        390,
+        365
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front of black drive with white label",
+      "decision_reason": "Visible label and brand name"
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        282,
+        240,
+        472
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front of white drive with label",
+      "decision_reason": "Visible label and brand name"
+    },
+    {
+      "alias": "D",
+      "box": [
+        313,
+        168,
+        398,
+        349
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front of silver drive with label",
+      "decision_reason": "Visible label and brand name"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6XHXBHQJQ5NZFMEOAY4IKHWB2I\",\"object\":\"chat.completion\",\"created\":1797003702,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[222,376,428,608],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Front of drive with blue label\\\",\\\"decision_reason\\\":\\\"Visible label and brand name\\\"},{\\\"box_2d\\\":[564,242,812,571],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Front of black drive with white label\\\",\\\"decision_reason\\\":\\\"Visible label and brand name\\\"},{\\\"box_2d\\\":[250,441,500,738],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Front of white drive with label\\\",\\\"decision_reason\\\":\\\"Visible label and brand name\\\"},{\\\"box_2d\\\":[652,262,830,545],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Front of silver drive with label\\\",\\\"decision_reason\\\":\\\"Visible label and brand name\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":202,\"total_tokens\":1013}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6XHXBHQJQ5NZFMEOAY4IKHWB2I",
+  "finished_utc": "2026-12-11T15:41:42.054465+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

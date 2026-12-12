@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:13:09.236070+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "80201d861177eedf810c62f92c3d0b6f3c8f55f8d489684108b0687fbc9431bf",
+  "input_image_count": 1,
+  "request_ms": 27328.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 452,
+    "total_tokens": 1699
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        158,
+        358,
+        216,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with '2 TB' text visible",
+      "decision_reason": "The black color and visible '2 TB' label match the catalog entry for Black Seagate 2 TB (B)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        358,
+        278,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, larger capacity than 250 GB, and typical Seagate 500 GB design",
+      "decision_reason": "The white Seagate drive with a capacity likely to be 500 GB matches the catalog (D). The size and placement relative to the 250 GB drive align with expectations."
+    },
+    {
+      "alias": "C",
+      "box": [
+        259,
+        346,
+        322,
+        429
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "smaller white Seagate drive, capacity label '250 GB' partially visible",
+      "decision_reason": "The smaller white drive with 'Seagate' branding and capacity label '250 GB' matches the catalog entry for White Seagate 250 GB (C)."
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        339,
+        158,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue-colored drive with no visible capacity label but distinctly blue",
+      "decision_reason": "The blue-colored drive matches the catalog description for Blue WD (A). No capacity label contradicts the catalog, but the unique color is sufficient for identification."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KZA4U6USGYXEHUR5ND2CIINBHS\",\"object\":\"chat.completion\",\"created\":1796994816,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.33, 0.56, 0.45, 0.66],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with '2 TB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The black color and visible '2 TB' label match the catalog entry for Black Seagate 2 TB (B).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.56, 0.58, 0.69],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label, larger capacity than 250 GB, and typical Seagate 500 GB design\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate drive with a capacity likely to be 500 GB matches the catalog (D). The size and placement relative to the 250 GB drive align with expectations.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.54, 0.67, 0.67],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"smaller white Seagate drive, capacity label '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The smaller white drive with 'Seagate' branding and capacity label '250 GB' matches the catalog entry for White Seagate 250 GB (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.22, 0.53, 0.33, 0.63],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue-colored drive with no visible capacity label but distinctly blue\\\",\\n            \\\"decision_reason\\\": \\\"The blue-colored drive matches the catalog description for Blue WD (A). No capacity label contradicts the catalog, but the unique color is sufficient for identification.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":452,\"total_tokens\":1699}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KZA4U6USGYXEHUR5ND2CIINBHS",
+  "finished_utc": "2026-12-11T13:13:36.646890+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

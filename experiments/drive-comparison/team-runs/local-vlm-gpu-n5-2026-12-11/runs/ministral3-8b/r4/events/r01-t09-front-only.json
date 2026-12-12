@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:36:00.680498+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "f180105071f8faf0a8e8d35d4e7baeb6a9f8d95620d41f998509c3db0a125ea2",
+  "input_image_count": 2,
+  "request_ms": 22672.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 368,
+    "total_tokens": 2183
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        43,
+        371,
+        130,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, 'Seagate' branding, '2TB' capacity hinted by 2TB sticker visible near the label",
+      "decision_reason": "Black color matches the catalog entry for B (Black Seagate 2TB). The visible sticker text hints at 2TB capacity, which aligns with catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        384,
+        197,
+        499
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label, 'Seagate Barracuda' text, and '250 GB' visible on the label",
+      "decision_reason": "The white color and text '250 GB' on the label align exactly with catalog entry C (White Seagate 250 GB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        202,
+        384,
+        278,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label, 'Seagate Barracuda' text, and '500 GB' visible near the barcode",
+      "decision_reason": "The white label, '500 GB' text, and overall branding match the catalog entry D (White Seagate 500 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-D65N5JD34UPNKKGIPYEX4BECTZ\",\"object\":\"chat.completion\",\"created\":1796996183,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.58, 0.27, 0.75],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, 'Seagate' branding, '2TB' capacity hinted by 2TB sticker visible near the label\\\",\\n      \\\"decision_reason\\\": \\\"Black color matches the catalog entry for B (Black Seagate 2TB). The visible sticker text hints at 2TB capacity, which aligns with catalog entry B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.26, 0.6, 0.41, 0.78],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label, 'Seagate Barracuda' text, and '250 GB' visible on the label\\\",\\n      \\\"decision_reason\\\": \\\"The white color and text '250 GB' on the label align exactly with catalog entry C (White Seagate 250 GB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.42, 0.6, 0.58, 0.8],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label, 'Seagate Barracuda' text, and '500 GB' visible near the barcode\\\",\\n      \\\"decision_reason\\\": \\\"The white label, '500 GB' text, and overall branding match the catalog entry D (White Seagate 500 GB).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":368,\"total_tokens\":2183}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-D65N5JD34UPNKKGIPYEX4BECTZ",
+  "finished_utc": "2026-12-11T13:36:23.371447+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

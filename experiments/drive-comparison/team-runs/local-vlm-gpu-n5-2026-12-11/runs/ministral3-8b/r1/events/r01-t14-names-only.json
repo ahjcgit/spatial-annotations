@@ -1,0 +1,50 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "failed",
+  "started_utc": "2026-12-11T11:53:45.350164+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "3b5fdbbe5d34875c1fead7b398a87002b14a78cb754d18dfd51fac5feb5c048d",
+  "input_image_count": 1,
+  "request_ms": 20797.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 339,
+    "total_tokens": 1586
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AA3TMMVKVIMJ4WRT2ZVNXFQBBD\",\"object\":\"chat.completion\",\"created\":1796990046,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.20, 0.49, 0.36, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color, Seagate branding visible on top edge\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and has a recognizable Seagate logo, matching the catalog entry for a 2 TB Black Seagate drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.49, 0.48, 0.65],\\n            \\\"alias\\\": \\\"E\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color, label shows '250' GB (partially visible)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is predominantly white and has a visible '250' marking on the label, consistent with the White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.47, 0.48, 0.62, 0.65],\\n            \\\"alias\\\": \\\"F\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color, label shows '500' GB (partially visible)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible '500' marking, matching the White Seagate 500 GB drive. The label and color distinguish it from the 250 GB drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":339,\"total_tokens\":1586}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AA3TMMVKVIMJ4WRT2ZVNXFQBBD",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T11:54:06.179932+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

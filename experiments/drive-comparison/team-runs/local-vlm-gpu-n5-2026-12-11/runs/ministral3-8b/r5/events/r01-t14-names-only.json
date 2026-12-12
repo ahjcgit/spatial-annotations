@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:02:19.498047+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "d2cb8ecc4ae35d128560480f5e268c82abd931f18a047c372dfbcc431ff26497",
+  "input_image_count": 1,
+  "request_ms": 24015.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 396,
+    "total_tokens": 1643
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        294,
+        182,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2TB' visible on the label",
+      "decision_reason": "The drive is black with a prominent 'Seagate' branding and capacity label indicating 2TB, matching catalog entry B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        301,
+        235,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white body and 'Seagate' branding, no explicit capacity label visible but size and color suggest 500 GB over 250 GB",
+      "decision_reason": "The drive is white with 'Seagate' branding, but the closest matching registered white Seagate in the catalog is the 500 GB model (D). Capacity is harder to read, but the size and lack of any visible '250' label make D more likely than C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        259,
+        294,
+        350,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white body and 'Seagate' branding with larger size than C",
+      "decision_reason": "This is a white Seagate drive, but the visible capacity label is ambiguous (only partially visible). Based on relative size and similarity to the other white Seagate, this is most likely the 500 GB model (D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-INZ63L34DHKPMLIXNQJ227HYWR\",\"object\":\"chat.completion\",\"created\":1796997763,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.46, 0.38, 0.66],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2TB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a prominent 'Seagate' branding and capacity label indicating 2TB, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.33, 0.47, 0.49, 0.64],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white body and 'Seagate' branding, no explicit capacity label visible but size and color suggest 500 GB over 250 GB\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding, but the closest matching registered white Seagate in the catalog is the 500 GB model (D). Capacity is harder to read, but the size and lack of any visible '250' label make D more likely than C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.46, 0.73, 0.65],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white body and 'Seagate' branding with larger size than C\\\",\\n            \\\"decision_reason\\\": \\\"This is a white Seagate drive, but the visible capacity label is ambiguous (only partially visible). Based on relative size and similarity to the other white Seagate, this is most likely the 500 GB model (D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":396,\"total_tokens\":1643}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-INZ63L34DHKPMLIXNQJ227HYWR",
+  "finished_utc": "2026-12-11T14:02:43.531156+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

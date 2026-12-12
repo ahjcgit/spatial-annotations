@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:23:10.793319+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "a509c1bbfd97323bde0e6fdc0ac5ab1feec485d7b5fb43251b122c38dbed3637",
+  "input_image_count": 1,
+  "request_ms": 23094.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 357,
+    "total_tokens": 1682
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        69,
+        340,
+        165,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive has a prominent blue label, which matches the 'Blue WD' catalog key."
+    },
+    {
+      "alias": "C",
+      "box": [
+        161,
+        338,
+        245,
+        445
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label",
+      "decision_reason": "The label is white with 'Seagate' branding and appears to be a 250 GB drive based on visible text and size."
+    },
+    {
+      "alias": "A",
+      "box": [
+        253,
+        336,
+        340,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive has a prominent blue label, which matches the 'Blue WD' catalog key."
+    },
+    {
+      "alias": "D",
+      "box": [
+        335,
+        333,
+        428,
+        438
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label",
+      "decision_reason": "The label is white with 'Seagate' branding and appears to be a 500 GB drive based on visible text and size."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PNEFZEQ62JWZJ32H6ZPVJ7JEYI\",\"object\":\"chat.completion\",\"created\":1796984613,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [144, 532, 343, 700],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a prominent blue label, which matches the 'Blue WD' catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [335, 528, 511, 695],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"The label is white with 'Seagate' branding and appears to be a 250 GB drive based on visible text and size.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [527, 525, 708, 690],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a prominent blue label, which matches the 'Blue WD' catalog key.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [697, 521, 891, 684],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"The label is white with 'Seagate' branding and appears to be a 500 GB drive based on visible text and size.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":357,\"total_tokens\":1682}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PNEFZEQ62JWZJ32H6ZPVJ7JEYI",
+  "finished_utc": "2026-12-11T10:23:33.925303+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9333083551892094
+    }
+  ]
+}

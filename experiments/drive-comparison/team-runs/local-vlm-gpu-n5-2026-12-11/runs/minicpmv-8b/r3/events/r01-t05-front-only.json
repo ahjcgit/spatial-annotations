@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-front-only",
+  "case": "t05",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:27:48.939710+00:00",
+  "request_file": "requests\\r01-t05-front-only.json",
+  "request_sha256": "d7d0851cea1b702e642bde7bfd281338b5445dde7a771a17c1deaf5c09500019",
+  "input_image_count": 2,
+  "request_ms": 10859.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 229,
+    "total_tokens": 1040
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        97,
+        118,
+        197,
+        297
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "Visible label and model information matches the registered drive A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        252,
+        117,
+        361,
+        298
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of drive with black label",
+      "decision_reason": "Visible label and model information matches the registered drive B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        97,
+        340,
+        197,
+        519
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of drive with white label and green power indicator",
+      "decision_reason": "Visible label and model information matches the registered drive C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        252,
+        335,
+        361,
+        518
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of drive with green power indicator and black label",
+      "decision_reason": "Visible label and model information matches the registered drive D"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WBC6ADPAQIF4QTCBWWWYDFOQCH\",\"object\":\"chat.completion\",\"created\":1797002879,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[202,185,411,464],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"front of drive with blue label\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive A\\\"},{\\\"box_2d\\\":[525,183,752,466],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"front of drive with black label\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive B\\\"},{\\\"box_2d\\\":[202,532,411,811],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"front of drive with white label and green power indicator\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive C\\\"},{\\\"box_2d\\\":[525,523,752,810],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"front of drive with green power indicator and black label\\\",\\\"decision_reason\\\":\\\"Visible label and model information matches the registered drive D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":229,\"total_tokens\":1040}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WBC6ADPAQIF4QTCBWWWYDFOQCH",
+  "finished_utc": "2026-12-11T15:27:59.836136+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

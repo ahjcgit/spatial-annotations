@@ -1,0 +1,50 @@
+{
+  "id": "r01-t08-all-views",
+  "case": "t08",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:10:33.303925+00:00",
+  "request_file": "requests\\r01-t08-all-views.json",
+  "request_sha256": "bd657bab089f88944a9ea0b6756a2cc9429ff903164fc83ddc5d5e8e5f1931dd",
+  "input_image_count": 4,
+  "request_ms": 71110.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6XDZWWIDPRJBAN33VMR4HO665Q\",\"object\":\"chat.completion\",\"created\":1797005504,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [162, 152, 463, 493],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 161, 684, 492],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [273, 161, 577, 492],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [590, 151, 890, 488],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [162, 632, 463, 963],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 632, 684, 963],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [273, 632, 577, 963],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [590, 632, 890, 963],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [136, 412, 438, 642],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 412, 653, 642],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [265, 412, 569, 642],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [586, 412, 890, 642],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [136, 485, 345, 641],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 485, 553, 641],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [265, 485, 467, 641],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [586, 485, 888, 641],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [136, 357, 345, 524],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 357, 553, 524],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [265, 357, 467, 524],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [586, 357, 888, 524],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [136, 244, 345, 411],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with blue label and WD logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [351, 244, 553, 411],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Visible detail\\\",\\n            \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [265, 24\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6XDZWWIDPRJBAN33VMR4HO665Q",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T16:11:44.440600+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

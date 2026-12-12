@@ -1,0 +1,89 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:18:43.421205+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "f776e002cb0520a62ff5031e90a91f38af0109434fbdf969b384315fe1b41b16",
+  "input_image_count": 2,
+  "request_ms": 18766.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 261,
+    "total_tokens": 2673
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        69,
+        320,
+        142,
+        423
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB'",
+      "decision_reason": "Matches the blue WD 1.0TB drive shown in the catalog example."
+    },
+    {
+      "alias": "B",
+      "box": [
+        239,
+        316,
+        325,
+        417
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label with '2TB' visible",
+      "decision_reason": "The black Seagate drive in the catalog example matches the black drive here, and the label indicates it's a 2TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        317,
+        322,
+        413,
+        424
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500GB' visible",
+      "decision_reason": "The white Seagate label clearly shows '500GB' which matches drive D in the catalog example."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Y6HQQSKUEBN7CDKB3EKSZQUZVS\",\"object\":\"chat.completion\",\"created\":1796987942,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [144, 500, 295, 661], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' and '1.0TB'\\\", \\\"decision_reason\\\": \\\"Matches the blue WD 1.0TB drive shown in the catalog example.\\\"}, {\\\"bbox_1000\\\": [498, 494, 678, 651], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black Seagate label with '2TB' visible\\\", \\\"decision_reason\\\": \\\"The black Seagate drive in the catalog example matches the black drive here, and the label indicates it's a 2TB drive.\\\"}, {\\\"bbox_1000\\\": [661, 503, 861, 662], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with '500GB' visible\\\", \\\"decision_reason\\\": \\\"The white Seagate label clearly shows '500GB' which matches drive D in the catalog example.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":261,\"total_tokens\":2673}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Y6HQQSKUEBN7CDKB3EKSZQUZVS",
+  "finished_utc": "2026-12-11T11:19:02.227929+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

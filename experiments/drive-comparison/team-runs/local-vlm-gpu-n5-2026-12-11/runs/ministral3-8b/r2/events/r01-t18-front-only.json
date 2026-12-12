@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:21:22.135458+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "ba4a4d34402a19c872aa5549d273f1c450002fcbc79a5c753ee2595560be5efc",
+  "input_image_count": 2,
+  "request_ms": 28531.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 462,
+    "total_tokens": 2277
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        269,
+        168,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate sticker with '2 TB' label partially visible on top left",
+      "decision_reason": "The drive has a black Seagate casing and visible text indicating 'ST2000DM001' (a model number associated with 2 TB Seagate drives)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        158,
+        275,
+        259,
+        518
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate sticker with '500 GB' label partially visible on top right",
+      "decision_reason": "The drive has a white Seagate casing and visible '500 GB' text, matching the catalog for 'White Seagate 500 GB'"
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        269,
+        317,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate sticker with '250 GB' partially visible",
+      "decision_reason": "The middle drive has a white Seagate casing and is between the 2 TB and 500 GB drives, making it likely to be the 'White Seagate 250 GB' drive based on the placement and partial text"
+    },
+    {
+      "alias": "A",
+      "box": [
+        298,
+        275,
+        384,
+        499
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker visible on the far-right drive",
+      "decision_reason": "The drive on the far right has a blue WD sticker and is the only blue-cased drive in the catalog"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HQPQ5HUNTRYXZO6BCEWWPEUZCU\",\"object\":\"chat.completion\",\"created\":1796991710,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.14, 0.42, 0.35, 0.82],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate sticker with '2 TB' label partially visible on top left\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black Seagate casing and visible text indicating 'ST2000DM001' (a model number associated with 2 TB Seagate drives)\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.33, 0.43, 0.54, 0.81],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '500 GB' label partially visible on top right\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white Seagate casing and visible '500 GB' text, matching the catalog for 'White Seagate 500 GB'\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.48, 0.42, 0.66, 0.8],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate sticker with '250 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white Seagate casing and is between the 2 TB and 500 GB drives, making it likely to be the 'White Seagate 250 GB' drive based on the placement and partial text\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.62, 0.43, 0.8, 0.78],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD sticker visible on the far-right drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a blue WD sticker and is the only blue-cased drive in the catalog\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":462,\"total_tokens\":2277}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HQPQ5HUNTRYXZO6BCEWWPEUZCU",
+  "finished_utc": "2026-12-11T12:21:50.723380+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t13-all-views",
+  "case": "t13",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:30:41.705289+00:00",
+  "request_file": "requests\\r01-t13-all-views.json",
+  "request_sha256": "14863ed147981c734be655dcd4fabc263aa4523a3ad7175b2dd2d7ce40a81780",
+  "input_image_count": 4,
+  "request_ms": 25281.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 261,
+    "total_tokens": 4847
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        71,
+        322,
+        138,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '250 GB', matching catalog key C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        241,
+        319,
+        330,
+        418
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2 TB' visible",
+      "decision_reason": "The label clearly shows 'Seagate' and '2 TB', matching catalog key B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        322,
+        322,
+        415,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0 TB' visible",
+      "decision_reason": "The label clearly shows 'WD' and '1.0 TB', matching catalog key A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7MKBXR3A5Q7EEA76F6L5BSASRL\",\"object\":\"chat.completion\",\"created\":1796909466,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [148, 503, 288, 660], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\", \\\"decision_reason\\\": \\\"The label clearly shows 'Seagate' and '250 GB', matching catalog key C.\\\"}, {\\\"bbox_1000\\\": [503, 498, 688, 653], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black label with 'Seagate' and '2 TB' visible\\\", \\\"decision_reason\\\": \\\"The label clearly shows 'Seagate' and '2 TB', matching catalog key B.\\\"}, {\\\"bbox_1000\\\": [670, 503, 865, 660], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' and '1.0 TB' visible\\\", \\\"decision_reason\\\": \\\"The label clearly shows 'WD' and '1.0 TB', matching catalog key A.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":261,\"total_tokens\":4847}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7MKBXR3A5Q7EEA76F6L5BSASRL",
+  "finished_utc": "2026-12-10T13:31:07.003642+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

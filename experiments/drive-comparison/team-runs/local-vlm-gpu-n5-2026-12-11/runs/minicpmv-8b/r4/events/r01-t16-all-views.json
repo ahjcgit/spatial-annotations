@@ -1,0 +1,206 @@
+{
+  "id": "r01-t16-all-views",
+  "case": "t16",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:48:42.672511+00:00",
+  "request_file": "requests\\r01-t16-all-views.json",
+  "request_sha256": "25729ccfca22c12df8393966fabe5f79a345c933662cc95fb6aa7b1be6cd3de5",
+  "input_image_count": 4,
+  "request_ms": 57031.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1150,
+    "total_tokens": 2625
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        51,
+        66,
+        217,
+        316
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front view of a blue Western Digital hard drive",
+      "decision_reason": "The label and model number on the front view are visible, which matches the Western Digital brand associated with Catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        258,
+        66,
+        418,
+        312
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front view of a Seagate hard drive with black casing",
+      "decision_reason": "The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        318,
+        217,
+        548
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front view of a white Seagate hard drive with green and white label",
+      "decision_reason": "The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        258,
+        318,
+        418,
+        548
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front view of a Seagate hard drive with green label",
+      "decision_reason": "The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        382,
+        217,
+        574
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Angled view of a Western Digital hard drive",
+      "decision_reason": "The label and model number on the angled side view are visible, which matches the Western Digital brand associated with Catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        51,
+        318,
+        217,
+        446
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Angled view of a Seagate hard drive",
+      "decision_reason": "The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        318,
+        217,
+        446
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Angled view of a white Seagate hard drive",
+      "decision_reason": "The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        258,
+        318,
+        418,
+        446
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Angled view of a Seagate hard drive",
+      "decision_reason": "The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        51,
+        382,
+        217,
+        574
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Back view of a Western Digital hard drive",
+      "decision_reason": "The label and model number on the back view are visible, which matches the Western Digital brand associated with Catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        258,
+        382,
+        418,
+        574
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Back view of a Seagate hard drive",
+      "decision_reason": "The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        51,
+        382,
+        217,
+        574
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Back view of a white Seagate hard drive",
+      "decision_reason": "The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        258,
+        382,
+        418,
+        574
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Back view of a Seagate hard drive",
+      "decision_reason": "The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6TSZGVJWOSLHNLRZHZIFH7QMWA\",\"object\":\"chat.completion\",\"created\":1797004179,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                106, 103, 452, 493\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Front view of a blue Western Digital hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the front view are visible, which matches the Western Digital brand associated with Catalog A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                537, 103, 871, 487\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Front view of a Seagate hard drive with black casing\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 497, 452, 857\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Front view of a white Seagate hard drive with green and white label\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                537, 497, 871, 857\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Front view of a Seagate hard drive with green label\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the front view are visible, which matches the Seagate brand associated with Catalog D.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 597, 452, 897\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Angled view of a Western Digital hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the angled side view are visible, which matches the Western Digital brand associated with Catalog A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 497, 452, 697\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Angled view of a Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 497, 452, 697\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Angled view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                537, 497, 871, 697\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Angled view of a Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the angled side view are visible, which matches the Seagate brand associated with Catalog D.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 597, 452, 897\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Back view of a Western Digital hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the back view are visible, which matches the Western Digital brand associated with Catalog A.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                537, 597, 871, 897\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Back view of a Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog B.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                106, 597, 452, 897\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Back view of a white Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog C.\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                537, 597, 871, 897\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Back view of a Seagate hard drive\\\",\\n            \\\"decision_reason\\\": \\\"The label and model number on the back view are visible, which matches the Seagate brand associated with Catalog D.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1150,\"total_tokens\":2625}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6TSZGVJWOSLHNLRZHZIFH7QMWA",
+  "finished_utc": "2026-12-11T15:49:39.724151+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

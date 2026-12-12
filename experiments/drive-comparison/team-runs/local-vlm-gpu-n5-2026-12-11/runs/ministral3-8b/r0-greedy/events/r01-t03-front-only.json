@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:59:25.859707+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "b100e67448ef0693b37f1d0b2dbbf307bc2c9e49f4c5959007a54d2b35a1efc0",
+  "input_image_count": 2,
+  "request_ms": 28219.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 460,
+    "total_tokens": 2284
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        96,
+        224,
+        168,
+        288
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with 'Seagate' and '2 TB' partially visible",
+      "decision_reason": "The drive has a black front label matching the catalog image for a 2 TB Seagate drive (B). The visible text and color align with the reference."
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        224,
+        240,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive has a white front label matching the catalog image for a 250 GB Seagate drive (C). The visible text and color align with the reference."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        224,
+        288,
+        288
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "The drive has a white front label matching the catalog image for a 500 GB Seagate drive (D). The visible text and color align with the reference."
+    },
+    {
+      "alias": "A",
+      "box": [
+        264,
+        224,
+        336,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue front label with 'WD' and '1 TB' partially visible",
+      "decision_reason": "The drive has a blue front label matching the catalog image for a 1 TB WD drive (A). The visible text and color align with the reference."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JYV7IIBNMGGC4WOYNT7TTGJASV\",\"object\":\"chat.completion\",\"created\":1796911194,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [200, 350, 350, 450],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with 'Seagate' and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front label matching the catalog image for a 2 TB Seagate drive (B). The visible text and color align with the reference.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 350, 500, 450],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front label matching the catalog image for a 250 GB Seagate drive (C). The visible text and color align with the reference.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 350, 600, 450],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front label matching the catalog image for a 500 GB Seagate drive (D). The visible text and color align with the reference.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [550, 350, 700, 450],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue front label with 'WD' and '1 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue front label matching the catalog image for a 1 TB WD drive (A). The visible text and color align with the reference.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":460,\"total_tokens\":2284}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JYV7IIBNMGGC4WOYNT7TTGJASV",
+  "finished_utc": "2026-12-10T13:59:54.132781+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

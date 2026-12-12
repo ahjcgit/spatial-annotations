@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:06:32.169879+00:00",
+  "request_file": "requests\\r01-t16-names-only.json",
+  "request_sha256": "5f97cf1b867d6bdcdaa969bbc09b1cf924fa554c6c5875a1398762c41bf9aaca",
+  "input_image_count": 1,
+  "request_ms": 23641.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 378,
+    "total_tokens": 1625
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        120,
+        237,
+        197,
+        333
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior, 'Seagate' and 'ST3000DM001' visible",
+      "decision_reason": "The drive is black, and the visible text 'Seagate' along with the model number 'ST3000DM001' matches the Black Seagate 2 TB drive (B) in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        206,
+        243,
+        278,
+        339
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior, smaller size and 'ST325014AS' visible",
+      "decision_reason": "The drive is white, smaller in size relative to the others, and the partial model number 'ST325014AS' corresponds to a 250 GB Seagate drive (C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        274,
+        243,
+        346,
+        339
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior, larger size and 'ST500DM002' visible",
+      "decision_reason": "The drive is white and larger, with the visible 'ST500DM002' model number matching the 500 GB Seagate drive (D)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3VWOFEMBT4WNYG7EJIS4QM6R5K\",\"object\":\"chat.completion\",\"created\":1796990815,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.25, 0.37, 0.41, 0.52],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior, 'Seagate' and 'ST3000DM001' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, and the visible text 'Seagate' along with the model number 'ST3000DM001' matches the Black Seagate 2 TB drive (B) in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.43, 0.38, 0.58, 0.53],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior, smaller size and 'ST325014AS' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, smaller in size relative to the others, and the partial model number 'ST325014AS' corresponds to a 250 GB Seagate drive (C).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.57, 0.38, 0.72, 0.53],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior, larger size and 'ST500DM002' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and larger, with the visible 'ST500DM002' model number matching the 500 GB Seagate drive (D).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":378,\"total_tokens\":1625}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3VWOFEMBT4WNYG7EJIS4QM6R5K",
+  "finished_utc": "2026-12-11T12:06:55.859952+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

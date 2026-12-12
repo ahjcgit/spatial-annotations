@@ -1,0 +1,89 @@
+{
+  "id": "r01-t16-names-only",
+  "case": "t16",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:39:10.005321+00:00",
+  "request_file": "requests\\r01-t16-names-only.json",
+  "request_sha256": "a1d26ec5de02f0f3ae6154f498305ac2cd30f3f16c901b699549e262727bd76b",
+  "input_image_count": 1,
+  "request_ms": 7407.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 161,
+    "total_tokens": 640
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        96,
+        246,
+        180,
+        419
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Drive with black casing and visible label",
+      "decision_reason": "Drive with black casing and visible label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        181,
+        246,
+        265,
+        419
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Drive with silver casing and visible label",
+      "decision_reason": "Drive with silver casing and visible label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        265,
+        246,
+        349,
+        419
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Drive with silver casing and visible label",
+      "decision_reason": "Drive with silver casing and visible label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XQ2KDOPPJXUTUW3CIEMRDWFVPN\",\"object\":\"chat.completion\",\"created\":1797003557,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[201,384,376,654],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Drive with black casing and visible label\\\",\\\"decision_reason\\\":\\\"Drive with black casing and visible label\\\"},{\\\"box_2d\\\":[377,384,552,654],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Drive with silver casing and visible label\\\",\\\"decision_reason\\\":\\\"Drive with silver casing and visible label\\\"},{\\\"box_2d\\\":[553,384,728,654],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Drive with silver casing and visible label\\\",\\\"decision_reason\\\":\\\"Drive with silver casing and visible label\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":161,\"total_tokens\":640}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XQ2KDOPPJXUTUW3CIEMRDWFVPN",
+  "finished_utc": "2026-12-11T15:39:17.435154+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

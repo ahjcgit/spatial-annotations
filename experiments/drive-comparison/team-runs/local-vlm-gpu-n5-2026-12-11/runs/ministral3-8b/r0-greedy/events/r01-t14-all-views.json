@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:17:13.463462+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "6803e8c13372be1cbdf9964b0277f88a0ee434920738b086391b1b36f8457234",
+  "input_image_count": 4,
+  "request_ms": 24093.0,
+  "usage": {
+    "prompt_tokens": 2960,
+    "prompt_tokens_details": {
+      "cached_tokens": 2544
+    },
+    "completion_tokens": 364,
+    "total_tokens": 3324
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        192,
+        168,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2TB' label partially visible on the front",
+      "decision_reason": "The drive on the left in the target scene matches the black Seagate 2TB drive from the catalog (B) based on color and visible branding."
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        192,
+        312,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' capacity visible on the front",
+      "decision_reason": "The middle drive in the target scene has a blue label with 'WD' and '1TB' capacity, matching the blue WD drive from the catalog (A)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        312,
+        192,
+        432,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' branding and '250 GB' capacity partially visible",
+      "decision_reason": "The drive on the right in the target scene has a white label with 'Seagate' branding and a smaller capacity label, matching the white Seagate 250 GB drive from the catalog (C)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FK4IE2NB4L7UJQYTYW75GI5GI4\",\"object\":\"chat.completion\",\"created\":1796912257,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 300, 350, 500],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2TB' label partially visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left in the target scene matches the black Seagate 2TB drive from the catalog (B) based on color and visible branding.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [400, 300, 650, 500],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' capacity visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The middle drive in the target scene has a blue label with 'WD' and '1TB' capacity, matching the blue WD drive from the catalog (A).\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [650, 300, 900, 500],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' branding and '250 GB' capacity partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right in the target scene has a white label with 'Seagate' branding and a smaller capacity label, matching the white Seagate 250 GB drive from the catalog (C).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2960,\"prompt_tokens_details\":{\"cached_tokens\":2544},\"completion_tokens\":364,\"total_tokens\":3324}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FK4IE2NB4L7UJQYTYW75GI5GI4",
+  "finished_utc": "2026-12-10T14:17:37.583551+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

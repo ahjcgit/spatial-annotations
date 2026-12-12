@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:02:27.355286+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "5cc1fa058f354eb825a173d28ec06d682cceb7360bbb1a0e5465f906c4646fb9",
+  "input_image_count": 1,
+  "request_ms": 26329.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 435,
+    "total_tokens": 1691
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        288,
+        120,
+        352
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2 TB' visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' branding and '2 TB' capacity label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        282,
+        173,
+        346
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' label with '250 GB' visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '250 GB' capacity label, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        282,
+        226,
+        346
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' label with '500 GB' visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        282,
+        278,
+        346
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' label partially visible, similar to the third drive",
+      "decision_reason": "The drive is white with 'Seagate' branding and appears to be the same model as the third drive, likely '500 GB'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KE5A6JDBSLUCYV57LGNJ5VZLYX\",\"object\":\"chat.completion\",\"created\":1796911373,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [150, 450, 250, 550],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2 TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' branding and '2 TB' capacity label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [260, 440, 360, 540],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '250 GB' capacity label, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [370, 440, 470, 540],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [480, 440, 580, 540],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label partially visible, similar to the third drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and appears to be the same model as the third drive, likely '500 GB'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":435,\"total_tokens\":1691}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KE5A6JDBSLUCYV57LGNJ5VZLYX",
+  "finished_utc": "2026-12-10T14:02:53.744762+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

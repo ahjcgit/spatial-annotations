@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:22:58.888678+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "7acf49e944cb25d9ca97d8e90ed4728e037b58bab3b04bd61508d62fc0f9b9c7",
+  "input_image_count": 2,
+  "request_ms": 16641.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 367,
+    "total_tokens": 1178
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        97,
+        177,
+        204,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The label on the drive indicates it is a WD drive",
+      "decision_reason": "Visible label indicates it is a WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        231,
+        159,
+        385,
+        326
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black drive with a Seagate label on the back",
+      "decision_reason": "Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        75,
+        281,
+        223,
+        524
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive indicates it is a Seagate drive. The color is consistent with a Seagate 250 GB drive. The label is mostly visible, indicating it is the correct label key.",
+      "decision_reason": "Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        281,
+        266,
+        415,
+        514
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 500 GB drive. The label is mostly visible, indicating it is the correct label key.",
+      "decision_reason": "Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 500 GB drive. The label is mostly visible, indicating it is the correct label key."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JHFMOR7B5EG6JSZY3ULTQF5KTY\",\"object\":\"chat.completion\",\"created\":1797002595,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[202,276,424,529],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"The label on the drive indicates it is a WD drive\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a WD drive.\\\"},{\\\"box_2d\\\":[481,248,803,510],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black drive with a Seagate label on the back\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 2 TB drive.\\\"},{\\\"box_2d\\\":[157,439,465,819],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive indicates it is a Seagate drive. The color is consistent with a Seagate 250 GB drive. The label is mostly visible, indicating it is the correct label key.\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[586,415,864,803],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 500 GB drive. The label is mostly visible, indicating it is the correct label key.\\\",\\\"decision_reason\\\":\\\"Visible label indicates it is a Seagate drive. The color and shape are also consistent with a Seagate 500 GB drive. The label is mostly visible, indicating it is the correct label key.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":367,\"total_tokens\":1178}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JHFMOR7B5EG6JSZY3ULTQF5KTY",
+  "finished_utc": "2026-12-11T15:23:15.552920+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

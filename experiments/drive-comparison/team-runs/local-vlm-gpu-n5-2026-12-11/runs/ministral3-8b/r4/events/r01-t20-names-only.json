@@ -1,0 +1,107 @@
+{
+  "id": "r01-t20-names-only",
+  "case": "t20",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:23:54.537614+00:00",
+  "request_file": "requests\\r01-t20-names-only.json",
+  "request_sha256": "41643659b353feb5936de37a0be9c777bf81b684005361753931e4ab9fcad940",
+  "input_image_count": 1,
+  "request_ms": 26735.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 444,
+    "total_tokens": 1691
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        53,
+        333,
+        158,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' label and '2 TB' capacity on the side",
+      "decision_reason": "The drive is clearly black with 'Seagate' branding and the '2 TB' label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        339,
+        221,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color with 'Seagate' label and small capacity (appears to be 250 GB based on relative size and partial '250' legibility)",
+      "decision_reason": "The drive is white with 'Seagate' branding and the capacity label appears to indicate a 250 GB drive based on visible text and relative size."
+    },
+    {
+      "alias": "D",
+      "box": [
+        226,
+        333,
+        298,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color with 'Seagate' label and '500 GB' capacity on the side",
+      "decision_reason": "The drive is white with 'Seagate' branding and the clearly visible '500 GB' label, matching catalog entry D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        307,
+        333,
+        398,
+        422
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color with 'WD' branding on the side",
+      "decision_reason": "The drive is distinctively blue with the 'WD' logo visible, matching catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JVJ36U4HJL7YBQEAY64FGVJ6X6\",\"object\":\"chat.completion\",\"created\":1796995461,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.11, 0.52, 0.33, 0.65],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color with 'Seagate' label and '2 TB' capacity on the side\\\",\\n      \\\"decision_reason\\\": \\\"The drive is clearly black with 'Seagate' branding and the '2 TB' label, matching catalog entry B.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.34, 0.53, 0.46, 0.64],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color with 'Seagate' label and small capacity (appears to be 250 GB based on relative size and partial '250' legibility)\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the capacity label appears to indicate a 250 GB drive based on visible text and relative size.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.47, 0.52, 0.62, 0.64],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color with 'Seagate' label and '500 GB' capacity on the side\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the clearly visible '500 GB' label, matching catalog entry D.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.64, 0.52, 0.83, 0.66],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue color with 'WD' branding on the side\\\",\\n      \\\"decision_reason\\\": \\\"The drive is distinctively blue with the 'WD' logo visible, matching catalog entry A.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":444,\"total_tokens\":1691}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JVJ36U4HJL7YBQEAY64FGVJ6X6",
+  "finished_utc": "2026-12-11T13:24:21.310454+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5130289266076978
+    }
+  ]
+}

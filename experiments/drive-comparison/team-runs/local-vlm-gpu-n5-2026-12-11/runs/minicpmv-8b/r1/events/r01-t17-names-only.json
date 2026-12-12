@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:52:03.824435+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "4f1de998a25270fba10c7e3be116619da6d0294454059d84534d77a9c2f5d115",
+  "input_image_count": 1,
+  "request_ms": 14875.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 313,
+    "total_tokens": 792
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        174,
+        187,
+        261,
+        301
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the drive with the black top",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        256,
+        186,
+        336,
+        301
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "the drive with the white and green top",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        174,
+        303,
+        261,
+        417
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the drive with the white and black top",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        256,
+        303,
+        336,
+        417
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "the drive with the black and yellow top",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JAB5IRQVU3BH6KJ6WSQ2VVY66K\",\"object\":\"chat.completion\",\"created\":1797000738,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        362,\\n        292,\\n        544,\\n        471\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"the drive with the black top\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        533,\\n        290,\\n        701,\\n        471\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"the drive with the white and green top\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        362,\\n        473,\\n        544,\\n        652\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"the drive with the white and black top\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        533,\\n        473,\\n        701,\\n        652\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"the drive with the black and yellow top\\\",\\n      \\\"decision_reason\\\": \\\"visible detail\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":313,\"total_tokens\":792}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JAB5IRQVU3BH6KJ6WSQ2VVY66K",
+  "finished_utc": "2026-12-11T14:52:18.724150+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

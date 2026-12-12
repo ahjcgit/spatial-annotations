@@ -1,0 +1,107 @@
+{
+  "id": "r01-t04-all-views",
+  "case": "t04",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:22:26.459398+00:00",
+  "request_file": "requests\\r01-t04-all-views.json",
+  "request_sha256": "099419a8e30c3d9ea5d51d25e997eb026b18aaa49253f5bbcb0e6608bbe3346f",
+  "input_image_count": 4,
+  "request_ms": 19921.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 263,
+    "total_tokens": 4849
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        5,
+        291,
+        120,
+        423
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo and 2TB label",
+      "decision_reason": "The black casing and Seagate branding match catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        289,
+        216,
+        419
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate and 250 GB text",
+      "decision_reason": "The white label and '250 GB' capacity match catalog C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        284,
+        336,
+        417
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD and 1.0TB text",
+      "decision_reason": "The blue label and '1.0TB' capacity match catalog A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        324,
+        284,
+        444,
+        417
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate and 500 GB text",
+      "decision_reason": "The white label and '500 GB' capacity match catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Y5UYJEKKLUOYS3V2D6ZLVPXNZX\",\"object\":\"chat.completion\",\"created\":1796984566,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[10,454,250,661],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with Seagate logo and 2TB label\\\",\\\"decision_reason\\\":\\\"The black casing and Seagate branding match catalog B.\\\"},{\\\"bbox_1000\\\":[250,451,450,655],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with Seagate and 250 GB text\\\",\\\"decision_reason\\\":\\\"The white label and '250 GB' capacity match catalog C.\\\"},{\\\"bbox_1000\\\":[450,444,700,652],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with WD and 1.0TB text\\\",\\\"decision_reason\\\":\\\"The blue label and '1.0TB' capacity match catalog A.\\\"},{\\\"bbox_1000\\\":[675,444,925,652],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with Seagate and 500 GB text\\\",\\\"decision_reason\\\":\\\"The white label and '500 GB' capacity match catalog D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":263,\"total_tokens\":4849}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Y5UYJEKKLUOYS3V2D6ZLVPXNZX",
+  "finished_utc": "2026-12-11T10:22:46.402344+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9151481685993006
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:10:24.409933+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "be1ae577c96f288d5fc5558294d8b91ae22ce3806cf33a4a91f8decb8f40ee35",
+  "input_image_count": 1,
+  "request_ms": 8843.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 194,
+    "total_tokens": 673
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        123,
+        194,
+        213,
+        458
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with black casing and white label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "B",
+      "box": [
+        233,
+        192,
+        321,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with white casing and blue label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "C",
+      "box": [
+        312,
+        191,
+        401,
+        454
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with white casing and black label",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "D",
+      "box": [
+        396,
+        190,
+        480,
+        445
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with silver casing and black label",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OB7LCNG73IEHXGGDYRNYIK2MJ5\",\"object\":\"chat.completion\",\"created\":1797005433,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[256,303,444,715],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with black casing and white label\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[486,300,668,700],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"drive with white casing and blue label\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[651,298,835,710],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"drive with white casing and black label\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[824,297,1000,695],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"drive with silver casing and black label\\\",\\\"decision_reason\\\":\\\"visible detail\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":194,\"total_tokens\":673}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OB7LCNG73IEHXGGDYRNYIK2MJ5",
+  "finished_utc": "2026-12-11T16:10:33.288108+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

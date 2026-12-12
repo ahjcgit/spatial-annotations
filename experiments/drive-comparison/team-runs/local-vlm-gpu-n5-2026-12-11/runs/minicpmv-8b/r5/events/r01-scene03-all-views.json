@@ -1,0 +1,269 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:36:21.512681+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "22591a1b400565deedcbb109bb6c99f7359c0ed2d47566f9f81a4aa1b5ddfaf3",
+  "input_image_count": 4,
+  "request_ms": 56750.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1232,
+    "total_tokens": 2707
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        32,
+        192,
+        166
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Western Digital label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        35,
+        288,
+        189
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        192,
+        32,
+        288,
+        192
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        32,
+        384,
+        179
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        14,
+        32,
+        72,
+        163
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Western Digital label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        32,
+        312,
+        189
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        32,
+        240,
+        186
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        32,
+        408,
+        189
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        14,
+        160,
+        72,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Western Digital label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        160,
+        312,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        160,
+        240,
+        307
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        160,
+        408,
+        307
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        14,
+        160,
+        72,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Western Digital label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        160,
+        312,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        160,
+        240,
+        307
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        160,
+        408,
+        307
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible Seagate label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-F7TP3SCKSFZEMTFEBVZV7OYBYW\",\"object\":\"chat.completion\",\"created\":1797007038,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        50,\\n        400,\\n        260\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        450,\\n        55,\\n        600,\\n        295\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        400,\\n        50,\\n        600,\\n        300\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        600,\\n        50,\\n        800,\\n        280\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        30,\\n        50,\\n        150,\\n        255\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        450,\\n        50,\\n        650,\\n        295\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        50,\\n        500,\\n        290\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        600,\\n        50,\\n        850,\\n        295\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        30,\\n        250,\\n        150,\\n        450\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        450,\\n        250,\\n        650,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        250,\\n        500,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        600,\\n        250,\\n        850,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        30,\\n        250,\\n        150,\\n        450\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Western Digital label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        450,\\n        250,\\n        650,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        250,\\n        500,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        600,\\n        250,\\n        850,\\n        480\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible Seagate label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1232,\"total_tokens\":2707}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-F7TP3SCKSFZEMTFEBVZV7OYBYW",
+  "finished_utc": "2026-12-11T16:37:18.284535+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 16,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 15,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 16,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 16,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 15,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 13,
+      "ref": 0,
+      "iou": 0.5816534122433882,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

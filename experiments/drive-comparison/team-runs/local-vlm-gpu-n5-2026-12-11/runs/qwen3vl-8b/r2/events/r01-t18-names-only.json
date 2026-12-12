@@ -1,0 +1,89 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:06:43.419000+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "fe9d71b96043f3b2fd96e0d709e182df20d79271a400501b3449a3c132547754",
+  "input_image_count": 1,
+  "request_ms": 19078.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 287,
+    "total_tokens": 1612
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        158,
+        328,
+        233,
+        424
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate logo",
+      "decision_reason": "The drive has a black casing and the Seagate logo is visible, matching the description of B: Black Seagate 2 TB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        240,
+        331,
+        313,
+        425
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching the description of A: Blue WD"
+    },
+    {
+      "alias": "D",
+      "box": [
+        315,
+        333,
+        390,
+        432
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' branding",
+      "decision_reason": "The drive has a white label with Seagate branding, matching the description of D: White Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4MAIA7SIZ7JFWQW6MXKM3BQKFT\",\"object\":\"chat.completion\",\"created\":1796983622,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [330, 513, 486, 662],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with visible Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black casing and the Seagate logo is visible, matching the description of B: Black Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [499, 517, 653, 664],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo, matching the description of A: Blue WD\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [657, 521, 812, 675],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label with Seagate branding, matching the description of D: White Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":287,\"total_tokens\":1612}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4MAIA7SIZ7JFWQW6MXKM3BQKFT",
+  "finished_utc": "2026-12-11T10:07:02.541395+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

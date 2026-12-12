@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene05-all-views",
+  "case": "scene05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:51:55.215164+00:00",
+  "request_file": "requests\\r01-scene05-all-views.json",
+  "request_sha256": "f2759d9d8bf49e624ad414e79140c01ed25d9ebfdc716eb038b5dbb39b280fae",
+  "input_image_count": 4,
+  "request_ms": 22063.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 337,
+    "total_tokens": 3288
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        134,
+        365,
+        230,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible",
+      "decision_reason": "The drive on the left in the table image matches the black Seagate 2TB label from the reference images."
+    },
+    {
+      "alias": "C",
+      "box": [
+        197,
+        390,
+        264,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "silver color with white Seagate front label (250 GB)",
+      "decision_reason": "The smaller drive in the center of the table matches the white Seagate 250 GB label from the front reference image, based on size and label."
+    },
+    {
+      "alias": "D",
+      "box": [
+        149,
+        390,
+        216,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "silver color with white Seagate front label and '500 GB' QR code visible on a larger drive",
+      "decision_reason": "The larger central drive in the table matches the white Seagate 500 GB label from the reference due to the size, color, and QR code."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NTDQ7QH5DMDVGCPTF32DG6BBZV\",\"object\":\"chat.completion\",\"created\":1796993537,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.28, 0.57, 0.48, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left in the table image matches the black Seagate 2TB label from the reference images.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.41, 0.61, 0.55, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"silver color with white Seagate front label (250 GB)\\\",\\n            \\\"decision_reason\\\": \\\"The smaller drive in the center of the table matches the white Seagate 250 GB label from the front reference image, based on size and label.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.31, 0.61, 0.45, 0.72],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"silver color with white Seagate front label and '500 GB' QR code visible on a larger drive\\\",\\n            \\\"decision_reason\\\": \\\"The larger central drive in the table matches the white Seagate 500 GB label from the reference due to the size, color, and QR code.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":337,\"total_tokens\":3288}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NTDQ7QH5DMDVGCPTF32DG6BBZV",
+  "finished_utc": "2026-12-11T12:52:17.312546+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

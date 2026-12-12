@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:36:25.232960+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "c19462102f4384f65b9b802e19b905850306da0c0b111be32fe7e257c90a70d5",
+  "input_image_count": 1,
+  "request_ms": 15781.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 335,
+    "total_tokens": 814
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        182,
+        199,
+        301
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white seagate 250 gb",
+      "decision_reason": "white drive with 250 on label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        175,
+        182,
+        266,
+        301
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 tb",
+      "decision_reason": "black drive with seagate on label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        242,
+        182,
+        334,
+        301
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white seagate 500 gb",
+      "decision_reason": "white drive with 500 on label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        310,
+        182,
+        401,
+        301
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "blue seagate 2 tb",
+      "decision_reason": "blue drive with seagate on label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KA2BQ2PVOT5NP4ZQGZZPMGEQSK\",\"object\":\"chat.completion\",\"created\":1796999801,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        285,\\n        415,\\n        470\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white seagate 250 gb\\\",\\n      \\\"decision_reason\\\": \\\"white drive with 250 on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        365,\\n        285,\\n        555,\\n        470\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black seagate 2 tb\\\",\\n      \\\"decision_reason\\\": \\\"black drive with seagate on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        505,\\n        285,\\n        695,\\n        470\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white seagate 500 gb\\\",\\n      \\\"decision_reason\\\": \\\"white drive with 500 on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        645,\\n        285,\\n        835,\\n        470\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"blue seagate 2 tb\\\",\\n      \\\"decision_reason\\\": \\\"blue drive with seagate on label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":335,\"total_tokens\":814}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KA2BQ2PVOT5NP4ZQGZZPMGEQSK",
+  "finished_utc": "2026-12-11T14:36:41.032569+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

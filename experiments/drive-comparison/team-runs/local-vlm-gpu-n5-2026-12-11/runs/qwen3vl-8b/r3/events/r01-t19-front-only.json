@@ -1,0 +1,107 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:24:04.589875+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "c448d5c22430e53cef644d58ee84a65718edf09c704f511cd83b8404a8b73a13",
+  "input_image_count": 2,
+  "request_ms": 23344.0,
+  "usage": {
+    "prompt_tokens": 2412,
+    "prompt_tokens_details": {
+      "cached_tokens": 1370
+    },
+    "completion_tokens": 346,
+    "total_tokens": 2758
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        276,
+        144,
+        368
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "Matches B / front image: black Seagate 2 TB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        269,
+        240,
+        368
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate and 250 GB",
+      "decision_reason": "Matches C / front image: white Seagate 250 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        230,
+        276,
+        302,
+        368
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD and 1.0 TB",
+      "decision_reason": "Matches A / front image: blue WD 1.0 TB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        276,
+        384,
+        368
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate and 500 GB",
+      "decision_reason": "Matches D / front image: white Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3BFDPYHXVNMB256S4ZFEJGHNDG\",\"object\":\"chat.completion\",\"created\":1796984667,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [100, 432, 300, 575],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"Matches B / front image: black Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [300, 420, 500, 575],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with Seagate and 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"Matches C / front image: white Seagate 250 GB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [480, 432, 630, 575],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with WD and 1.0 TB\\\",\\n      \\\"decision_reason\\\": \\\"Matches A / front image: blue WD 1.0 TB\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [620, 432, 800, 575],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with Seagate and 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Matches D / front image: white Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2412,\"prompt_tokens_details\":{\"cached_tokens\":1370},\"completion_tokens\":346,\"total_tokens\":2758}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3BFDPYHXVNMB256S4ZFEJGHNDG",
+  "finished_utc": "2026-12-11T10:24:27.966670+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.6357615894039735
+    }
+  ]
+}

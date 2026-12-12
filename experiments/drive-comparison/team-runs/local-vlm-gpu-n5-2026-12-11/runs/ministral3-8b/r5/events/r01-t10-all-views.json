@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-all-views",
+  "case": "t10",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:09:06.955724+00:00",
+  "request_file": "requests\\r01-t10-all-views.json",
+  "request_sha256": "54edb8cfa7a3c6963207012b3e149472c4f74eaa0e34e5932e6e8b4687818556",
+  "input_image_count": 4,
+  "request_ms": 27875.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 437,
+    "total_tokens": 3388
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        34,
+        269,
+        96,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2TB' label partially visible",
+      "decision_reason": "The drive is black with a visible Seagate label and '2TB' capacity on its front side, matching catalog entry B (Black Seagate 2 TB)"
+    },
+    {
+      "alias": "C",
+      "box": [
+        110,
+        275,
+        173,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' visible on the front",
+      "decision_reason": "The drive is white with a visible '250 GB' label, matching catalog entry C (White Seagate 250 GB)"
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        275,
+        226,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' visible on the front",
+      "decision_reason": "The drive is white with a visible '500 GB' label, matching catalog entry D (White Seagate 500 GB)"
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        269,
+        293,
+        467
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and '1TB' visible on the front side",
+      "decision_reason": "The drive is gold-colored with a blue sticker showing '1.0TB', matching catalog entry A (Blue WD)"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AZGITBUDD3D66CDDZFTAYPEBLC\",\"object\":\"chat.completion\",\"created\":1796998174,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.07, 0.42, 0.20, 0.72],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible Seagate label and '2TB' capacity on its front side, matching catalog entry B (Black Seagate 2 TB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.23, 0.43, 0.36, 0.72],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '250 GB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible '250 GB' label, matching catalog entry C (White Seagate 250 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.43, 0.47, 0.70],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with '500 GB' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a visible '500 GB' label, matching catalog entry D (White Seagate 500 GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.45, 0.42, 0.61, 0.73],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label and '1TB' visible on the front side\\\",\\n            \\\"decision_reason\\\": \\\"The drive is gold-colored with a blue sticker showing '1.0TB', matching catalog entry A (Blue WD)\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":437,\"total_tokens\":3388}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AZGITBUDD3D66CDDZFTAYPEBLC",
+  "finished_utc": "2026-12-11T14:09:34.864601+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

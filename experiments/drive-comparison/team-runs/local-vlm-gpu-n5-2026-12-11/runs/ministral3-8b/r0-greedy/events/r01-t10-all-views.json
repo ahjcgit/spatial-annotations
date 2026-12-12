@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-all-views",
+  "case": "t10",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:13:17.721941+00:00",
+  "request_file": "requests\\r01-t10-all-views.json",
+  "request_sha256": "e278c1e1f32dd3ca9be3e64cd067ac671156aac7b8460540bf7f518ebbf6440e",
+  "input_image_count": 4,
+  "request_ms": 30328.0,
+  "usage": {
+    "prompt_tokens": 2960,
+    "prompt_tokens_details": {
+      "cached_tokens": 2544
+    },
+    "completion_tokens": 437,
+    "total_tokens": 3397
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        128,
+        120,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' label with '2 TB' capacity visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' branding and the '2 TB' label is partially visible on the front, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        128,
+        216,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' label with '250 GB' capacity visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the '250 GB' capacity label is visible, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        128,
+        288,
+        256
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color and 'Seagate' label with '500 GB' capacity visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and the '500 GB' capacity label is visible, matching catalog entry D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        312,
+        128,
+        384,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1 TB' capacity visible",
+      "decision_reason": "The drive has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 31.25,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VYTYT26D7AOSGV7T3CIWNXWJ4Z\",\"object\":\"chat.completion\",\"created\":1796912028,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 200, 250, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' label with '2 TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' branding and the '2 TB' label is partially visible on the front, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [300, 200, 450, 400],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' label with '250 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the '250 GB' capacity label is visible, matching catalog entry C.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 200, 600, 400],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' label with '500 GB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and the '500 GB' capacity label is visible, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [650, 200, 800, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1 TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2960,\"prompt_tokens_details\":{\"cached_tokens\":2544},\"completion_tokens\":437,\"total_tokens\":3397}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VYTYT26D7AOSGV7T3CIWNXWJ4Z",
+  "finished_utc": "2026-12-10T14:13:48.071158+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,267 @@
+{
+  "id": "r01-t07-all-views",
+  "case": "t07",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:34:38.295918+00:00",
+  "request_file": "requests\\r01-t07-all-views.json",
+  "request_sha256": "09e42af1bdb3bcaaa83eabb4487e80e9358364c4e675ed20404a15df26da9458",
+  "input_image_count": 4,
+  "request_ms": 65109.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1327,
+    "total_tokens": 2802
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        106,
+        16,
+        221,
+        253
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "front of drive with blue label",
+      "decision_reason": "Drive with 'WD' label on front"
+    },
+    {
+      "alias": "B",
+      "box": [
+        187,
+        16,
+        302,
+        253
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "front of drive with black label",
+      "decision_reason": "Drive with black label and Seagate logo on front"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        259,
+        221,
+        477
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "front of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on front"
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        259,
+        302,
+        477
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "front of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on front"
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        195,
+        221,
+        349
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "angled view of drive with blue label",
+      "decision_reason": "Drive with 'WD' label on angled view"
+    },
+    {
+      "alias": "B",
+      "box": [
+        187,
+        195,
+        302,
+        349
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "angled view of drive with black label",
+      "decision_reason": "Drive with black label and Seagate logo on angled view"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        387,
+        221,
+        541
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "angled view of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on angled view"
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        387,
+        302,
+        541
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "angled view of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on angled view"
+    },
+    {
+      "alias": "A",
+      "box": [
+        144,
+        16,
+        230,
+        234
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "back of drive with blue label",
+      "decision_reason": "Drive with 'WD' label on back"
+    },
+    {
+      "alias": "B",
+      "box": [
+        149,
+        16,
+        226,
+        234
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "back of drive with black label",
+      "decision_reason": "Drive with black label and Seagate logo on back"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        272,
+        230,
+        406
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "back of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on back"
+    },
+    {
+      "alias": "D",
+      "box": [
+        149,
+        272,
+        226,
+        406
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "back of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on back"
+    },
+    {
+      "alias": "A",
+      "box": [
+        110,
+        67,
+        211,
+        259
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "table view of drive with blue label",
+      "decision_reason": "Drive with 'WD' label on table view"
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        67,
+        206,
+        259
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "table view of drive with black label",
+      "decision_reason": "Drive with black label and Seagate logo on table view"
+    },
+    {
+      "alias": "C",
+      "box": [
+        110,
+        259,
+        211,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "table view of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on table view"
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        259,
+        206,
+        451
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "table view of drive with white label",
+      "decision_reason": "Drive with white label and Seagate logo on table view"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MBB76PQKTEYQO735KO6KO4SV6B\",\"object\":\"chat.completion\",\"created\":1797003343,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        25,\\n        460,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' label on front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        390,\\n        25,\\n        630,\\n        395\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"front of drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo on front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        405,\\n        460,\\n        745\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"front of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        390,\\n        405,\\n        630,\\n        745\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"front of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on front\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        305,\\n        460,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"angled view of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' label on angled view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        390,\\n        305,\\n        630,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"angled view of drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo on angled view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        605,\\n        460,\\n        845\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"angled view of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on angled view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        390,\\n        605,\\n        630,\\n        845\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"angled view of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on angled view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        25,\\n        480,\\n        365\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"back of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' label on back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        310,\\n        25,\\n        470,\\n        365\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"back of drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo on back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        300,\\n        425,\\n        480,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"back of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        310,\\n        425,\\n        470,\\n        635\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"back of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on back\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        230,\\n        105,\\n        440,\\n        405\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"table view of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with 'WD' label on table view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        320,\\n        105,\\n        430,\\n        405\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"table view of drive with black label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and Seagate logo on table view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        230,\\n        405,\\n        440,\\n        705\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"table view of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on table view\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        320,\\n        405,\\n        430,\\n        705\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"table view of drive with white label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and Seagate logo on table view\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1327,\"total_tokens\":2802}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MBB76PQKTEYQO735KO6KO4SV6B",
+  "finished_utc": "2026-12-11T15:35:43.424213+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 1,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 1,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 11,
+      "iou": 0.5076923076923077
+    },
+    {
+      "pred": 10,
+      "iou": 0.5014587632533979
+    }
+  ]
+}

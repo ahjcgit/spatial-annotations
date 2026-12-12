@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:20:50.803566+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "7c7a3a6e2ff52e2c09844b9362860951e91e482285cbcaaed6713953b145ce92",
+  "input_image_count": 1,
+  "request_ms": 20266.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 329,
+    "total_tokens": 1576
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        178,
+        288,
+        264,
+        365
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with '250' visible",
+      "decision_reason": "The drive has a clearly visible white Seagate front label with '250 GB' printed on it, matching the description of a White Seagate 250 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        230,
+        275,
+        322,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with '2TB' partially visible",
+      "decision_reason": "The drive has a black front label with '2TB' visible, matching the description of a Black Seagate 2TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        282,
+        302,
+        339
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing and partially visible '500' on label",
+      "decision_reason": "The drive has a white casing with a partially visible '500' on the label, matching the description of a White Seagate 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4TIFZALRBO3CKFMIGBWF3POX33\",\"object\":\"chat.completion\",\"created\":1796998871,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.37, 0.45, 0.55, 0.57],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with '250' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a clearly visible white Seagate front label with '250 GB' printed on it, matching the description of a White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.43, 0.67, 0.61],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front label with '2TB' visible, matching the description of a Black Seagate 2TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.44, 0.63, 0.53],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white casing and partially visible '500' on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white casing with a partially visible '500' on the label, matching the description of a White Seagate 500 GB drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":329,\"total_tokens\":1576}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4TIFZALRBO3CKFMIGBWF3POX33",
+  "finished_utc": "2026-12-11T14:21:11.106038+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 1,
+    "correct_id_and_note": 1,
+    "labels_shown": 3,
+    "labels_on_correct_body": 1,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.6108537392455328,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

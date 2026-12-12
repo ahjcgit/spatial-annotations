@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:34:43.818939+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "9152a652b7d8f7a18fd40e0449b9fc2c711bdd5e9f2cf2d52287dcd22b9128b4",
+  "input_image_count": 1,
+  "request_ms": 25781.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 426,
+    "total_tokens": 1673
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        307,
+        144,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2TB' label",
+      "decision_reason": "The drive is black with visible 'ST2000DM001' and '2TB' text matching the Black Seagate 2TB catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        307,
+        206,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with '250GB' and Seagate branding",
+      "decision_reason": "The drive is white with a partially visible 'ST3250312AS' and '250GB' marking, matching the White Seagate 250 GB entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        307,
+        274,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with '500GB' and Seagate branding",
+      "decision_reason": "The drive is white with visible 'ST3500320AS' and '500GB' text, matching the White Seagate 500 GB entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        264,
+        301,
+        336,
+        384
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2TB' label",
+      "decision_reason": "The drive is black with 'ST2000DM001' and '2TB' visible, matching the Black Seagate 2TB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BS7C63M7MU3WC35QMAMQCWYKKN\",\"object\":\"chat.completion\",\"created\":1796992509,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\n        \\\"bbox\\\":[0.17, 0.48, 0.30, 0.60],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color and '2TB' label\\\",\\n        \\\"decision_reason\\\":\\\"The drive is black with visible 'ST2000DM001' and '2TB' text matching the Black Seagate 2TB catalog entry.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.30, 0.48, 0.43, 0.60],\\n        \\\"alias\\\":\\\"C\\\",\\n        \\\"label_key\\\":\\\"C\\\",\\n        \\\"cue\\\":\\\"white front label with '250GB' and Seagate branding\\\",\\n        \\\"decision_reason\\\":\\\"The drive is white with a partially visible 'ST3250312AS' and '250GB' marking, matching the White Seagate 250 GB entry.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.44, 0.48, 0.57, 0.60],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"white front label with '500GB' and Seagate branding\\\",\\n        \\\"decision_reason\\\":\\\"The drive is white with visible 'ST3500320AS' and '500GB' text, matching the White Seagate 500 GB entry.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.55, 0.47, 0.70, 0.60],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color and '2TB' label\\\",\\n        \\\"decision_reason\\\":\\\"The drive is black with 'ST2000DM001' and '2TB' visible, matching the Black Seagate 2TB.\\\"\\n    }\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":426,\"total_tokens\":1673}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BS7C63M7MU3WC35QMAMQCWYKKN",
+  "finished_utc": "2026-12-11T12:35:09.649242+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

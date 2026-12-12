@@ -1,0 +1,102 @@
+{
+  "id": "r01-t17-front-only",
+  "case": "t17",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:34:18.402284+00:00",
+  "request_file": "requests\\r01-t17-front-only.json",
+  "request_sha256": "ed82fdb3537feeee2947f9ff14a1d9a7e799ec8cb9ef832aeb5217eb5f9cd6fb",
+  "input_image_count": 2,
+  "request_ms": 25375.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 412,
+    "total_tokens": 2227
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        352,
+        139,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate logo and 2 TB capacity label partially visible",
+      "decision_reason": "The drive has the black Seagate casing, consistent with catalog entry B, and the 2 TB label is partially readable."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        352,
+        206,
+        461
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate logo, '250 GB' label clearly visible",
+      "decision_reason": "The casing is white, and the '250 GB' label is clearly readable, matching catalog entry C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        352,
+        269,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate logo, '500 GB' label clearly visible",
+      "decision_reason": "The casing is white, and the '500 GB' label is clearly visible, matching catalog entry D."
+    },
+    {
+      "alias": "D",
+      "box": [
+        274,
+        352,
+        346,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate branding and partially visible '500 GB' label",
+      "decision_reason": "This drive has the same branding as D and a partially visible label suggesting 500 GB capacity, consistent with catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EOWYZ5XI7CDCPJATJUVF237D7F\",\"object\":\"chat.completion\",\"created\":1796992483,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.14, 0.55, 0.29, 0.72],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate logo and 2 TB capacity label partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has the black Seagate casing, consistent with catalog entry B, and the 2 TB label is partially readable.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.55, 0.43, 0.72],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate logo, '250 GB' label clearly visible\\\",\\n      \\\"decision_reason\\\": \\\"The casing is white, and the '250 GB' label is clearly readable, matching catalog entry C.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.55, 0.56, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate logo, '500 GB' label clearly visible\\\",\\n      \\\"decision_reason\\\": \\\"The casing is white, and the '500 GB' label is clearly visible, matching catalog entry D.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.57, 0.55, 0.72, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate branding and partially visible '500 GB' label\\\",\\n      \\\"decision_reason\\\": \\\"This drive has the same branding as D and a partially visible label suggesting 500 GB capacity, consistent with catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":412,\"total_tokens\":2227}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EOWYZ5XI7CDCPJATJUVF237D7F",
+  "finished_utc": "2026-12-11T12:34:43.802081+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

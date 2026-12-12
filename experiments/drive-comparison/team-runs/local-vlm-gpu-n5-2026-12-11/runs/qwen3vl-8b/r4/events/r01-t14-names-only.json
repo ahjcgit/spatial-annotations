@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T10:54:38.236269+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "d2594eaf2bc54d23d7e36ea0efd9517761c5ae18ce747d88ada8d76d1c6b54f6",
+  "input_image_count": 1,
+  "request_ms": 17641.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 257,
+    "total_tokens": 1582
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        22,
+        312,
+        120,
+        431
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with visible Seagate branding",
+      "decision_reason": "The drive on the left has a black casing and Seagate branding, matching catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        122,
+        310,
+        214,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' logo and '1.0TB' text",
+      "decision_reason": "The middle drive has a distinct blue label with 'WD' logo and '1.0TB' text, matching catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        318,
+        305,
+        415,
+        415
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing with visible Seagate branding and smaller size",
+      "decision_reason": "The drive on the right has a white casing and is smaller than the others, matching catalog C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JVB5USER7ZU47NWNJH6PX67WWI\",\"object\":\"chat.completion\",\"created\":1796986495,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [46, 488, 250, 673], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with visible Seagate branding\\\", \\\"decision_reason\\\": \\\"The drive on the left has a black casing and Seagate branding, matching catalog B.\\\"}, {\\\"bbox_1000\\\": [255, 485, 445, 671], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with 'WD' logo and '1.0TB' text\\\", \\\"decision_reason\\\": \\\"The middle drive has a distinct blue label with 'WD' logo and '1.0TB' text, matching catalog A.\\\"}, {\\\"bbox_1000\\\": [662, 476, 864, 648], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing with visible Seagate branding and smaller size\\\", \\\"decision_reason\\\": \\\"The drive on the right has a white casing and is smaller than the others, matching catalog C.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":257,\"total_tokens\":1582}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JVB5USER7ZU47NWNJH6PX67WWI",
+  "finished_utc": "2026-12-11T10:54:55.925098+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

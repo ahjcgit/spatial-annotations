@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:00:42.321058+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "f730c98c3f0822e6f724d7ddab1967ffdbdb242e761ade0568d9ac41e57f5fc9",
+  "input_image_count": 2,
+  "request_ms": 25953.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 426,
+    "total_tokens": 2250
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        128,
+        120,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2 TB' label partially visible",
+      "decision_reason": "The drive is black with a visible 'Seagate' logo and text indicating a 2 TB capacity, matching catalog entry B"
+    },
+    {
+      "alias": "A",
+      "box": [
+        120,
+        128,
+        192,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1 TB' visible",
+      "decision_reason": "The drive has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A"
+    },
+    {
+      "alias": "C",
+      "box": [
+        168,
+        128,
+        240,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and text indicating a 250 GB capacity, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        312,
+        256
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "The drive is white with 'Seagate' branding and text indicating a 500 GB capacity, matching catalog entry D"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XIHGYDGV2GJVOOW7FYYN7C64IT\",\"object\":\"chat.completion\",\"created\":1796911268,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 200, 250, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2 TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible 'Seagate' logo and text indicating a 2 TB capacity, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [250, 200, 400, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1 TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1 TB' capacity, matching catalog entry A\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 200, 500, 400],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and text indicating a 250 GB capacity, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [500, 200, 650, 400],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and text indicating a 500 GB capacity, matching catalog entry D\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":426,\"total_tokens\":2250}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XIHGYDGV2GJVOOW7FYYN7C64IT",
+  "finished_utc": "2026-12-10T14:01:08.282997+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

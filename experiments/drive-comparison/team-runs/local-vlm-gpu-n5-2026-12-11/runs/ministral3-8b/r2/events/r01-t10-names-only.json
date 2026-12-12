@@ -1,0 +1,115 @@
+{
+  "id": "r01-t10-names-only",
+  "case": "t10",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:21:50.741617+00:00",
+  "request_file": "requests\\r01-t10-names-only.json",
+  "request_sha256": "9af2bc9b05335c41f13844e9998c9e93c8c1446ebfbc4ecf8f1c1182318796ee",
+  "input_image_count": 1,
+  "request_ms": 30953.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 515,
+    "total_tokens": 1762
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        110,
+        371,
+        149,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' partially visible text",
+      "decision_reason": "The drive matches the description of a Black Seagate model. The visible 'Seagate' label aligns with the catalog entry B (Black Seagate 2 TB), though the specific 2 TB designation cannot be confirmed."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        371,
+        178,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' label with smaller capacity (250 GB likely inferred from context and size)",
+      "decision_reason": "The drive appears white with a 'Seagate' label. The size and typical naming conventions suggest it is a 250 GB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        173,
+        365,
+        211,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and label indicating 'Seagate' with larger capacity (500 GB likely inferred from context and size)",
+      "decision_reason": "This drive is also white, but its slightly larger size and positioning suggest it is the 500 GB Seagate model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        216,
+        365,
+        250,
+        448
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue color and visible 'WD' logo",
+      "decision_reason": "The drive is distinctly blue with a 'WD' logo, directly matching the catalog entry for a Blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        264,
+        358,
+        293,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' visible text",
+      "decision_reason": "This drive is again black with 'Seagate' text, reinforcing the choice of Black Seagate 2 TB."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2AHWAX7U5OQKCXAAA3AM6WWSEB\",\"object\":\"chat.completion\",\"created\":1796991741,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\n        \\\"bbox\\\":[0.23, 0.58, 0.31, 0.69],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color with 'Seagate' partially visible text\\\",\\n        \\\"decision_reason\\\":\\\"The drive matches the description of a Black Seagate model. The visible 'Seagate' label aligns with the catalog entry B (Black Seagate 2 TB), though the specific 2 TB designation cannot be confirmed.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.28, 0.58, 0.37, 0.69],\\n        \\\"alias\\\":\\\"C\\\",\\n        \\\"label_key\\\":\\\"C\\\",\\n        \\\"cue\\\":\\\"white color and 'Seagate' label with smaller capacity (250 GB likely inferred from context and size)\\\",\\n        \\\"decision_reason\\\":\\\"The drive appears white with a 'Seagate' label. The size and typical naming conventions suggest it is a 250 GB model.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.36, 0.57, 0.44, 0.7],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"white color and label indicating 'Seagate' with larger capacity (500 GB likely inferred from context and size)\\\",\\n        \\\"decision_reason\\\":\\\"This drive is also white, but its slightly larger size and positioning suggest it is the 500 GB Seagate model.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.45, 0.57, 0.52, 0.7],\\n        \\\"alias\\\":\\\"A\\\",\\n        \\\"label_key\\\":\\\"A\\\",\\n        \\\"cue\\\":\\\"blue color and visible 'WD' logo\\\",\\n        \\\"decision_reason\\\":\\\"The drive is distinctly blue with a 'WD' logo, directly matching the catalog entry for a Blue WD drive.\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.55, 0.56, 0.61, 0.68],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color with 'Seagate' visible text\\\",\\n        \\\"decision_reason\\\":\\\"This drive is again black with 'Seagate' text, reinforcing the choice of Black Seagate 2 TB.\\\"\\n    }\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":515,\"total_tokens\":1762}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2AHWAX7U5OQKCXAAA3AM6WWSEB",
+  "finished_utc": "2026-12-11T12:22:21.757570+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

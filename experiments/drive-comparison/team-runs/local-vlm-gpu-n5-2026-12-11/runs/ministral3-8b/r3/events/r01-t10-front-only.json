@@ -1,0 +1,115 @@
+{
+  "id": "r01-t10-front-only",
+  "case": "t10",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:15:24.735151+00:00",
+  "request_file": "requests\\r01-t10-front-only.json",
+  "request_sha256": "d98dd88c0af06edec3840c8e5f7abd0479681894285e40598c872f22605c8401",
+  "input_image_count": 2,
+  "request_ms": 33312.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 546,
+    "total_tokens": 2361
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        288,
+        110,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with '2TB' partially visible on right side of drive",
+      "decision_reason": "The drive has a black Seagate casing with a partially visible label indicating 'ST320...' and '2TB' capacity, matching catalog B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        91,
+        282,
+        134,
+        390
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label and '1TB' capacity visible",
+      "decision_reason": "The drive has a blue WD sticker and '1TB' capacity marking, matching catalog A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        282,
+        187,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 'ST3250...' and '250GB' partially visible",
+      "decision_reason": "The drive is white with a Seagate label showing 'ST3250...', matching catalog C (250GB Seagate)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        187,
+        282,
+        235,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 'ST3500...' and '500GB' partially visible",
+      "decision_reason": "The drive is white with a Seagate label showing 'ST3500...' and '500GB', matching catalog D."
+    },
+    {
+      "alias": "B",
+      "box": [
+        230,
+        288,
+        274,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate front label with 'ST320...' visible on the drive",
+      "decision_reason": "The drive matches catalog B due to the black casing and '2TB' capacity, visible on this drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-L674EBER2VAJUMXRARZQDQCMD6\",\"object\":\"chat.completion\",\"created\":1796994958,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.45, 0.23, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with '2TB' partially visible on right side of drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black Seagate casing with a partially visible label indicating 'ST320...' and '2TB' capacity, matching catalog B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.19, 0.44, 0.28, 0.61],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue WD label and '1TB' capacity visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue WD sticker and '1TB' capacity marking, matching catalog A.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.30, 0.44, 0.39, 0.61],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label with 'ST3250...' and '250GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label showing 'ST3250...', matching catalog C (250GB Seagate).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.39, 0.44, 0.49, 0.63],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label with 'ST3500...' and '500GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label showing 'ST3500...' and '500GB', matching catalog D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.45, 0.57, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate front label with 'ST320...' visible on the drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive matches catalog B due to the black casing and '2TB' capacity, visible on this drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":546,\"total_tokens\":2361}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-L674EBER2VAJUMXRARZQDQCMD6",
+  "finished_utc": "2026-12-11T13:15:58.082996+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

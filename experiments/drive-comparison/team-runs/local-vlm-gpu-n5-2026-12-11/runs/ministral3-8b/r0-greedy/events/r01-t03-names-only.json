@@ -1,0 +1,102 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:10:13.503735+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "ff303130f2221b0e2428fc2846a0945cc5f48dc072cb8c600d1671065ee20ff2",
+  "input_image_count": 1,
+  "request_ms": 23719.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 394,
+    "total_tokens": 1650
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        120,
+        224,
+        168,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and smaller size compared to others",
+      "decision_reason": "The drive is white and appears to be the smallest among the visible drives, matching the description of a Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        170,
+        224,
+        218,
+        288
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and medium size",
+      "decision_reason": "The drive is white and larger than the 250 GB model but smaller than the 2 TB model, matching the description of a Seagate 500 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        221,
+        224,
+        269,
+        288
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and largest size",
+      "decision_reason": "The drive is black and the largest among the visible drives, matching the description of a Seagate 2 TB drive."
+    },
+    {
+      "alias": "A",
+      "box": [
+        271,
+        224,
+        319,
+        288
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and metallic enclosure",
+      "decision_reason": "The drive has a blue label and metallic enclosure, matching the description of a WD drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RUIV2ERCWKD5CR7CHD7NEKKT3R\",\"object\":\"chat.completion\",\"created\":1796911837,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [250, 350, 350, 450],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and smaller size compared to others\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and appears to be the smallest among the visible drives, matching the description of a Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [355, 350, 455, 450],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and medium size\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and larger than the 250 GB model but smaller than the 2 TB model, matching the description of a Seagate 500 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [460, 350, 560, 450],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and largest size\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and the largest among the visible drives, matching the description of a Seagate 2 TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [565, 350, 665, 450],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label and metallic enclosure\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label and metallic enclosure, matching the description of a WD drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":394,\"total_tokens\":1650}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RUIV2ERCWKD5CR7CHD7NEKKT3R",
+  "finished_utc": "2026-12-10T14:10:37.233163+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

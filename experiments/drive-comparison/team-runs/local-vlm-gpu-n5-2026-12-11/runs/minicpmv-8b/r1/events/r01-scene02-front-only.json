@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:39:20.799575+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "82c8777763ecb6b9e33432e500a6d6bfa4c3a002d57551e7006957c11a421a12",
+  "input_image_count": 2,
+  "request_ms": 13390.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 274,
+    "total_tokens": 1085
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        238,
+        256,
+        419
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Western Digital external hard drive, which corresponds to catalog A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        302,
+        236,
+        408,
+        408
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        56,
+        237,
+        202,
+        416
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog C."
+    },
+    {
+      "alias": "D",
+      "box": [
+        293,
+        232,
+        408,
+        411
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on drive",
+      "decision_reason": "The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-H3Y2FZ6GYPTX5YWIREY2OANSD4\",\"object\":\"chat.completion\",\"created\":1796999974,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[230,372,534,655],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Western Digital external hard drive, which corresponds to catalog A.\\\"},{\\\"box_2d\\\":[630,368,850,638],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog B.\\\"},{\\\"box_2d\\\":[116,370,420,650],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog C.\\\"},{\\\"box_2d\\\":[610,363,850,642],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and brand on drive\\\",\\\"decision_reason\\\":\\\"The visible label and brand of the drive indicates it's a Seagate external hard drive, which corresponds to catalog D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":274,\"total_tokens\":1085}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-H3Y2FZ6GYPTX5YWIREY2OANSD4",
+  "finished_utc": "2026-12-11T14:39:34.199518+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

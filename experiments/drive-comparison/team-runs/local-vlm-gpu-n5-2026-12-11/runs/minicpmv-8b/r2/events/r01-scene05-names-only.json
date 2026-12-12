@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:11:50.388546+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "389a69daea0dac31ceb4be369649b1450caa329b316aa5e2102e37fbc573c0c8",
+  "input_image_count": 1,
+  "request_ms": 15344.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 343,
+    "total_tokens": 822
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        150,
+        210,
+        272,
+        370
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB drive with visible label",
+      "decision_reason": "Visible label and model on the drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        199,
+        192,
+        263,
+        325
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB drive with visible label",
+      "decision_reason": "Visible label and model on the drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        104,
+        201,
+        219,
+        343
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD drive with visible label",
+      "decision_reason": "Visible label and model on the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        115,
+        186,
+        246,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB drive with visible label",
+      "decision_reason": "Visible label and model on the drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VV32HTJITG4SDYBMNOAFBJ6DK6\",\"object\":\"chat.completion\",\"created\":1797001925,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        312,\\n        328,\\n        566,\\n        578\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB drive with visible label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        414,\\n        300,\\n        548,\\n        508\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB drive with visible label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        216,\\n        314,\\n        456,\\n        536\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD drive with visible label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model on the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        240,\\n        290,\\n        512,\\n        520\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB drive with visible label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and model on the drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":343,\"total_tokens\":822}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VV32HTJITG4SDYBMNOAFBJ6DK6",
+  "finished_utc": "2026-12-11T15:12:05.752341+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

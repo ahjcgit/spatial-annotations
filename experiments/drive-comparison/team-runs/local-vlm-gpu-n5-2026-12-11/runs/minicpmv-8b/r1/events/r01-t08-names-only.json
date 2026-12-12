@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:33:50.153352+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "2acb2bfea7e25fd4fd1b103495fab957a0be6bd7c9e5d01f04df04e6a11d07d4",
+  "input_image_count": 1,
+  "request_ms": 17375.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 369,
+    "total_tokens": 848
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        189,
+        187,
+        291,
+        307
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with black and yellow circuit board",
+      "decision_reason": "drive with black and yellow circuit board is the White Seagate 250 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        74,
+        188,
+        189,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with silver casing and yellow circuit board",
+      "decision_reason": "drive with silver casing and yellow circuit board is the Black Seagate 2 TB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        103,
+        186,
+        218,
+        305
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with silver casing and white label",
+      "decision_reason": "drive with silver casing and white label is the White Seagate 500 GB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        314,
+        187,
+        429,
+        307
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with silver casing and blue label",
+      "decision_reason": "drive with silver casing and blue label is the Black Seagate 2 TB"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-5LZZSTSHLPGDOLBNTZZV23OI22\",\"object\":\"chat.completion\",\"created\":1796999647,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        394,\\n        292,\\n        606,\\n        479\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"drive with black and yellow circuit board\\\",\\n      \\\"decision_reason\\\": \\\"drive with black and yellow circuit board is the White Seagate 250 GB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        154,\\n        294,\\n        394,\\n        479\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"drive with silver casing and yellow circuit board\\\",\\n      \\\"decision_reason\\\": \\\"drive with silver casing and yellow circuit board is the Black Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        214,\\n        290,\\n        454,\\n        477\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"drive with silver casing and white label\\\",\\n      \\\"decision_reason\\\": \\\"drive with silver casing and white label is the White Seagate 500 GB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        654,\\n        292,\\n        894,\\n        479\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"drive with silver casing and blue label\\\",\\n      \\\"decision_reason\\\": \\\"drive with silver casing and blue label is the Black Seagate 2 TB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":369,\"total_tokens\":848}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-5LZZSTSHLPGDOLBNTZZV23OI22",
+  "finished_utc": "2026-12-11T14:34:07.551233+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

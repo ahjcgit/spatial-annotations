@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:25:38.901660+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "5647161a5a66b351de3c8c7a725d8bdfb7214e89543ddd096c77ca3a60dfad9c",
+  "input_image_count": 1,
+  "request_ms": 21750.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 357,
+    "total_tokens": 1604
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        352,
+        158,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'WD' partially visible",
+      "decision_reason": "The drive is black, and the partial labeling resembles a Western Digital (WD) but more closely matches the registered Black Seagate 2 TB drive's appearance in the catalog based on context and typical external hard drive designs."
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        339,
+        221,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "blue label with 'Seagate' partially readable",
+      "decision_reason": "The blue label and visible text strongly match the catalog's Black Seagate 2 TB drive, despite the color discrepancy; the label is the defining characteristic for this key."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        352,
+        312,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front panel with 'Seagate' and '500' partially visible",
+      "decision_reason": "The white front panel with 'Seagate' and a numeric value resembling '500' closely aligns with the White Seagate 500 GB drive, despite potential confusion with the 250 GB model."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-LELVLYGOAUAI2PY7RWSUBDAA6U\",\"object\":\"chat.completion\",\"created\":1796991960,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.14, 0.55, 0.33, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black exterior with 'WD' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive is black, and the partial labeling resembles a Western Digital (WD) but more closely matches the registered Black Seagate 2 TB drive's appearance in the catalog based on context and typical external hard drive designs.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.53, 0.46, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"blue label with 'Seagate' partially readable\\\",\\n      \\\"decision_reason\\\": \\\"The blue label and visible text strongly match the catalog's Black Seagate 2 TB drive, despite the color discrepancy; the label is the defining characteristic for this key.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.48, 0.55, 0.65, 0.7],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white front panel with 'Seagate' and '500' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The white front panel with 'Seagate' and a numeric value resembling '500' closely aligns with the White Seagate 500 GB drive, despite potential confusion with the 250 GB model.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":357,\"total_tokens\":1604}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-LELVLYGOAUAI2PY7RWSUBDAA6U",
+  "finished_utc": "2026-12-11T12:26:00.687097+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

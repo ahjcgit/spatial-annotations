@@ -1,0 +1,107 @@
+{
+  "id": "r01-t19-all-views",
+  "case": "t19",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:47:03.137212+00:00",
+  "request_file": "requests\\r01-t19-all-views.json",
+  "request_sha256": "286cdd95b554d414590eabe17ea550dc364e8273a13abcd657375f2b3dde6f77",
+  "input_image_count": 4,
+  "request_ms": 21172.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 277,
+    "total_tokens": 4863
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        279,
+        144,
+        370
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo visible",
+      "decision_reason": "The black casing and Seagate branding match the registered drive B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        271,
+        240,
+        367
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate 250 GB' text",
+      "decision_reason": "The white label and '250 GB' capacity are clearly visible and match drive C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        228,
+        277,
+        312,
+        371
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with '1.0TB' capacity",
+      "decision_reason": "The blue WD label and '1.0TB' capacity are clearly visible and match drive A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        300,
+        277,
+        396,
+        369
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate 500 GB' text",
+      "decision_reason": "The white label and '500 GB' capacity are clearly visible and match drive D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HL52AOTLOQVDOL3AA24KMLCDDD\",\"object\":\"chat.completion\",\"created\":1796982444,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[100,436,300,578],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing with Seagate logo visible\\\",\\\"decision_reason\\\":\\\"The black casing and Seagate branding match the registered drive B.\\\"},{\\\"bbox_1000\\\":[300,424,500,574],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate 250 GB' text\\\",\\\"decision_reason\\\":\\\"The white label and '250 GB' capacity are clearly visible and match drive C.\\\"},{\\\"bbox_1000\\\":[476,433,650,579],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue WD label with '1.0TB' capacity\\\",\\\"decision_reason\\\":\\\"The blue WD label and '1.0TB' capacity are clearly visible and match drive A.\\\"},{\\\"bbox_1000\\\":[626,433,824,577],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white label with 'Seagate 500 GB' text\\\",\\\"decision_reason\\\":\\\"The white label and '500 GB' capacity are clearly visible and match drive D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":277,\"total_tokens\":4863}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HL52AOTLOQVDOL3AA24KMLCDDD",
+  "finished_utc": "2026-12-11T09:47:24.351742+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 1,
+    "present_correct_note": 1,
+    "present_correct_id_and_note": 1,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "iou": 0.6434729064039408
+    }
+  ]
+}

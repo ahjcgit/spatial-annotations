@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:19:05.396568+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "51f1066084d37b8f5c6182079ad01fdc5d72a29abbb42ab1f3062f9c8f816fe6",
+  "input_image_count": 2,
+  "request_ms": 26657.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "completion_tokens": 433,
+    "total_tokens": 2257
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        160,
+        120,
+        256
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2 TB' label partially visible",
+      "decision_reason": "The drive is black with a visible 'Seagate' logo and text indicating 2 TB capacity, matching catalog entry B"
+    },
+    {
+      "alias": "A",
+      "box": [
+        130,
+        160,
+        202,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The drive has a distinct blue label with 'WD' and '1.0TB' capacity, matching catalog entry A"
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        160,
+        278,
+        256
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 'Desktop HDD' and '500 GB' partially visible",
+      "decision_reason": "The drive has a white Seagate label with 'Desktop HDD' and a capacity label that appears to be 500 GB, matching catalog entry D"
+    },
+    {
+      "alias": "C",
+      "box": [
+        283,
+        160,
+        360,
+        256
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible",
+      "decision_reason": "The drive is white with a Seagate label and '250 GB' capacity, matching catalog entry C"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ECONTDXXTZJIPB3ML6NYTZQTE6\",\"object\":\"chat.completion\",\"created\":1796912372,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [100, 250, 250, 400],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2 TB' label partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible 'Seagate' logo and text indicating 2 TB capacity, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [270, 250, 420, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1.0TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'WD' and '1.0TB' capacity, matching catalog entry A\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [430, 250, 580, 400],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White Seagate label with 'Desktop HDD' and '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white Seagate label with 'Desktop HDD' and a capacity label that appears to be 500 GB, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [590, 250, 750, 400],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label and '250 GB' capacity, matching catalog entry C\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1408},\"completion_tokens\":433,\"total_tokens\":2257}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ECONTDXXTZJIPB3ML6NYTZQTE6",
+  "finished_utc": "2026-12-10T14:19:32.118627+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

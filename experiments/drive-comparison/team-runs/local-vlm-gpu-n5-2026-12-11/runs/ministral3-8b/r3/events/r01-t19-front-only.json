@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:52:17.323991+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "549c67984943cb6d968f150131d8c480ea734e8a70bd5d47739e53549f516433",
+  "input_image_count": 2,
+  "request_ms": 29297.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 479,
+    "total_tokens": 2294
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        339,
+        134,
+        467
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with 'Seagate' and '2 TB' markings",
+      "decision_reason": "The drive is black with visible Seagate branding and a label indicating '2 TB', matching the catalog entry for B: Black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        294,
+        192,
+        454
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' and '250 GB' markings",
+      "decision_reason": "The drive is predominantly white with a label showing 'Seagate' and '250 GB', matching the catalog entry for C: White Seagate 250 GB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        202,
+        326,
+        264,
+        474
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue 'WD' branding and '1.0TB' marking on a gold drive",
+      "decision_reason": "The drive has the blue 'WD' logo and a label stating '1.0TB', but the catalog only includes a Blue WD drive (A) as a 1TB, so it aligns despite the capacity mismatch."
+    },
+    {
+      "alias": "D",
+      "box": [
+        254,
+        339,
+        312,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' and '500 GB' markings on a gold drive",
+      "decision_reason": "The drive is gold with a white label showing 'Seagate' and '500 GB', matching the catalog entry for D: White Seagate 500 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YM5UOXSCVRVGOYTUXDVWX4GXGM\",\"object\":\"chat.completion\",\"created\":1796993566,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.53, 0.28, 0.73],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black front label with 'Seagate' and '2 TB' markings\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with visible Seagate branding and a label indicating '2 TB', matching the catalog entry for B: Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.46, 0.40, 0.71],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '250 GB' markings\\\",\\n            \\\"decision_reason\\\": \\\"The drive is predominantly white with a label showing 'Seagate' and '250 GB', matching the catalog entry for C: White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.42, 0.51, 0.55, 0.74],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue 'WD' branding and '1.0TB' marking on a gold drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive has the blue 'WD' logo and a label stating '1.0TB', but the catalog only includes a Blue WD drive (A) as a 1TB, so it aligns despite the capacity mismatch.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.53, 0.53, 0.65, 0.75],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' and '500 GB' markings on a gold drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is gold with a white label showing 'Seagate' and '500 GB', matching the catalog entry for D: White Seagate 500 GB.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":479,\"total_tokens\":2294}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YM5UOXSCVRVGOYTUXDVWX4GXGM",
+  "finished_utc": "2026-12-11T12:52:46.648343+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:50:26.524874+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "5ccbf2a8bcb30cd7fb0c9d14b6becfa0612ff53f7cd71ddeeb96ac98c51f6650",
+  "input_image_count": 1,
+  "request_ms": 12281.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 254,
+    "total_tokens": 733
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        173,
+        226,
+        268,
+        358
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "the drive has a black body",
+      "decision_reason": "black drive with silver and black plating"
+    },
+    {
+      "alias": "C",
+      "box": [
+        155,
+        212,
+        222,
+        305
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with a blue label",
+      "decision_reason": "white drive with a blue label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        124,
+        209,
+        195,
+        296
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "silver drive with black writing",
+      "decision_reason": "silver drive with black writing"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-ORDTEPA2BXR2B4IHFINFU5VHFV\",\"object\":\"chat.completion\",\"created\":1797000638,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        361, \\n        353, \\n        558, \\n        560\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"the drive has a black body\\\",\\n      \\\"decision_reason\\\": \\\"black drive with silver and black plating\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        323, \\n        332, \\n        463, \\n        476\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white drive with a blue label\\\",\\n      \\\"decision_reason\\\": \\\"white drive with a blue label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        259, \\n        326, \\n        406, \\n        463\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"silver drive with black writing\\\",\\n      \\\"decision_reason\\\": \\\"silver drive with black writing\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":254,\"total_tokens\":733}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-ORDTEPA2BXR2B4IHFINFU5VHFV",
+  "finished_utc": "2026-12-11T14:50:38.827350+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

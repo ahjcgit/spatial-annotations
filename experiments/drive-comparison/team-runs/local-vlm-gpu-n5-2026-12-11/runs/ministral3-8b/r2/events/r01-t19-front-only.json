@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:20:00.267494+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "bf9d3ba8a135e55852632e3e864bf498ae2754ca2a4e973f3b0c0e7b383ce3e0",
+  "input_image_count": 2,
+  "request_ms": 26344.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 415,
+    "total_tokens": 2230
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        48,
+        307,
+        134,
+        486
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel with 'ST3000DM001' label text",
+      "decision_reason": "Front is black, matches catalog key B for a 2 TB Seagate drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        307,
+        226,
+        493
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "gold front panel with 'ST325020' and '250 GB' label text",
+      "decision_reason": "Gold front with 'Seagate' and '250 GB' matches catalog key C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        230,
+        314,
+        312,
+        499
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' and 'WD' branding on gold front panel",
+      "decision_reason": "Blue label with 'WD' and '1.0TB' matches catalog key A for a Blue WD drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        322,
+        314,
+        394,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold front panel with 'ST340020' and '500 GB' label text",
+      "decision_reason": "Gold front with 'Seagate' and '500 GB' matches catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4GCSSQAZFNJJ4T3CW6TZCJ7HHK\",\"object\":\"chat.completion\",\"created\":1796991626,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.1, 0.48, 0.28, 0.76],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front panel with 'ST3000DM001' label text\\\",\\n      \\\"decision_reason\\\": \\\"Front is black, matches catalog key B for a 2 TB Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.29, 0.48, 0.47, 0.77],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"gold front panel with 'ST325020' and '250 GB' label text\\\",\\n      \\\"decision_reason\\\": \\\"Gold front with 'Seagate' and '250 GB' matches catalog key C.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.48, 0.49, 0.65, 0.78],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with '1.0TB' and 'WD' branding on gold front panel\\\",\\n      \\\"decision_reason\\\": \\\"Blue label with 'WD' and '1.0TB' matches catalog key A for a Blue WD drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.67, 0.49, 0.82, 0.79],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"gold front panel with 'ST340020' and '500 GB' label text\\\",\\n      \\\"decision_reason\\\": \\\"Gold front with 'Seagate' and '500 GB' matches catalog key D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":415,\"total_tokens\":2230}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4GCSSQAZFNJJ4T3CW6TZCJ7HHK",
+  "finished_utc": "2026-12-11T12:20:26.682233+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-front-only",
+  "case": "t09",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:31:51.850343+00:00",
+  "request_file": "requests\\r01-t09-front-only.json",
+  "request_sha256": "ea5e255159266b21f01b755c97ce59f8f3795921bfa0c0144dca85e83c5ee5e1",
+  "input_image_count": 2,
+  "request_ms": 19594.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 313,
+    "total_tokens": 2128
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        62,
+        365,
+        182,
+        525
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with Seagate logo, 2 TB capacity visible",
+      "decision_reason": "The drive matches the black Seagate design and text matching the 2 TB catalog image."
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        365,
+        245,
+        531
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo with 'Barracuda' and smaller capacity label resembling 250 GB",
+      "decision_reason": "The drive front closely resembles the white Seagate 250 GB model in the catalog with a similar label layout."
+    },
+    {
+      "alias": "D",
+      "box": [
+        197,
+        358,
+        336,
+        531
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo with 'Desktop HDD' label and visible 500 GB capacity",
+      "decision_reason": "The drive matches the white Seagate 500 GB model's front label design and text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GOPOZ7F7LHIINRFMYO3SRC4XUJ\",\"object\":\"chat.completion\",\"created\":1796992331,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.13, 0.57, 0.38, 0.82],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front label with Seagate logo, 2 TB capacity visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the black Seagate design and text matching the 2 TB catalog image.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.26, 0.57, 0.51, 0.83],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate logo with 'Barracuda' and smaller capacity label resembling 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"The drive front closely resembles the white Seagate 250 GB model in the catalog with a similar label layout.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.41, 0.56, 0.70, 0.83],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate logo with 'Desktop HDD' label and visible 500 GB capacity\\\",\\n      \\\"decision_reason\\\": \\\"The drive matches the white Seagate 500 GB model's front label design and text.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":313,\"total_tokens\":2128}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GOPOZ7F7LHIINRFMYO3SRC4XUJ",
+  "finished_utc": "2026-12-11T12:32:11.468328+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

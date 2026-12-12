@@ -1,0 +1,50 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:36:34.561303+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "97ad026935d5249762d5400a99a9b875cbd5826a53d8ee21e770256e5ca4b285",
+  "input_image_count": 4,
+  "request_ms": 70360.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YEQZC7RWQPD5AO6ZWZXGLON6DZ\",\"object\":\"chat.completion\",\"created\":1797003464,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        235,\\n        505,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        230,\\n        635,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        230,\\n        490,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        335,\\n        235,\\n        620,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        100,\\n        235,\\n        295,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        340,\\n        235,\\n        620,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        230,\\n        490,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        235,\\n        610,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        100,\\n        245,\\n        285,\\n        540\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        240,\\n        605,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        230,\\n        485,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        235,\\n        600,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        100,\\n        235,\\n        290,\\n        535\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        340,\\n        230,\\n        610,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        230,\\n        235,\\n        490,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        225,\\n        610,\\n        550\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        100,\\n        235,\\n        295,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        340,\\n        230,\\n        610,\\n        555\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        235,\\n        4\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YEQZC7RWQPD5AO6ZWZXGLON6DZ",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:37:44.934185+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

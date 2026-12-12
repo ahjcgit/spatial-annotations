@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-all-views",
+  "case": "t11",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:45:21.771979+00:00",
+  "request_file": "requests\\r01-t11-all-views.json",
+  "request_sha256": "4f9a18a2818f09dc7ddd147c29e5c5259a45e8325770bf5a991ee0eeac3b91dc",
+  "input_image_count": 4,
+  "request_ms": 27437.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 430,
+    "total_tokens": 3381
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        43,
+        371,
+        120,
+        512
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'Seagate' and '2TB' text visible on right side of label",
+      "decision_reason": "The drive has the black exterior typical of Seagate 2TB models and the label clearly shows 'ST320***' which corresponds to a 2TB Seagate"
+    },
+    {
+      "alias": "C",
+      "box": [
+        125,
+        365,
+        202,
+        506
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 'Seagate' and '250GB' visible",
+      "decision_reason": "The label clearly reads 'Seagate' and '250GB', matching the 250GB model in the catalog"
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        365,
+        283,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500GB' visible",
+      "decision_reason": "The drive has a white label indicating '500GB', matching the 500GB Seagate model"
+    },
+    {
+      "alias": "A",
+      "box": [
+        293,
+        365,
+        370,
+        512
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1TB' visible",
+      "decision_reason": "The distinctive blue label with '1TB' and 'WD' branding matches the Blue WD catalog entry"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OU66IYU3I6KCGX2FCN7CTSLJPG\",\"object\":\"chat.completion\",\"created\":1796993149,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.09, 0.58, 0.25, 0.8],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front with 'Seagate' and '2TB' text visible on right side of label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has the black exterior typical of Seagate 2TB models and the label clearly shows 'ST320***' which corresponds to a 2TB Seagate\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.26, 0.57, 0.42, 0.79],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with 'Seagate' and '250GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The label clearly reads 'Seagate' and '250GB', matching the 250GB model in the catalog\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.45, 0.57, 0.59, 0.79],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label indicating '500GB', matching the 500GB Seagate model\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.61, 0.57, 0.77, 0.8],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with 'WD' and '1TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The distinctive blue label with '1TB' and 'WD' branding matches the Blue WD catalog entry\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":430,\"total_tokens\":3381}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OU66IYU3I6KCGX2FCN7CTSLJPG",
+  "finished_utc": "2026-12-11T12:45:49.256372+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene05-names-only",
+  "case": "scene05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:41:13.695822+00:00",
+  "request_file": "requests\\r01-scene05-names-only.json",
+  "request_sha256": "ef04ad885b48cd4e4408ac3c172e3f9e5d61682a1ffadec51a4551dcc04528f6",
+  "input_image_count": 1,
+  "request_ms": 24500.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 402,
+    "total_tokens": 1649
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        158,
+        352,
+        206,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and '2TB' label on the drive",
+      "decision_reason": "The drive has a black exterior and clearly states '2TB', matching the catalog description for B: Black Seagate 2 TB"
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        390,
+        240,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and '500 GB' label on the drive",
+      "decision_reason": "The drive is white with '500 GB' labeled, matching the catalog description for D: White Seagate 500 GB"
+    },
+    {
+      "alias": "C",
+      "box": [
+        211,
+        358,
+        254,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and '250 GB' label on the drive",
+      "decision_reason": "The drive is white with '250 GB' labeled, matching the catalog description for C: White Seagate 250 GB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        346,
+        302,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and visible structure matching Seagate 2TB",
+      "decision_reason": "The drive has a black exterior and appears similar in structure to the Seagate 2TB drives, with no visible capacity label but the placement and color strongly suggest B"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SC7WHOUQQVPS2LX3VMSJCFAZ6I\",\"object\":\"chat.completion\",\"created\":1796992898,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\n        \\\"bbox\\\":[0.33, 0.55, 0.43, 0.65],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color and '2TB' label on the drive\\\",\\n        \\\"decision_reason\\\":\\\"The drive has a black exterior and clearly states '2TB', matching the catalog description for B: Black Seagate 2 TB\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.37, 0.61, 0.5, 0.7],\\n        \\\"alias\\\":\\\"D\\\",\\n        \\\"label_key\\\":\\\"D\\\",\\n        \\\"cue\\\":\\\"white color and '500 GB' label on the drive\\\",\\n        \\\"decision_reason\\\":\\\"The drive is white with '500 GB' labeled, matching the catalog description for D: White Seagate 500 GB\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.44, 0.56, 0.53, 0.63],\\n        \\\"alias\\\":\\\"C\\\",\\n        \\\"label_key\\\":\\\"C\\\",\\n        \\\"cue\\\":\\\"white color and '250 GB' label on the drive\\\",\\n        \\\"decision_reason\\\":\\\"The drive is white with '250 GB' labeled, matching the catalog description for C: White Seagate 250 GB\\\"\\n    },\\n    {\\n        \\\"bbox\\\":[0.52, 0.54, 0.63, 0.62],\\n        \\\"alias\\\":\\\"B\\\",\\n        \\\"label_key\\\":\\\"B\\\",\\n        \\\"cue\\\":\\\"black color and visible structure matching Seagate 2TB\\\",\\n        \\\"decision_reason\\\":\\\"The drive has a black exterior and appears similar in structure to the Seagate 2TB drives, with no visible capacity label but the placement and color strongly suggest B\\\"\\n    }\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":402,\"total_tokens\":1649}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SC7WHOUQQVPS2LX3VMSJCFAZ6I",
+  "finished_utc": "2026-12-11T12:41:38.243154+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

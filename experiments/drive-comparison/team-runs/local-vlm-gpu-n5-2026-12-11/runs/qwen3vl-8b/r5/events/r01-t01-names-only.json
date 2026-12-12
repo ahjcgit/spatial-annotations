@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:41:08.825870+00:00",
+  "request_file": "requests\\r01-t01-names-only.json",
+  "request_sha256": "fed56fcd0fb4ce39f6633a22add5d50588efc8427ef0d6a529d3763e8c628b0b",
+  "input_image_count": 1,
+  "request_ms": 22812.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 212,
+    "total_tokens": 1537
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        160,
+        344,
+        217,
+        412
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label",
+      "decision_reason": "blue label visible, matches WD catalog entry"
+    },
+    {
+      "alias": "C",
+      "box": [
+        221,
+        344,
+        277,
+        412
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate casing",
+      "decision_reason": "white casing with Seagate logo visible, matches 250GB catalog entry"
+    },
+    {
+      "alias": "D",
+      "box": [
+        281,
+        344,
+        338,
+        412
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate casing",
+      "decision_reason": "white casing with Seagate logo visible, matches 500GB catalog entry"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XVCGOPY3DY3F2NQSUKAS673LIL\",\"object\":\"chat.completion\",\"created\":1796989291,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [333, 538, 453, 643], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label\\\", \\\"decision_reason\\\": \\\"blue label visible, matches WD catalog entry\\\"}, {\\\"bbox_1000\\\": [461, 538, 577, 643], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate casing\\\", \\\"decision_reason\\\": \\\"white casing with Seagate logo visible, matches 250GB catalog entry\\\"}, {\\\"bbox_1000\\\": [585, 538, 705, 643], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate casing\\\", \\\"decision_reason\\\": \\\"white casing with Seagate logo visible, matches 500GB catalog entry\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":212,\"total_tokens\":1537}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XVCGOPY3DY3F2NQSUKAS673LIL",
+  "finished_utc": "2026-12-11T11:41:31.911864+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

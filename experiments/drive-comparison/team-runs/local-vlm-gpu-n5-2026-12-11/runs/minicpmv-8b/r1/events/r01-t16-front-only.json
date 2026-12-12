@@ -1,0 +1,50 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:35:08.340668+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "318a4f2eb783f8c47f926353803206a59006297302b429707f55557f1d521eb6",
+  "input_image_count": 2,
+  "request_ms": 8468.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 163,
+    "total_tokens": 974
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-TCORHGECEFLM4UZT4XF3M2Y5X5\",\"object\":\"chat.completion\",\"created\":1796999716,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[230,362,534,655],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a Blue WD drive with label readable and identifiable as such\\\"},{\\\"box_2d\\\":[390,320,701,604],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail of a Seagate 2 TB drive with label readable and identifiable as such\\\"},{\\\"box_2d\\\":[540,310,848,594],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail of a Seagate 500 GB drive with label readable and identifiable as such\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":163,\"total_tokens\":974}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-TCORHGECEFLM4UZT4XF3M2Y5X5",
+  "error": "Missing decision_reason",
+  "finished_utc": "2026-12-11T14:35:16.826985+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

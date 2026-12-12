@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:33:07.914881+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "a50fd23580a034ed0b905ba8f172ce4c2be238c5063f3fbab77d7b1f9cb1e416",
+  "input_image_count": 1,
+  "request_ms": 16093.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 359,
+    "total_tokens": 838
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        98,
+        225,
+        185,
+        361
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "The blue box on the left indicates a WD brand hard drive.",
+      "decision_reason": "The blue WD logo is visible on the box."
+    },
+    {
+      "alias": "B",
+      "box": [
+        166,
+        225,
+        258,
+        358
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "The black box with the white label indicates a Seagate brand hard drive.",
+      "decision_reason": "The label on the box is white with black and red text indicating a Seagate brand hard drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        207,
+        232,
+        299,
+        346
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "The hard drive on the right is a Seagate.",
+      "decision_reason": "The label on the drive is white with black and blue text indicating a Seagate brand hard drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        259,
+        223,
+        345,
+        342
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "The hard drive on the right is a Seagate.",
+      "decision_reason": "The label on the drive is white with black and blue text indicating a Seagate brand hard drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FR3NVFHGTIXYUOXPWEFFJQE6N7\",\"object\":\"chat.completion\",\"created\":1797003204,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [205, 351, 385, 564],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"The blue box on the left indicates a WD brand hard drive.\\\",\\n      \\\"decision_reason\\\": \\\"The blue WD logo is visible on the box.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [345, 352, 538, 559],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"The black box with the white label indicates a Seagate brand hard drive.\\\",\\n      \\\"decision_reason\\\": \\\"The label on the box is white with black and red text indicating a Seagate brand hard drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [431, 362, 622, 540],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"The hard drive on the right is a Seagate.\\\",\\n      \\\"decision_reason\\\": \\\"The label on the drive is white with black and blue text indicating a Seagate brand hard drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [539, 348, 718, 535],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"The hard drive on the right is a Seagate.\\\",\\n      \\\"decision_reason\\\": \\\"The label on the drive is white with black and blue text indicating a Seagate brand hard drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":359,\"total_tokens\":838}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FR3NVFHGTIXYUOXPWEFFJQE6N7",
+  "finished_utc": "2026-12-11T15:33:24.031098+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

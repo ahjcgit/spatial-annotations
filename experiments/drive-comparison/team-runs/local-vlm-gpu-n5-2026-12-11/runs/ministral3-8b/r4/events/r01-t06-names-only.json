@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:28:41.944803+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "8974a13349699afb264f73a9b830dcc7a4fddd2d475155619125368c7e936988",
+  "input_image_count": 1,
+  "request_ms": 25531.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 423,
+    "total_tokens": 1670
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        77,
+        333,
+        130,
+        403
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD branding and white label text 'WD20EZRX' on the front",
+      "decision_reason": "The drive has distinct blue coloring typical of WD 2 TB drives and visible WD branding."
+    },
+    {
+      "alias": "C",
+      "box": [
+        173,
+        333,
+        235,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and no visible capacity label indicating a smaller capacity than the 2 TB drives",
+      "decision_reason": "The drive is white and lacks the '2 TB' labeling, matching the description of the 250 GB Seagate drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        333,
+        312,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color with a visible '500 GB' label on the label",
+      "decision_reason": "The label explicitly mentions '500 GB,' which matches the White Seagate 500 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        322,
+        333,
+        398,
+        403
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color with no explicit capacity label, but similar appearance to another white Seagate 500 GB drive in the image",
+      "decision_reason": "Similar to another white Seagate drive in the scene, likely another 500 GB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-MQV6LJAN5IHRL2V4HZ3GBCZHVU\",\"object\":\"chat.completion\",\"created\":1796995747,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.52, 0.27, 0.63],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD branding and white label text 'WD20EZRX' on the front\\\",\\n      \\\"decision_reason\\\": \\\"The drive has distinct blue coloring typical of WD 2 TB drives and visible WD branding.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.36, 0.52, 0.49, 0.63],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White color and no visible capacity label indicating a smaller capacity than the 2 TB drives\\\",\\n      \\\"decision_reason\\\": \\\"The drive is white and lacks the '2 TB' labeling, matching the description of the 250 GB Seagate drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.52, 0.65, 0.63],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White color with a visible '500 GB' label on the label\\\",\\n      \\\"decision_reason\\\": \\\"The label explicitly mentions '500 GB,' which matches the White Seagate 500 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.67, 0.52, 0.83, 0.63],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White color with no explicit capacity label, but similar appearance to another white Seagate 500 GB drive in the image\\\",\\n      \\\"decision_reason\\\": \\\"Similar to another white Seagate drive in the scene, likely another 500 GB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":423,\"total_tokens\":1670}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-MQV6LJAN5IHRL2V4HZ3GBCZHVU",
+  "finished_utc": "2026-12-11T13:29:07.525712+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

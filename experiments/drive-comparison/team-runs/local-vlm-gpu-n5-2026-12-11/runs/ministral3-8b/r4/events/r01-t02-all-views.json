@@ -1,0 +1,89 @@
+{
+  "id": "r01-t02-all-views",
+  "case": "t02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:50:54.510773+00:00",
+  "request_file": "requests\\r01-t02-all-views.json",
+  "request_sha256": "ddd2ad8035d49f77ad9f0a2f7dad8acdaf291d4b0d1bd3dd4cad9bfea02f5891",
+  "input_image_count": 4,
+  "request_ms": 23656.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 371,
+    "total_tokens": 3322
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        58,
+        371,
+        125,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color, Seagate logo with '2TB' sticker partially visible",
+      "decision_reason": "The drive on the left has a black front panel with 'Seagate' branding and a visible '2TB' sticker, matching the catalog description of the 'Black Seagate 2 TB' drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        371,
+        226,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate logo, 'Desktop HDD', '500 GB' partially visible text",
+      "decision_reason": "The middle drive has a white Seagate logo and mentions 'Desktop HDD,' matching the 'White Seagate 500 GB' drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        259,
+        378,
+        322,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate logo with '250 GB' visible on the sticker",
+      "decision_reason": "The drive on the right has a white Seagate logo and the 'Seagate' branding with a visible '250 GB' capacity label, matching the 'White Seagate 250 GB' drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-CQXHKPM2SOMUYSI56ZNCPWEQCL\",\"object\":\"chat.completion\",\"created\":1796997078,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.12, 0.58, 0.26, 0.72],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color, Seagate logo with '2TB' sticker partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a black front panel with 'Seagate' branding and a visible '2TB' sticker, matching the catalog description of the 'Black Seagate 2 TB' drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.35, 0.58, 0.47, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate logo, 'Desktop HDD', '500 GB' partially visible text\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white Seagate logo and mentions 'Desktop HDD,' matching the 'White Seagate 500 GB' drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.54, 0.59, 0.67, 0.73],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate logo with '250 GB' visible on the sticker\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the right has a white Seagate logo and the 'Seagate' branding with a visible '250 GB' capacity label, matching the 'White Seagate 250 GB' drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":371,\"total_tokens\":3322}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-CQXHKPM2SOMUYSI56ZNCPWEQCL",
+  "finished_utc": "2026-12-11T13:51:18.227831+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

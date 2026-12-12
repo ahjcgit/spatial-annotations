@@ -1,0 +1,63 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:16:07.326939+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "c6778f9624ca4d9041c3e4259c311fbc33e8468bb63510bd19fd3bb27b2c3f45",
+  "input_image_count": 1,
+  "request_ms": 3406.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 70,
+    "total_tokens": 549
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        200,
+        221,
+        456
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white seagate 250 gb",
+      "decision_reason": "white with 250 written on it and the seagate logo is visible on the drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-B6YO3RUDKMLKEEC4Z5LNHZYFHQ\",\"object\":\"chat.completion\",\"created\":1797005770,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[230,313,460,712],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"white seagate 250 gb\\\",\\\"decision_reason\\\":\\\"white with 250 written on it and the seagate logo is visible on the drive\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":70,\"total_tokens\":549}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-B6YO3RUDKMLKEEC4Z5LNHZYFHQ",
+  "finished_utc": "2026-12-11T16:16:10.745887+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

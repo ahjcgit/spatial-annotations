@@ -1,0 +1,102 @@
+{
+  "id": "r01-t08-names-only",
+  "case": "t08",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:27:59.848564+00:00",
+  "request_file": "requests\\r01-t08-names-only.json",
+  "request_sha256": "7fbba13f8c95d726cc73d2fd4ac20550aeae781b511e0456c48c4b366b2e9d48",
+  "input_image_count": 1,
+  "request_ms": 13797.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 306,
+    "total_tokens": 785
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        120,
+        227,
+        202,
+        393
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible details on circuit board",
+      "decision_reason": "Drive with visible circuitry and no casing"
+    },
+    {
+      "alias": "B",
+      "box": [
+        77,
+        228,
+        158,
+        394
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Drive with black casing and Seagate branding"
+    },
+    {
+      "alias": "C",
+      "box": [
+        264,
+        219,
+        346,
+        385
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB",
+      "decision_reason": "Drive with white casing and Seagate branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        220,
+        288,
+        387
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Drive with white casing and Seagate branding"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QB4JMD6D6WN47RBHXU2G6VRBVE\",\"object\":\"chat.completion\",\"created\":1797002893,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [250, 354, 420, 614],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible details on circuit board\\\",\\n      \\\"decision_reason\\\": \\\"Drive with visible circuitry and no casing\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [160, 356, 330, 616],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black casing and Seagate branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [550, 342, 720, 602],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and Seagate branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [430, 344, 600, 604],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and Seagate branding\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":306,\"total_tokens\":785}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QB4JMD6D6WN47RBHXU2G6VRBVE",
+  "finished_utc": "2026-12-11T15:28:13.677342+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

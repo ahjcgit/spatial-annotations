@@ -1,0 +1,89 @@
+{
+  "id": "r01-t17-all-views",
+  "case": "t17",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:31:51.942064+00:00",
+  "request_file": "requests\\r01-t17-all-views.json",
+  "request_sha256": "637f0aa8352605a39421cfe74a11466ee3ac0f35b5f070333b378f3a837ba688",
+  "input_image_count": 4,
+  "request_ms": 15547.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 230,
+    "total_tokens": 1705
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        111,
+        180,
+        257,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label with 'WD' and '1.0TB' on top left",
+      "decision_reason": "The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity."
+    },
+    {
+      "alias": "B",
+      "box": [
+        267,
+        182,
+        406,
+        334
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label with 'Seagate' and '2TB' on top right,",
+      "decision_reason": "The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity."
+    },
+    {
+      "alias": "D",
+      "box": [
+        267,
+        355,
+        406,
+        507
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label with 'Seagate' and '500GB' on top right,",
+      "decision_reason": "The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-S56KSOMYOHVICIMX24LRVESAOO\",\"object\":\"chat.completion\",\"created\":1796999527,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,281,535,530],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity.\\\"},{\\\"box_2d\\\":[557,284,845,522],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top right,\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity.\\\"},{\\\"box_2d\\\":[557,554,845,792],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top right,\\\",\\\"decision_reason\\\":\\\"The label on the front of the drive is clearly visible and readable, indicating the brand and storage capacity.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":230,\"total_tokens\":1705}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-S56KSOMYOHVICIMX24LRVESAOO",
+  "finished_utc": "2026-12-11T14:32:07.514153+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

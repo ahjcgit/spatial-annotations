@@ -1,0 +1,100 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:37:12.234569+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "26a1fad19aa99e002f09d785a4e9cac5881bccf362e305e6136925d0f920d2f0",
+  "input_image_count": 2,
+  "request_ms": 20094.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 324,
+    "total_tokens": 2139
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        139,
+        333,
+        264,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label on front and '1.0TB' text visible",
+      "decision_reason": "The blue color and WD logo with 1.0TB capacity match catalog entry A (Blue WD)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        274,
+        339,
+        355,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate logo and '250 GB' text partially visible",
+      "decision_reason": "The white Seagate branding and the smaller capacity label on the front suggest this is a 250 GB model (catalog C)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        221,
+        294,
+        269,
+        339
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label and partial '250 GB' text visible (underneath the blue drive)",
+      "decision_reason": "The overlapping drive's white Seagate logo and capacity label align with catalog entry C (White Seagate 250 GB)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SA4TWCJHNDC2SSEJRSFVQKHPCR\",\"object\":\"chat.completion\",\"created\":1796996252,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.29, 0.52, 0.55, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label on front and '1.0TB' text visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue color and WD logo with 1.0TB capacity match catalog entry A (Blue WD).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.57, 0.53, 0.74, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate logo and '250 GB' text partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate branding and the smaller capacity label on the front suggest this is a 250 GB model (catalog C).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.46, 0.56, 0.53],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label and partial '250 GB' text visible (underneath the blue drive)\\\",\\n      \\\"decision_reason\\\": \\\"The overlapping drive's white Seagate logo and capacity label align with catalog entry C (White Seagate 250 GB).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":324,\"total_tokens\":2139}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SA4TWCJHNDC2SSEJRSFVQKHPCR",
+  "finished_utc": "2026-12-11T13:37:32.384915+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 1,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 2,
+      "iou": 0.5389101949504634,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "C",
+      "display_matches_body": false
+    }
+  ]
+}

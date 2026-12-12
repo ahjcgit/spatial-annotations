@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-names-only",
+  "case": "t06",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:30:21.375706+00:00",
+  "request_file": "requests\\r01-t06-names-only.json",
+  "request_sha256": "88cdc71f8c91451f21b2d756fce710a6f9d0df3b21c5ed7fc4b15acc8116e818",
+  "input_image_count": 1,
+  "request_ms": 9625.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 213,
+    "total_tokens": 692
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        77,
+        208,
+        169,
+        386
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "larger drive with label",
+      "decision_reason": "larger drive with label on side"
+    },
+    {
+      "alias": "B",
+      "box": [
+        169,
+        208,
+        260,
+        386
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "smaller drive with label",
+      "decision_reason": "smaller drive with label on side"
+    },
+    {
+      "alias": "C",
+      "box": [
+        260,
+        208,
+        345,
+        386
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with Seagate logo on side",
+      "decision_reason": "white drive with Seagate logo on side"
+    },
+    {
+      "alias": "D",
+      "box": [
+        345,
+        208,
+        426,
+        386
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "black drive with Seagate logo on side",
+      "decision_reason": "black drive with Seagate logo on side"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-E3VUILBKJLVBD6J4ZRAHKVER76\",\"object\":\"chat.completion\",\"created\":1797006631,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[161,325,352,603],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"larger drive with label\\\",\\\"decision_reason\\\":\\\"larger drive with label on side\\\"},{\\\"box_2d\\\":[352,325,541,603],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"smaller drive with label\\\",\\\"decision_reason\\\":\\\"smaller drive with label on side\\\"},{\\\"box_2d\\\":[541,325,718,603],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white drive with Seagate logo on side\\\",\\\"decision_reason\\\":\\\"white drive with Seagate logo on side\\\"},{\\\"box_2d\\\":[718,325,887,603],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"black drive with Seagate logo on side\\\",\\\"decision_reason\\\":\\\"black drive with Seagate logo on side\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":213,\"total_tokens\":692}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-E3VUILBKJLVBD6J4ZRAHKVER76",
+  "finished_utc": "2026-12-11T16:30:31.024280+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

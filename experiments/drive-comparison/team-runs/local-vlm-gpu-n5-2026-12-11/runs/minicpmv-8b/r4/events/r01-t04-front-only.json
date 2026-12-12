@@ -1,0 +1,107 @@
+{
+  "id": "r01-t04-front-only",
+  "case": "t04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:01:12.909288+00:00",
+  "request_file": "requests\\r01-t04-front-only.json",
+  "request_sha256": "1789c96a6809739412b65851d3abb024848a5b952625a07e7176e381e6756950",
+  "input_image_count": 2,
+  "request_ms": 17188.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 360,
+    "total_tokens": 1171
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        90,
+        200,
+        308
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Visible WD logo and specifications on the front of the drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        207,
+        96,
+        351,
+        308
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible Seagate logo and specifications on the front of the drive.",
+      "decision_reason": "Visible Seagate logo and specifications on the front of the drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        66,
+        259,
+        210,
+        436
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible Seagate logo and specifications on the front of the drive.",
+      "decision_reason": "Visible Seagate logo and specifications on the front of the drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        220,
+        258,
+        364,
+        433
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible Seagate logo and specifications on the front of the drive.",
+      "decision_reason": "Visible Seagate logo and specifications on the front of the drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HGWBZ6AYDXYPKXAQUJ6QGJCX2X\",\"object\":\"chat.completion\",\"created\":1797004890,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        117,\\n        140,\\n        417,\\n        482\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible detail\\\",\\n      \\\"decision_reason\\\": \\\"Visible WD logo and specifications on the front of the drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        432,\\n        150,\\n        732,\\n        482\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        138,\\n        405,\\n        438,\\n        682\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        458,\\n        403,\\n        758,\\n        677\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\",\\n      \\\"decision_reason\\\": \\\"Visible Seagate logo and specifications on the front of the drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":360,\"total_tokens\":1171}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HGWBZ6AYDXYPKXAQUJ6QGJCX2X",
+  "finished_utc": "2026-12-11T16:01:30.119286+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.6053571428571428
+    }
+  ]
+}

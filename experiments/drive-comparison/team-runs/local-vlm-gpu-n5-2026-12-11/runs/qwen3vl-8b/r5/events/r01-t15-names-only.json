@@ -1,0 +1,107 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:42:59.950543+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "3f6d483aab22f0c120353427d9f5d27082cbd8683063cb4568c8d84ce53a46b1",
+  "input_image_count": 1,
+  "request_ms": 23672.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 273,
+    "total_tokens": 1598
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        47,
+        333,
+        142,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, visible label",
+      "decision_reason": "white Seagate casing and visible 250 GB label"
+    },
+    {
+      "alias": "B",
+      "box": [
+        143,
+        325,
+        233,
+        440
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible label",
+      "decision_reason": "black Seagate casing and visible 2 TB label"
+    },
+    {
+      "alias": "A",
+      "box": [
+        242,
+        325,
+        334,
+        436
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "blue WD label with visible 1 TB capacity"
+    },
+    {
+      "alias": "A",
+      "box": [
+        334,
+        325,
+        440,
+        436
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "blue WD label with visible 1 TB capacity"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BRWSO766XXZDUDWGAFLTXGX2HG\",\"object\":\"chat.completion\",\"created\":1796989403,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [98, 520, 296, 705], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing, visible label\\\", \\\"decision_reason\\\": \\\"white Seagate casing and visible 250 GB label\\\"}, {\\\"bbox_1000\\\": [298, 508, 486, 688], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing, visible label\\\", \\\"decision_reason\\\": \\\"black Seagate casing and visible 2 TB label\\\"}, {\\\"bbox_1000\\\": [504, 508, 696, 682], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"blue WD label with visible 1 TB capacity\\\"}, {\\\"bbox_1000\\\": [696, 508, 916, 682], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"blue WD label with visible 1 TB capacity\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":273,\"total_tokens\":1598}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BRWSO766XXZDUDWGAFLTXGX2HG",
+  "finished_utc": "2026-12-11T11:43:23.707339+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9386223277909739
+    }
+  ]
+}

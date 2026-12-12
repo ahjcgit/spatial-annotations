@@ -1,0 +1,122 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:50:06.502861+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "d041bc8a38bd76fea9601ea37cc5e0bc467d60d584f519af241badb1275e6e4d",
+  "input_image_count": 1,
+  "request_ms": 8687.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 190,
+    "total_tokens": 669
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        144,
+        245,
+        264,
+        372
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with blue label and white casing",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "A",
+      "box": [
+        144,
+        224,
+        256,
+        352
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "drive with blue label and black casing",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        246,
+        352,
+        359
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "drive with black label and silver casing",
+      "decision_reason": "visible detail"
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        218,
+        302,
+        339
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with white label and silver casing",
+      "decision_reason": "visible detail"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-SPRVEN7QEWAHIKB3IK5NK2TPSK\",\"object\":\"chat.completion\",\"created\":1797004215,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[301,383,551,581],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with blue label and white casing\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[300,350,534,550],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"drive with blue label and black casing\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[521,385,734,561],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"drive with black label and silver casing\\\",\\\"decision_reason\\\":\\\"visible detail\\\"},{\\\"box_2d\\\":[451,340,630,530],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"drive with white label and silver casing\\\",\\\"decision_reason\\\":\\\"visible detail\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":190,\"total_tokens\":669}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-SPRVEN7QEWAHIKB3IK5NK2TPSK",
+  "finished_utc": "2026-12-11T15:50:15.205246+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 2,
+    "missed": 2,
+    "unmatched": 2,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 2,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 1,
+      "iou": 0.5560673310443012,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.5039370078740157,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

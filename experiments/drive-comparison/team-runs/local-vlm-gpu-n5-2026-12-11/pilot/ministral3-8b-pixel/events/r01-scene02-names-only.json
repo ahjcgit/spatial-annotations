@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:01:13.265487+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "41d736138ed7ea1f2a47f103c93749d4c137ca385b62f6ffcd19fedcb38fc96e",
+  "input_image_count": 1,
+  "request_ms": 20141.0,
+  "usage": {
+    "prompt_tokens": 1257,
+    "prompt_tokens_details": {
+      "cached_tokens": 841
+    },
+    "completion_tokens": 327,
+    "total_tokens": 1584
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        320,
+        380,
+        400,
+        460
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The drive has a white front panel with clear 'Seagate' branding and '250 GB' capacity label, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        360,
+        420,
+        440,
+        500
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with 'Seagate' and '500 GB' visible",
+      "decision_reason": "The drive has a white front panel with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        400,
+        400,
+        480,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with 'Seagate' and '2 TB' partially visible",
+      "decision_reason": "The drive is black with a visible 'Seagate' label and '2 TB' capacity, matching catalog entry B despite partial obscurity"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WQ736JS4KP7KLW2G3LNFLD7N6Y\",\"object\":\"chat.completion\",\"created\":1796979693,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [320, 380, 400, 460],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front panel with clear 'Seagate' branding and '250 GB' capacity label, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [360, 420, 440, 500],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front label with 'Seagate' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front panel with 'Seagate' branding and '500 GB' capacity label, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [400, 400, 480, 480],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with 'Seagate' and '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a visible 'Seagate' label and '2 TB' capacity, matching catalog entry B despite partial obscurity\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1257,\"prompt_tokens_details\":{\"cached_tokens\":841},\"completion_tokens\":327,\"total_tokens\":1584}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WQ736JS4KP7KLW2G3LNFLD7N6Y",
+  "finished_utc": "2026-12-11T09:01:33.418228+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

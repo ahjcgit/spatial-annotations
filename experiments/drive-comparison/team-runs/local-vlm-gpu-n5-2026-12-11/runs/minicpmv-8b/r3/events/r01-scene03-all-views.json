@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene03-all-views",
+  "case": "scene03",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T15:31:41.702899+00:00",
+  "request_file": "requests\\r01-scene03-all-views.json",
+  "request_sha256": "f16fb3c16feff3a8ec7634e97acf5770257405bf8ac4f2e0375ac4952e82c7f0",
+  "input_image_count": 4,
+  "request_ms": 74516.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-OLCYGOLQLIALLCGQ7SXZDEAIWP\",\"object\":\"chat.completion\",\"created\":1797003176,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        131,\\n        362,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        131,\\n        362,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        131,\\n        362,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        131,\\n        362,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        133,\\n        815,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        133,\\n        815,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        133,\\n        815,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        133,\\n        815,\\n        386\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        388,\\n        359,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        578,\\n        388,\\n        812,\\n        638\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        388,\\n        359,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        125,\\n        388,\\n        359,\\n        637\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-OLCYGOLQLIALLCGQ7SXZDEAIWP",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:32:56.238744+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

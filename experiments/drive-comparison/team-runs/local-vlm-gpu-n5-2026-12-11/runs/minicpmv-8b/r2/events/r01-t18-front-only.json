@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:01:49.549848+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "482e6b3174adb89b8562191d44647d4bab80af83d0d5c9690c12bb93bd834d26",
+  "input_image_count": 2,
+  "request_ms": 11234.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 226,
+    "total_tokens": 1037
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        80,
+        74,
+        227,
+        316
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "Drive with a blue label and a '1.0TB' marking is clearly visible."
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        72,
+        375,
+        312
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "Drive with a black label and a Seagate logo is clearly visible."
+    },
+    {
+      "alias": "C",
+      "box": [
+        80,
+        321,
+        228,
+        524
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "Drive with a white label and a '250 GB' marking is clearly visible."
+    },
+    {
+      "alias": "D",
+      "box": [
+        227,
+        321,
+        375,
+        524
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "Drive with a white label and a Seagate logo is clearly visible."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GGFDSK7XCGEHIPWCA32LSY2IUL\",\"object\":\"chat.completion\",\"created\":1797001320,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[166,115,472,493],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with a blue label and a '1.0TB' marking is clearly visible.\\\"},{\\\"box_2d\\\":[473,113,781,488],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with a black label and a Seagate logo is clearly visible.\\\"},{\\\"box_2d\\\":[167,502,474,819],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with a white label and a '250 GB' marking is clearly visible.\\\"},{\\\"box_2d\\\":[473,502,782,819],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"Drive with a white label and a Seagate logo is clearly visible.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":226,\"total_tokens\":1037}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GGFDSK7XCGEHIPWCA32LSY2IUL",
+  "finished_utc": "2026-12-11T15:02:00.797634+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

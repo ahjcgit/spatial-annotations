@@ -1,0 +1,42 @@
+{
+  "scoring": "closed-set-id-and-note-v2",
+  "plan_sha256": "9cd3473fa041f58d86486ca16297fcfaa92deeb0d6511482f4907d8c255a05ab",
+  "model": "minicpm-v:8b",
+  "endpoint": "http://127.0.0.1:11436/v1",
+  "inference_server_operator_reported": {
+    "revision": "c92bfad0120556eda311984f1ac2f0d0a589b8d68c4053c13486b526276aa205",
+    "runtime": "Ollama 0.40.21 (Windows)",
+    "hardware": "CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB",
+    "quantization": "Q4_0",
+    "threads": null,
+    "context_window": 8192,
+    "cache_policy": "OLLAMA_KEEP_ALIVE=-1 (model stays loaded)",
+    "parameter_size": "7.6B",
+    "family": "qwen2",
+    "capabilities": [
+      "completion",
+      "vision"
+    ],
+    "server": "http://127.0.0.1:11436",
+    "gpu_placement": "100% of 4.9 GB in GPU memory",
+    "igpu_enabled": true
+  },
+  "decoding": {
+    "temperature": 0.7,
+    "seed": 1,
+    "max_tokens": 1536,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "box_format": "box2d",
+  "timeout_s": 900.0,
+  "client": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "httpx": "0.28.1"
+  },
+  "runner_sha256": "07990163d0ced7e38937fe6ad31d37e96a8d56daf0726dffd13e92a78a9d3924",
+  "common_sha256": "7e90b263ce43af1bc926ba9f9a540d1db4c767c76ef6a94e8fa14b733b5fe229"
+}

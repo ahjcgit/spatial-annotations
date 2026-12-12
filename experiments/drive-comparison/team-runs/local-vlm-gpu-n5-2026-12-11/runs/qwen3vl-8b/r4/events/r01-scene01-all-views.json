@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-all-views",
+  "case": "scene01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T10:56:56.463186+00:00",
+  "request_file": "requests\\r01-scene01-all-views.json",
+  "request_sha256": "a238160419c4a988d23d4f3b7c4f852296b9aaaa0fd0d6a55bb5ccb73ad998d3",
+  "input_image_count": 4,
+  "request_ms": 21188.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 285,
+    "total_tokens": 4871
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        165,
+        267,
+        261,
+        344
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "matches B / front and B / angled views"
+    },
+    {
+      "alias": "A",
+      "box": [
+        257,
+        279,
+        341,
+        364
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "matches A / front and A / angled views"
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        344,
+        239,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB",
+      "decision_reason": "matches C / front and C / angled views"
+    },
+    {
+      "alias": "D",
+      "box": [
+        251,
+        369,
+        336,
+        472
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with 500 GB",
+      "decision_reason": "matches D / front and D / angled views"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KJ2JKRWBY5OFZ343UFTJQBBNWS\",\"object\":\"chat.completion\",\"created\":1796986637,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [343, 417, 543, 538], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"matches B / front and B / angled views\\\"}, {\\\"bbox_1000\\\": [536, 436, 710, 568], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue WD label with 1.0TB\\\", \\\"decision_reason\\\": \\\"matches A / front and A / angled views\\\"}, {\\\"bbox_1000\\\": [300, 538, 497, 705], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white Seagate label with 250 GB\\\", \\\"decision_reason\\\": \\\"matches C / front and C / angled views\\\"}, {\\\"bbox_1000\\\": [522, 577, 700, 738], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white Seagate label with 500 GB\\\", \\\"decision_reason\\\": \\\"matches D / front and D / angled views\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":285,\"total_tokens\":4871}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KJ2JKRWBY5OFZ343UFTJQBBNWS",
+  "finished_utc": "2026-12-11T10:57:17.687823+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 4,
+    "correct_id_and_note": 4,
+    "labels_shown": 4,
+    "labels_on_correct_body": 4,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9430192084568777,
+      "id_correct": true,
+      "confirmed_key": "B",
+      "displayed_key": "B",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9418604651162791,
+      "id_correct": true,
+      "confirmed_key": "A",
+      "displayed_key": "A",
+      "display_matches_body": true
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9007201646090535,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.8892761394101877,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    }
+  ]
+}

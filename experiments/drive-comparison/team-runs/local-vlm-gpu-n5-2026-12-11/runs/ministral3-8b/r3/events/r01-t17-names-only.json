@@ -1,0 +1,115 @@
+{
+  "id": "r01-t17-names-only",
+  "case": "t17",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:17:06.491920+00:00",
+  "request_file": "requests\\r01-t17-names-only.json",
+  "request_sha256": "d15073b5b9bc049dbb0ad80cd1375646f63bd6b4c0f304274ec925c10e8c6795",
+  "input_image_count": 1,
+  "request_ms": 34469.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 575,
+    "total_tokens": 1822
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        58,
+        358,
+        130,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'SEAGATE' text with '250GB' partially visible",
+      "decision_reason": "The drive is white, matches the description of the Seagate 250 GB model, and the label text is consistent with the catalog entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        134,
+        358,
+        202,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'SEAGATE' text with '2TB' clearly visible",
+      "decision_reason": "The drive is black with the '2TB' label clearly visible, matching the Black Seagate 2 TB model."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        352,
+        278,
+        454
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'SEAGATE' text with '500GB' clearly visible",
+      "decision_reason": "The drive is white and the '500GB' label is visible, matching the White Seagate 500 GB model."
+    },
+    {
+      "alias": "C",
+      "box": [
+        288,
+        352,
+        365,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "open drive with visible internal components, but original cover shows 'SEAGATE' and the drive is white",
+      "decision_reason": "Although the drive is open, the original cover matches the White Seagate design and branding. The 'SEAGATE' logo is visible on the cover."
+    },
+    {
+      "alias": "C",
+      "box": [
+        365,
+        358,
+        432,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "partially visible white Seagate drive cover with branding matching the White Seagate 250 GB or 500 GB models, given its proximity and design",
+      "decision_reason": "Based on appearance and proximity to other drives, it aligns best with the White Seagate models. The drive cover is white and consistent with the cataloged models."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JFIPY6LTTWEPLEYSIPKB5XRDC3\",\"object\":\"chat.completion\",\"created\":1796995060,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.12, 0.56, 0.27, 0.69],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'SEAGATE' text with '250GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, matches the description of the Seagate 250 GB model, and the label text is consistent with the catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.28, 0.56, 0.42, 0.7],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'SEAGATE' text with '2TB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the '2TB' label clearly visible, matching the Black Seagate 2 TB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.44, 0.55, 0.58, 0.71],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'SEAGATE' text with '500GB' clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and the '500GB' label is visible, matching the White Seagate 500 GB model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.55, 0.76, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"open drive with visible internal components, but original cover shows 'SEAGATE' and the drive is white\\\",\\n            \\\"decision_reason\\\": \\\"Although the drive is open, the original cover matches the White Seagate design and branding. The 'SEAGATE' logo is visible on the cover.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.76, 0.56, 0.90, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"partially visible white Seagate drive cover with branding matching the White Seagate 250 GB or 500 GB models, given its proximity and design\\\",\\n            \\\"decision_reason\\\": \\\"Based on appearance and proximity to other drives, it aligns best with the White Seagate models. The drive cover is white and consistent with the cataloged models.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":575,\"total_tokens\":1822}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JFIPY6LTTWEPLEYSIPKB5XRDC3",
+  "finished_utc": "2026-12-11T13:17:40.972297+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

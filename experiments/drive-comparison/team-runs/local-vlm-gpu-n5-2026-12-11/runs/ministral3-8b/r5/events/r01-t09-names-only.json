@@ -1,0 +1,89 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:19:33.834649+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "ae92248d32b45fa101ea0000e0b506c398ed698481c21cbb5158f1fc5704c181",
+  "input_image_count": 1,
+  "request_ms": 19078.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 316,
+    "total_tokens": 1563
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        86,
+        346,
+        168,
+        454
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front label with '250' visible near the barcode",
+      "decision_reason": "The white color and partial '250' text on the label strongly match the catalog description of a White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        346,
+        250,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front label with '500' visible near the barcode",
+      "decision_reason": "The white color and partial '500' text on the label correspond to the White Seagate 500 GB drive description."
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        339,
+        350,
+        454
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with '2TB' visible on the label",
+      "decision_reason": "The black color and '2TB' text on the front label match the Black Seagate 2 TB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3CTM54TXWDVF5WPALVKM4HAQTH\",\"object\":\"chat.completion\",\"created\":1796998792,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.54, 0.35, 0.71],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front label with '250' visible near the barcode\\\",\\n            \\\"decision_reason\\\": \\\"The white color and partial '250' text on the label strongly match the catalog description of a White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.54, 0.52, 0.7],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front label with '500' visible near the barcode\\\",\\n            \\\"decision_reason\\\": \\\"The white color and partial '500' text on the label correspond to the White Seagate 500 GB drive description.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.53, 0.73, 0.71],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front with '2TB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The black color and '2TB' text on the front label match the Black Seagate 2 TB drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":316,\"total_tokens\":1563}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3CTM54TXWDVF5WPALVKM4HAQTH",
+  "finished_utc": "2026-12-11T14:19:52.973353+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

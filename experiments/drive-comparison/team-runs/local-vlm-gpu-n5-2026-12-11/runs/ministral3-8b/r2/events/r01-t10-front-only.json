@@ -1,0 +1,102 @@
+{
+  "id": "r01-t10-front-only",
+  "case": "t10",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:43:26.540275+00:00",
+  "request_file": "requests\\r01-t10-front-only.json",
+  "request_sha256": "0eb6c499bec7a774c9366def1b5f77616e2b128bb2ee6efe590570251d56e515",
+  "input_image_count": 2,
+  "request_ms": 24172.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 392,
+    "total_tokens": 2207
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        77,
+        346,
+        130,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front cover with no visible capacity label or stickers except Seagate logo",
+      "decision_reason": "This drive matches the black Seagate external appearance in the catalog and is missing any color stickers indicating capacity."
+    },
+    {
+      "alias": "A",
+      "box": [
+        130,
+        346,
+        187,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker on metallic enclosure",
+      "decision_reason": "The blue WD label with 1 TB capacity directly matches catalog entry A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        192,
+        352,
+        250,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front label reads 'Seagate Desktop HDD' with 500 GB sticker",
+      "decision_reason": "This drive's label and capacity (500 GB) align with the catalog description for D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        250,
+        346,
+        312,
+        442
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate 250 GB capacity label",
+      "decision_reason": "The 250 GB sticker matches the white Seagate 250 GB drive (C) in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XDICNMHS46FZ2JREBQ7ORJWAXV\",\"object\":\"chat.completion\",\"created\":1796993030,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.16, 0.54, 0.27, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front cover with no visible capacity label or stickers except Seagate logo\\\",\\n      \\\"decision_reason\\\": \\\"This drive matches the black Seagate external appearance in the catalog and is missing any color stickers indicating capacity.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.27, 0.54, 0.39, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD sticker on metallic enclosure\\\",\\n      \\\"decision_reason\\\": \\\"The blue WD label with 1 TB capacity directly matches catalog entry A.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.4, 0.55, 0.52, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Front label reads 'Seagate Desktop HDD' with 500 GB sticker\\\",\\n      \\\"decision_reason\\\": \\\"This drive's label and capacity (500 GB) align with the catalog description for D.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.52, 0.54, 0.65, 0.69],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate 250 GB capacity label\\\",\\n      \\\"decision_reason\\\": \\\"The 250 GB sticker matches the white Seagate 250 GB drive (C) in the catalog.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":392,\"total_tokens\":2207}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XDICNMHS46FZ2JREBQ7ORJWAXV",
+  "finished_utc": "2026-12-11T12:43:50.742660+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

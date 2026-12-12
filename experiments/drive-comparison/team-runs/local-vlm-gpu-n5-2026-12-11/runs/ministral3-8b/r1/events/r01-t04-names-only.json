@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:07:48.861581+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "b36074662eebc5fb55cda983fe66ef355455aef70e7b524ad735af57ead4adeb",
+  "input_image_count": 1,
+  "request_ms": 25969.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 421,
+    "total_tokens": 1668
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        62,
+        224,
+        130,
+        333
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black exterior with 'Seagate' label and '2 TB' capacity marking visible",
+      "decision_reason": "The drive is black with clear Seagate branding and a '2 TB' label on the front, matching the catalog entry for a Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        134,
+        224,
+        202,
+        333
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White exterior with 'Seagate' and '250 GB' markings visible at bottom-left corner of drive",
+      "decision_reason": "The white color and visible 'Seagate' branding along with the smaller '250 GB' capacity label match the catalog for a White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        218,
+        274,
+        333
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White exterior with 'Seagate' and '500 GB' markings visible near the top-right of the drive",
+      "decision_reason": "The white exterior with 'Seagate' branding and '500 GB' labeling aligns with the White Seagate 500 GB drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        274,
+        211,
+        341,
+        326
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate 250' partially visible despite partial obstruction",
+      "decision_reason": "Despite partial obstruction, this drive shares the white color and Seagate branding with the White Seagate 250 GB drive, making it the best match in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-A2JSRI5RVHSUOJTYMSWONWVGR2\",\"object\":\"chat.completion\",\"created\":1796990894,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.13, 0.35, 0.27, 0.52],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Black exterior with 'Seagate' label and '2 TB' capacity marking visible\\\",\\\"decision_reason\\\":\\\"The drive is black with clear Seagate branding and a '2 TB' label on the front, matching the catalog entry for a Black Seagate 2 TB drive.\\\"},\\n    {\\\"bbox\\\":[0.28, 0.35, 0.42, 0.52],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White exterior with 'Seagate' and '250 GB' markings visible at bottom-left corner of drive\\\",\\\"decision_reason\\\":\\\"The white color and visible 'Seagate' branding along with the smaller '250 GB' capacity label match the catalog for a White Seagate 250 GB drive.\\\"},\\n    {\\\"bbox\\\":[0.43, 0.34, 0.57, 0.52],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"White exterior with 'Seagate' and '500 GB' markings visible near the top-right of the drive\\\",\\\"decision_reason\\\":\\\"The white exterior with 'Seagate' branding and '500 GB' labeling aligns with the White Seagate 500 GB drive in the catalog.\\\"},\\n    {\\\"bbox\\\":[0.57, 0.33, 0.71, 0.51],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"White color and 'Seagate 250' partially visible despite partial obstruction\\\",\\\"decision_reason\\\":\\\"Despite partial obstruction, this drive shares the white color and Seagate branding with the White Seagate 250 GB drive, making it the best match in the catalog.\\\"}\\n]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":421,\"total_tokens\":1668}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-A2JSRI5RVHSUOJTYMSWONWVGR2",
+  "finished_utc": "2026-12-11T12:08:14.864607+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

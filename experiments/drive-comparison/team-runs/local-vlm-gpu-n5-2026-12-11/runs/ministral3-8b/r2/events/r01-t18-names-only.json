@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-names-only",
+  "case": "t18",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:32:11.478179+00:00",
+  "request_file": "requests\\r01-t18-names-only.json",
+  "request_sha256": "5c22ec7a325adc7a275eb66f4aa9fab554b7c9d44c5cea0cb12b0e7356a2e132",
+  "input_image_count": 1,
+  "request_ms": 27454.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 456,
+    "total_tokens": 1703
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        101,
+        243,
+        173,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue packaging and barcode label",
+      "decision_reason": "Only the WD drive has blue packaging and a visible blue 'WD' logo on the barcode area. This matches the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        173,
+        269,
+        230,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' sticker with '2TB' partially visible",
+      "decision_reason": "This drive is black and has a label indicating '2TB' capacity, matching the 'Black Seagate 2 TB' entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        282,
+        288,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color and 'Seagate' label with 'ST3250312AS' (250 GB model)",
+      "decision_reason": "The label includes 'ST3250312AS', which is a known model for the 250 GB Seagate drive. The drive is also white."
+    },
+    {
+      "alias": "D",
+      "box": [
+        293,
+        282,
+        360,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color and 'Seagate' label with 'ST3500418AS' (500 GB model)",
+      "decision_reason": "The label includes 'ST3500418AS', a known 500 GB model, and the drive is white."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VBDUSR7AHIKRM7ATJRN4N7CKRT\",\"object\":\"chat.completion\",\"created\":1796992358,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.21, 0.38, 0.36, 0.65],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue packaging and barcode label\\\",\\n            \\\"decision_reason\\\": \\\"Only the WD drive has blue packaging and a visible blue 'WD' logo on the barcode area. This matches the 'Blue WD' catalog entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.42, 0.48, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' sticker with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"This drive is black and has a label indicating '2TB' capacity, matching the 'Black Seagate 2 TB' entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.44, 0.60, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' label with 'ST3250312AS' (250 GB model)\\\",\\n            \\\"decision_reason\\\": \\\"The label includes 'ST3250312AS', which is a known model for the 250 GB Seagate drive. The drive is also white.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.61, 0.44, 0.75, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' label with 'ST3500418AS' (500 GB model)\\\",\\n            \\\"decision_reason\\\": \\\"The label includes 'ST3500418AS', a known 500 GB model, and the drive is white.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":456,\"total_tokens\":1703}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VBDUSR7AHIKRM7ATJRN4N7CKRT",
+  "finished_utc": "2026-12-11T12:32:38.992392+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

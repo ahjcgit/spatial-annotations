@@ -1,0 +1,102 @@
+{
+  "id": "r01-t19-front-only",
+  "case": "t19",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:48:21.202374+00:00",
+  "request_file": "requests\\r01-t19-front-only.json",
+  "request_sha256": "df07b1f70f2791b88ac9339896566c9c83a5284963de6ab78bae357a8052ee24",
+  "input_image_count": 2,
+  "request_ms": 27766.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 450,
+    "total_tokens": 2265
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        120,
+        320,
+        173,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and partially visible 'Seagate' branding on the top edge",
+      "decision_reason": "The drive is black, matching the catalog entry for 'Black Seagate 2 TB'. The partially visible 'Seagate' branding and overall shape align with the reference image for B."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        320,
+        245,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and recognizable Seagate logo on the top edge",
+      "decision_reason": "The drive is black and appears to match the 'Seagate 2 TB' drive from the catalog (B). The logo and shape align closely with the reference."
+    },
+    {
+      "alias": "A",
+      "box": [
+        202,
+        320,
+        259,
+        461
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label visible at the top edge with 'WD' branding",
+      "decision_reason": "The partially visible blue label with the 'WD' logo matches the 'Blue WD' drive from the catalog (A). This is the only blue drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        259,
+        307,
+        317,
+        467
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible at the top edge",
+      "decision_reason": "The white Seagate label and partially visible '250 GB' indicate a match for 'White Seagate 250 GB' (C)."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-U63LJNVXHYXNT525ZQJP6JJIGS\",\"object\":\"chat.completion\",\"created\":1796989728,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.25, 0.5, 0.36, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and partially visible 'Seagate' branding on the top edge\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching the catalog entry for 'Black Seagate 2 TB'. The partially visible 'Seagate' branding and overall shape align with the reference image for B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.35, 0.5, 0.51, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and recognizable Seagate logo on the top edge\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and appears to match the 'Seagate 2 TB' drive from the catalog (B). The logo and shape align closely with the reference.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.42, 0.5, 0.54, 0.72],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label visible at the top edge with 'WD' branding\\\",\\n            \\\"decision_reason\\\": \\\"The partially visible blue label with the 'WD' logo matches the 'Blue WD' drive from the catalog (A). This is the only blue drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.48, 0.66, 0.73],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' visible at the top edge\\\",\\n            \\\"decision_reason\\\": \\\"The white Seagate label and partially visible '250 GB' indicate a match for 'White Seagate 250 GB' (C).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":450,\"total_tokens\":2265}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-U63LJNVXHYXNT525ZQJP6JJIGS",
+  "finished_utc": "2026-12-11T11:48:48.992473+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

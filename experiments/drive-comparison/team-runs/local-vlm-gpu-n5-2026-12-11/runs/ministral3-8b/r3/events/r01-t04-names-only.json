@@ -1,0 +1,107 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:11:45.376429+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "dfefed4c4169a9bab76ccd06d975e8bb566d60c74eb53abe6ff88058238f2e88",
+  "input_image_count": 1,
+  "request_ms": 26578.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 441,
+    "total_tokens": 1688
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        250,
+        158,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black label with 'Seagate' text and '2 TB' visible on side",
+      "decision_reason": "The drive has a black color with a visible Seagate 2 TB label, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        163,
+        237,
+        245,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White label with 'Seagate' text and no capacity clearly visible, but 2.5-inch form factor common for 250 GB models",
+      "decision_reason": "The drive is white and of a 2.5-inch size, likely a Seagate 250 GB given the form factor and lack of capacity indicators for higher GB models."
+    },
+    {
+      "alias": "D",
+      "box": [
+        235,
+        230,
+        322,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White label with 'Seagate' text and '500 GB' visible on side",
+      "decision_reason": "The drive is white, with 'Seagate' visible and a clear '500 GB' label, matching catalog entry D."
+    },
+    {
+      "alias": "A",
+      "box": [
+        312,
+        243,
+        398,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' visible on front",
+      "decision_reason": "The drive has a distinct blue label with the 'WD' logo prominently visible, matching catalog entry A."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-RY27T774EPU6DW3OERFXKPZVJ5\",\"object\":\"chat.completion\",\"created\":1796994732,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.39, 0.33, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black label with 'Seagate' text and '2 TB' visible on side\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black color with a visible Seagate 2 TB label, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.37, 0.51, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' text and no capacity clearly visible, but 2.5-inch form factor common for 250 GB models\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and of a 2.5-inch size, likely a Seagate 250 GB given the form factor and lack of capacity indicators for higher GB models.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.49, 0.36, 0.67, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White label with 'Seagate' text and '500 GB' visible on side\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, with 'Seagate' visible and a clear '500 GB' label, matching catalog entry D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.65, 0.38, 0.83, 0.62],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' visible on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the 'WD' logo prominently visible, matching catalog entry A.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":441,\"total_tokens\":1688}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-RY27T774EPU6DW3OERFXKPZVJ5",
+  "finished_utc": "2026-12-11T13:12:12.005457+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.5124923826934796
+    }
+  ]
+}

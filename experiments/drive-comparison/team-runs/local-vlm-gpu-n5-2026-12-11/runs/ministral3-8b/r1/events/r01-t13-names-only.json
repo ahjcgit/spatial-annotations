@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:01:23.368411+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "4c6c543f49443a17fead88be7f66b869675e9f6df230384546c451538d742a70",
+  "input_image_count": 1,
+  "request_ms": 26531.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 439,
+    "total_tokens": 1686
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        120,
+        314,
+        178,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color with 'Seagate' branding and '250 GB' visible on the label",
+      "decision_reason": "The drive has a white color and clear Seagate branding with '250 GB' written on the label, matching catalog entry C"
+    },
+    {
+      "alias": "B",
+      "box": [
+        182,
+        301,
+        245,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate' branding and '2 TB' visible on the label",
+      "decision_reason": "The drive is black and has '2 TB' written on the label, matching catalog entry B"
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        288,
+        312,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color with 'Seagate' branding and '500 GB' visible on the label",
+      "decision_reason": "The drive is white and has '500 GB' written on the label, matching catalog entry D"
+    },
+    {
+      "alias": "C",
+      "box": [
+        317,
+        288,
+        384,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color with 'Seagate' branding (capacity not fully visible but resembles 250 GB design)",
+      "decision_reason": "The drive is white with Seagate branding and resembles the 250 GB model from the catalog. No capacity clearly visible, but matching design cues"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JR72IYREYYN3C7JL4QRWC5AG5Q\",\"object\":\"chat.completion\",\"created\":1796990509,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.25, 0.49, 0.37, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color with 'Seagate' branding and '250 GB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white color and clear Seagate branding with '250 GB' written on the label, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.47, 0.51, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color with 'Seagate' branding and '2 TB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and has '2 TB' written on the label, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.45, 0.65, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color with 'Seagate' branding and '500 GB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and has '500 GB' written on the label, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.66, 0.45, 0.8, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color with 'Seagate' branding (capacity not fully visible but resembles 250 GB design)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with Seagate branding and resembles the 250 GB model from the catalog. No capacity clearly visible, but matching design cues\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":439,\"total_tokens\":1686}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JR72IYREYYN3C7JL4QRWC5AG5Q",
+  "finished_utc": "2026-12-11T12:01:49.923438+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

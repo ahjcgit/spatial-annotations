@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T13:05:03.266165+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "88eec591b3afdfeb1576ff22c28391b992d268f5e936baa9b696beafe73182b8",
+  "input_image_count": 2,
+  "request_ms": 21078.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 339,
+    "total_tokens": 2154
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        182,
+        371,
+        264,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with '1.0TB' text and WD logo",
+      "decision_reason": "The drive has a distinct blue label matching the WD catalog entry with capacity marked as 1.0TB, which corresponds to the Blue WD drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        139,
+        320,
+        211,
+        384
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible",
+      "decision_reason": "The drive has a white label with 'Seagate' branding and the capacity '250 GB', matching the White Seagate 250 GB entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        221,
+        339,
+        307,
+        422
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color with 'Seagate' branding and partial '2TB' text visible on the top left corner",
+      "decision_reason": "The drive is black with the Seagate logo and partially visible '2TB' label, matching the Black Seagate 2 TB entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QK76YSLTLUDEL2EWRJFJHDRULB\",\"object\":\"chat.completion\",\"created\":1796994324,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.38, 0.58, 0.55, 0.67],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with '1.0TB' text and WD logo\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label matching the WD catalog entry with capacity marked as 1.0TB, which corresponds to the Blue WD drive in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.29, 0.5, 0.44, 0.6],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label with 'Seagate' branding and the capacity '250 GB', matching the White Seagate 250 GB entry.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.53, 0.64, 0.66],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color with 'Seagate' branding and partial '2TB' text visible on the top left corner\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the Seagate logo and partially visible '2TB' label, matching the Black Seagate 2 TB entry.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":339,\"total_tokens\":2154}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QK76YSLTLUDEL2EWRJFJHDRULB",
+  "finished_utc": "2026-12-11T13:05:24.382839+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

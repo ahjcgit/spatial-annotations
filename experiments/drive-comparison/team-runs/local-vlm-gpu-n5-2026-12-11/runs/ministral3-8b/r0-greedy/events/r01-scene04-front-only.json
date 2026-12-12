@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T13:58:12.981859+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "2310f267329be563c94c286955cdbd848ec7d882a720c1c2a929725fd59c0d52",
+  "input_image_count": 2,
+  "request_ms": 20438.0,
+  "usage": {
+    "prompt_tokens": 1824,
+    "prompt_tokens_details": {
+      "cached_tokens": 1823
+    },
+    "completion_tokens": 311,
+    "total_tokens": 2135
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        128,
+        168,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label with '1.0TB' text visible",
+      "decision_reason": "The drive has the distinctive blue WD label and '1.0TB' capacity marking, matching catalog entry A."
+    },
+    {
+      "alias": "B",
+      "box": [
+        192,
+        96,
+        288,
+        224
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with '2TB' partially visible",
+      "decision_reason": "The drive is black with a Seagate label and appears to be a 2TB model, matching catalog entry B."
+    },
+    {
+      "alias": "C",
+      "box": [
+        120,
+        288,
+        216,
+        352
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' partially visible",
+      "decision_reason": "The drive is white with a Seagate label and the capacity appears to be 250 GB, matching catalog entry C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-G25MOUJYBFMU7P7K4W7IWF7RUA\",\"object\":\"chat.completion\",\"created\":1796911113,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [150, 200, 350, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD label with '1.0TB' text visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has the distinctive blue WD label and '1.0TB' capacity marking, matching catalog entry A.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [400, 150, 600, 350],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black Seagate label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a Seagate label and appears to be a 2TB model, matching catalog entry B.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [250, 450, 450, 550],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White Seagate label with '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate label and the capacity appears to be 250 GB, matching catalog entry C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1824,\"prompt_tokens_details\":{\"cached_tokens\":1823},\"completion_tokens\":311,\"total_tokens\":2135}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-G25MOUJYBFMU7P7K4W7IWF7RUA",
+  "finished_utc": "2026-12-10T13:58:33.437069+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

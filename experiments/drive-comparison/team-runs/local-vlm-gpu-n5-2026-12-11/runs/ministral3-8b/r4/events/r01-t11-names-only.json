@@ -1,0 +1,102 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:38:52.458962+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "19465399160f8eecb7f94c391751a527b472b706d5b7bfb77d5c5637009f52ff",
+  "input_image_count": 1,
+  "request_ms": 24468.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 405,
+    "total_tokens": 1652
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        307,
+        158,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with '2TB' visible on label",
+      "decision_reason": "The drive is black and clearly labeled with 'Seagate 2TB', matching the catalog description for B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        163,
+        307,
+        226,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and '500GB' visible on label",
+      "decision_reason": "The drive is white with 'Seagate 500GB' partially readable, matching the catalog description for D."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        307,
+        293,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and '250GB' visible on label",
+      "decision_reason": "The drive is white and labeled with 'Seagate 250GB', matching the catalog description for C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        302,
+        301,
+        384,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with '2TB' visible and partial black coloration",
+      "decision_reason": "The drive is mostly obscured but the visible 'Seagate 2TB' and black coloration strongly suggest it matches the catalog entry for B."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3LPLZQL4PSJIIATYLHGDHHNKKO\",\"object\":\"chat.completion\",\"created\":1796996356,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.14, 0.48, 0.33, 0.68],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color with '2TB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and clearly labeled with 'Seagate 2TB', matching the catalog description for B.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.34, 0.48, 0.47, 0.68],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and '500GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate 500GB' partially readable, matching the catalog description for D.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.48, 0.61, 0.68],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and '250GB' visible on label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and labeled with 'Seagate 250GB', matching the catalog description for C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.63, 0.47, 0.80, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with '2TB' visible and partial black coloration\\\",\\n            \\\"decision_reason\\\": \\\"The drive is mostly obscured but the visible 'Seagate 2TB' and black coloration strongly suggest it matches the catalog entry for B.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":405,\"total_tokens\":1652}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3LPLZQL4PSJIIATYLHGDHHNKKO",
+  "finished_utc": "2026-12-11T13:39:16.962946+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

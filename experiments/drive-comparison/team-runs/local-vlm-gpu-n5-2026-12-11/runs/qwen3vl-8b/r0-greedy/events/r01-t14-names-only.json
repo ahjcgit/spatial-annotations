@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T13:14:48.393702+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "5e9e624fd802eebe4d77e9f25d3ceb5838383fea12dd08617f09f1a30d009671",
+  "input_image_count": 1,
+  "request_ms": 19266.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 222,
+    "total_tokens": 1547
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        23,
+        315,
+        120,
+        432
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, no visible blue label",
+      "decision_reason": "The drive on the left has a black casing and lacks the blue WD label, matching the description of Black Seagate 2 TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        121,
+        315,
+        214,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' visible",
+      "decision_reason": "The middle drive has a distinct blue label with 'WD' visible, matching the Blue WD catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        319,
+        306,
+        415,
+        417
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing, smaller than the other two",
+      "decision_reason": "The drive on the right has a white casing and appears smaller than the other two, matching the White Seagate 250 GB catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GPV4ZAOCCQMML5L2HZBDOO2LSF\",\"object\":\"chat.completion\",\"created\":1796908507,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[48,492,250,675],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, no visible blue label\\\",\\\"decision_reason\\\":\\\"The drive on the left has a black casing and lacks the blue WD label, matching the description of Black Seagate 2 TB.\\\"},{\\\"bbox_1000\\\":[252,492,446,675],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' visible\\\",\\\"decision_reason\\\":\\\"The middle drive has a distinct blue label with 'WD' visible, matching the Blue WD catalog entry.\\\"},{\\\"bbox_1000\\\":[664,478,864,652],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white casing, smaller than the other two\\\",\\\"decision_reason\\\":\\\"The drive on the right has a white casing and appears smaller than the other two, matching the White Seagate 250 GB catalog entry.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":222,\"total_tokens\":1547}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GPV4ZAOCCQMML5L2HZBDOO2LSF",
+  "finished_utc": "2026-12-10T13:15:07.812694+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-10T14:01:08.289110+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "14bb5adbf4185ed549def26a387257d3d9e6ffac83ba5cb83412c0ae455b3e32",
+  "input_image_count": 1,
+  "request_ms": 26922.0,
+  "usage": {
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 840
+    },
+    "completion_tokens": 450,
+    "total_tokens": 1706
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        72,
+        160,
+        168,
+        256
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1TB' text",
+      "decision_reason": "The drive has a distinct blue color and clearly visible 'WD' branding, matching the catalog description for 'Blue WD'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        128,
+        240,
+        224
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black exterior with 'Seagate' and '2TB' text",
+      "decision_reason": "The drive is black with 'Seagate' branding and '2TB' capacity, matching the catalog description for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        216,
+        224,
+        288,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white exterior with 'Seagate' and '250GB' text",
+      "decision_reason": "The drive is white with 'Seagate' branding and '250GB' capacity, matching the catalog description for 'White Seagate 250 GB'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        256,
+        336,
+        352
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white exterior with 'Seagate' and '500GB' text",
+      "decision_reason": "The drive is white with 'Seagate' branding and '500GB' capacity, matching the catalog description for 'White Seagate 500 GB'."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YXSMWD7BBJO5GONCVSKK2LHV4J\",\"object\":\"chat.completion\",\"created\":1796911295,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_1000\\\": [150, 250, 350, 400],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' and '1TB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue color and clearly visible 'WD' branding, matching the catalog description for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [350, 200, 500, 350],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black exterior with 'Seagate' and '2TB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with 'Seagate' branding and '2TB' capacity, matching the catalog description for 'Black Seagate 2 TB'.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [450, 350, 600, 500],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' and '250GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '250GB' capacity, matching the catalog description for 'White Seagate 250 GB'.\\\"\\n        },\\n        {\\n            \\\"bbox_1000\\\": [550, 400, 700, 550],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white exterior with 'Seagate' and '500GB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '500GB' capacity, matching the catalog description for 'White Seagate 500 GB'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1256,\"prompt_tokens_details\":{\"cached_tokens\":840},\"completion_tokens\":450,\"total_tokens\":1706}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YXSMWD7BBJO5GONCVSKK2LHV4J",
+  "finished_utc": "2026-12-10T14:01:35.251921+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T16:23:34.327923+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "7b06ca94872ecc70e2ba87d10463931b21a6ce48fd3e189411e589953723b4ba",
+  "input_image_count": 2,
+  "request_ms": 19515.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 434,
+    "total_tokens": 1245
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PJ6MEDMTETKSF55V6433LKFFMZ\",\"object\":\"chat.completion\",\"created\":1797006233,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        118,\\n        170,\\n        431,\\n        523\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with blue label and 1.0TB written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        554,\\n        170,\\n        794,\\n        521\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black label and 2 TB written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        116,\\n        534,\\n        431,\\n        826\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Seagate 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white label and 250 GB written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        550,\\n        534,\\n        787,\\n        826\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Seagate 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with green label and 500 GB written on label\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        863,\\n        534,\\n        1000,\\n        828\\n      ],\\n      \\\"alias\\\": \\\"E\\\",\\n      \\\"label_key\\\": \\\"E\\\",\\n      \\\"cue\\\": \\\"Seagate 1 TB\\\",\\n      \\\"decision_reason\\\": \\\"Drive with green label and 1 TB written on label\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":434,\"total_tokens\":1245}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PJ6MEDMTETKSF55V6433LKFFMZ",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T16:23:53.885961+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

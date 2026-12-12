@@ -1,0 +1,102 @@
+{
+  "id": "r01-t15-all-views",
+  "case": "t15",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:26:00.706129+00:00",
+  "request_file": "requests\\r01-t15-all-views.json",
+  "request_sha256": "51286810b9cf22ca113d8a0d127b7f91521363b706925b5ca0e4555316093bc2",
+  "input_image_count": 4,
+  "request_ms": 28328.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 440,
+    "total_tokens": 3391
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        19,
+        333,
+        101,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front label showing 'Seagate' and capacity sticker (250GB)",
+      "decision_reason": "This drive has the white Seagate front label with '250' visible on the capacity sticker, matching the catalog key 'C'."
+    },
+    {
+      "alias": "A",
+      "box": [
+        106,
+        333,
+        187,
+        512
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front label showing 'WD' and blue color",
+      "decision_reason": "This drive is blue with the WD logo prominently visible on the front label, matching the catalog key 'A'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        187,
+        326,
+        269,
+        512
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front label showing 'Seagate' with black color and '2TB' partially visible",
+      "decision_reason": "This drive is black with the Seagate logo and the '2' visible on the capacity sticker, matching the catalog key 'B' (2 TB)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        339,
+        355,
+        506
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front label showing 'Seagate' with capacity sticker indicating '500' (500GB)",
+      "decision_reason": "This drive is white with the Seagate logo and the '500' visible on the capacity sticker, matching the catalog key 'D'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-I6VIMOZARXKK2WN6Z53CZVEMHD\",\"object\":\"chat.completion\",\"created\":1796991989,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.04, 0.52, 0.21, 0.8],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Front label showing 'Seagate' and capacity sticker (250GB)\\\",\\n      \\\"decision_reason\\\": \\\"This drive has the white Seagate front label with '250' visible on the capacity sticker, matching the catalog key 'C'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.22, 0.52, 0.39, 0.8],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Front label showing 'WD' and blue color\\\",\\n      \\\"decision_reason\\\": \\\"This drive is blue with the WD logo prominently visible on the front label, matching the catalog key 'A'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.39, 0.51, 0.56, 0.8],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Front label showing 'Seagate' with black color and '2TB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"This drive is black with the Seagate logo and the '2' visible on the capacity sticker, matching the catalog key 'B' (2 TB).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.53, 0.74, 0.79],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Front label showing 'Seagate' with capacity sticker indicating '500' (500GB)\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white with the Seagate logo and the '500' visible on the capacity sticker, matching the catalog key 'D'.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":440,\"total_tokens\":3391}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-I6VIMOZARXKK2WN6Z53CZVEMHD",
+  "finished_utc": "2026-12-11T12:26:29.061878+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

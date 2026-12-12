@@ -1,0 +1,51 @@
+{
+  "id": "r01-scene04-front-only",
+  "case": "scene04",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "failed",
+  "started_utc": "2026-12-11T16:25:08.552817+00:00",
+  "request_file": "requests\\r01-scene04-front-only.json",
+  "request_sha256": "9c8b8487883178ab3fe30f98b15cba9b5a7af5cf83e4954ad3a4168a80b065f4",
+  "input_image_count": 2,
+  "request_ms": 7516.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 155,
+    "total_tokens": 966
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-6Y7X7WZJGSEPANFWSPOUOZLCWA\",\"object\":\"chat.completion\",\"created\":1797006316,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[365,425,621,758],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"the top of a hard drive with a blue label and white writing\\\",\\\"decision_reason\\\":\\\"the top of a hard drive with a blue label and white writing, with a '1.0TB' marking on the label, which indicates it is a Western Digital 1TB hard drive.\\\"},{\\\"box_2d\\\":[608,240,851,544],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"a black Seagate hard drive with a green label and white writing on the front, indicating it is a 2TB capacity,\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":155,\"total_tokens\":966}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-6Y7X7WZJGSEPANFWSPOUOZLCWA",
+  "error": "Missing decision_reason",
+  "finished_utc": "2026-12-11T16:25:16.102991+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 0,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 0,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 0,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 0,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

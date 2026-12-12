@@ -1,0 +1,50 @@
+{
+  "id": "r01-t18-front-only",
+  "case": "t18",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "failed",
+  "started_utc": "2026-12-11T11:49:34.369840+00:00",
+  "request_file": "requests\\r01-t18-front-only.json",
+  "request_sha256": "d93045583dc0514c9973f43bfc7a3f4c65263241be5585c90e17d1253890f974",
+  "input_image_count": 2,
+  "request_ms": 25359.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 409,
+    "total_tokens": 2224
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JKU2Q2VWVMP25UYVJI5UX72SFK\",\"object\":\"chat.completion\",\"created\":1796989799,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.06, 0.50, 0.24, 0.68],\\n            \\\"alias\\\": \\\"X\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue WD branding and 1TB label\\\",\\n            \\\"decision_reason\\\": \\\"The visible blue label and 'WD' logo on the front of the drive match the reference image for A (Blue WD).\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.25, 0.52, 0.45, 0.70],\\n            \\\"alias\\\": \\\"X\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black Seagate label and 2TB label (partially obscured)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a Seagate logo and '2TB' visible on the front, matching reference B despite partial obstruction.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.46, 0.54, 0.62, 0.70],\\n            \\\"alias\\\": \\\"X\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white Seagate label and 250GB label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate logo and '250GB' visible, matching reference C.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.63, 0.52, 0.78, 0.73],\\n            \\\"alias\\\": \\\"X\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white Seagate label and 500GB label with QR code\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate logo and '500GB' visible, matching reference D despite the box being present.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":409,\"total_tokens\":2224}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JKU2Q2VWVMP25UYVJI5UX72SFK",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T11:49:59.748066+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

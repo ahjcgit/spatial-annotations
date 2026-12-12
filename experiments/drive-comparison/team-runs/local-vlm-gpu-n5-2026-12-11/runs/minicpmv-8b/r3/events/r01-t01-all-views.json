@@ -1,0 +1,206 @@
+{
+  "id": "r01-t01-all-views",
+  "case": "t01",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:25:44.467589+00:00",
+  "request_file": "requests\\r01-t01-all-views.json",
+  "request_sha256": "ef15fd11927861a1ab8a5662968aa6651fc913236ea361f8b6b3082c2d795b36",
+  "input_image_count": 4,
+  "request_ms": 46828.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 1003,
+    "total_tokens": 2478
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        106,
+        157,
+        242,
+        349
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on front",
+      "decision_reason": "Visible brand and model on the front of the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        166,
+        154,
+        305,
+        349
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on front",
+      "decision_reason": "Visible brand and model on the front of the drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        108,
+        333,
+        242,
+        490
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and brand on front",
+      "decision_reason": "Visible brand and model on the front of the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        166,
+        326,
+        298,
+        486
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on front",
+      "decision_reason": "Visible brand and model on the front of the drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        156,
+        154,
+        290,
+        349
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on angled front",
+      "decision_reason": "Visible brand and model on the angled front of the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        156,
+        157,
+        288,
+        346
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on angled front",
+      "decision_reason": "Visible brand and model on the angled front of the drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        307,
+        242,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and brand on angled front",
+      "decision_reason": "Visible brand and model on the angled front of the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        163,
+        310,
+        295,
+        480
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on angled front",
+      "decision_reason": "Visible brand and model on the angled front of the drive"
+    },
+    {
+      "alias": "A",
+      "box": [
+        108,
+        320,
+        233,
+        477
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and brand on back",
+      "decision_reason": "Visible brand and model on the back of the drive"
+    },
+    {
+      "alias": "B",
+      "box": [
+        166,
+        320,
+        278,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and brand on back",
+      "decision_reason": "Visible brand and model on the back of the drive"
+    },
+    {
+      "alias": "C",
+      "box": [
+        108,
+        317,
+        245,
+        474
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and brand on back",
+      "decision_reason": "Visible brand and model on the back of the drive"
+    },
+    {
+      "alias": "D",
+      "box": [
+        166,
+        317,
+        288,
+        477
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and brand on back",
+      "decision_reason": "Visible brand and model on the back of the drive"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KTUBWDZJH6E46Q6CLSBYEM2HUO\",\"object\":\"chat.completion\",\"created\":1797002791,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        245,\\n        505,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        240,\\n        635,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        520,\\n        505,\\n        765\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        510,\\n        620,\\n        760\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        325,\\n        240,\\n        605,\\n        545\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        325,\\n        245,\\n        600,\\n        540\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        220,\\n        480,\\n        505,\\n        740\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        340,\\n        485,\\n        615,\\n        750\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on angled front\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the angled front of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        500,\\n        485,\\n        745\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        500,\\n        580,\\n        750\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        225,\\n        495,\\n        510,\\n        740\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the back of the drive\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        345,\\n        495,\\n        600,\\n        745\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and brand on back\\\",\\n      \\\"decision_reason\\\": \\\"Visible brand and model on the back of the drive\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":1003,\"total_tokens\":2478}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KTUBWDZJH6E46Q6CLSBYEM2HUO",
+  "finished_utc": "2026-12-11T15:26:31.332222+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

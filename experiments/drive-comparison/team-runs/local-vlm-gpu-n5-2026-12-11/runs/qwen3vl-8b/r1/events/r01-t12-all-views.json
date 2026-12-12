@@ -1,0 +1,89 @@
+{
+  "id": "r01-t12-all-views",
+  "case": "t12",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:34:57.727404+00:00",
+  "request_file": "requests\\r01-t12-all-views.json",
+  "request_sha256": "dc223c5b91cd259b88e25bf6aa0fb19297065e45a917ab31b9e33c1321f32bc0",
+  "input_image_count": 4,
+  "request_ms": 21390.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 288,
+    "total_tokens": 4874
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        42,
+        319,
+        136,
+        427
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black Seagate label visible",
+      "decision_reason": "The drive on the left has a black label with the Seagate logo, matching drive B's description."
+    },
+    {
+      "alias": "C",
+      "box": [
+        137,
+        317,
+        225,
+        425
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with 250 GB text",
+      "decision_reason": "The middle drive has a white label with 'Seagate' and '250 GB' visible, matching drive C's description."
+    },
+    {
+      "alias": "A",
+      "box": [
+        225,
+        311,
+        315,
+        419
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue WD label with 1.0TB",
+      "decision_reason": "The rightmost drive has a blue label with 'WD' and '1.0TB', matching drive A's description."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IOQYTNU4ZFKXAM2BYZO2OSZFTB\",\"object\":\"chat.completion\",\"created\":1796981719,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [88, 498, 284, 667],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black Seagate label visible\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a black label with the Seagate logo, matching drive B's description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [286, 495, 468, 664],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with 250 GB text\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white label with 'Seagate' and '250 GB' visible, matching drive C's description.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [468, 486, 656, 655],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue WD label with 1.0TB\\\",\\n      \\\"decision_reason\\\": \\\"The rightmost drive has a blue label with 'WD' and '1.0TB', matching drive A's description.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":288,\"total_tokens\":4874}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IOQYTNU4ZFKXAM2BYZO2OSZFTB",
+  "finished_utc": "2026-12-11T09:35:19.167302+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

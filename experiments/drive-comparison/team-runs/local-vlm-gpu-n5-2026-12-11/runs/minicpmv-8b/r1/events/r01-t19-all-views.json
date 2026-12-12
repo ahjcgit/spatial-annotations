@@ -1,0 +1,50 @@
+{
+  "id": "r01-t19-all-views",
+  "case": "t19",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:47:57.119672+00:00",
+  "request_file": "requests\\r01-t19-all-views.json",
+  "request_sha256": "634363cede4932ee67c958153544529ac7e29b2f22712ed1de3ad8717084e204",
+  "input_image_count": 4,
+  "request_ms": 74609.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-YMLS7YITYN5FZWBWQOBE5FQJC5\",\"object\":\"chat.completion\",\"created\":1797000551,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[232,281,535,530],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\\\":[450,221,756,502],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[232,526,523,770],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[455,526,748,762],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[222,405,511,622],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\\\":[455,406,744,625],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[222,716,512,931],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[455,715,747,928],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[231,123,528,322],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\\\":[450,125,751,320],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[228,405,514,616],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[450,403,748,617],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[221,123,525,325],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\\\":[448,114,748,318],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[221,405,514,616],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[450,406,749,614],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[232,380,519,566],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\\\":[450,378,749,564],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '2TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[221,695,513,922],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '250GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[450,694,748,917],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label with 'Seagate' and '500GB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[233,282,525,531],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label with 'WD' and '1.0TB' on top left\\\",\\\"decision_reason\\\":\\\"The label on the top left corner indicates it is a Western Digital 1.0TB drive.\\\"},{\\\"box_2d\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-YMLS7YITYN5FZWBWQOBE5FQJC5",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T14:49:11.759748+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

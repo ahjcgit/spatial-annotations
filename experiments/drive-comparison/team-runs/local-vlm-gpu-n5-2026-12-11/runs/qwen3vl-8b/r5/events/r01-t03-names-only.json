@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-names-only",
+  "case": "t03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:24:32.349359+00:00",
+  "request_file": "requests\\r01-t03-names-only.json",
+  "request_sha256": "543a8652d9e473fd8c531e1d9c8a06df7e355fc47b09881d117703705e873d5d",
+  "input_image_count": 1,
+  "request_ms": 20797.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 312,
+    "total_tokens": 1637
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        108,
+        347,
+        168,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive on the far right has a blue label, which matches the WD drive (A) description"
+    },
+    {
+      "alias": "B",
+      "box": [
+        171,
+        343,
+        229,
+        412
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing",
+      "decision_reason": "The second drive from the right has a black casing, matching the Black Seagate 2 TB (B) description"
+    },
+    {
+      "alias": "C",
+      "box": [
+        234,
+        341,
+        293,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white casing",
+      "decision_reason": "The third drive from the right has a white casing, matching the White Seagate 250 GB (C) description"
+    },
+    {
+      "alias": "A",
+      "box": [
+        295,
+        338,
+        359,
+        406
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible",
+      "decision_reason": "The drive on the far right has a blue label, which matches the WD drive (A) description"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VAFCR4KITHKN2MWOJOJNCTN676\",\"object\":\"chat.completion\",\"created\":1796988293,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [225, 542, 351, 650], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label visible\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a blue label, which matches the WD drive (A) description\\\"}, {\\\"bbox_1000\\\": [356, 536, 477, 643], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing\\\", \\\"decision_reason\\\": \\\"The second drive from the right has a black casing, matching the Black Seagate 2 TB (B) description\\\"}, {\\\"bbox_1000\\\": [488, 533, 610, 640], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white casing\\\", \\\"decision_reason\\\": \\\"The third drive from the right has a white casing, matching the White Seagate 250 GB (C) description\\\"}, {\\\"bbox_1000\\\": [615, 528, 747, 635], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label visible\\\", \\\"decision_reason\\\": \\\"The drive on the far right has a blue label, which matches the WD drive (A) description\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":312,\"total_tokens\":1637}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VAFCR4KITHKN2MWOJOJNCTN676",
+  "finished_utc": "2026-12-11T11:24:53.169115+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.9105764866091693
+    }
+  ]
+}

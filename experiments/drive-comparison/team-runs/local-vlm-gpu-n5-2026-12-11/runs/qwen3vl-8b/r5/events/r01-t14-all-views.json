@@ -1,0 +1,89 @@
+{
+  "id": "r01-t14-all-views",
+  "case": "t14",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:30:31.091533+00:00",
+  "request_file": "requests\\r01-t14-all-views.json",
+  "request_sha256": "930ff79ffe152957967a03d217b8ed3751a9a20bb57d59f47a465d5059547191",
+  "input_image_count": 4,
+  "request_ms": 21796.0,
+  "usage": {
+    "prompt_tokens": 4586,
+    "prompt_tokens_details": {
+      "cached_tokens": 3544
+    },
+    "completion_tokens": 234,
+    "total_tokens": 4820
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        23,
+        316,
+        121,
+        432
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing, visible Seagate logo and 2TB capacity on label",
+      "decision_reason": "The drive's black casing and the visible '2TB' label match the description for drive B."
+    },
+    {
+      "alias": "A",
+      "box": [
+        121,
+        316,
+        216,
+        432
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1.0TB' visible",
+      "decision_reason": "The blue Western Digital label and '1.0TB' capacity are clearly visible, matching drive A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        312,
+        308,
+        416,
+        420
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The white Seagate label with '250 GB' printed on it matches drive C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-KWJ3H5N6P7HSC66YNGROP2XJXJ\",\"object\":\"chat.completion\",\"created\":1796988652,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox_1000\\\":[47, 493, 253, 675],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black casing, visible Seagate logo and 2TB capacity on label\\\",\\\"decision_reason\\\":\\\"The drive's black casing and the visible '2TB' label match the description for drive B.\\\"},{\\\"bbox_1000\\\":[253, 493, 450, 675],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"blue label with 'WD' and '1.0TB' visible\\\",\\\"decision_reason\\\":\\\"The blue Western Digital label and '1.0TB' capacity are clearly visible, matching drive A.\\\"},{\\\"bbox_1000\\\":[650, 482, 866, 657],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white label with 'Seagate' and '250 GB' visible\\\",\\\"decision_reason\\\":\\\"The white Seagate label with '250 GB' printed on it matches drive C.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4586,\"prompt_tokens_details\":{\"cached_tokens\":3544},\"completion_tokens\":234,\"total_tokens\":4820}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-KWJ3H5N6P7HSC66YNGROP2XJXJ",
+  "finished_utc": "2026-12-11T11:30:52.910162+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

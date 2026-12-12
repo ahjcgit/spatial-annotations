@@ -1,0 +1,140 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:26:33.940989+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "d4045b7c846f20c9f23041802cb5249bd4c191cadaae238d82074a011cad9e7d",
+  "input_image_count": 1,
+  "request_ms": 27797.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 406,
+    "total_tokens": 1731
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        165,
+        266,
+        260,
+        339
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The drive has a distinct blue label with the WD logo, matching the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "B",
+      "box": [
+        255,
+        280,
+        338,
+        362
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate branding",
+      "decision_reason": "The drive has a black casing and visible Seagate branding, matching the 'Black Seagate 2 TB' catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        344,
+        237,
+        456
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo and 250 GB capacity",
+      "decision_reason": "The drive has a white label with Seagate branding and a visible 250 GB capacity marking, matching the 'White Seagate 250 GB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        249,
+        369,
+        336,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with Seagate logo and 500 GB capacity",
+      "decision_reason": "The drive has a white label with Seagate branding and a visible 500 GB capacity marking, matching the 'White Seagate 500 GB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QO26IWWOFVQY7T753TC5OD4YNG\",\"object\":\"chat.completion\",\"created\":1796981221,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [344, 415, 542, 530],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with WD logo\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a distinct blue label with the WD logo, matching the 'Blue WD' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [532, 437, 704, 565],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing with Seagate branding\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black casing and visible Seagate branding, matching the 'Black Seagate 2 TB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [292, 538, 494, 712],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with Seagate logo and 250 GB capacity\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label with Seagate branding and a visible 250 GB capacity marking, matching the 'White Seagate 250 GB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [518, 576, 700, 741],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white label with Seagate logo and 500 GB capacity\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a white label with Seagate branding and a visible 500 GB capacity marking, matching the 'White Seagate 500 GB' catalog entry.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":406,\"total_tokens\":1731}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QO26IWWOFVQY7T753TC5OD4YNG",
+  "finished_utc": "2026-12-11T09:27:01.809443+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 2,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 4,
+    "missed": 0,
+    "unmatched": 0,
+    "identified": 2,
+    "correct_id_and_note": 2,
+    "labels_shown": 4,
+    "labels_on_correct_body": 2,
+    "wrong_or_unmatched_labels": 2,
+    "wrong_matched_labels": 2,
+    "unmatched_labels": 0,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "ref": 2,
+      "iou": 0.9897959183673469,
+      "id_correct": true,
+      "confirmed_key": "C",
+      "displayed_key": "C",
+      "display_matches_body": true
+    },
+    {
+      "pred": 1,
+      "ref": 1,
+      "iou": 0.9647058823529412,
+      "id_correct": false,
+      "confirmed_key": "A",
+      "displayed_key": "B",
+      "display_matches_body": false
+    },
+    {
+      "pred": 3,
+      "ref": 3,
+      "iou": 0.9398148148148148,
+      "id_correct": true,
+      "confirmed_key": "D",
+      "displayed_key": "D",
+      "display_matches_body": true
+    },
+    {
+      "pred": 0,
+      "ref": 0,
+      "iou": 0.9029947916666666,
+      "id_correct": false,
+      "confirmed_key": "B",
+      "displayed_key": "A",
+      "display_matches_body": false
+    }
+  ]
+}

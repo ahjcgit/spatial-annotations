@@ -1,0 +1,107 @@
+{
+  "id": "r01-t11-front-only",
+  "case": "t11",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:00:34.148016+00:00",
+  "request_file": "requests\\r01-t11-front-only.json",
+  "request_sha256": "27f22945e7b87176801b67e1a063e313fd143c6857f2f0afd3a3fcf5328691f5",
+  "input_image_count": 2,
+  "request_ms": 25813.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 425,
+    "total_tokens": 2240
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        275,
+        144,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' label with '2TB' partially visible",
+      "decision_reason": "The drive is black with a Seagate logo and labeling consistent with the 2TB Seagate model shown in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        154,
+        275,
+        221,
+        397
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White color with 'Seagate' label and '250GB' visible",
+      "decision_reason": "The drive is white with a Seagate logo and labeling matching the 250GB Seagate model in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        226,
+        275,
+        278,
+        397
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White color with 'Seagate' label and '500GB' visible",
+      "decision_reason": "The drive is white with a Seagate logo and labeling matching the 500GB Seagate model in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        269,
+        365,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' visible",
+      "decision_reason": "The drive has a blue label with 'WD' and '1TB' labeling consistent with the Blue WD model from the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-QCMELXITW2FFGMSHQOQWYY3TYI\",\"object\":\"chat.completion\",\"created\":1796997659,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.43, 0.30, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' label with '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a Seagate logo and labeling consistent with the 2TB Seagate model shown in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.43, 0.46, 0.62],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color with 'Seagate' label and '250GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate logo and labeling matching the 250GB Seagate model in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.47, 0.43, 0.58, 0.62],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color with 'Seagate' label and '500GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with a Seagate logo and labeling matching the 500GB Seagate model in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.42, 0.76, 0.62],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a blue label with 'WD' and '1TB' labeling consistent with the Blue WD model from the catalog.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":425,\"total_tokens\":2240}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-QCMELXITW2FFGMSHQOQWYY3TYI",
+  "finished_utc": "2026-12-11T14:00:59.994110+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.7956989247311828
+    }
+  ]
+}

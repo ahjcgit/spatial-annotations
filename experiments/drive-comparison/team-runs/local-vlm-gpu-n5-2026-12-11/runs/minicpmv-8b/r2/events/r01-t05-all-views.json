@@ -1,0 +1,50 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "failed",
+  "started_utc": "2026-12-11T15:16:24.122048+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "19ae88a8136db1eaf166d4a8164d5f6036c99fdf6c5e30bfffae50f8c385921e",
+  "input_image_count": 4,
+  "request_ms": 70187.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1474
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 3011
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-PGTS6FUGKOKTIFZO5LF6W7YROI\",\"object\":\"chat.completion\",\"created\":1797002254,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,423,695,775],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail in the front view of a WD Blue 1TB drive.\\\"},{\\\"box_2d\\\":[621,428,899,764],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail in the front view of a Seagate 2TB drive with a black casing and label.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the front view of a Seagate 2TB drive with a black casing and label.\\\"},{\\\"box_2d\\\":[343,427,723,775],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail in the front view of a Seagate 250GB drive with a white casing and label.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the front view of a Seagate 250GB drive with a white casing and label.\\\"},{\\\"box_2d\\\":[608,428,899,765],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail in the front view of a Seagate 500GB drive with a white casing and label.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the front view of a Seagate 500GB drive with a white casing and label.\\\"},{\\\"box_2d\\\":[412,214,683,420],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail in the angled front view of a WD 1TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled front view of a WD 1TB drive.\\\"},{\\\"box_2d\\\":[607,212,894,422],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail in the angled front view of a Seagate 2TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled front view of a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[410,216,683,425],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail in the angled front view of a Seagate 250GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled front view of a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[606,216,894,428],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail in the angled front view of a Seagate 500GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled front view of a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[345,215,685,422],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\"},{\\\"box_2d\\\":[623,214,892,423],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[412,214,684,424],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[607,212,894,425],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[347,216,685,427],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\"},{\\\"box_2d\\\":[622,216,893,428],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[410,214,683,425],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[606,214,894,428],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[347,215,684,425],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\"},{\\\"box_2d\\\":[621,215,892,425],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 2TB drive.\\\"},{\\\"box_2d\\\":[410,214,683,424],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 250GB drive.\\\"},{\\\"box_2d\\\":[606,212,894,425],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a Seagate 500GB drive.\\\"},{\\\"box_2d\\\":[345,212,684,424],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\",\\n               \\\"decision_reason\\\":\\\"visible detail in the angled back view of a WD 1TB drive.\\\"},{\\\"box_2d\\\":[621,214,892,4\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1474},\"completion_tokens\":1536,\"total_tokens\":3011}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-PGTS6FUGKOKTIFZO5LF6W7YROI",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T15:17:34.335985+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

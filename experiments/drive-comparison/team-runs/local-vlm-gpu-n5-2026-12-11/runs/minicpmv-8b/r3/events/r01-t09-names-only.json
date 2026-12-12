@@ -1,0 +1,76 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:42:56.893687+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "7ae19d015bb3e9dc1e094dd7776e8256ae5d413920987196712dc3a4b71b7306",
+  "input_image_count": 1,
+  "request_ms": 7375.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 161,
+    "total_tokens": 640
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        198,
+        202,
+        342
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "white seagate 250 gb",
+      "decision_reason": "white drive with logo and model name visible"
+    },
+    {
+      "alias": "C",
+      "box": [
+        158,
+        198,
+        249,
+        342
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white drive with logo and model name visible",
+      "decision_reason": "white drive with logo and model name visible"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WHBLQVFAGT2A3P52NUPGAKHZJK\",\"object\":\"chat.completion\",\"created\":1797003784,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [230, 309, 420, 534],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"white seagate 250 gb\\\",\\n      \\\"decision_reason\\\": \\\"white drive with logo and model name visible\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [329, 309, 519, 534],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white drive with logo and model name visible\\\",\\n      \\\"decision_reason\\\": \\\"white drive with logo and model name visible\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":161,\"total_tokens\":640}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WHBLQVFAGT2A3P52NUPGAKHZJK",
+  "finished_utc": "2026-12-11T15:43:04.292483+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

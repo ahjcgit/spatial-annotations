@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:55:17.930956+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "b16cb873dba7fb5236d96bc89689b972d79de93c76fd82123f747091b166dcf5",
+  "input_image_count": 2,
+  "request_ms": 24703.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 404,
+    "total_tokens": 2219
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        110,
+        346,
+        178,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with '2 TB' partially visible",
+      "decision_reason": "Drive matches the black Seagate 2 TB model (B) by color and front label text."
+    },
+    {
+      "alias": "C",
+      "box": [
+        173,
+        346,
+        240,
+        390
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "gold case with 'Seagate' and '250 GB' partially visible",
+      "decision_reason": "Drive matches the white Seagate 250 GB (C) by case color and label text."
+    },
+    {
+      "alias": "D",
+      "box": [
+        230,
+        346,
+        307,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "gold case with 'Seagate' and 'Desktop HDD' and '500 GB' visible",
+      "decision_reason": "Drive matches the white Seagate 500 GB (D) by case color and clear label text."
+    },
+    {
+      "alias": "A",
+      "box": [
+        288,
+        339,
+        360,
+        397
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "gold case with blue label containing 'WD' and '1 TB' visible",
+      "decision_reason": "Drive matches the blue WD 1 TB (A) by blue label and visible text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-XZSBEI36FAQIJSZWJWTPX3TZVM\",\"object\":\"chat.completion\",\"created\":1796997342,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.23, 0.54, 0.37, 0.61],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front label with '2 TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive matches the black Seagate 2 TB model (B) by color and front label text.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.54, 0.50, 0.61],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"gold case with 'Seagate' and '250 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive matches the white Seagate 250 GB (C) by case color and label text.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.54, 0.64, 0.61],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"gold case with 'Seagate' and 'Desktop HDD' and '500 GB' visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive matches the white Seagate 500 GB (D) by case color and clear label text.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.60, 0.53, 0.75, 0.62],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"gold case with blue label containing 'WD' and '1 TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"Drive matches the blue WD 1 TB (A) by blue label and visible text.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":404,\"total_tokens\":2219}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-XZSBEI36FAQIJSZWJWTPX3TZVM",
+  "finished_utc": "2026-12-11T13:55:42.679557+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5441801189464741
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "r01-t06-all-views",
+  "case": "t06",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:35:09.667914+00:00",
+  "request_file": "requests\\r01-t06-all-views.json",
+  "request_sha256": "86636139748ad4c1edc4be6e02e2afa3a1e4ac51885c9737e41effcbf4967dfb",
+  "input_image_count": 4,
+  "request_ms": 32000.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 500,
+    "total_tokens": 3451
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        19,
+        314,
+        101,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "Front label of a Western Digital drive with clear 1TB capacity indicated, matching catalog drive A"
+    },
+    {
+      "alias": "A",
+      "box": [
+        91,
+        314,
+        168,
+        435
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1.0TB' text",
+      "decision_reason": "Second visible drive from the left with same blue label and 1TB capacity, matching catalog drive A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        168,
+        307,
+        245,
+        461
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate label with partial '2TB' visible",
+      "decision_reason": "Drive with black Seagate label and approximate 2TB capacity, matching catalog drive B"
+    },
+    {
+      "alias": "D",
+      "box": [
+        245,
+        301,
+        341,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with visible '500 GB' and QR code",
+      "decision_reason": "White label with 'Seagate' and 'Desktop HDD' indicating 500 GB capacity, matching catalog drive D"
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        352,
+        158,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' visible on the side",
+      "decision_reason": "White Seagate label with a smaller capacity than drive D, likely 250 GB matching catalog drive C"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7WU5N75UAXLTURJR67RO4XTPBD\",\"object\":\"chat.completion\",\"created\":1796992541,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.04, 0.49, 0.21, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"Front label of a Western Digital drive with clear 1TB capacity indicated, matching catalog drive A\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.19, 0.49, 0.35, 0.68],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with 'WD' and '1.0TB' text\\\",\\n      \\\"decision_reason\\\": \\\"Second visible drive from the left with same blue label and 1TB capacity, matching catalog drive A\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.35, 0.48, 0.51, 0.72],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate label with partial '2TB' visible\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black Seagate label and approximate 2TB capacity, matching catalog drive B\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.51, 0.47, 0.71, 0.72],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate label with visible '500 GB' and QR code\\\",\\n      \\\"decision_reason\\\": \\\"White label with 'Seagate' and 'Desktop HDD' indicating 500 GB capacity, matching catalog drive D\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.22, 0.55, 0.33, 0.68],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate label with '250 GB' visible on the side\\\",\\n      \\\"decision_reason\\\": \\\"White Seagate label with a smaller capacity than drive D, likely 250 GB matching catalog drive C\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":500,\"total_tokens\":3451}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7WU5N75UAXLTURJR67RO4XTPBD",
+  "finished_utc": "2026-12-11T12:35:41.714554+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-10T14:47:03.945057+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "ffaeff99c41d5f057dc8650eab067bb79df747572c794d6cc291abd2b80b75bc",
+  "input_image_count": 2,
+  "request_ms": 16516.0,
+  "usage": {
+    "prompt_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 611
+    },
+    "completion_tokens": 347,
+    "total_tokens": 1161
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        48,
+        128,
+        192,
+        320
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible detail on label",
+      "decision_reason": "Drive A is visible with a label showing the brand and model"
+    },
+    {
+      "alias": "B",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on drive",
+      "decision_reason": "Drive B is visible with a label showing the brand and model"
+    },
+    {
+      "alias": "C",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on drive",
+      "decision_reason": "Drive C is visible with a label showing the brand and model"
+    },
+    {
+      "alias": "D",
+      "box": [
+        240,
+        128,
+        336,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on drive",
+      "decision_reason": "Drive D is visible with a label showing the brand and model"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-46LYV2RRNUCYM627LMEJQFWWYL\",\"object\":\"chat.completion\",\"created\":1796914040,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [\\n        100,\\n        200,\\n        400,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible detail on label\\\",\\n      \\\"decision_reason\\\": \\\"Drive A is visible with a label showing the brand and model\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive B is visible with a label showing the brand and model\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive C is visible with a label showing the brand and model\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [\\n        500,\\n        200,\\n        700,\\n        500\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive D is visible with a label showing the brand and model\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":814,\"prompt_tokens_details\":{\"cached_tokens\":611},\"completion_tokens\":347,\"total_tokens\":1161}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-46LYV2RRNUCYM627LMEJQFWWYL",
+  "finished_utc": "2026-12-10T14:47:20.492502+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

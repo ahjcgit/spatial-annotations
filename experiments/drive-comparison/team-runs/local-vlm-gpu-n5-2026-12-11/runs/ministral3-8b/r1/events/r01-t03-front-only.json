@@ -1,0 +1,107 @@
+{
+  "id": "r01-t03-front-only",
+  "case": "t03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:47:01.311007+00:00",
+  "request_file": "requests\\r01-t03-front-only.json",
+  "request_sha256": "79e7c0e6e3bcf4e800a9b2b6b09417c301811f570c5cd37fe0ade090300c88c3",
+  "input_image_count": 2,
+  "request_ms": 28469.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 466,
+    "total_tokens": 2281
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        91,
+        333,
+        173,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate logo with '250 GB' visible on the label",
+      "decision_reason": "The drive on the far left has a white label and the text 'Seagate' along with '250 GB' clearly visible, matching catalog entry C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        178,
+        339,
+        254,
+        410
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate logo with 'Desktop HDD' and '500 GB' sticker partially visible",
+      "decision_reason": "The second drive from the left has a white Seagate label with 'Desktop HDD' and '500 GB' partially visible, matching catalog entry D"
+    },
+    {
+      "alias": "B",
+      "box": [
+        259,
+        333,
+        336,
+        416
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black label with 'Seagate' and '2 TB' partially visible on the label",
+      "decision_reason": "The third drive from the left is black with 'Seagate' and '2 TB' visible, matching catalog entry B"
+    },
+    {
+      "alias": "A",
+      "box": [
+        360,
+        326,
+        437,
+        429
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1 TB' visible",
+      "decision_reason": "The drive on the far right has a blue label with 'WD' and capacity clearly visible, though the exact capacity cannot be 2 TB or 500 GB/250 GB, it matches catalog entry A, a Blue WD"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-L63ZSTLCE2PKC6WTPJBC5UAOWD\",\"object\":\"chat.completion\",\"created\":1796989649,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.19, 0.52, 0.36, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate logo with '250 GB' visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far left has a white label and the text 'Seagate' along with '250 GB' clearly visible, matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.37, 0.53, 0.53, 0.64],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate logo with 'Desktop HDD' and '500 GB' sticker partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The second drive from the left has a white Seagate label with 'Desktop HDD' and '500 GB' partially visible, matching catalog entry D\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.54, 0.52, 0.70, 0.65],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black label with 'Seagate' and '2 TB' partially visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The third drive from the left is black with 'Seagate' and '2 TB' visible, matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.75, 0.51, 0.91, 0.67],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label with 'WD' and '1 TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the far right has a blue label with 'WD' and capacity clearly visible, though the exact capacity cannot be 2 TB or 500 GB/250 GB, it matches catalog entry A, a Blue WD\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":466,\"total_tokens\":2281}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-L63ZSTLCE2PKC6WTPJBC5UAOWD",
+  "finished_utc": "2026-12-11T11:47:29.806007+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 0,
+      "iou": 0.5160411622276029
+    }
+  ]
+}

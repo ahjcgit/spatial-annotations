@@ -1,0 +1,63 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:26:34.693079+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "60b7029b01b696265d6a47c5179baa39079e7117ff4c36370378dc600c7543f8",
+  "input_image_count": 1,
+  "request_ms": 3141.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 63,
+    "total_tokens": 542
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        239,
+        216,
+        384
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "a blue labeled drive on a table",
+      "decision_reason": "visible detail of a drive with a blue label and writing on it"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-L4V4VU4HS6EP56S3F6FGWDQJLL\",\"object\":\"chat.completion\",\"created\":1797002797,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,374,449,600],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"a blue labeled drive on a table\\\",\\\"decision_reason\\\":\\\"visible detail of a drive with a blue label and writing on it\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":63,\"total_tokens\":542}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-L4V4VU4HS6EP56S3F6FGWDQJLL",
+  "finished_utc": "2026-12-11T15:26:37.861019+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

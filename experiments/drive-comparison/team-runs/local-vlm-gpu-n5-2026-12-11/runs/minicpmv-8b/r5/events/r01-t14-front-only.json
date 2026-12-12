@@ -1,0 +1,63 @@
+{
+  "id": "r01-t14-front-only",
+  "case": "t14",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:50:48.614040+00:00",
+  "request_file": "requests\\r01-t14-front-only.json",
+  "request_sha256": "3efbd67357e100791523013625b42e87a9a47fdc178efbfc17eac3e7bd31c782",
+  "input_image_count": 2,
+  "request_ms": 4031.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 75,
+    "total_tokens": 886
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        78,
+        142,
+        204,
+        364
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front top of a hard drive with a label that reads '1.0TB Western Digital'",
+      "decision_reason": "Visible label on drive reads '1.0TB Western Digital'"
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JWYMTGATLFXYOSYOSFXN53MF7U\",\"object\":\"chat.completion\",\"created\":1797007852,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[162,222,425,568],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Front top of a hard drive with a label that reads '1.0TB Western Digital'\\\",\\\"decision_reason\\\":\\\"Visible label on drive reads '1.0TB Western Digital'\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":75,\"total_tokens\":886}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JWYMTGATLFXYOSYOSFXN53MF7U",
+  "finished_utc": "2026-12-11T16:50:52.659578+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

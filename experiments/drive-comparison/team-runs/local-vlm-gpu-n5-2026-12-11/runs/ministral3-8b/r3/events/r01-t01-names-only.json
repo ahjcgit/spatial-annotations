@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T13:18:36.422422+00:00",
+  "request_file": "requests\\r01-t01-names-only.json",
+  "request_sha256": "91f55da0cd080968c4348dc05793b20aefd571981ba77b6c67b3cdb659ad91d3",
+  "input_image_count": 1,
+  "request_ms": 22406.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 372,
+    "total_tokens": 1619
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        216,
+        333,
+        278,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' text and '250' visible in smaller font on front",
+      "decision_reason": "The drive has a white front and the 'Seagate' logo with '250' visible on the label, matching the catalog for a White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        264,
+        333,
+        322,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front with 'Seagate' and '500' visible in smaller font on front",
+      "decision_reason": "The drive has a white front and the 'Seagate' branding with '500' visible on the label, matching the catalog for a White Seagate 500 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        322,
+        326,
+        394,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front with 'Seagate' and '2 TB' visible on front",
+      "decision_reason": "The drive has a black front with the 'Seagate' logo and '2 TB' clearly visible on the label, matching the catalog for a Black Seagate 2 TB drive."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3ODQ2I7666PEMPDUL3WHHIFLZR\",\"object\":\"chat.completion\",\"created\":1796995138,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.45, 0.52, 0.58, 0.59],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' text and '250' visible in smaller font on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front and the 'Seagate' logo with '250' visible on the label, matching the catalog for a White Seagate 250 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.55, 0.52, 0.67, 0.6],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front with 'Seagate' and '500' visible in smaller font on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white front and the 'Seagate' branding with '500' visible on the label, matching the catalog for a White Seagate 500 GB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.67, 0.51, 0.82, 0.61],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front with 'Seagate' and '2 TB' visible on front\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black front with the 'Seagate' logo and '2 TB' clearly visible on the label, matching the catalog for a Black Seagate 2 TB drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":372,\"total_tokens\":1619}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3ODQ2I7666PEMPDUL3WHHIFLZR",
+  "finished_utc": "2026-12-11T13:18:58.847618+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t16-front-only",
+  "case": "t16",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:05:42.482038+00:00",
+  "request_file": "requests\\r01-t16-front-only.json",
+  "request_sha256": "c01d3a436cbb63732c51e70aadf61fb47a7bf2bd6420845cafb23eaf469f072c",
+  "input_image_count": 2,
+  "request_ms": 12703.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 257,
+    "total_tokens": 1068
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        166,
+        141,
+        324,
+        314
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label and branding on silver drive",
+      "decision_reason": "Visible label and branding on silver drive, indicating it's a WD 1 TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        219,
+        141,
+        377,
+        314
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and branding on silver drive",
+      "decision_reason": "Visible label and branding on silver drive, indicating it's a Seagate Desktop HDD."
+    },
+    {
+      "alias": "C",
+      "box": [
+        108,
+        141,
+        266,
+        314
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and branding on silver drive",
+      "decision_reason": "Visible label and branding on silver drive, indicating it's a Seagate 250 GB drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        295,
+        141,
+        453,
+        314
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and branding on black drive",
+      "decision_reason": "Visible label and branding on black drive, indicating it's a Seagate 2 TB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-JWVXAC3NGWHSWSEU22LZLJEMAN\",\"object\":\"chat.completion\",\"created\":1797001555,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[345,220,675,490],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and branding on silver drive\\\",\\\"decision_reason\\\":\\\"Visible label and branding on silver drive, indicating it's a WD 1 TB drive.\\\"},{\\\"box_2d\\\":[456,220,786,490],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and branding on silver drive\\\",\\\"decision_reason\\\":\\\"Visible label and branding on silver drive, indicating it's a Seagate Desktop HDD.\\\"},{\\\"box_2d\\\":[224,220,554,490],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and branding on silver drive\\\",\\\"decision_reason\\\":\\\"Visible label and branding on silver drive, indicating it's a Seagate 250 GB drive.\\\"},{\\\"box_2d\\\":[614,220,944,490],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on black drive\\\",\\\"decision_reason\\\":\\\"Visible label and branding on black drive, indicating it's a Seagate 2 TB drive.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":257,\"total_tokens\":1068}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-JWVXAC3NGWHSWSEU22LZLJEMAN",
+  "finished_utc": "2026-12-11T15:05:55.202655+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

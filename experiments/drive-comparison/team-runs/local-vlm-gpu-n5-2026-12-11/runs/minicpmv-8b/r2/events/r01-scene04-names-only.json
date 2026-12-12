@@ -1,0 +1,116 @@
+{
+  "id": "r01-scene04-names-only",
+  "case": "scene04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:05:55.209390+00:00",
+  "request_file": "requests\\r01-scene04-names-only.json",
+  "request_sha256": "2d91174de6dd322d6ccc6bf5a9ba88f2326d5d947277c45e621fe2aacae14616",
+  "input_image_count": 1,
+  "request_ms": 20906.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 471,
+    "total_tokens": 950
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        193,
+        281,
+        359
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB drive with white label and blue text",
+      "decision_reason": "The drive has a black casing and a label with white text and a blue square logo."
+    },
+    {
+      "alias": "A",
+      "box": [
+        207,
+        118,
+        323,
+        259
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB drive with a green and white label",
+      "decision_reason": "The drive has a green and white label with black text."
+    },
+    {
+      "alias": "A",
+      "box": [
+        78,
+        186,
+        183,
+        326
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB drive with a silver label",
+      "decision_reason": "The drive has a silver label with black text and a blue square logo."
+    },
+    {
+      "alias": "A",
+      "box": [
+        249,
+        180,
+        336,
+        304
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate 500 GB drive with a silver label",
+      "decision_reason": "The drive has a silver label with black text and a blue square logo."
+    },
+    {
+      "alias": "A",
+      "box": [
+        221,
+        113,
+        332,
+        241
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Open blue WD hard drive with a white label",
+      "decision_reason": "The drive has a blue casing and a white label with blue text."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3Z2WTUOASSQPSYUNM57WCFWAPB\",\"object\":\"chat.completion\",\"created\":1797001576,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        330,\\n        302,\\n        586,\\n        561\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB drive with white label and blue text\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a black casing and a label with white text and a blue square logo.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        432,\\n        185,\\n        673,\\n        404\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB drive with a green and white label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a green and white label with black text.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        163,\\n        291,\\n        381,\\n        510\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB drive with a silver label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a silver label with black text and a blue square logo.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        518,\\n        282,\\n        699,\\n        475\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB drive with a silver label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a silver label with black text and a blue square logo.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        461,\\n        176,\\n        691,\\n        376\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Open blue WD hard drive with a white label\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue casing and a white label with blue text.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":471,\"total_tokens\":950}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3Z2WTUOASSQPSYUNM57WCFWAPB",
+  "finished_utc": "2026-12-11T15:06:16.125681+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 5,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 5,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 5,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 5,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 5,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

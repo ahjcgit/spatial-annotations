@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-front-only",
+  "case": "t13",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:22:44.550701+00:00",
+  "request_file": "requests\\r01-t13-front-only.json",
+  "request_sha256": "4cfaecd91d4461e6e9620bba460f0b33c3aedaaf84c6f5d30b3adddb244ed84a",
+  "input_image_count": 2,
+  "request_ms": 28141.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 456,
+    "total_tokens": 2271
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        67,
+        320,
+        158,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with Seagate logo, 2 TB capacity visible on leftmost drive",
+      "decision_reason": "The leftmost drive's black exterior matches the Black Seagate 2 TB reference (B). The capacity and branding are partially readable as '2 TB'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        144,
+        320,
+        221,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black front label with Seagate logo, consistent with other black Seagate drives",
+      "decision_reason": "This drive resembles the first in color and branding, consistent with Black Seagate 2 TB drives (B)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        221,
+        314,
+        293,
+        442
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Gold front label with 'Seagate' and '500 GB' partially visible",
+      "decision_reason": "The gold exterior and visible '500 GB' on the third drive match the White Seagate 500 GB reference (D)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        278,
+        320,
+        350,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Gold front label with 'Seagate' branding, consistent with the 500 GB drive",
+      "decision_reason": "The gold exterior and branding align with the White Seagate 500 GB drives (D) from the catalog. Capacity is likely 500 GB based on the reference image."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FO3OQB52VT7JQR5HRQ2OI4EYU7\",\"object\":\"chat.completion\",\"created\":1796991792,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.14, 0.50, 0.33, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front label with Seagate logo, 2 TB capacity visible on leftmost drive\\\",\\n      \\\"decision_reason\\\": \\\"The leftmost drive's black exterior matches the Black Seagate 2 TB reference (B). The capacity and branding are partially readable as '2 TB'.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.30, 0.50, 0.46, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black front label with Seagate logo, consistent with other black Seagate drives\\\",\\n      \\\"decision_reason\\\": \\\"This drive resembles the first in color and branding, consistent with Black Seagate 2 TB drives (B).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.49, 0.61, 0.69],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Gold front label with 'Seagate' and '500 GB' partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The gold exterior and visible '500 GB' on the third drive match the White Seagate 500 GB reference (D).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.58, 0.50, 0.73, 0.68],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Gold front label with 'Seagate' branding, consistent with the 500 GB drive\\\",\\n      \\\"decision_reason\\\": \\\"The gold exterior and branding align with the White Seagate 500 GB drives (D) from the catalog. Capacity is likely 500 GB based on the reference image.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":456,\"total_tokens\":2271}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FO3OQB52VT7JQR5HRQ2OI4EYU7",
+  "finished_utc": "2026-12-11T12:23:12.721951+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

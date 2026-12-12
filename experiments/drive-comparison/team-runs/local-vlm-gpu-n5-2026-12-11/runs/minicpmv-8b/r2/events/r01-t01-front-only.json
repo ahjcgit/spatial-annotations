@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-front-only",
+  "case": "t01",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:09:58.243504+00:00",
+  "request_file": "requests\\r01-t01-front-only.json",
+  "request_sha256": "c45bfbd6c5627d0fbaec6586e83e736c4660c81909baf1eb8f0dfcbc5716df92",
+  "input_image_count": 2,
+  "request_ms": 8640.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 187,
+    "total_tokens": 998
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        209,
+        277,
+        293,
+        390
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black seagate 2 TB",
+      "decision_reason": "black seagate 2 TB is visible with a green and white label"
+    },
+    {
+      "alias": "C",
+      "box": [
+        208,
+        279,
+        294,
+        389
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white seagate 500 GB",
+      "decision_reason": "white seagate 500 GB is visible with a green and white label"
+    },
+    {
+      "alias": "D",
+      "box": [
+        309,
+        274,
+        393,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white seagate 250 GB",
+      "decision_reason": "white seagate 250 GB is visible with a green and white label"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AKXWGGX3NACCHM2XHT2M3YF57T\",\"object\":\"chat.completion\",\"created\":1797001806,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[436,433,611,610],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black seagate 2 TB\\\",\\\"decision_reason\\\":\\\"black seagate 2 TB is visible with a green and white label\\\"},{\\\"box_2d\\\":[433,436,612,608],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white seagate 500 GB\\\",\\\"decision_reason\\\":\\\"white seagate 500 GB is visible with a green and white label\\\"},{\\\"box_2d\\\":[643,428,818,610],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white seagate 250 GB\\\",\\\"decision_reason\\\":\\\"white seagate 250 GB is visible with a green and white label\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":187,\"total_tokens\":998}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AKXWGGX3NACCHM2XHT2M3YF57T",
+  "finished_utc": "2026-12-11T15:10:06.913665+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:15:01.501128+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "8cb79cb93f6e93f063d30b530380d7bb9ee16ab5043734777c144e5d7cd94f05",
+  "input_image_count": 2,
+  "request_ms": 28782.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 469,
+    "total_tokens": 2284
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        269,
+        144,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black color and 'Seagate' branding with '2TB' partially visible on top label",
+      "decision_reason": "The drive is black with the Seagate logo and text indicating it is a 2TB model, matching the catalog description for 'Black Seagate 2TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        106,
+        288,
+        173,
+        410
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Silver/gold color with 'Seagate' and 'Barracuda' branding, smaller size compared to others",
+      "decision_reason": "The drive is white-colored (or silver/gold) and matches the description of the 'Seagate 250 GB' model based on its smaller capacity branding typically visible in the catalog."
+    },
+    {
+      "alias": "A",
+      "box": [
+        154,
+        288,
+        230,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label on top with 'WD' and '1TB' text clearly visible",
+      "decision_reason": "The drive has a distinctly blue label with 'WD' and capacity text that matches the catalog image for 'Blue WD'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        262,
+        336,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Gold color and 'Seagate' branding with '500GB' visible on the sticker",
+      "decision_reason": "The drive is gold-colored with clear 'Seagate' branding and a capacity visible that fits the description for 'Seagate 500GB'."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-FE2CMJQNGTZGSPKR43L7ZBL2XF\",\"object\":\"chat.completion\",\"created\":1796998530,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.42, 0.30, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2TB' partially visible on top label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with the Seagate logo and text indicating it is a 2TB model, matching the catalog description for 'Black Seagate 2TB'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.22, 0.45, 0.36, 0.64],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Silver/gold color with 'Seagate' and 'Barracuda' branding, smaller size compared to others\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white-colored (or silver/gold) and matches the description of the 'Seagate 250 GB' model based on its smaller capacity branding typically visible in the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.45, 0.48, 0.64],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue label on top with 'WD' and '1TB' text clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinctly blue label with 'WD' and capacity text that matches the catalog image for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.41, 0.70, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Gold color and 'Seagate' branding with '500GB' visible on the sticker\\\",\\n            \\\"decision_reason\\\": \\\"The drive is gold-colored with clear 'Seagate' branding and a capacity visible that fits the description for 'Seagate 500GB'.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":469,\"total_tokens\":2284}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-FE2CMJQNGTZGSPKR43L7ZBL2XF",
+  "finished_utc": "2026-12-11T14:15:30.310873+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

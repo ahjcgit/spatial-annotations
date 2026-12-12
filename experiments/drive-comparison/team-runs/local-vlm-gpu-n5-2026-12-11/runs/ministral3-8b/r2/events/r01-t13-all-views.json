@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-all-views",
+  "case": "t13",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:44:03.933176+00:00",
+  "request_file": "requests\\r01-t13-all-views.json",
+  "request_sha256": "1bdc74fc6f9541adcdf5ff3aae54595255811d934765ee1742bcf5f92df735cf",
+  "input_image_count": 4,
+  "request_ms": 28969.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 455,
+    "total_tokens": 3406
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        14,
+        320,
+        110,
+        493
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front label with 'ST3000DM001' visible on the front",
+      "decision_reason": "The drive on the far left matches the black Seagate 2 TB model (B) based on the label text 'ST3000DM001' and black coloration."
+    },
+    {
+      "alias": "C",
+      "box": [
+        115,
+        320,
+        202,
+        493
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label with '250 GB' on the front",
+      "decision_reason": "The second drive from the left is white and has 'Seagate' and '250 GB' clearly visible, matching the White Seagate 250 GB (C)."
+    },
+    {
+      "alias": "D",
+      "box": [
+        206,
+        320,
+        298,
+        493
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label with '500 GB' on the front",
+      "decision_reason": "The third drive from the left has a '500 GB' label, matching the White Seagate 500 GB (D) despite some glare."
+    },
+    {
+      "alias": "A",
+      "box": [
+        302,
+        326,
+        384,
+        499
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with '1.0TB' in front of the drives",
+      "decision_reason": "The drive on the far right has a distinctive blue label with a 1 TB capacity, matching the Blue WD (A)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-77DX3HBGWB6BPK3VNRHDIPOQI3\",\"object\":\"chat.completion\",\"created\":1796993072,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.03, 0.5, 0.23, 0.77],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black front label with 'ST3000DM001' visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far left matches the black Seagate 2 TB model (B) based on the label text 'ST3000DM001' and black coloration.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.24, 0.5, 0.42, 0.77],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '250 GB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left is white and has 'Seagate' and '250 GB' clearly visible, matching the White Seagate 250 GB (C).\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.43, 0.5, 0.62, 0.77],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label with '500 GB' on the front\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left has a '500 GB' label, matching the White Seagate 500 GB (D) despite some glare.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.63, 0.51, 0.8, 0.78],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label with '1.0TB' in front of the drives\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the far right has a distinctive blue label with a 1 TB capacity, matching the Blue WD (A).\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":455,\"total_tokens\":3406}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-77DX3HBGWB6BPK3VNRHDIPOQI3",
+  "finished_utc": "2026-12-11T12:44:32.937422+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

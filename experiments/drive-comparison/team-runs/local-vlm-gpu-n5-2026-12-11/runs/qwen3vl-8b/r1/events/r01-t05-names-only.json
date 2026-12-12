@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:43:04.679060+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "0f2abe1b1cc1383ef1b783f9ae87a07b55ee3235adf36a7e0aed19c564382185",
+  "input_image_count": 1,
+  "request_ms": 23031.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 356,
+    "total_tokens": 1681
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        55,
+        276,
+        150,
+        369
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label visible on the drive",
+      "decision_reason": "The drive has a blue label consistent with WD drives in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        142,
+        277,
+        224,
+        369
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and '250 GB' visible",
+      "decision_reason": "The visible text 'Seagate' and '250 GB' directly matches catalog entry C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        229,
+        260,
+        284,
+        372
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing and 'Seagate' visible on label",
+      "decision_reason": "The black casing and visible 'Seagate' branding match catalog entry B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        287,
+        264,
+        388,
+        372
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing and 'Seagate' visible on label",
+      "decision_reason": "The white casing and visible 'Seagate' branding match catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-UYSMJ6FAZX4BZHDYH4JPNMUSKE\",\"object\":\"chat.completion\",\"created\":1796982207,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [115, 432, 312, 577],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label visible on the drive\\\",\\n      \\\"decision_reason\\\": \\\"The drive has a blue label consistent with WD drives in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [295, 433, 466, 577],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white label with 'Seagate' and '250 GB' visible\\\",\\n      \\\"decision_reason\\\": \\\"The visible text 'Seagate' and '250 GB' directly matches catalog entry C.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [477, 407, 592, 582],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black casing and 'Seagate' visible on label\\\",\\n      \\\"decision_reason\\\": \\\"The black casing and visible 'Seagate' branding match catalog entry B.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [598, 413, 808, 582],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white casing and 'Seagate' visible on label\\\",\\n      \\\"decision_reason\\\": \\\"The white casing and visible 'Seagate' branding match catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":356,\"total_tokens\":1681}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-UYSMJ6FAZX4BZHDYH4JPNMUSKE",
+  "finished_utc": "2026-12-11T09:43:27.769891+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9236006051437217
+    }
+  ]
+}

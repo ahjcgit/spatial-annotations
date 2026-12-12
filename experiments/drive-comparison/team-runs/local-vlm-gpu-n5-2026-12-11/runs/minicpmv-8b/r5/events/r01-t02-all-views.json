@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-all-views",
+  "case": "t02",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:50:31.602252+00:00",
+  "request_file": "requests\\r01-t02-all-views.json",
+  "request_sha256": "b65ad31a7b108afd6b4e21e7c22673fee50872113ec63bb006c1c440c283e63b",
+  "input_image_count": 4,
+  "request_ms": 16969.0,
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1272
+    },
+    "completion_tokens": 331,
+    "total_tokens": 1806
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        202,
+        42,
+        266,
+        246
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label and branding",
+      "decision_reason": "Drive with a visible '1.0TB' label and 'WD' branding"
+    },
+    {
+      "alias": "B",
+      "box": [
+        247,
+        22,
+        336,
+        246
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "Drive with a visible label and branding"
+    },
+    {
+      "alias": "C",
+      "box": [
+        10,
+        182,
+        154,
+        451
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "Drive with a visible label and branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        168,
+        179,
+        250,
+        451
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label and branding on drive",
+      "decision_reason": "Drive with a visible label and branding"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GZLUBQXSHIXHIS7JQG6KMXL6D3\",\"object\":\"chat.completion\",\"created\":1797007848,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        420,\\n        65,\\n        555,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"visible label and branding\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible '1.0TB' label and 'WD' branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        515,\\n        35,\\n        700,\\n        385\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible label and branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        20,\\n        285,\\n        320,\\n        705\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible label and branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        350,\\n        280,\\n        520,\\n        705\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Visible label and branding on drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with a visible label and branding\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1475,\"prompt_tokens_details\":{\"cached_tokens\":1272},\"completion_tokens\":331,\"total_tokens\":1806}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GZLUBQXSHIXHIS7JQG6KMXL6D3",
+  "finished_utc": "2026-12-11T16:50:48.599163+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

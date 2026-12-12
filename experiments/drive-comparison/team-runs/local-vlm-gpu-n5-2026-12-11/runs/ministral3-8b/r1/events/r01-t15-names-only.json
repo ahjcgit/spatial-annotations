@@ -1,0 +1,107 @@
+{
+  "id": "r01-t15-names-only",
+  "case": "t15",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:15:30.215793+00:00",
+  "request_file": "requests\\r01-t15-names-only.json",
+  "request_sha256": "1a49f1dfe722e7df61ad2f5a1d01b3ded8a15f0ccbae1ffaeb80481bf6b1b798",
+  "input_image_count": 1,
+  "request_ms": 21031.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 347,
+    "total_tokens": 1594
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        320,
+        130,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with 'Seagate 2TB' label and silver metal body",
+      "decision_reason": "The drive matches the catalog description of a black Seagate 2TB drive by color and visible text."
+    },
+    {
+      "alias": "C",
+      "box": [
+        149,
+        320,
+        202,
+        435
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color with 'Seagate 250GB' label",
+      "decision_reason": "The drive is white and has a label that matches the catalog description of a 250GB Seagate drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        320,
+        264,
+        435
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color with 'Seagate 500GB' label and visible capacity details",
+      "decision_reason": "The drive is white and labeled with 'Seagate 500GB', matching the catalog description."
+    },
+    {
+      "alias": "B",
+      "box": [
+        278,
+        314,
+        336,
+        442
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color with partially visible 'Seagate' label and silver metal body",
+      "decision_reason": "The drive is black with the typical Seagate branding and appearance, consistent with a 2TB Seagate drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-GZ2TZQHGR5R3ZTLGZRO2KACLCY\",\"object\":\"chat.completion\",\"created\":1796991351,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[\\n    {\\\"bbox\\\":[0.15, 0.5, 0.27, 0.68],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color with 'Seagate 2TB' label and silver metal body\\\",\\\"decision_reason\\\":\\\"The drive matches the catalog description of a black Seagate 2TB drive by color and visible text.\\\"},\\n    {\\\"bbox\\\":[0.31, 0.5, 0.42, 0.68],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"white color with 'Seagate 250GB' label\\\",\\\"decision_reason\\\":\\\"The drive is white and has a label that matches the catalog description of a 250GB Seagate drive.\\\"},\\n    {\\\"bbox\\\":[0.44, 0.5, 0.55, 0.68],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"white color with 'Seagate 500GB' label and visible capacity details\\\",\\\"decision_reason\\\":\\\"The drive is white and labeled with 'Seagate 500GB', matching the catalog description.\\\"},\\n    {\\\"bbox\\\":[0.58, 0.49, 0.7, 0.69],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"black color with partially visible 'Seagate' label and silver metal body\\\",\\\"decision_reason\\\":\\\"The drive is black with the typical Seagate branding and appearance, consistent with a 2TB Seagate drive.\\\"}\\n    ]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":347,\"total_tokens\":1594}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-GZ2TZQHGR5R3ZTLGZRO2KACLCY",
+  "finished_utc": "2026-12-11T12:15:51.302980+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 3,
+      "iou": 0.5841726618705037
+    }
+  ]
+}

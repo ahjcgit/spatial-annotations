@@ -1,0 +1,94 @@
+{
+  "id": "r01-t14-names-only",
+  "case": "t14",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:57:49.725150+00:00",
+  "request_file": "requests\\r01-t14-names-only.json",
+  "request_sha256": "973fd39ed0fdf3f2077401e31218cc0941cba3a236dedee820868fac1d7e0960",
+  "input_image_count": 1,
+  "request_ms": 22141.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 355,
+    "total_tokens": 1602
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        82,
+        288,
+        158,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black front panel with no capacity label visible, typical of 2TB Seagate drives",
+      "decision_reason": "The drive on the left is black with a generic Seagate front panel and no capacity markings, matching the description of the Black Seagate 2 TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        154,
+        282,
+        230,
+        390
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white front panel with 'Seagate' branding, likely 500 GB due to size and common models",
+      "decision_reason": "The middle drive has a white front panel with 'Seagate' branding, and its size fits the typical appearance of a 500 GB Seagate drive."
+    },
+    {
+      "alias": "C",
+      "box": [
+        230,
+        288,
+        307,
+        403
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white front panel with 'Seagate' branding and smaller size compared to the other drives",
+      "decision_reason": "The drive on the right is white, smaller than the middle drive, and consistent with the typical appearance of a 250 GB Seagate drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-NOAKNLRMVGCJVK4EYRIXHTIQNY\",\"object\":\"chat.completion\",\"created\":1796993891,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.45, 0.33, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black front panel with no capacity label visible, typical of 2TB Seagate drives\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left is black with a generic Seagate front panel and no capacity markings, matching the description of the Black Seagate 2 TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.32, 0.44, 0.48, 0.61],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' branding, likely 500 GB due to size and common models\\\",\\n            \\\"decision_reason\\\": \\\"The middle drive has a white front panel with 'Seagate' branding, and its size fits the typical appearance of a 500 GB Seagate drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.48, 0.45, 0.64, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white front panel with 'Seagate' branding and smaller size compared to the other drives\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the right is white, smaller than the middle drive, and consistent with the typical appearance of a 250 GB Seagate drive.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":355,\"total_tokens\":1602}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-NOAKNLRMVGCJVK4EYRIXHTIQNY",
+  "finished_utc": "2026-12-11T12:58:11.887045+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 1,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 1,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.6305228111221093
+    }
+  ]
+}

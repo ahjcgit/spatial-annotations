@@ -1,0 +1,102 @@
+{
+  "id": "r01-t18-all-views",
+  "case": "t18",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:42:58.723770+00:00",
+  "request_file": "requests\\r01-t18-all-views.json",
+  "request_sha256": "4844be58ac25f655e47657e626559bfb55d617846d0f9b0e6024296dae9de527",
+  "input_image_count": 4,
+  "request_ms": 27766.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 436,
+    "total_tokens": 3387
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        14,
+        371,
+        110,
+        499
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2TB label on front, no visible capacity markings for smaller capacities",
+      "decision_reason": "The drive on the left is fully visible and matches the black Seagate 2TB drive from the catalog, identifiable by its matte black color and large 2TB label. The label and color do not match any other catalog entries."
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        352,
+        202,
+        512
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with 250GB marked on front",
+      "decision_reason": "The second drive from the left has a white Seagate label with '250 GB' clearly marked, matching catalog entry C."
+    },
+    {
+      "alias": "A",
+      "box": [
+        221,
+        346,
+        288,
+        506
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD label with 1TB capacity on front",
+      "decision_reason": "The third drive from the left features a blue label from WD with '1TB' indicated, matching catalog entry A."
+    },
+    {
+      "alias": "D",
+      "box": [
+        298,
+        358,
+        379,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "White Seagate label with 500GB capacity on front",
+      "decision_reason": "The fourth drive from the left is white with a Seagate label showing '500 GB,' matching catalog entry D."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-R4ZT3TCTLJDCRRUQYNDBES5NFS\",\"object\":\"chat.completion\",\"created\":1796993006,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.03, 0.58, 0.23, 0.78],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2TB label on front, no visible capacity markings for smaller capacities\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left is fully visible and matches the black Seagate 2TB drive from the catalog, identifiable by its matte black color and large 2TB label. The label and color do not match any other catalog entries.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.27, 0.55, 0.42, 0.8],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate label with 250GB marked on front\\\",\\n      \\\"decision_reason\\\": \\\"The second drive from the left has a white Seagate label with '250 GB' clearly marked, matching catalog entry C.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.46, 0.54, 0.6, 0.79],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD label with 1TB capacity on front\\\",\\n      \\\"decision_reason\\\": \\\"The third drive from the left features a blue label from WD with '1TB' indicated, matching catalog entry A.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.62, 0.56, 0.79, 0.8],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"White Seagate label with 500GB capacity on front\\\",\\n      \\\"decision_reason\\\": \\\"The fourth drive from the left is white with a Seagate label showing '500 GB,' matching catalog entry D.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":436,\"total_tokens\":3387}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-R4ZT3TCTLJDCRRUQYNDBES5NFS",
+  "finished_utc": "2026-12-11T12:43:26.522424+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

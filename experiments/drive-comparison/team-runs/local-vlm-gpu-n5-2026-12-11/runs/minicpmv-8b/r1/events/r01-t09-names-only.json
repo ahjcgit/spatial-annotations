@@ -1,0 +1,102 @@
+{
+  "id": "r01-t09-names-only",
+  "case": "t09",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:49:24.630534+00:00",
+  "request_file": "requests\\r01-t09-names-only.json",
+  "request_sha256": "9f6b66b791548b103786d0cf3d42a85b9baf9c14c210bbbfa8cdc57ddfa46165",
+  "input_image_count": 1,
+  "request_ms": 17157.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 276
+    },
+    "completion_tokens": 363,
+    "total_tokens": 842
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        121,
+        187,
+        223,
+        324
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate 250 GB with black writing",
+      "decision_reason": "Visible drive with white casing and black writing indicating a Seagate 250 GB"
+    },
+    {
+      "alias": "B",
+      "box": [
+        227,
+        188,
+        338,
+        323
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate 2 TB",
+      "decision_reason": "Visible drive with black casing and Seagate branding indicating a Seagate 2 TB"
+    },
+    {
+      "alias": "A",
+      "box": [
+        12,
+        180,
+        165,
+        317
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD",
+      "decision_reason": "Visible drive with blue casing and WD branding indicating a WD"
+    },
+    {
+      "alias": "A",
+      "box": [
+        191,
+        180,
+        283,
+        318
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "White Seagate 500 GB",
+      "decision_reason": "Visible drive with white casing and Seagate branding indicating a Seagate 500 GB"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HYBO2EYMAMOKQ6IEOEGKBAZHBA\",\"object\":\"chat.completion\",\"created\":1797000581,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        252,\\n        292,\\n        464,\\n        507\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate 250 GB with black writing\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with white casing and black writing indicating a Seagate 250 GB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        472,\\n        293,\\n        704,\\n        505\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate 2 TB\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with black casing and Seagate branding indicating a Seagate 2 TB\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        26,\\n        281,\\n        344,\\n        495\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue WD\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with blue casing and WD branding indicating a WD\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        398,\\n        281,\\n        590,\\n        497\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"White Seagate 500 GB\\\",\\n      \\\"decision_reason\\\": \\\"Visible drive with white casing and Seagate branding indicating a Seagate 500 GB\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":276},\"completion_tokens\":363,\"total_tokens\":842}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HYBO2EYMAMOKQ6IEOEGKBAZHBA",
+  "finished_utc": "2026-12-11T14:49:41.808616+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

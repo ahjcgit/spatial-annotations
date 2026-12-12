@@ -1,0 +1,107 @@
+{
+  "id": "r01-t05-names-only",
+  "case": "t05",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:03:26.456877+00:00",
+  "request_file": "requests\\r01-t05-names-only.json",
+  "request_sha256": "7a4f90968ca82e5e9fbc3a05cab043d7d9e76a15700e689f4162b19ed2c22cc9",
+  "input_image_count": 1,
+  "request_ms": 19828.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 295,
+    "total_tokens": 1620
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        56,
+        276,
+        150,
+        368
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with WD logo",
+      "decision_reason": "The blue label and WD branding match catalog key A."
+    },
+    {
+      "alias": "C",
+      "box": [
+        140,
+        277,
+        223,
+        370
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with Seagate logo and 250 GB capacity",
+      "decision_reason": "The white label and visible 250 GB capacity match catalog key C."
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        261,
+        284,
+        373
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black casing with Seagate logo",
+      "decision_reason": "The black casing and Seagate branding match catalog key B."
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        265,
+        386,
+        371
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white casing with Seagate logo",
+      "decision_reason": "The white casing and Seagate branding match catalog key D."
+    }
+  ],
+  "client_process_cpu_ms": 46.875,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-BUMKVUL5QLHYCDI52VO7OGGGHQ\",\"object\":\"chat.completion\",\"created\":1796987026,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\": [{\\\"bbox_1000\\\": [116, 432, 312, 575], \\\"alias\\\": \\\"A\\\", \\\"label_key\\\": \\\"A\\\", \\\"cue\\\": \\\"blue label with WD logo\\\", \\\"decision_reason\\\": \\\"The blue label and WD branding match catalog key A.\\\"}, {\\\"bbox_1000\\\": [292, 433, 464, 578], \\\"alias\\\": \\\"C\\\", \\\"label_key\\\": \\\"C\\\", \\\"cue\\\": \\\"white label with Seagate logo and 250 GB capacity\\\", \\\"decision_reason\\\": \\\"The white label and visible 250 GB capacity match catalog key C.\\\"}, {\\\"bbox_1000\\\": [474, 408, 592, 583], \\\"alias\\\": \\\"B\\\", \\\"label_key\\\": \\\"B\\\", \\\"cue\\\": \\\"black casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The black casing and Seagate branding match catalog key B.\\\"}, {\\\"bbox_1000\\\": [600, 414, 804, 580], \\\"alias\\\": \\\"D\\\", \\\"label_key\\\": \\\"D\\\", \\\"cue\\\": \\\"white casing with Seagate logo\\\", \\\"decision_reason\\\": \\\"The white casing and Seagate branding match catalog key D.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":295,\"total_tokens\":1620}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-BUMKVUL5QLHYCDI52VO7OGGGHQ",
+  "finished_utc": "2026-12-11T11:03:46.346686+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 1,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": [
+    {
+      "pred": 2,
+      "iou": 0.9568268497330282
+    }
+  ]
+}

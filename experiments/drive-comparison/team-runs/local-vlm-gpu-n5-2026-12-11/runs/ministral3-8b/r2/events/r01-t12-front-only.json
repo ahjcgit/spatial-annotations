@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-front-only",
+  "case": "t12",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T12:38:06.144019+00:00",
+  "request_file": "requests\\r01-t12-front-only.json",
+  "request_sha256": "a8f044de644aa7db1b2e907ed27ddeb7e270e3dbb9cfb52544ddd220c2732ebc",
+  "input_image_count": 2,
+  "request_ms": 27140.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 442,
+    "total_tokens": 2257
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        53,
+        346,
+        110,
+        435
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Black Seagate logo and 2 TB capacity label on front",
+      "decision_reason": "The drive has the black Seagate casing with the label clearly showing '2TB' and the Seagate branding, matching the catalog entry for 'B'"
+    },
+    {
+      "alias": "A",
+      "box": [
+        115,
+        339,
+        178,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' capacity visible",
+      "decision_reason": "The blue label with the WD logo and '1TB' capacity clearly corresponds to the 'Blue WD' catalog entry"
+    },
+    {
+      "alias": "A",
+      "box": [
+        182,
+        326,
+        245,
+        442
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue label with 'WD' and '1TB' capacity partially visible",
+      "decision_reason": "The blue label with the WD logo and '1TB' on the second drive from the left matches the catalog entry for 'A' despite partial overlap and angle"
+    },
+    {
+      "alias": "C",
+      "box": [
+        269,
+        301,
+        326,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "White Seagate label with '250 GB' partially visible on the front",
+      "decision_reason": "The white Seagate casing with a '250 GB' label corresponds to the 'White Seagate 250 GB' entry despite the card partially covering part of the label."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-J36TPCMOQV27QQVSNDPM275C2B\",\"object\":\"chat.completion\",\"created\":1796992713,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.11, 0.54, 0.23, 0.68],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Black Seagate logo and 2 TB capacity label on front\\\",\\n      \\\"decision_reason\\\": \\\"The drive has the black Seagate casing with the label clearly showing '2TB' and the Seagate branding, matching the catalog entry for 'B'\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.24, 0.53, 0.37, 0.69],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' capacity visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with the WD logo and '1TB' capacity clearly corresponds to the 'Blue WD' catalog entry\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.38, 0.51, 0.51, 0.69],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Blue label with 'WD' and '1TB' capacity partially visible\\\",\\n      \\\"decision_reason\\\": \\\"The blue label with the WD logo and '1TB' on the second drive from the left matches the catalog entry for 'A' despite partial overlap and angle\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.56, 0.47, 0.68, 0.7],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"White Seagate label with '250 GB' partially visible on the front\\\",\\n      \\\"decision_reason\\\": \\\"The white Seagate casing with a '250 GB' label corresponds to the 'White Seagate 250 GB' entry despite the card partially covering part of the label.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":442,\"total_tokens\":2257}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-J36TPCMOQV27QQVSNDPM275C2B",
+  "finished_utc": "2026-12-11T12:38:33.327732+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

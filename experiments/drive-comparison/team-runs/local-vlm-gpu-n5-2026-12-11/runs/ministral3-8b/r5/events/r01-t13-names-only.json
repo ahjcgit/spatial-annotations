@@ -1,0 +1,102 @@
+{
+  "id": "r01-t13-names-only",
+  "case": "t13",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:09:55.347100+00:00",
+  "request_file": "requests\\r01-t13-names-only.json",
+  "request_sha256": "d794929a81d4f67b911c9aa91de6063e83c3cb5fa97fecbce1ea340d3f5e9976",
+  "input_image_count": 1,
+  "request_ms": 25797.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 427,
+    "total_tokens": 1674
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        86,
+        294,
+        173,
+        422
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with '250 GB' text visible on top-left drive",
+      "decision_reason": "The drive has a white label and the text '250 GB' is clearly legible, matching the catalog description for White Seagate 250 GB."
+    },
+    {
+      "alias": "D",
+      "box": [
+        173,
+        288,
+        269,
+        416
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with '500 GB' text visible on the second drive from the left",
+      "decision_reason": "The drive has a white label and the text '500 GB' is clearly visible, matching the catalog description for White Seagate 500 GB."
+    },
+    {
+      "alias": "B",
+      "box": [
+        250,
+        275,
+        322,
+        397
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with '2 TB' text partially visible on the third drive from the left",
+      "decision_reason": "The drive has a black label with '2 TB' visible, matching the catalog description for Black Seagate 2 TB."
+    },
+    {
+      "alias": "A",
+      "box": [
+        312,
+        282,
+        408,
+        410
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue-colored label on the fourth drive from the left",
+      "decision_reason": "The drive has a distinct blue label, matching the catalog description for Blue WD."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-7MOHOYK7KOWVHT3FRIKFI3QIGS\",\"object\":\"chat.completion\",\"created\":1796998221,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.18, 0.46, 0.36, 0.66],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with '250 GB' text visible on top-left drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label and the text '250 GB' is clearly legible, matching the catalog description for White Seagate 250 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.36, 0.45, 0.56, 0.65],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with '500 GB' text visible on the second drive from the left\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a white label and the text '500 GB' is clearly visible, matching the catalog description for White Seagate 500 GB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.43, 0.67, 0.62],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with '2 TB' text partially visible on the third drive from the left\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black label with '2 TB' visible, matching the catalog description for Black Seagate 2 TB.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.65, 0.44, 0.85, 0.64],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue-colored label on the fourth drive from the left\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label, matching the catalog description for Blue WD.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":427,\"total_tokens\":1674}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-7MOHOYK7KOWVHT3FRIKFI3QIGS",
+  "finished_utc": "2026-12-11T14:10:21.180671+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

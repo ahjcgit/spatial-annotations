@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-front-only",
+  "case": "scene03",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T14:49:11.775774+00:00",
+  "request_file": "requests\\r01-scene03-front-only.json",
+  "request_sha256": "7d2b33cd34d97dba29877466611f28960c44caf30e4989bd87e83f6a3b2d667f",
+  "input_image_count": 2,
+  "request_ms": 12813.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 261,
+    "total_tokens": 1072
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        110,
+        123,
+        256,
+        324
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a blue WD, which matches catalog key A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        253,
+        104,
+        400,
+        301
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a black Seagate 2 TB, which matches catalog key B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        101,
+        256,
+        264,
+        515
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 250 GB, which matches catalog key C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        288,
+        256,
+        428,
+        512
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 500 GB, which matches catalog key D"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-AT7LQUWMTIWRAH76QJH5EVHTAP\",\"object\":\"chat.completion\",\"created\":1797000564,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[230,192,534,507],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a blue WD, which matches catalog key A\\\"},{\\\"box_2d\\\":[528,162,833,470],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a black Seagate 2 TB, which matches catalog key B\\\"},{\\\"box_2d\\\":[210,400,549,805],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 250 GB, which matches catalog key C\\\"},{\\\"box_2d\\\":[601,400,892,800],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 500 GB, which matches catalog key D\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":261,\"total_tokens\":1072}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-AT7LQUWMTIWRAH76QJH5EVHTAP",
+  "finished_utc": "2026-12-11T14:49:24.618740+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

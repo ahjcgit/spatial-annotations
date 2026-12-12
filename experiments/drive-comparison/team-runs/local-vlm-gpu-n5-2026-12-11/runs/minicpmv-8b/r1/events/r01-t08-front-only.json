@@ -1,0 +1,50 @@
+{
+  "id": "r01-t08-front-only",
+  "case": "t08",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-hidden",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:55:35.325993+00:00",
+  "request_file": "requests\\r01-t08-front-only.json",
+  "request_sha256": "413baac7b022ae975da594ad8d804cc4b1ba414e18dc8d95a8752b1f4e353c28",
+  "input_image_count": 2,
+  "request_ms": 69484.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 1536,
+    "total_tokens": 2347
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3K67UPA4M6ISSWILMYYCDDOZFD\",\"object\":\"chat.completion\",\"created\":1797001004,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[105,261,534,649],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'WD Western Digital' and has the size of '1.0TB' on it.\\\"},{\\\"box_2d\\\":[563,127,852,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[287,410,511,797],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 250GB' on it.\\\"},{\\\"box_2d\\\":[601,410,888,797],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222,855,508],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label and branding on drive\\\",\\\"decision_reason\\\":\\\"The drive has a label that reads 'Seagate Barracuda 1TB' on it.\\\"},{\\\"box_2d\\\":[563,222\"},\"finish_reason\":\"length\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":1536,\"total_tokens\":2347}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3K67UPA4M6ISSWILMYYCDDOZFD",
+  "error": "Incomplete completion",
+  "finished_utc": "2026-12-11T14:56:44.823721+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

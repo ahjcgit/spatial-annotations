@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene01-names-only",
+  "case": "scene01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:17:49.996520+00:00",
+  "request_file": "requests\\r01-scene01-names-only.json",
+  "request_sha256": "d770540e4b9b20b2145be542f163658f3e2966095721dffcb2bef31fa861a302",
+  "input_image_count": 1,
+  "request_ms": 24594.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 423,
+    "total_tokens": 1670
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "C",
+      "box": [
+        139,
+        301,
+        211,
+        378
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and smaller label size",
+      "decision_reason": "This drive is white and appears smaller in capacity labeling (250 GB) relative to other Seagate drives visible, matching the catalog description for a White Seagate 250 GB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        211,
+        288,
+        283,
+        384
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and larger label size",
+      "decision_reason": "This drive is white with a larger label indicating a 500 GB capacity, which matches the White Seagate 500 GB description in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        154,
+        333,
+        221,
+        403
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 2 TB label",
+      "decision_reason": "This drive is black with a label indicating 2 TB capacity, matching the Black Seagate 2 TB description."
+    },
+    {
+      "alias": "B",
+      "box": [
+        230,
+        326,
+        298,
+        410
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 2 TB label (visible partially)",
+      "decision_reason": "This drive is also black and positioned similarly to the 2 TB Seagate drive, even though partially obscured, it matches the typical appearance of a Black Seagate 2 TB drive."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-M55KJUMPAIQVSUMW3M2OKOHVNC\",\"object\":\"chat.completion\",\"created\":1796991494,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox\\\": [0.29, 0.47, 0.44, 0.59],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white color and smaller label size\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white and appears smaller in capacity labeling (250 GB) relative to other Seagate drives visible, matching the catalog description for a White Seagate 250 GB drive.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.44, 0.45, 0.59, 0.6],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white color and larger label size\\\",\\n      \\\"decision_reason\\\": \\\"This drive is white with a larger label indicating a 500 GB capacity, which matches the White Seagate 500 GB description in the catalog.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.32, 0.52, 0.46, 0.63],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and 2 TB label\\\",\\n      \\\"decision_reason\\\": \\\"This drive is black with a label indicating 2 TB capacity, matching the Black Seagate 2 TB description.\\\"\\n    },\\n    {\\n      \\\"bbox\\\": [0.48, 0.51, 0.62, 0.64],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black color and 2 TB label (visible partially)\\\",\\n      \\\"decision_reason\\\": \\\"This drive is also black and positioned similarly to the 2 TB Seagate drive, even though partially obscured, it matches the typical appearance of a Black Seagate 2 TB drive.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":423,\"total_tokens\":1670}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-M55KJUMPAIQVSUMW3M2OKOHVNC",
+  "finished_utc": "2026-12-11T12:18:14.623933+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

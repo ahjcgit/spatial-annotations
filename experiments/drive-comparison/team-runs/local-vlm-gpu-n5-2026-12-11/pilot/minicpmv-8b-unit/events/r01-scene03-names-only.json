@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T09:15:43.422911+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "9574a2eb5c3bdec49b9a1cb1a426f5f9c5ffa0b0e395e982ef9fa5d132367039",
+  "input_image_count": 1,
+  "request_ms": 11750.0,
+  "usage": {
+    "prompt_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 270
+    },
+    "completion_tokens": 242,
+    "total_tokens": 715
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        154,
+        205,
+        250,
+        333
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a blue hard drive with a white label and blue writing on a silver background."
+    },
+    {
+      "alias": "B",
+      "box": [
+        216,
+        160,
+        312,
+        288
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a black hard drive with a white label and black writing on a silver background."
+    },
+    {
+      "alias": "C",
+      "box": [
+        326,
+        160,
+        422,
+        288
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a white hard drive with a white label and black writing on a silver background."
+    },
+    {
+      "alias": "D",
+      "box": [
+        216,
+        333,
+        312,
+        461
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible detail",
+      "decision_reason": "visible detail of a white hard drive with a white label and black writing on a silver background."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-IIO3N2IHHMVDGXZC53FP4Q54WN\",\"object\":\"chat.completion\",\"created\":1796980555,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"bbox\\\":[0.32,0.32,0.52,0.52],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a blue hard drive with a white label and blue writing on a silver background.\\\"},{\\\"bbox\\\":[0.45,0.25,0.65,0.45],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a black hard drive with a white label and black writing on a silver background.\\\"},{\\\"bbox\\\":[0.68,0.25,0.88,0.45],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a white hard drive with a white label and black writing on a silver background.\\\"},{\\\"bbox\\\":[0.45,0.52,0.65,0.72],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"visible detail\\\",\\\"decision_reason\\\":\\\"visible detail of a white hard drive with a white label and black writing on a silver background.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":473,\"prompt_tokens_details\":{\"cached_tokens\":270},\"completion_tokens\":242,\"total_tokens\":715}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-IIO3N2IHHMVDGXZC53FP4Q54WN",
+  "finished_utc": "2026-12-11T09:15:55.187285+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.6078801781136149,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

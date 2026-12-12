@@ -1,0 +1,89 @@
+{
+  "id": "r01-t01-names-only",
+  "case": "t01",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "absent",
+  "status": "ok",
+  "started_utc": "2026-12-11T09:51:04.001519+00:00",
+  "request_file": "requests\\r01-t01-names-only.json",
+  "request_sha256": "2fbf147bc3ba80bdb7164b813b7caaa36bbe5ef4b5583d4dd0c179a995f4e274",
+  "input_image_count": 1,
+  "request_ms": 18266.0,
+  "usage": {
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 283
+    },
+    "completion_tokens": 271,
+    "total_tokens": 1596
+  },
+  "reported_model": "qwen3-vl:8b-instruct",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        158,
+        344,
+        214,
+        412
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label",
+      "decision_reason": "The drive on the left has a blue label, matching the 'Blue WD' catalog entry."
+    },
+    {
+      "alias": "C",
+      "box": [
+        219,
+        344,
+        275,
+        412
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate label",
+      "decision_reason": "The middle drive has a white Seagate label, matching the 'White Seagate 250 GB' catalog entry."
+    },
+    {
+      "alias": "D",
+      "box": [
+        279,
+        344,
+        336,
+        412
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate label",
+      "decision_reason": "The rightmost drive has a white Seagate label, matching the 'White Seagate 500 GB' catalog entry."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-3HW5ZZWXPMS5BWWNBPUAPUNL7B\",\"object\":\"chat.completion\",\"created\":1796982682,\"model\":\"qwen3-vl:8b-instruct\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"bbox_1000\\\": [330, 538, 445, 644],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue label\\\",\\n      \\\"decision_reason\\\": \\\"The drive on the left has a blue label, matching the 'Blue WD' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [456, 538, 572, 644],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"The middle drive has a white Seagate label, matching the 'White Seagate 250 GB' catalog entry.\\\"\\n    },\\n    {\\n      \\\"bbox_1000\\\": [582, 538, 700, 644],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate label\\\",\\n      \\\"decision_reason\\\": \\\"The rightmost drive has a white Seagate label, matching the 'White Seagate 500 GB' catalog entry.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1325,\"prompt_tokens_details\":{\"cached_tokens\":283},\"completion_tokens\":271,\"total_tokens\":1596}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-3HW5ZZWXPMS5BWWNBPUAPUNL7B",
+  "finished_utc": "2026-12-11T09:51:22.299011+00:00",
+  "scores": {
+    "present": 0,
+    "empty": 1,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 1,
+    "empty_correct": 1,
+    "present_failures": 0,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 1
+  },
+  "matches": []
+}

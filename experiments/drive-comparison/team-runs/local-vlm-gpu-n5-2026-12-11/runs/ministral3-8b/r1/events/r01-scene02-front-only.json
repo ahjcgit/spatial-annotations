@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-front-only",
+  "case": "scene02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T12:01:02.400462+00:00",
+  "request_file": "requests\\r01-scene02-front-only.json",
+  "request_sha256": "37ac51933b1e045280147068a3566795b54f60c5237881e3b1b916cb7261ee76",
+  "input_image_count": 2,
+  "request_ms": 20891.0,
+  "usage": {
+    "prompt_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 1399
+    },
+    "completion_tokens": 335,
+    "total_tokens": 2150
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        82,
+        288,
+        216,
+        416
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Blue WD sticker with '1.0TB' text",
+      "decision_reason": "The visible blue sticker with the WD logo and '1.0TB' label matches the catalog image for 'Blue WD'."
+    },
+    {
+      "alias": "D",
+      "box": [
+        182,
+        307,
+        312,
+        429
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Seagate brand sticker with '500 GB' text and black external cover",
+      "decision_reason": "The sticker includes '500 GB' and matches the Seagate 500 GB drive (D) from the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        144,
+        269,
+        226,
+        371
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Seagate sticker with '250 GB' text (partially visible)",
+      "decision_reason": "The drive on the left has a white Seagate sticker, but only the smaller size (250 GB) fits the visible text and appearance, matching catalog item C."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-2KANCNAL3I6GGN5E7LAMY7B53B\",\"object\":\"chat.completion\",\"created\":1796990483,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.17, 0.45, 0.45, 0.65],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"Blue WD sticker with '1.0TB' text\\\",\\n            \\\"decision_reason\\\": \\\"The visible blue sticker with the WD logo and '1.0TB' label matches the catalog image for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.48, 0.65, 0.67],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"Seagate brand sticker with '500 GB' text and black external cover\\\",\\n            \\\"decision_reason\\\": \\\"The sticker includes '500 GB' and matches the Seagate 500 GB drive (D) from the catalog.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.30, 0.42, 0.47, 0.58],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"Seagate sticker with '250 GB' text (partially visible)\\\",\\n            \\\"decision_reason\\\": \\\"The drive on the left has a white Seagate sticker, but only the smaller size (250 GB) fits the visible text and appearance, matching catalog item C.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1815,\"prompt_tokens_details\":{\"cached_tokens\":1399},\"completion_tokens\":335,\"total_tokens\":2150}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-2KANCNAL3I6GGN5E7LAMY7B53B",
+  "finished_utc": "2026-12-11T12:01:23.360067+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

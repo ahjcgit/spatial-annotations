@@ -1,0 +1,50 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "failed",
+  "started_utc": "2026-12-11T14:16:45.377028+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "cc3748eb2046b63c2a9c63ff2a3e2159aead96d6e97b6b1ec86a1493eccf0a03",
+  "input_image_count": 1,
+  "request_ms": 28641.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 474,
+    "total_tokens": 1721
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-G4IXFC55VV3WSYK5ZZPPLYAWL2\",\"object\":\"chat.completion\",\"created\":1796998634,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.36, 0.35, 0.63],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"Black color and 'Seagate' branding with '2TB' label visible on leftmost drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black and clearly labeled 'Seagate 2TB,' matching catalog entry B\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.36, 0.42, 0.63],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"White color and 'Seagate' branding with smaller capacity (no explicit '2TB' label) on second drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and likely a smaller capacity (250GB), matching catalog entry C\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.38, 0.35, 0.53, 0.65],\\n            \\\"alias\\\": \\\"E\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color, 'Seagate' branding, and visible '500GB' label on third drive\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and '500GB' clearly visible, matching catalog entry D (noted as White Seagate 500GB)\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.51, 0.36, 0.66, 0.65],\\n            \\\"alias\\\": \\\"F\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"White color, 'Seagate' branding on fourth drive, but no explicit capacity visible. Similar to entry D due to context\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' branding and is likely the same model as the third drive (White Seagate 500GB) if capacity is not explicitly stated otherwise\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":474,\"total_tokens\":1721}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-G4IXFC55VV3WSYK5ZZPPLYAWL2",
+  "error": "Invalid alias",
+  "finished_utc": "2026-12-11T14:17:14.047136+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 0,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

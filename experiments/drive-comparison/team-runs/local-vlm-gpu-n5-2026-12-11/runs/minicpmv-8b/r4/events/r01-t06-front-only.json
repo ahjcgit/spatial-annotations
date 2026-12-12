@@ -1,0 +1,102 @@
+{
+  "id": "r01-t06-front-only",
+  "case": "t06",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T16:20:30.974157+00:00",
+  "request_file": "requests\\r01-t06-front-only.json",
+  "request_sha256": "3313f4baf85296a073a0e66f4e51ae5ff256b90a8838c794be2c91c7ae40bbf4",
+  "input_image_count": 2,
+  "request_ms": 15094.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 810
+    },
+    "completion_tokens": 330,
+    "total_tokens": 1141
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        55,
+        94,
+        208,
+        342
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Front of drive with blue label",
+      "decision_reason": "Drive with blue label and WD branding"
+    },
+    {
+      "alias": "B",
+      "box": [
+        213,
+        88,
+        365,
+        342
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Front of black Seagate drive",
+      "decision_reason": "Drive with black casing and Seagate branding"
+    },
+    {
+      "alias": "C",
+      "box": [
+        55,
+        350,
+        208,
+        606
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Front of white Seagate drive",
+      "decision_reason": "Drive with white casing and Seagate branding"
+    },
+    {
+      "alias": "D",
+      "box": [
+        213,
+        350,
+        365,
+        606
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Front of white Seagate drive",
+      "decision_reason": "Drive with white casing and Seagate branding"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-R2UIDQI7OPGMMDKJG2OIKZSTAO\",\"object\":\"chat.completion\",\"created\":1797006046,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [\\n        115,\\n        147,\\n        433,\\n        535\\n      ],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Front of drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Drive with blue label and WD branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        443,\\n        137,\\n        761,\\n        535\\n      ],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Front of black Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with black casing and Seagate branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        115,\\n        547,\\n        433,\\n        947\\n      ],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Front of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and Seagate branding\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [\\n        443,\\n        547,\\n        761,\\n        947\\n      ],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"Front of white Seagate drive\\\",\\n      \\\"decision_reason\\\": \\\"Drive with white casing and Seagate branding\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":810},\"completion_tokens\":330,\"total_tokens\":1141}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-R2UIDQI7OPGMMDKJG2OIKZSTAO",
+  "finished_utc": "2026-12-11T16:20:46.092801+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

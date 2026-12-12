@@ -1,0 +1,102 @@
+{
+  "id": "r01-t04-names-only",
+  "case": "t04",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "label-facing",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:40:23.504422+00:00",
+  "request_file": "requests\\r01-t04-names-only.json",
+  "request_sha256": "7f06c01d77539594b56026d6304d81bd07acf2ba36eb59246eb62fd41e7cff67",
+  "input_image_count": 1,
+  "request_ms": 17390.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 390,
+    "total_tokens": 869
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        10,
+        172,
+        194,
+        342
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "leftmost drive with black casing and white label",
+      "decision_reason": "visible detail of a drive with a black casing and white label on the leftmost position in the row of drives."
+    },
+    {
+      "alias": "B",
+      "box": [
+        200,
+        170,
+        298,
+        346
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "white label with blue and white label on a silver casing drive with a blue sticker on top right corner, indicating it's a 2 TB model with a 3.5-inch form factor",
+      "decision_reason": "white label with blue and white label on a silver casing drive with a blue sticker on top right corner, indicating it's a 2 TB model with a 3.5-inch form factor."
+    },
+    {
+      "alias": "C",
+      "box": [
+        303,
+        170,
+        401,
+        344
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "drive with a white casing and a blue label on the top right corner indicating it's a 250 GB model with a 3.5-inch form factor",
+      "decision_reason": "white casing with a blue label on the top right corner indicating it's a 250 GB model with a 3.5-inch form factor."
+    },
+    {
+      "alias": "D",
+      "box": [
+        405,
+        168,
+        479,
+        341
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "drive with a silver casing with a white label on the top right corner indicating it's a 500 GB model with a 3.5-inch form factor",
+      "decision_reason": "silver casing with a white label on the top right corner indicating it's a 500 GB model with a 3.5-inch form factor."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-WAARSELIK3VYOXOYGYGJWQ2DG4\",\"object\":\"chat.completion\",\"created\":1797003640,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[20,268,404,534],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"leftmost drive with black casing and white label\\\",\\\"decision_reason\\\":\\\"visible detail of a drive with a black casing and white label on the leftmost position in the row of drives.\\\"},{\\\"box_2d\\\":[416,266,620,540],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"white label with blue and white label on a silver casing drive with a blue sticker on top right corner, indicating it's a 2 TB model with a 3.5-inch form factor\\\",\\\"decision_reason\\\":\\\"white label with blue and white label on a silver casing drive with a blue sticker on top right corner, indicating it's a 2 TB model with a 3.5-inch form factor.\\\"},{\\\"box_2d\\\":[632,265,836,537],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"drive with a white casing and a blue label on the top right corner indicating it's a 250 GB model with a 3.5-inch form factor\\\",\\\"decision_reason\\\":\\\"white casing with a blue label on the top right corner indicating it's a 250 GB model with a 3.5-inch form factor.\\\"},{\\\"box_2d\\\":[844,262,998,533],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"drive with a silver casing with a white label on the top right corner indicating it's a 500 GB model with a 3.5-inch form factor\\\",\\\"decision_reason\\\":\\\"silver casing with a white label on the top right corner indicating it's a 500 GB model with a 3.5-inch form factor.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":390,\"total_tokens\":869}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-WAARSELIK3VYOXOYGYGJWQ2DG4",
+  "finished_utc": "2026-12-11T15:40:40.901457+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

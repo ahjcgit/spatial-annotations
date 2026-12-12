@@ -1,0 +1,24 @@
+Unloaded ministral-3:8b
+CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB
+Warm-up: loading model...
+Warm-up reply 'OK.' in 12.4s
+Loaded models: ['minicpm-v:8b'] | placement: 100% of 4.9 GB in GPU memory
+{
+  "revision": "c92bfad0120556eda311984f1ac2f0d0a589b8d68c4053c13486b526276aa205",
+  "runtime": "Ollama 0.40.21 (Windows)",
+  "hardware": "CPU: Intel(R) Core(TM) Ultra X7 358H | GPU: Intel(R) Arc(TM) B390 GPU (driver 32.0.101.8724) | RAM: 16 GB",
+  "quantization": "Q4_0",
+  "parameter_size": "7.6B",
+  "family": "qwen2",
+  "capabilities": [
+    "completion",
+    "vision"
+  ],
+  "threads": null,
+  "context_window": 8192,
+  "cache_policy": "OLLAMA_KEEP_ALIVE=-1 (model stays loaded)",
+  "server": "http://127.0.0.1:11436",
+  "gpu_placement": "100% of 4.9 GB in GPU memory",
+  "igpu_enabled": true
+}
+SETUP_JSON_WRITTEN setup-minicpmv-8b-n5.json

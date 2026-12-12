@@ -1,0 +1,102 @@
+{
+  "id": "r01-t02-front-only",
+  "case": "t02",
+  "arm": "front-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:33:07.022795+00:00",
+  "request_file": "requests\\r01-t02-front-only.json",
+  "request_sha256": "db1cc07fabbd5c57eb5463830b0cfa55eaf035e83342d029437926bc8484bca7",
+  "input_image_count": 2,
+  "request_ms": 13516.0,
+  "usage": {
+    "prompt_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 608
+    },
+    "completion_tokens": 278,
+    "total_tokens": 1089
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        112,
+        186,
+        257,
+        357
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a blue WD, which matches the first registered drive in the catalog."
+    },
+    {
+      "alias": "B",
+      "box": [
+        302,
+        186,
+        444,
+        358
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a black Seagate 2 TB, which matches the second registered drive in the catalog."
+    },
+    {
+      "alias": "C",
+      "box": [
+        124,
+        335,
+        268,
+        508
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 250 GB, which matches the third registered drive in the catalog."
+    },
+    {
+      "alias": "D",
+      "box": [
+        305,
+        332,
+        446,
+        509
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "Visible label on the drive",
+      "decision_reason": "Visible label on the drive identifies it as a white Seagate 500 GB, which matches the fourth registered drive in the catalog."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-EQI6WO5VTQB3G2KYSAKSEJ4UTG\",\"object\":\"chat.completion\",\"created\":1796999600,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"detections\\\":[{\\\"box_2d\\\":[233,290,535,558],\\\"alias\\\":\\\"A\\\",\\\"label_key\\\":\\\"A\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a blue WD, which matches the first registered drive in the catalog.\\\"},{\\\"box_2d\\\":[630,291,925,559],\\\"alias\\\":\\\"B\\\",\\\"label_key\\\":\\\"B\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a black Seagate 2 TB, which matches the second registered drive in the catalog.\\\"},{\\\"box_2d\\\":[258,524,559,793],\\\"alias\\\":\\\"C\\\",\\\"label_key\\\":\\\"C\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 250 GB, which matches the third registered drive in the catalog.\\\"},{\\\"box_2d\\\":[635,518,929,796],\\\"alias\\\":\\\"D\\\",\\\"label_key\\\":\\\"D\\\",\\\"cue\\\":\\\"Visible label on the drive\\\",\\\"decision_reason\\\":\\\"Visible label on the drive identifies it as a white Seagate 500 GB, which matches the fourth registered drive in the catalog.\\\"}]}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":811,\"prompt_tokens_details\":{\"cached_tokens\":608},\"completion_tokens\":278,\"total_tokens\":1089}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-EQI6WO5VTQB3G2KYSAKSEJ4UTG",
+  "finished_utc": "2026-12-11T14:33:20.544729+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

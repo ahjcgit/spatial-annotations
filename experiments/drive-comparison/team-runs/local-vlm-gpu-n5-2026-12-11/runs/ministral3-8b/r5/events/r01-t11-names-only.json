@@ -1,0 +1,76 @@
+{
+  "id": "r01-t11-names-only",
+  "case": "t11",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:11:06.765702+00:00",
+  "request_file": "requests\\r01-t11-names-only.json",
+  "request_sha256": "983bd59c59e2f2b2b7ee1d989ee4feb4a0a52887bb07edc62c3b825de5e69e57",
+  "input_image_count": 1,
+  "request_ms": 41516.0,
+  "usage": {
+    "prompt_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 831
+    },
+    "completion_tokens": 680,
+    "total_tokens": 1927
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        62,
+        352,
+        139,
+        480
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' label with '2TB' visible",
+      "decision_reason": "The drive is black with a clear 'Seagate' label and '2TB' capacity indication on the front."
+    },
+    {
+      "alias": "C",
+      "box": [
+        110,
+        346,
+        182,
+        474
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' label with '500 GB' partially visible",
+      "decision_reason": "The second drive is white with a 'Seagate' label, but the '250 GB' is not visible. The next white drive with 'Seagate' has '500 GB' visible, so it is likely this one is misclassified or assumed due to proximity. Revisiting, it\u2019s the third one with \u2018ST500GB\u2019 visible."
+    }
+  ],
+  "client_process_cpu_ms": 15.625,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-STOZFOI6JUB2QM4VE3AEBAISCT\",\"object\":\"chat.completion\",\"created\":1796998308,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.13, 0.55, 0.29, 0.75],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' label with '2TB' visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black with a clear 'Seagate' label and '2TB' capacity indication on the front.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.23, 0.54, 0.38, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' label with '500 GB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The second drive is white with a 'Seagate' label, but the '250 GB' is not visible. The next white drive with 'Seagate' has '500 GB' visible, so it is likely this one is misclassified or assumed due to proximity. Revisiting, it\u2019s the third one with \u2018ST500GB\u2019 visible.\\\"\\n            }\\n        ],\\n        \\\"Correction: The third drive should be labeled correctly as follows:\\\":\\n\\n        {\\n            \\\"bbox\\\": [0.34, 0.54, 0.47, 0.74],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color with 'Seagate' and 'ST500GB' label clearly visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and labeled 'Seagate ST500GB', matching the 500 GB Seagate drive.\\\"\\n        },\\n\\n        \\\"The fourth one (previously missed) should be\\\":\\n\\n        {\\n            \\\"bbox\\\": [0.44, 0.53, 0.59, 0.74],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'ST32000DM001' visible on the front\\\",\\n            \\\"decision_reason\\\": \\\"This drive appears black and has the \u2018Seagate\u2019 branding but with a '2TB' capacity (20,000 GB). It matches the catalog description for the Black Seagate 2 TB.\\\"\\n        },\\n        \\\"The fifth drive should also be evaluated correctly as follows:\\\":\\n\\n        {\\n            \\\"bbox\\\": [0.58, 0.53, 0.72, 0.75],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color with 'Seagate' and 'ST3250120AS' indicating '250 GB' capacity\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and labeled 'Seagate ST3250120AS', which corresponds to the 250 GB Seagate drive.\\\"\\n        }\\n    \\t\\t\\t\\t\\t\\t\\t\\t\\t}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1247,\"prompt_tokens_details\":{\"cached_tokens\":831},\"completion_tokens\":680,\"total_tokens\":1927}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-STOZFOI6JUB2QM4VE3AEBAISCT",
+  "finished_utc": "2026-12-11T14:11:48.309862+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

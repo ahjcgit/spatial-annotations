@@ -1,0 +1,103 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T08:50:03.301291+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "4d1a9ce6a975a851a774b485d7dbd64601b706543918b18f7b643167c0bce3c5",
+  "input_image_count": 1,
+  "request_ms": 30625.0,
+  "usage": {
+    "prompt_tokens": 1257,
+    "prompt_tokens_details": {
+      "cached_tokens": 841
+    },
+    "completion_tokens": 492,
+    "total_tokens": 1749
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        190,
+        300,
+        300,
+        420
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label with 'WD' and '1TB' text",
+      "decision_reason": "The drive has a distinct blue label with 'WD' and '1TB' clearly visible, matching the catalog description for 'Blue WD'."
+    },
+    {
+      "alias": "B",
+      "box": [
+        300,
+        250,
+        420,
+        370
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black label with 'Seagate' and '2TB' partially visible",
+      "decision_reason": "The drive has a black label with 'Seagate' and '2TB' partially visible, matching the catalog description for 'Black Seagate 2 TB'."
+    },
+    {
+      "alias": "C",
+      "box": [
+        380,
+        200,
+        480,
+        320
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white label with 'Seagate' and '500GB' partially visible (misidentified due to angle and partial overlap)",
+      "decision_reason": "The drive is white and has 'Seagate' visible, but the capacity is ambiguous due to angle and overlap. The closest match to the visible text and color is 'White Seagate 500 GB' (D) rather than 'White Seagate 250 GB' (C)."
+    },
+    {
+      "alias": "C",
+      "box": [
+        300,
+        370,
+        430,
+        480
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white label with 'Seagate' and smaller capacity text (likely 250GB)",
+      "decision_reason": "The drive is white with 'Seagate' visible and appears to be the smaller capacity model among the white Seagate drives, matching 'White Seagate 250 GB' (C)."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-VLS27SWB6TMOLN3CUUJUGQZO5M\",\"object\":\"chat.completion\",\"created\":1796979033,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox_px\\\": [190, 300, 300, 420],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label with 'WD' and '1TB' text\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a distinct blue label with 'WD' and '1TB' clearly visible, matching the catalog description for 'Blue WD'.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [300, 250, 420, 370],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black label with 'Seagate' and '2TB' partially visible\\\",\\n            \\\"decision_reason\\\": \\\"The drive has a black label with 'Seagate' and '2TB' partially visible, matching the catalog description for 'Black Seagate 2 TB'.\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [380, 200, 500, 320],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and '500GB' partially visible (misidentified due to angle and partial overlap)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white and has 'Seagate' visible, but the capacity is ambiguous due to angle and overlap. The closest match to the visible text and color is 'White Seagate 500 GB' (D) rather than 'White Seagate 250 GB' (C).\\\"\\n        },\\n        {\\n            \\\"bbox_px\\\": [300, 370, 430, 480],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white label with 'Seagate' and smaller capacity text (likely 250GB)\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white with 'Seagate' visible and appears to be the smaller capacity model among the white Seagate drives, matching 'White Seagate 250 GB' (C).\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":1257,\"prompt_tokens_details\":{\"cached_tokens\":841},\"completion_tokens\":492,\"total_tokens\":1749}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-VLS27SWB6TMOLN3CUUJUGQZO5M",
+  "finished_utc": "2026-12-11T08:50:33.936690+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 0,
+    "missed": 4,
+    "unmatched": 4,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 4,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

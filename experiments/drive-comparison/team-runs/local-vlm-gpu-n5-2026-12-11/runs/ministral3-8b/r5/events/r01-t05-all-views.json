@@ -1,0 +1,102 @@
+{
+  "id": "r01-t05-all-views",
+  "case": "t05",
+  "arm": "all-views",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "oblique",
+  "status": "ok",
+  "started_utc": "2026-12-11T14:25:02.329022+00:00",
+  "request_file": "requests\\r01-t05-all-views.json",
+  "request_sha256": "ae432f6e85b4158d66d2a9f07b739531089570b5f13f2c27c58791e60fdb946d",
+  "input_image_count": 4,
+  "request_ms": 29437.0,
+  "usage": {
+    "prompt_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 2535
+    },
+    "completion_tokens": 460,
+    "total_tokens": 3411
+  },
+  "reported_model": "ministral-3:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "B",
+      "box": [
+        72,
+        314,
+        158,
+        448
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black color and 'Seagate' branding with '2TB' label partially visible at the bottom edge",
+      "decision_reason": "The drive is black, matching 'Black Seagate 2TB', and the visible 'ST320...' series is consistent with 2TB Seagate models."
+    },
+    {
+      "alias": "C",
+      "box": [
+        130,
+        314,
+        202,
+        448
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white color and 'Seagate' branding with 'ST3250...' series label",
+      "decision_reason": "The drive is white, and the visible 'ST3250...' indicates a 250 GB Seagate model."
+    },
+    {
+      "alias": "A",
+      "box": [
+        192,
+        314,
+        264,
+        454
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue label and 'WD' branding with '1TB' capacity visible on the label",
+      "decision_reason": "The blue label and 'WD' branding clearly identify this as the 'Blue WD' 1TB drive."
+    },
+    {
+      "alias": "D",
+      "box": [
+        250,
+        314,
+        322,
+        448
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white color and 'Seagate' branding with 'ST3500...' series label",
+      "decision_reason": "The drive is white, matching the 500 GB Seagate model, and the 'ST3500...' series is consistent with the 500 GB capacity."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-HDGFCZD54Z3ORPTADWJ465XLJE\",\"object\":\"chat.completion\",\"created\":1796999131,\"model\":\"ministral-3:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"bbox\\\": [0.15, 0.49, 0.33, 0.70],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"black color and 'Seagate' branding with '2TB' label partially visible at the bottom edge\\\",\\n            \\\"decision_reason\\\": \\\"The drive is black, matching 'Black Seagate 2TB', and the visible 'ST320...' series is consistent with 2TB Seagate models.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.27, 0.49, 0.42, 0.70],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' branding with 'ST3250...' series label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, and the visible 'ST3250...' indicates a 250 GB Seagate model.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.40, 0.49, 0.55, 0.71],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"blue label and 'WD' branding with '1TB' capacity visible on the label\\\",\\n            \\\"decision_reason\\\": \\\"The blue label and 'WD' branding clearly identify this as the 'Blue WD' 1TB drive.\\\"\\n        },\\n        {\\n            \\\"bbox\\\": [0.52, 0.49, 0.67, 0.70],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"white color and 'Seagate' branding with 'ST3500...' series label\\\",\\n            \\\"decision_reason\\\": \\\"The drive is white, matching the 500 GB Seagate model, and the 'ST3500...' series is consistent with the 500 GB capacity.\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":2951,\"prompt_tokens_details\":{\"cached_tokens\":2535},\"completion_tokens\":460,\"total_tokens\":3411}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-HDGFCZD54Z3ORPTADWJ465XLJE",
+  "finished_utc": "2026-12-11T14:25:31.783686+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}

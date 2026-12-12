@@ -1,0 +1,113 @@
+{
+  "id": "r01-scene03-names-only",
+  "case": "scene03",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T15:21:34.087964+00:00",
+  "request_file": "requests\\r01-scene03-names-only.json",
+  "request_sha256": "639a137308444a6c2214901770cb5bb32bf68188a9ca1194543c8205b69f15cb",
+  "input_image_count": 1,
+  "request_ms": 13781.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 307,
+    "total_tokens": 786
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        116,
+        154,
+        220,
+        321
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "blue drive with visible label",
+      "decision_reason": "visible label on the blue drive indicates it is catalog A"
+    },
+    {
+      "alias": "B",
+      "box": [
+        228,
+        129,
+        328,
+        300
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "black drive",
+      "decision_reason": "black color of the drive indicates it is catalog B"
+    },
+    {
+      "alias": "C",
+      "box": [
+        122,
+        144,
+        232,
+        318
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "white Seagate with a label",
+      "decision_reason": "white color of the drive indicates it is catalog C"
+    },
+    {
+      "alias": "D",
+      "box": [
+        284,
+        138,
+        386,
+        312
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "white Seagate with a label",
+      "decision_reason": "white color of the drive indicates it is catalog D"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-76IVRH5GPHQRCI3W2K62YRLYLI\",\"object\":\"chat.completion\",\"created\":1797002507,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [242, 241, 458, 501],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"blue drive with visible label\\\",\\n      \\\"decision_reason\\\": \\\"visible label on the blue drive indicates it is catalog A\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [475, 201, 683, 468],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"black drive\\\",\\n      \\\"decision_reason\\\": \\\"black color of the drive indicates it is catalog B\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [255, 225, 484, 497],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"white Seagate with a label\\\",\\n      \\\"decision_reason\\\": \\\"white color of the drive indicates it is catalog C\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [592, 216, 805, 488],\\n      \\\"alias\\\": \\\"D\\\",\\n      \\\"label_key\\\": \\\"D\\\",\\n      \\\"cue\\\": \\\"white Seagate with a label\\\",\\n      \\\"decision_reason\\\": \\\"white color of the drive indicates it is catalog D\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":307,\"total_tokens\":786}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-76IVRH5GPHQRCI3W2K62YRLYLI",
+  "finished_utc": "2026-12-11T15:21:47.894978+00:00",
+  "scores": {
+    "targets": 4,
+    "present_failures": 4,
+    "present_abstentions": 0,
+    "proposals": 4,
+    "matched": 1,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 4,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 4,
+    "wrong_matched_labels": 1,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": [
+    {
+      "pred": 1,
+      "ref": 0,
+      "iou": 0.6326949384404925,
+      "id_correct": false,
+      "confirmed_key": "C",
+      "displayed_key": "B",
+      "display_matches_body": false
+    }
+  ]
+}

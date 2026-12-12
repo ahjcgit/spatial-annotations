@@ -1,0 +1,90 @@
+{
+  "id": "r01-scene02-names-only",
+  "case": "scene02",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "scenes",
+  "condition": null,
+  "status": "ok",
+  "started_utc": "2026-12-11T16:47:17.079223+00:00",
+  "request_file": "requests\\r01-scene02-names-only.json",
+  "request_sha256": "6304133f936491b7d39282cac0ea3aadaa54dedd9254cb755eff39d3c4fd3066",
+  "input_image_count": 1,
+  "request_ms": 11156.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 243,
+    "total_tokens": 722
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        103,
+        287,
+        227,
+        462
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "Visible drive with blue label",
+      "decision_reason": "Visible label indicates a blue WD drive."
+    },
+    {
+      "alias": "B",
+      "box": [
+        191,
+        301,
+        295,
+        449
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "Visible drive with black casing",
+      "decision_reason": "Visible casing and size indicate a black Seagate 2 TB."
+    },
+    {
+      "alias": "C",
+      "box": [
+        183,
+        228,
+        263,
+        351
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "Visible label indicates a white Seagate 250 GB",
+      "decision_reason": "Visible label and size indicate a white Seagate 250 GB."
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-4JGKSN7LA2ANFBS6VGP5ZXM7J3\",\"object\":\"chat.completion\",\"created\":1797007648,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"detections\\\": [\\n    {\\n      \\\"box_2d\\\": [215, 448, 472, 722],\\n      \\\"alias\\\": \\\"A\\\",\\n      \\\"label_key\\\": \\\"A\\\",\\n      \\\"cue\\\": \\\"Visible drive with blue label\\\",\\n      \\\"decision_reason\\\": \\\"Visible label indicates a blue WD drive.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [398, 471, 614, 701],\\n      \\\"alias\\\": \\\"B\\\",\\n      \\\"label_key\\\": \\\"B\\\",\\n      \\\"cue\\\": \\\"Visible drive with black casing\\\",\\n      \\\"decision_reason\\\": \\\"Visible casing and size indicate a black Seagate 2 TB.\\\"\\n    },\\n    {\\n      \\\"box_2d\\\": [381, 356, 548, 548],\\n      \\\"alias\\\": \\\"C\\\",\\n      \\\"label_key\\\": \\\"C\\\",\\n      \\\"cue\\\": \\\"Visible label indicates a white Seagate 250 GB\\\",\\n      \\\"decision_reason\\\": \\\"Visible label and size indicate a white Seagate 250 GB.\\\"\\n    }\\n  ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":243,\"total_tokens\":722}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-4JGKSN7LA2ANFBS6VGP5ZXM7J3",
+  "finished_utc": "2026-12-11T16:47:28.246369+00:00",
+  "scores": {
+    "targets": 3,
+    "present_failures": 3,
+    "present_abstentions": 0,
+    "proposals": 3,
+    "matched": 0,
+    "missed": 3,
+    "unmatched": 3,
+    "identified": 0,
+    "correct_id_and_note": 0,
+    "labels_shown": 3,
+    "labels_on_correct_body": 0,
+    "wrong_or_unmatched_labels": 3,
+    "wrong_matched_labels": 0,
+    "unmatched_labels": 3,
+    "matched_withheld": 0
+  },
+  "matches": []
+}

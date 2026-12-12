@@ -1,0 +1,102 @@
+{
+  "id": "r01-t12-names-only",
+  "case": "t12",
+  "arm": "names-only",
+  "repeat": 1,
+  "split": "rows",
+  "condition": "covered",
+  "status": "ok",
+  "started_utc": "2026-12-11T15:17:37.770383+00:00",
+  "request_file": "requests\\r01-t12-names-only.json",
+  "request_sha256": "0094c1f9bc3b628562adb229809705ee1ce06383d3d5770a7d6e30e84fcc2e98",
+  "input_image_count": 1,
+  "request_ms": 14719.0,
+  "usage": {
+    "prompt_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 478
+    },
+    "completion_tokens": 327,
+    "total_tokens": 806
+  },
+  "reported_model": "minicpm-v:8b",
+  "provider_reasoning": null,
+  "predictions": [
+    {
+      "alias": "A",
+      "box": [
+        62,
+        225,
+        160,
+        370
+      ],
+      "label_key": "A",
+      "display_label": "Backup",
+      "cue": "visible label",
+      "decision_reason": "Drive 1 has a visible label on the top right"
+    },
+    {
+      "alias": "B",
+      "box": [
+        83,
+        226,
+        161,
+        369
+      ],
+      "label_key": "B",
+      "display_label": "Archive",
+      "cue": "visible label",
+      "decision_reason": "Drive 2 has a visible label on the top right"
+    },
+    {
+      "alias": "C",
+      "box": [
+        84,
+        183,
+        161,
+        293
+      ],
+      "label_key": "C",
+      "display_label": "Dead",
+      "cue": "visible label",
+      "decision_reason": "Drive 3 has a visible label on the top right"
+    },
+    {
+      "alias": "D",
+      "box": [
+        84,
+        134,
+        160,
+        243
+      ],
+      "label_key": "D",
+      "display_label": "Formatted",
+      "cue": "visible label",
+      "decision_reason": "Drive 4 has a visible label on the top right"
+    }
+  ],
+  "client_process_cpu_ms": 0.0,
+  "http_status": 200,
+  "response_body": "{\"id\":\"chatcmpl-Y443XARNNQM62337AAHYDM72X2\",\"object\":\"chat.completion\",\"created\":1797002272,\"model\":\"minicpm-v:8b\",\"system_fingerprint\":\"fp_ollama\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"detections\\\": [\\n        {\\n            \\\"box_2d\\\": [\\n                130,\\n                352,\\n                334,\\n                578\\n            ],\\n            \\\"alias\\\": \\\"A\\\",\\n            \\\"label_key\\\": \\\"A\\\",\\n            \\\"cue\\\": \\\"visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive 1 has a visible label on the top right\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                172,\\n                353,\\n                335,\\n                577\\n            ],\\n            \\\"alias\\\": \\\"B\\\",\\n            \\\"label_key\\\": \\\"B\\\",\\n            \\\"cue\\\": \\\"visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive 2 has a visible label on the top right\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                175,\\n                286,\\n                336,\\n                458\\n            ],\\n            \\\"alias\\\": \\\"C\\\",\\n            \\\"label_key\\\": \\\"C\\\",\\n            \\\"cue\\\": \\\"visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive 3 has a visible label on the top right\\\"\\n        },\\n        {\\n            \\\"box_2d\\\": [\\n                174,\\n                209,\\n                334,\\n                380\\n            ],\\n            \\\"alias\\\": \\\"D\\\",\\n            \\\"label_key\\\": \\\"D\\\",\\n            \\\"cue\\\": \\\"visible label\\\",\\n            \\\"decision_reason\\\": \\\"Drive 4 has a visible label on the top right\\\"\\n        }\\n    ]\\n}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":479,\"prompt_tokens_details\":{\"cached_tokens\":478},\"completion_tokens\":327,\"total_tokens\":806}}\n",
+  "provider_timings": null,
+  "fingerprint": "fp_ollama",
+  "provider_request_id": "chatcmpl-Y443XARNNQM62337AAHYDM72X2",
+  "finished_utc": "2026-12-11T15:17:52.523414+00:00",
+  "scores": {
+    "present": 1,
+    "empty": 0,
+    "located_present": 0,
+    "identified_present": 0,
+    "present_correct_note": 0,
+    "present_correct_id_and_note": 0,
+    "present_no_note": 1,
+    "empty_with_detection": 0,
+    "empty_no_note": 0,
+    "empty_correct": 0,
+    "present_failures": 1,
+    "present_abstentions": 0,
+    "empty_with_note": 0,
+    "correct_focal_action": 0
+  },
+  "matches": []
+}
